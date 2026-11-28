@@ -1984,8 +1984,7 @@
   ],
   "Roxy Music": [
     "artrock",
-    "glamrock",
-    "sophistipop"
+    "glamrock"
   ],
   "Silver Apples": [
     "elecrock"
@@ -3295,8 +3294,8 @@
     "artrock"
   ],
   "Destroyer": [
-    "sophistipop",
-    "indie"
+    "indie",
+    "sophistipop"
   ],
   "Chanel Beads": [
     "hypnagogic",
@@ -3309,7 +3308,6 @@
     "hypnagogic"
   ],
   "bar italia": [
-    "indie",
-    "hypnagogic"
+    "indie"
   ]
 }
