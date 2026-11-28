@@ -936,5 +936,68 @@
     ],
     "tempo": "60–150 BPM",
     "tempoNote": "Two speeds — slow 12/8 ballads and up-tempo jump numbers."
+  },
+  {
+    "id": "sophistipop",
+    "name": "Sophisti-Pop",
+    "fam": "soul",
+    "fam2": "rock",
+    "year": 1984,
+    "role": "hybrid",
+    "yOff": 170,
+    "def": "Polished mid-1980s British pop that sets soul singing and jazz chords in spacious, high-fidelity arrangements of electric piano, fretless bass, saxophone and early digital synths. The name was applied afterwards.",
+    "traits": [
+      {
+        "k": "Harmony",
+        "v": "Major sevenths, ninths and other jazz voicings, taken from soul, bossa nova and Steely Dan, under pop melodies."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Electric piano, fretless bass, clean chorused guitar, saxophone and muted brass, with Fairlight and DX7 sheen."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Restrained soul and torch-song crooning, sung close and quiet."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Britain after new wave, with a strong Scottish and northern English contingent; jazz-club styling in the Thatcher years."
+      }
+    ],
+    "why": "Musicians who came up through punk and new wave turned to the soul, jazz and studio craft punk had ruled out, with Roxy Music’s Avalon (1982) as their template.",
+    "artists": [
+      "The Blue Nile",
+      "Prefab Sprout",
+      "Sade",
+      "The Style Council",
+      "Scritti Politti"
+    ],
+    "albums": [
+      {
+        "t": "Hats",
+        "a": "The Blue Nile"
+      },
+      {
+        "t": "Steve McQueen",
+        "a": "Prefab Sprout"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Tinseltown in the Rain",
+        "a": "The Blue Nile",
+        "why": "From A Walk Across the Rooftops (1984), the first album on the hi-fi maker Linn’s record label."
+      },
+      {
+        "t": "Smooth Operator",
+        "a": "Sade"
+      },
+      {
+        "t": "When Love Breaks Down",
+        "a": "Prefab Sprout",
+        "why": "First released in October 1984; it reached the Top 40 only when reissued a year later."
+      }
+    ],
+    "tempo": "80–130 BPM"
   }
 ]
