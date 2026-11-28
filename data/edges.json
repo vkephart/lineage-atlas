@@ -5766,5 +5766,61 @@
     "rel": "stylistic",
     "strength": 0.45,
     "note": "The slack, lo-fi looseness of 90s indie rock holds the country and the noise together."
+  },
+  {
+    "from": "newwave",
+    "to": "sophistipop",
+    "rel": "origin",
+    "strength": 0.65,
+    "note": "It grew out of British new wave: Paul Weller left the Jam and Green Gartside left post-punk to rebuild pop around soul and jazz."
+  },
+  {
+    "from": "soul",
+    "to": "sophistipop",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Its vocal manner is soul sung with restraint, from Sade’s cool alto to Paul Weller’s and Mick Hucknall’s blue-eyed soul."
+  },
+  {
+    "from": "yachtrock",
+    "to": "sophistipop",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Steely Dan’s jazz chords and studio perfectionism were the model: Deacon Blue took their name from ‘Deacon Blues’, and Walter Becker produced China Crisis in 1985."
+  },
+  {
+    "from": "synthpop",
+    "to": "sophistipop",
+    "rel": "production",
+    "strength": 0.4,
+    "note": "The same Fairlights, DX7s and drum machines as synth-pop, used for warmth and space instead of machine pulse."
+  },
+  {
+    "from": "bossanova",
+    "to": "sophistipop",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Everything but the Girl’s Eden and the Style Council’s Café Bleu (both 1984) borrowed bossa’s nylon-string sway and jazz-café cool."
+  },
+  {
+    "from": "sophistipop",
+    "to": "vaporwave",
+    "rel": "production",
+    "strength": 0.4,
+    "note": "Vaporwave slowed the same mid-80s gloss into loops: Floral Shoppe opens with Sade’s ‘Tar Baby’, chopped and screwed."
+  },
+  {
+    "from": "sophistipop",
+    "to": "contempornb",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Sade’s hushed, spacious soul fed neo-soul directly: the band’s Stuart Matthewman co-wrote and co-produced part of Maxwell’s Urban Hang Suite (1996)."
+  },
+  {
+    "from": "sophistipop",
+    "to": "indie",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Destroyer’s Kaputt (2011) brought fretless bass, soft synths and smooth sax into indie rock; reviewers heard Prefab Sprout and the Blue Nile."
   }
 ]

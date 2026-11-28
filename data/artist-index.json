@@ -1984,7 +1984,8 @@
   ],
   "Roxy Music": [
     "artrock",
-    "glamrock"
+    "glamrock",
+    "sophistipop"
   ],
   "Silver Apples": [
     "elecrock"
@@ -3245,5 +3246,56 @@
   "JAZZWRLD": [
     "threestep",
     "amapiano"
+  ],
+  "The Blue Nile": [
+    "sophistipop"
+  ],
+  "Prefab Sprout": [
+    "sophistipop"
+  ],
+  "Sade": [
+    "sophistipop",
+    "soul"
+  ],
+  "The Style Council": [
+    "sophistipop",
+    "newwave"
+  ],
+  "Scritti Politti": [
+    "sophistipop",
+    "synthpop",
+    "postpunk"
+  ],
+  "Everything but the Girl": [
+    "sophistipop"
+  ],
+  "Simply Red": [
+    "sophistipop",
+    "soul"
+  ],
+  "Swing Out Sister": [
+    "sophistipop"
+  ],
+  "Deacon Blue": [
+    "sophistipop"
+  ],
+  "Danny Wilson": [
+    "sophistipop"
+  ],
+  "China Crisis": [
+    "sophistipop",
+    "newwave"
+  ],
+  "Aztec Camera": [
+    "janglepop",
+    "sophistipop"
+  ],
+  "Bryan Ferry": [
+    "sophistipop",
+    "artrock"
+  ],
+  "Destroyer": [
+    "sophistipop",
+    "indie"
   ]
 }
