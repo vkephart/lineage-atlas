@@ -24,16 +24,19 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 .gx-perf [data-node] div{box-shadow:none !important;transition:none !important;}
 
 /* Map names: drawn at the zoom tier's scale (--ls, set per tier by the rules Atlas.tsx generates) and anchored under
-   the disc. A genre lit by a selection, hover or journey always shows its name, whatever the tier. */
-.gx-nl{transform:scale(var(--ls,1));transform-origin:50% 0;transition:opacity .25s ease,transform .25s ease;}
-.gx-lit .gx-nl{opacity:1 !important;pointer-events:auto !important;}
+   the disc. A genre lit by a selection, hover or journey always shows its name, whatever the tier.
+   Names switch tier in one step, with no transition, and a name the tier hides is not painted at all
+   (visibility, not opacity): 251 names animating or painting unseen on every zoom step is what iPhone Safari cannot
+   afford. For the same reason nothing here may carry a blurred shadow. */
+.gx-nl{transform:scale(var(--ls,1));transform-origin:50% 0;}
+.gx-lit .gx-nl{visibility:visible !important;}
 
 /* Lane labels: a family's name at the head of its row (right-hand end anchored at --bx/--by) and the heading of the
    antecedents stem (left-hand end anchored). Position and scale per zoom tier are generated in Atlas.tsx (bandCss). */
-.gx-band{position:absolute;left:0;top:0;white-space:nowrap;font-stretch:80%;font-weight:800;font-size:15px;line-height:1.15;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;color:var(--c);color:color-mix(in oklab,var(--c) 80%,#fff);transform-origin:100% 50%;transform:translate(var(--bx,0px),var(--by,0px)) translate(-100%,-50%) scale(var(--bsc,1));transition:opacity .25s ease,transform .25s ease,color .4s;}
+.gx-band{position:absolute;left:0;top:0;white-space:nowrap;font-stretch:80%;font-weight:800;font-size:15px;line-height:1.15;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;color:var(--c);color:color-mix(in oklab,var(--c) 80%,#fff);transform-origin:100% 50%;transform:translate(var(--bx,0px),var(--by,0px)) translate(-100%,-50%) scale(var(--bsc,1));transition:color .4s;}
 .gx-band-stem{color:#9a958b;cursor:default;pointer-events:none !important;transform-origin:0 50%;transform:translate(var(--bx,0px),var(--by,0px)) translate(0,-50%) scale(var(--bsc,1));}
 .gx-band-dim{color:#5f5b53;}
-.gx-band-off{opacity:0 !important;pointer-events:none !important;}
+.gx-band-off{visibility:hidden !important;}
 .gx-band-s{display:none;}
 
 /* Header band and time ruler: pinned to the viewport, never interactive, below the title and toolbar. The band is

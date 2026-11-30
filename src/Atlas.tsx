@@ -95,7 +95,7 @@ const LOD_CSS = LOD_K.map((_, t) => {
   return '[data-lod="' + t + '"]{--ls:' + LOD_S[t] + ';}'
     + (t < LOD_NEAR_T ? '[data-lod="' + t + '"] .gx-near{visibility:hidden;}' : '')
     + (BAND_S[t] > BAND_FULL_MAX_S ? '[data-lod="' + t + '"] .gx-band-f{display:none;}[data-lod="' + t + '"] .gx-band-s{display:inline;}' : '')
-    + (hidden ? hidden + '{opacity:0;pointer-events:none;}' : '')
+    + (hidden ? hidden + '{visibility:hidden;}' : '')
     // a name the tier would hide but a selection, hover or journey lights up is drawn a step smaller than the landmarks
     + (hidden ? hidden.replace(/\] \[data-lt/g, '] .gx-lit [data-lt') + '{transform:scale(' + Math.max(1, Math.round(LOD_S[t] * 72) / 100) + ');}' : '')
     + (LOD_S[t] > LOD_YEAR_MAX_S ? '[data-lod="' + t + '"] .gx-ny{visibility:hidden;}' : '');
@@ -104,7 +104,9 @@ const LOD_CSS = LOD_K.map((_, t) => {
 const RULER_YEARS = [1865, 1880, 1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 const rulerPri = (y: number) => (y === 1865 ? -1 : y % 50 === 0 ? 0 : y % 20 === 0 ? 2 : 3); // the timeline's first year is always labelled
 /** Dark halo around label glyphs so names stay readable where edges cross them, without a box that hides the lines. */
-const LABEL_HALO = '0 0 2px #0e0d0c, 0 0 2px #0e0d0c, 0 0 4px #0e0d0c, 0 1px 3px rgba(0,0,0,.9)';
+// A hard outline in the ground colour, with no blur: names are drawn several times their natural size when the map
+// is small, and a blurred shadow that large has to be re-rasterised on every zoom step (it stalls iPhone Safari).
+const LABEL_HALO = [[1.2, 0], [-1.2, 0], [0, 1.2], [0, -1.2], [0.9, 0.9], [-0.9, 0.9], [0.9, -0.9], [-0.9, -0.9]].map((o) => o[0] + 'px ' + o[1] + 'px 0 #0e0d0c').join(', ');
 
 const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
 const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#edebe8;border:1px solid #edebe8;color:#171614;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
@@ -397,7 +399,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
    *  end of the stem's heading. Handed to the page as CSS, one rule per label and tier. */
   bandPos: Record<string, { x: number; y: number; s: number; hide: boolean }[]> = {};
   bandCss() {
-    const rule = (p: { x: number; y: number; s: number; hide: boolean }) => '{--bx:' + Math.round(p.x) + 'px;--by:' + Math.round(p.y) + 'px;--bsc:' + p.s + ';' + (p.hide ? 'opacity:0;pointer-events:none;' : 'opacity:1;pointer-events:auto;') + '}';
+    const rule = (p: { x: number; y: number; s: number; hide: boolean }) => '{--bx:' + Math.round(p.x) + 'px;--by:' + Math.round(p.y) + 'px;--bsc:' + p.s + ';' + 'visibility:' + (p.hide ? 'hidden' : 'visible') + ';}';
     return Object.keys(this.bandPos).map((key) => {
       const P = this.bandPos[key]; if (!P.length) return '';
       return '[data-band="' + key + '"]' + rule(P[LOD_LAST]) + P.slice(0, LOD_LAST).map((p, t) => '[data-lod="' + t + '"] [data-band="' + key + '"]' + rule(p)).join('');
@@ -482,11 +484,22 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     };
     this._glide = requestAnimationFrame(step);
   }
+  /** Set the zoom tier for the current view. An animated zoom out keeps the closer tier until it lands: the coarser
+   *  tier's names are sized for the smaller map and would flash oversized (and cost a full repaint) on the large one. */
+  private _lodT: ReturnType<typeof setTimeout> | null = null;
+  private setLod(animated: boolean) {
+    const w = this.worldRef.current; if (!w) return;
+    if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
+    const lod = lodFor(this.view.k), cur = w.dataset.lod;
+    if (cur === String(lod)) return;
+    if (animated && cur != null && lod < +cur) { this._lodT = setTimeout(() => { this._lodT = null; this.setLod(false); }, 720); return; }
+    w.dataset.lod = String(lod);
+  }
   applyTransform(animated: boolean) {
     const w = this.worldRef.current; if (!w) return;
     w.style.transition = animated ? 'transform .7s cubic-bezier(.22,.61,.36,1)' : 'none';
     w.style.transform = 'translate(' + this.view.x + 'px,' + this.view.y + 'px) scale(' + this.view.k + ')';
-    const lod = String(lodFor(this.view.k)); if (w.dataset.lod !== lod) w.dataset.lod = lod;
+    this.setLod(animated);
     // The edge canvas follows the world's *rendered* transform, so during an animated move it keeps redrawing until the CSS transition ends.
     if (animated) this._animUntil = performance.now() + 760;
     this.requestDraw();
@@ -1050,6 +1063,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   componentWillUnmount() {
     clearInterval(this._t); clearTimeout(this._hoverT); this._stopGlide(); clearInterval(this._focusTick);
     if (this._peekRO) { this._peekRO.disconnect(); this._peekRO = null; } this._peekEl = null;
+    if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
     if (this._drawReq != null) { cancelAnimationFrame(this._drawReq); this._drawReq = null; } // StrictMode remounts this instance
     const vp = this.viewportRef.current;
     if (vp) vp.removeEventListener('click', this._onClickCapture, true);
@@ -1225,18 +1239,29 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               const scale = !vis ? 0.4 : 1;
               const op = !vis ? 0 : (dim ? ((active && s.focusFam && g.fam === s.focusFam) ? 0.42 : DIM_INACTIVE) : 1);
               const hx = this.hex(g.fam);
-              // Flat discs; the shape carries the role. Solid = foundational / branch (foundational adds an outer ring),
-              // two-colour split = hybrid, hollow ring = revival, solid with a pulsing ring = rising.
-              let bg = hx, border = 'none', boxShadow = 'none';
-              if (g.role === 'hybrid' && g.fam2) bg = 'linear-gradient(135deg, ' + hx + ' 50%, ' + this.hex(g.fam2) + ' 50%)';
-              else if (g.role === 'revival') { bg = GROUND; border = Math.round(r * 0.24) + 'px solid ' + hx; }
-              if (glow) boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 6px #f7f6f5';
-              else if (g.role === 'foundational') boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 5px ' + hx;
+              // Luminous orbs: a lit sphere in the family colour with a soft glow that swells when the genre is selected
+              // or is the current journey step. The role shows in the make: foundational adds a halo ring, a hybrid
+              // blends its two families, a revival is a dashed shell, a rising genre carries a pulsing ring.
+              const sheen = 'radial-gradient(circle at 50% 26%, rgba(255,255,255,' + (glow ? 0.5 : 0.36) + '), rgba(255,255,255,0) 62%), ';
+              let bg: string, border: string, boxShadow: string;
+              if (g.role === 'hybrid' && g.fam2) {
+                bg = sheen + 'linear-gradient(135deg, ' + hx + ' 46%, ' + this.hex(g.fam2) + ' 54%)';
+                border = '1px solid ' + this.rgba(g.fam2, 0.9);
+              } else if (g.role === 'revival') {
+                bg = 'radial-gradient(circle at 50% 33%, ' + this.rgba(g.fam, glow ? 0.5 : 0.34) + ', ' + this.rgba(g.fam, 0.08) + ' 78%), ' + GROUND;
+                border = '1.5px dashed ' + this.rgba(g.fam, glow ? 1 : 0.85);
+              } else {
+                bg = sheen + 'radial-gradient(circle at 50% 50%, ' + hx + ' 48%, ' + this.rgba(g.fam, 0.72) + ' 100%), ' + GROUND;
+                border = '1px solid ' + this.rgba(g.fam, 0.9);
+              }
+              if (g.role === 'foundational') boxShadow = (glow ? '0 0 0 4px ' + this.rgba(g.fam, 0.26) + ', ' : '0 0 0 3px ' + this.rgba(g.fam, 0.2) + ', ') + '0 0 ' + (glow ? 40 : 14) + 'px ' + this.rgba(g.fam, glow ? 0.7 : 0.42);
+              else boxShadow = '0 0 ' + (glow ? 36 : 11) + 'px ' + this.rgba(g.fam, glow ? 0.7 : 0.36);
+              if (glow) boxShadow = '0 0 0 2px #f7f6f5, ' + boxShadow;
               const lit = vis && (glow || (!!rel && rel.has(g.id)) || (inJourney && !dim));
               return (
                 <div key={g.id} data-node="" className={lit ? 'gx-lit' : undefined} onClick={() => this.selectNode(g.id, false)} style={{ position: 'absolute', left: g.x + 'px', top: g.y + 'px', transform: 'translate(-50%,-50%) scale(' + scale + ')', opacity: op, pointerEvents: vis ? 'auto' : 'none', transition: 'opacity .22s ease, transform .35s cubic-bezier(.22,.61,.36,1)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', width: (2 * r + 64) + 'px', zIndex: isSel ? 600 : (cur ? 590 : 300 - this.rank[g.id]) }}>
-                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .25s ease' }}>
-                    {g.role === 'rising' && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: '2px solid ' + hx, opacity: 0.9, animation: 'gxpulse 2.6s ease-out infinite', pointerEvents: 'none' }}></div>}
+                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .3s ease, border-color .3s ease' }}>
+                    {(g.role === 'rising' || g.role === 'revival') && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: (g.role === 'revival' ? '1.5px dotted ' : '2px solid ') + hx, opacity: g.role === 'rising' ? 0.9 : 0.55, animation: g.role === 'rising' ? 'gxpulse 2.6s ease-out infinite' : 'none', pointerEvents: 'none' }}></div>}
                   </div>
                   <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>
                     <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 650, color: isSel ? '#ffffff' : (dim ? '#7e786d' : '#f3f1ee'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
@@ -1363,7 +1388,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                 <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#b6b3ac" strokeWidth="1.2"></circle><circle cx="8" cy="8" r="4.4" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Foundational</span></div>
                 <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="5.5" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Branch</span></div>
                 <div style={roleRow}><svg width="16" height="16"><path d="M4.1 11.9 A5.5 5.5 0 0 1 11.9 4.1 Z" fill="#edebe8"></path><path d="M11.9 4.1 A5.5 5.5 0 0 1 4.1 11.9 Z" fill="#7e786d"></path></svg><span style={roleTxt}>Hybrid</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="4.6" fill="none" stroke="#b6b3ac" strokeWidth="2.2"></circle></svg><span style={roleTxt}>Revival</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="5.6" fill="none" stroke="#b6b3ac" strokeWidth="1.5" strokeDasharray="2.4 2"></circle></svg><span style={roleTxt}>Revival</span></div>
                 <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#b6b3ac" strokeWidth="1" strokeDasharray="1.5 2"></circle><circle cx="8" cy="8" r="4" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Rising</span></div>
               </div>
               </>)}
