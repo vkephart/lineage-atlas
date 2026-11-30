@@ -81,26 +81,36 @@ const LOD_YEAR_MAX_S = 2;
 /** Far-out tiers name landmarks only: the first N genres in priority order may be named at each tier, so empty
  *  corners of the map are not filled with minor names while the map is small. */
 const LOD_CAP = [45, 60, 85, 125, 175];
-/** Family row labels scale with the tier too, but stop here so neighbouring rows' labels never collide. */
-const LOD_BAND_MAX_S = 2;
+/** Lane labels (a family's name at the head of its row, and the heading of the antecedents stem) are drawn at a
+ *  readable size at every tier as well. Far out they shorten to one word ("Soul"); from BAND_FULL_MAX_S in they are
+ *  spelled out ("Soul Lineage"). Where each sits at each tier is decided in computeLod(). */
+const BAND_PX = 15, BAND_CW = 8.9, BAND_H = 17, BAND_FULL_MAX_S = 1.8;
+const BAND_S = LOD_K.map((k, i) => (i === LOD_LAST ? 1 : Math.max(1, Math.round((10.5 / (BAND_PX * Math.max(k, 0.105))) * 100) / 100)));
+/** Captions written on the map at their natural size (the notes on the stem and on the 1865 line) are only shown
+ *  from this tier in; further out they would be a few unreadable pixels. */
+const LOD_NEAR_T = 6;
 const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
 const LOD_CSS = LOD_K.map((_, t) => {
   const hidden = LOD_K.map((__, u) => u).filter((u) => u > t).map((u) => '[data-lod="' + t + '"] [data-lt="' + u + '"]').join(',');
-  return '[data-lod="' + t + '"]{--ls:' + LOD_S[t] + ';--bs:' + Math.min(LOD_S[t], LOD_BAND_MAX_S) + ';}'
-    + (hidden ? hidden + '{opacity:0;pointer-events:none;}' : '')
+  return '[data-lod="' + t + '"] .gx-nl{transform:scale(' + LOD_S[t] + ');}' // a rule per tier, not an inherited variable: only the names restyle
+    + (t < LOD_NEAR_T ? '[data-lod="' + t + '"] .gx-near{visibility:hidden;}' : '')
+    + (BAND_S[t] > BAND_FULL_MAX_S ? '[data-lod="' + t + '"] .gx-band-f{display:none;}[data-lod="' + t + '"] .gx-band-s{display:inline;}' : '')
+    + (hidden ? hidden + '{visibility:hidden;}' : '')
     // a name the tier would hide but a selection, hover or journey lights up is drawn a step smaller than the landmarks
     + (hidden ? hidden.replace(/\] \[data-lt/g, '] .gx-lit [data-lt') + '{transform:scale(' + Math.max(1, Math.round(LOD_S[t] * 72) / 100) + ');}' : '')
     + (LOD_S[t] > LOD_YEAR_MAX_S ? '[data-lod="' + t + '"] .gx-ny{visibility:hidden;}' : '');
 }).join('\n');
 /** Years on the time ruler; the first is where the dated timeline starts. */
 const RULER_YEARS = [1865, 1880, 1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
-const rulerPri = (y: number) => (y % 50 === 0 ? 0 : y === 1865 ? 1 : y % 20 === 0 ? 2 : 3);
+const rulerPri = (y: number) => (y === 1865 ? -1 : y % 50 === 0 ? 0 : y % 20 === 0 ? 2 : 3); // the timeline's first year is always labelled
 /** Dark halo around label glyphs so names stay readable where edges cross them, without a box that hides the lines. */
-const LABEL_HALO = '0 0 2px #0e0d0c, 0 0 2px #0e0d0c, 0 0 4px #0e0d0c, 0 1px 3px rgba(0,0,0,.9)';
+// A hard outline in the ground colour, with no blur: names are drawn several times their natural size when the map
+// is small, and a blurred shadow that large has to be re-rasterised on every zoom step (it stalls iPhone Safari).
+const LABEL_HALO = [[1, 1], [-1, 1], [1, -1], [-1, -1]].map((o) => o[0] + 'px ' + o[1] + 'px 0 #0e0d0c').join(', ');
 
 const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
 const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#edebe8;border:1px solid #edebe8;color:#171614;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
-const ctrlBtn = css('width:40px;height:40px;border-radius:11px;background:rgba(20,19,17,.92);border:1px solid rgba(255,255,255,.11);color:#e5e2dc;font-size:19px;cursor:pointer;line-height:1;');
+const ctrlBtn = css('width:40px;height:40px;border-radius:11px;background:#141311;border:1px solid rgba(255,255,255,.11);color:#e5e2dc;font-size:19px;cursor:pointer;line-height:1;');
 const sectionHead = css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;margin:26px 0 12px;");
 const legendRow = css('display:flex;align-items:center;gap:9px;margin-bottom:7px;');
 const legendTxt = css('font-size:11.5px;color:#d5d0c7;');
@@ -215,6 +225,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.EDGES.forEach((e) => { this.outDeg[e.from] = (this.outDeg[e.from] || 0) + 1; this.inDeg[e.to] = (this.inDeg[e.to] || 0) + 1; });
     this.declutter();
     this.famOrder.forEach((k) => { let sx = Infinity; this.GENRES.forEach((g) => { if (g.fam === k && !g._root) sx = Math.min(sx, g.x); }); this.famStart[k] = sx === Infinity ? this.MX0 : sx; });
+    this.famOrder.forEach((k) => { let fy = Infinity; this.GENRES.forEach((g) => { if (g.fam === k && !g._root) fy = Math.min(fy, g.year); }); this.famYear[k] = fy; });
     const mid = (this.FAM[this.famOrder[0]].y + this.FAM[this.famOrder[this.famOrder.length - 1]].y) / 2, gap = 250;
     const ry0 = mid - (roots.length - 1) * gap / 2;
     roots.forEach((g, i) => { g.x = this.RX; g.y = ry0 + i * gap; });
@@ -314,11 +325,62 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     });
     const hit = (a: B, b: B) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
     const tier = geo.map(() => LOD_LAST);
-    for (let t = 0; t < LOD_LAST; t++) {
+    // Lane labels: a family's name sits just left of its first genre, the stem's heading above its box. At each tier
+    // they take the first spot (nearest first) that is clear of every disc, the stem, the names already showing and
+    // each other, and that does not sit where a foundational genre's name goes; the names placed after keep off them.
+    const fo = this.famOrder, rs = this.rootSpan, stemBox: B = [this.RX - 170, rs.y0, this.RX + 170, rs.y1];
+    const lanes = fo.map((k, fi) => {
+      let first = -1; geo.forEach((n, i) => { if (n.g.fam === k && !n.g._root && (first < 0 || n.g.x < geo[first].g.x)) first = i; });
+      const y = this.FAM[k].y, py = fi > 0 ? this.FAM[fo[fi - 1]].y : y - 420, ny = fi < fo.length - 1 ? this.FAM[fo[fi + 1]].y : y + 420;
+      return { key: k as string, first, sLen: this.FAM[k].short.split(' ')[0].length, fLen: this.FAM[k].short.length, lo: (py + y) / 2, hi: (y + ny) / 2 };
+    });
+    this.bandPos = { stem: [] }; lanes.forEach((l) => { this.bandPos[l.key] = []; });
+    for (let t = 0; t <= LOD_LAST; t++) {
       const sc = LOD_S[t], yearH = sc <= LOD_YEAR_MAX_S ? 15 : 0;
       const box = (n: typeof geo[number]): B => [n.g.x - (n.w / 2 + 4) * sc, n.ly - sc, n.g.x + (n.w / 2 + 4) * sc, n.ly + (n.nameH + yearH + 3) * sc];
       const placed: { b: B; i: number }[] = [], cap = LOD_CAP[t] || geo.length;
-      geo.forEach((n, i) => { if (tier[i] < t) placed.push({ b: box(n), i }); });
+      geo.forEach((n, i) => { if (tier[i] < t || t === LOD_LAST) placed.push({ b: box(n), i }); });
+
+      const bs = BAND_S[t], bh = BAND_H * bs, bw = (chars: number) => (chars * BAND_CW + 2) * bs;
+      const bandFree = (b: B, own: boolean) => {
+        if (b[0] < this.LBX - 20 || b[2] > this.WW - 8) return false;
+        if (!own && hit(b, stemBox)) return false;
+        for (const n of geo) if (hit(b, n.disc)) return false;
+        for (const p of placed) if (hit(b, p.b)) return false;
+        return true;
+      };
+      const blocks = (b: B, first: number) => { // names this spot would keep off the map at this tier
+        let c = 0;
+        geo.forEach((n, i) => { if (tier[i] >= t && i < cap && hit(b, box(n))) c += (n.g.role === 'foundational' || i === first) ? 100 : 3; });
+        return c;
+      };
+      const settle = (key: string, cands: { b: B; x: number; y: number; c: number }[], own: boolean, first: number) => {
+        let best: typeof cands[number] | null = null, bestC = 100;
+        for (const cd of cands) { if (!bandFree(cd.b, own)) continue; const c = cd.c + blocks(cd.b, first); if (c < bestC) { best = cd; bestC = c; } }
+        this.bandPos[key][t] = best ? { x: best.x, y: best.y, s: bs, hide: false } : { x: cands[0].x, y: cands[0].y, s: bs, hide: true };
+        if (best) placed.push({ b: best.b, i: -1 });
+      };
+      { // the stem's heading, left-aligned with its box (only where the caption inside the box is too small to read)
+        const w = bw(bs > BAND_FULL_MAX_S ? 11 : 25), x = this.RX - 170;
+        const cands = [0, 0.6, 1.2].map((u) => rs.y0 - 6 - bh / 2 - u * bh).concat([0, 0.6].map((u) => rs.y1 + 6 + bh / 2 + u * bh))
+          .map((y, ci) => ({ b: [x, y - bh / 2, x + w, y + bh / 2] as B, x, y, c: ci }));
+        if (t < LOD_NEAR_T) settle('stem', cands, true, -1); else this.bandPos.stem[t] = { x, y: cands[0].y, s: bs, hide: true };
+      }
+      lanes.forEach((l) => {
+        if (l.first < 0) { this.bandPos[l.key][t] = { x: 0, y: 0, s: bs, hide: true }; return; }
+        const n = geo[l.first], r = (n.disc[2] - n.disc[0]) / 2, cx = n.g.x, cy = n.disc[1] + r;
+        const w = bw(bs > BAND_FULL_MAX_S ? l.sLen : l.fLen), rx = cx - r - 10 - 4 * bs, y0 = cy - Math.max(0, bh / 2 - r);
+        const cands: { b: B; x: number; y: number; c: number }[] = [];
+        const add = (x: number, y: number, c: number) => { if (y - bh / 2 >= l.lo - bh * 0.25 && y + bh / 2 <= l.hi + bh * 0.25) cands.push({ b: [x - w, y - bh / 2, x, y + bh / 2], x, y, c }); };
+        add(rx, y0, 0);
+        [0.6, 1.2, 1.8, 2.4].forEach((u, ui) => { add(rx, y0 - u * bh, ui + 1); add(rx, y0 + u * bh, ui + 1.2); });
+        add(cx + r, n.disc[1] - 6 - bh / 2, 1.5); // above the disc
+        [0.5, 1, 1.6, 2.3].forEach((f, fi) => [0, 0.6, 1.2].forEach((u, ui) => { add(rx - w * f, y0 - u * bh, 2.5 + fi * 2 + ui); if (u) add(rx - w * f, y0 + u * bh, 2.7 + fi * 2 + ui); }));
+        if (!cands.length) cands.push({ b: [rx - w, y0 - bh / 2, rx, y0 + bh / 2], x: rx, y: y0, c: 0 });
+        settle(l.key, cands, false, l.first);
+      });
+      if (t === LOD_LAST) break;
+
       geo.forEach((n, i) => {
         if (tier[i] < t || i >= cap) return;
         const b = box(n);
@@ -333,10 +395,21 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     }
     geo.forEach((n, i) => { this.labelTier[n.g.id] = tier[i]; });
   }
-  bandX(k: string) { return Math.max(this.LBX, (this.famStart[k] || this.MX0) - 100); }
+  /** Where each lane label sits at each tier (see computeLod): the right-hand end of a family's name, the left-hand
+   *  end of the stem's heading. Handed to the page as CSS, one rule per label and tier. */
+  bandPos: Record<string, { x: number; y: number; s: number; hide: boolean }[]> = {};
+  bandCss() {
+    const rule = (p: { x: number; y: number; s: number; hide: boolean }) => '{--bx:' + Math.round(p.x) + 'px;--by:' + Math.round(p.y) + 'px;--bsc:' + p.s + ';' + 'visibility:' + (p.hide ? 'hidden' : 'visible') + ';}';
+    return Object.keys(this.bandPos).map((key) => {
+      const P = this.bandPos[key]; if (!P.length) return '';
+      return '[data-band="' + key + '"]' + rule(P[LOD_LAST]) + P.slice(0, LOD_LAST).map((p, t) => '[data-lod="' + t + '"] [data-band="' + key + '"]' + rule(p)).join('');
+    }).join('');
+  }
 
   /** Where each family's content begins (x of its earliest node) so row labels sit next to the lineage, not in empty space. */
   famStart: Record<string, number> = {};
+  /** The year of each family's first genre: its lane label appears with it when history is played. */
+  famYear: Record<string, number> = {};
   fFromYear(y: number) {
     const cp = this.CP;
     if (y <= cp[0][0]) return cp[0][1];
@@ -411,11 +484,26 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     };
     this._glide = requestAnimationFrame(step);
   }
+  /** Set the zoom tier for the current view. An animated zoom out keeps the closer tier until it lands: the coarser
+   *  tier's names are sized for the smaller map and would flash oversized (and cost a full repaint) on the large one. */
+  private _lodT: ReturnType<typeof setTimeout> | null = null;
+  private setLod(animated: boolean) {
+    const w = this.worldRef.current; if (!w) return;
+    if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
+    const lod = lodFor(this.view.k), cur = w.dataset.lod;
+    if (cur === String(lod)) return;
+    // While two fingers are down the names ride the zoom like the rest of the map and settle when the pinch ends:
+    // every tier switch is a restyle and repaint of the whole map, and an iPhone is already re-rasterising it on
+    // each step. Only a tier two or more away is corrected mid-pinch, so names never get far from their size.
+    if (this._pinch && cur != null && Math.abs(lod - +cur) < 2) return;
+    if (animated && cur != null && lod < +cur) { this._lodT = setTimeout(() => { this._lodT = null; this.setLod(false); }, 720); return; }
+    w.dataset.lod = String(lod);
+  }
   applyTransform(animated: boolean) {
     const w = this.worldRef.current; if (!w) return;
     w.style.transition = animated ? 'transform .7s cubic-bezier(.22,.61,.36,1)' : 'none';
     w.style.transform = 'translate(' + this.view.x + 'px,' + this.view.y + 'px) scale(' + this.view.k + ')';
-    const lod = String(lodFor(this.view.k)); if (w.dataset.lod !== lod) w.dataset.lod = lod;
+    this.setLod(animated);
     // The edge canvas follows the world's *rendered* transform, so during an animated move it keeps redrawing until the CSS transition ends.
     if (animated) this._animUntil = performance.now() + 760;
     this.requestDraw();
@@ -498,6 +586,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   };
   /** The time ruler is pinned to the top of the viewport and follows the map's rendered x transform: one translate
    *  per frame while panning, and tick positions and label culling only when the zoom changes. */
+  private _rulerOn: boolean[] = [];
   syncRuler(view: { x: number; k: number }) {
     const el = this.rulerRef.current; if (!el) return;
     el.style.transform = 'translate3d(' + view.x + 'px,0,0)';
@@ -507,7 +596,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const xs = RULER_YEARS.map((y) => this.xFromYear(y) * view.k);
     const gap = this.state.isMobile ? 40 : 50, shown: number[] = [];
     RULER_YEARS.map((y, i) => i).sort((a, b) => rulerPri(RULER_YEARS[a]) - rulerPri(RULER_YEARS[b])).forEach((i) => { if (shown.every((j) => Math.abs(xs[i] - xs[j]) >= gap)) shown.push(i); });
-    ticks.forEach((t, i) => { t.style.left = xs[i] + 'px'; (t.firstChild as HTMLElement).style.visibility = shown.indexOf(i) >= 0 ? 'visible' : 'hidden'; });
+    // Each tick is its own small layer moved by transform, so a zoom step repositions the ruler on the compositor
+    // without laying out or repainting anything; a label is only touched when it appears or disappears.
+    ticks.forEach((t, i) => {
+      t.style.transform = 'translate3d(' + xs[i] + 'px,0,0)';
+      const on = shown.indexOf(i) >= 0;
+      if (this._rulerOn[i] !== on) { this._rulerOn[i] = on; (t.firstChild as HTMLElement).style.visibility = on ? 'visible' : 'hidden'; }
+    });
   }
   /** Edge labels are placed strongest-first and skipped when they would overlap a genre disc, a genre name or a label
    *  already placed, so a hub with fifteen lit relationships does not print fifteen overlapping captions. The relation
@@ -623,16 +718,35 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.applyTransform(animated);
   }
 
+  /** The smallest zoom: 0.16, or less where the whole-map fit needs less (a phone, a short window). Set in fitView. */
+  kMin = 0.16;
+  /** How far the header band (to the ruler's rule) and the bottom overlays (slider, journey card, sheet, and on a
+   *  phone the legend that stands on the slider) reach into the viewport. */
+  private clearances(r: DOMRect, withLegend = false) {
+    const root: ParentNode = this.rootRef.current || document;
+    const ruler = root.querySelector('.gx-ruler');
+    let top = ruler ? ruler.getBoundingClientRect().bottom - r.top : 110, bottom = 0;
+    root.querySelectorAll('.gx-slider,.gx-journey' + (withLegend ? ',.gx-panel,.gx-legend' : '')).forEach((el) => {
+      const b = el.getBoundingClientRect(); if (b.height < 4 || b.top < r.top + r.height * 0.35 || getComputedStyle(el).display === 'none') return;
+      bottom = Math.max(bottom, r.bottom - b.top);
+    });
+    return { top, bottom };
+  }
   fitView(animated: boolean) {
     const vp = this.viewportRef.current; if (!vp || !this.GENRES.length) return;
     const r = vp.getBoundingClientRect();
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
     this.GENRES.forEach((g) => { x0 = Math.min(x0, g.x); y0 = Math.min(y0, g.y); x1 = Math.max(x1, g.x); y1 = Math.max(y1, g.y); });
-    x0 = this.LBX - 24; y0 -= 120; x1 += 150; y1 += 120;
-    const cw = x1 - x0, ch = y1 - y0;
-    const k = Math.max(0.16, Math.min(0.7, Math.min((r.width - 60) / cw, (r.height - 200) / ch)));
-    const vx = cw * k > r.width - 24 ? 12 - x0 * k : (r.width - cw * k) / 2 - x0 * k;
-    this.view = { x: vx, y: (r.height - ch * k) / 2 - y0 * k - 8, k };
+    // The whole map, centred in the room between the ruler and whatever stands at the bottom. A phone is narrower
+    // than the map at the usual smallest zoom, so there the fit goes edge to edge and sets the smallest zoom itself.
+    const mob = this.state.isMobile, c = this.clearances(r, mob), top = c.top + 14, bottom = c.bottom + 12;
+    x0 = this.LBX - 24; x1 = mob ? this.WW - 8 : x1 + 150; y0 -= 150; y1 += 130;
+    const cw = x1 - x0, ch = y1 - y0, ah = Math.max(120, r.height - top - bottom);
+    // Never below 0.105: under that, names and lane labels drop below 10px. On a short screen the map then runs
+    // past the bottom controls rather than under the header, and the rest is a pan away.
+    const k = Math.max(0.105, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
+    this.kMin = Math.min(0.16, k);
+    this.view = { x: (r.width - cw * k) / 2 - x0 * k, y: top + Math.max(0, (ah - ch * k) / 2) - y0 * k, k };
     this.applyTransform(animated);
   }
 
@@ -640,7 +754,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   fitNodes(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number } = {}) {
     const vp = this.viewportRef.current; if (!vp || !list || !list.length) return false;
     const r = vp.getBoundingClientRect(); const mob = this.state.isMobile;
-    let top = mob ? 112 : 116, bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
+    let top = Math.max(mob ? 112 : 116, this.clearances(r).top + 10), bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
     const root: ParentNode = this.rootRef.current || document;
     const els = Array.prototype.slice.call(root.querySelectorAll('[data-ui]')) as HTMLElement[];
     els.forEach((el) => {
@@ -666,7 +780,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const aw = Math.max(80, r.width - left - right), ah = Math.max(80, r.height - top - bottom);
     let k = Math.min(aw / (x1 - x0), ah / (y1 - y0));
     if (opts.minK && k < opts.minK) return false;
-    k = Math.max(0.16, Math.min(this.KMAX, opts.maxK || 1.1, k));
+    k = Math.max(this.kMin, Math.min(this.KMAX, opts.maxK || 1.1, k));
     const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     this.view = { x: left + aw / 2 - cx * k, y: top + ah / 2 - cy * k, k };
     this.applyTransform(true);
@@ -694,7 +808,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const vp = this.viewportRef.current; if (!vp) return;
     const r = vp.getBoundingClientRect(); const mx = r.width / 2, my = r.height / 2;
     const wx = (mx - this.view.x) / this.view.k, wy = (my - this.view.y) / this.view.k;
-    const nk = Math.min(this.KMAX, Math.max(0.16, this.view.k * f));
+    const nk = Math.min(this.KMAX, Math.max(this.kMin, this.view.k * f));
     this.view = { x: mx - wx * nk, y: my - wy * nk, k: nk };
     this.applyTransform(true);
   }
@@ -782,7 +896,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   journeyGo(delta: number) {
     this.setState((p) => { const ns = Math.max(0, Math.min(p.activeJourney!.steps.length - 1, p.journeyStep + delta)); return { journeyStep: ns } as State; }, () => { requestAnimationFrame(() => { this.fitJourney(); }); });
   }
-  exitJourney() { this.setState({ mode: 'explore', activeJourney: null, journeyStep: 0 }); this.fitView(true); }
+  exitJourney() { this.setState({ mode: 'explore', activeJourney: null, journeyStep: 0 }, () => { requestAnimationFrame(() => { this.fitView(true); }); }); }
   toggleBridges() { clearInterval(this._t); this.setState((p) => ({ bridgeMode: !p.bridgeMode, focusFam: null, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [] as string[], mode: 'explore' as const, activeJourney: null, showPaths: false, playing: false })); }
   focusFamily(k: FamilyId) {
     this._focusT = Date.now(); clearInterval(this._focusTick);
@@ -793,7 +907,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       requestAnimationFrame(() => { this.fitNodes(list, { maxK: 0.95 }); });
     });
   }
-  resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }); this.homeView(true); }
+  resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }, () => { requestAnimationFrame(() => { this.homeView(true); }); }); } // fit once the sheet or journey card is gone: the fit measures what stands at the bottom
   toggleImmersive() { this.setState((p) => ({ immersive: !p.immersive } as State), () => { this.fitView(true); }); }
   toggleFs() {
     const el: any = this.rootRef.current || document.documentElement, d: any = document;
@@ -839,7 +953,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         const r = vp.getBoundingClientRect();
         const midX = (a.x + b.x) / 2 - r.left, midY = (a.y + b.y) / 2 - r.top;
         if (!this._pinch) { this._pinch = { dist, k: this.view.k, vx: this.view.x, vy: this.view.y }; this._setPerf(true, true); return; }
-        const nk = Math.min(this.KMAX, Math.max(0.12, this._pinch.k * (dist / this._pinch.dist)));
+        const nk = Math.min(this.KMAX, Math.max(Math.min(0.12, this.kMin), this._pinch.k * (dist / this._pinch.dist)));
         const wx = (midX - this._pinch.vx) / this._pinch.k, wy = (midY - this._pinch.vy) / this._pinch.k;
         this.view = { x: midX - wx * nk, y: midY - wy * nk, k: nk }; this.applyTransform(false);
         return;
@@ -863,7 +977,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this._onUp = (e) => {
       delete this._ptrs[e.pointerId];
       const ids = Object.keys(this._ptrs);
-      if (ids.length < 2) this._pinch = null;
+      if (ids.length < 2 && this._pinch) { this._pinch = null; this.setLod(false); }
       if (ids.length === 1) { const rem = this._ptrs[ids[0]]; this.dragging = true; this._moved = true; this._start = { x: rem.x, y: rem.y, vx: this.view.x, vy: this.view.y }; this._vel = { x: 0, y: 0 }; this._last = { x: rem.x, y: rem.y, t: performance.now() }; return; }
       if (ids.length === 0 && this.dragging) {
         this.dragging = false; vp.style.cursor = 'grab';
@@ -895,7 +1009,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const wx = (mx - this.view.x) / this.view.k, wy = (my - this.view.y) / this.view.k;
       const dy = e.deltaY * (e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? 800 : 1);
       const f = notched ? Math.exp(-Math.max(-150, Math.min(150, dy)) * 0.0012) : Math.exp(-e.deltaY * 0.012);
-      const nk = Math.min(this.KMAX, Math.max(0.16, this.view.k * f));
+      const nk = Math.min(this.KMAX, Math.max(this.kMin, this.view.k * f));
       this.view = { x: mx - wx * nk, y: my - wy * nk, k: nk }; this.applyTransform(false);
     };
     // The viewport is overflow:hidden; browsers can still scroll it (focus, find-in-page, scrollIntoView), which
@@ -905,7 +1019,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     window.addEventListener('pointermove', this._onMove);
     window.addEventListener('pointerup', this._onUp);
     this._onCancel = (e) => {
-      delete this._ptrs[e.pointerId]; this._pinch = null;
+      delete this._ptrs[e.pointerId]; if (this._pinch) { this._pinch = null; this.setLod(false); }
       const ids = Object.keys(this._ptrs);
       if (ids.length === 1) { const rem = this._ptrs[ids[0]]; this.dragging = true; this._moved = true; this._start = { x: rem.x, y: rem.y, vx: this.view.x, vy: this.view.y }; }
       else if (ids.length === 0) { this.dragging = false; this._moved = true; vp.style.cursor = 'grab'; const w2 = this.worldRef.current; if (w2) w2.style.pointerEvents = ''; this._setPerf(false); }
@@ -922,7 +1036,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this._onTm = (e) => { const te = e as TouchEvent & { scale?: number }; if (te.scale !== undefined && te.scale !== 1) e.preventDefault(); };
     vp.addEventListener('touchmove', this._onTm, { passive: false });
 
-    this._onResize = () => { const m = window.innerWidth <= 720; if (m !== this.state.isMobile) this.setState({ isMobile: m }); requestAnimationFrame(() => { this.homeView(false); }); };
+    this._onResize = () => { const m = window.innerWidth <= 720, refit = () => requestAnimationFrame(() => { this.homeView(false); }); if (m !== this.state.isMobile) this.setState({ isMobile: m }, refit); else refit(); }; // refit only once the layout for the new width is in place
     window.addEventListener('resize', this._onResize);
     this._onFs = () => { const d: any = document; this.setState({ isFs: !!(d.fullscreenElement || d.webkitFullscreenElement) }); requestAnimationFrame(() => { this.fitView(false); }); };
     document.addEventListener('fullscreenchange', this._onFs);
@@ -936,12 +1050,12 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
 
   /** The collapsed phone sheet is as tall as its content (a genre's title card varies by style and by web-font load),
-   *  so its height is measured and published as --peek-h for the controls that sit above it. */
+   *  and so is a journey's card, so the height is measured and published as --peek-h for the controls above it. */
   private _peekEl: HTMLElement | null = null;
   private _peekRO: ResizeObserver | null = null;
   private syncPeek() {
     const root = this.rootRef.current; if (!root) return;
-    const el = root.classList.contains('gx-peek') ? root.querySelector<HTMLElement>('.gx-panel') : null;
+    const el = root.classList.contains('gx-peek') ? root.querySelector<HTMLElement>('.gx-panel') : root.classList.contains('gx-jour') ? root.querySelector<HTMLElement>('.gx-journey') : null;
     if (el === this._peekEl) return;
     if (this._peekRO) this._peekRO.disconnect();
     this._peekEl = el;
@@ -962,6 +1076,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   componentWillUnmount() {
     clearInterval(this._t); clearTimeout(this._hoverT); this._stopGlide(); clearInterval(this._focusTick);
     if (this._peekRO) { this._peekRO.disconnect(); this._peekRO = null; } this._peekEl = null;
+    if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
     if (this._drawReq != null) { cancelAnimationFrame(this._drawReq); this._drawReq = null; } // StrictMode remounts this instance
     const vp = this.viewportRef.current;
     if (vp) vp.removeEventListener('click', this._onClickCapture, true);
@@ -1005,7 +1120,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const visCount = this.GENRES.filter((g) => g._root || g.year <= year).length;
     const sel = s.selectedNodeId ? this.byId[s.selectedNodeId] : null;
     const selEdge = s.selectedEdgeId ? this.EDGES.find((x) => x._i === s.selectedEdgeId) : null;
-    const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-sheet' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-side' : '');
+    const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-sheet' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-side' : '') + ((s.isMobile && s.mode === 'journey' && s.activeJourney) ? ' gx-jour' : '');
     const subtitle = s.bridgeMode ? 'Cross-family bridges' : (s.focusFam ? this.FAM[s.focusFam].label : 'How genres descend from one another · 1865 to now');
     const q = s.query.trim().toLowerCase();
     const rs = this.rootSpan;
@@ -1104,20 +1219,22 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             })}
 
             <div style={{ position: 'absolute', left: (this.RX - 170) + 'px', top: rs.y0 + 'px', width: '340px', height: (rs.y1 - rs.y0) + 'px', borderRadius: '26px', background: 'linear-gradient(180deg,rgba(255,255,255,.022),rgba(255,255,255,.012))', border: '1px solid rgba(255,255,255,.05)' }}></div>
-            <div style={{ position: 'absolute', left: this.RX + 'px', top: (rs.y0 + 26) + 'px', transform: 'translateX(-50%)', textAlign: 'center', ...TAG, color: '#8d877b', width: '290px', lineHeight: 1.35, textWrap: 'balance' } as React.CSSProperties}>
+            <div className="gx-near" style={{ position: 'absolute', left: this.RX + 'px', top: (rs.y0 + 26) + 'px', transform: 'translateX(-50%)', textAlign: 'center', ...TAG, color: '#8d877b', width: '290px', lineHeight: 1.35, textWrap: 'balance' } as React.CSSProperties}>
               <div style={css('font-size:15px;')}>Antecedents · before 1865</div>
               <div style={css('font-size:11px;color:#7e786d;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Western art-music traditions · read downward · not on the timeline</div>
             </div>
             <div style={{ position: 'absolute', left: '700px', top: 0, width: '1px', height: this.WH + 'px', background: 'linear-gradient(180deg,transparent 0,rgba(255,255,255,.11) 2%,rgba(255,255,255,.11) 98%,transparent)' }}></div>
-            <div style={css("position:absolute;left:700px;top:52px;transform:translateX(-50%);text-align:center;font-family:var(--f);font-stretch:80%;font-weight:700;letter-spacing:.07em;color:#7e786d;white-space:nowrap;text-transform:uppercase;")}>
+            <div className="gx-near" style={css("position:absolute;left:700px;top:52px;transform:translateX(-50%);text-align:center;font-family:var(--f);font-stretch:80%;font-weight:700;letter-spacing:.07em;color:#7e786d;white-space:nowrap;text-transform:uppercase;")}>
               <div style={css('font-size:15px;')}>1865 · the genre era begins</div>
               <div style={css('font-size:11px;color:#7e786d;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Timeline, stretched toward now</div>
             </div>
             {ok && RULER_YEARS.slice(1).map((y) => { const x = this.xFromYear(y), a = y % 50 === 0 ? 0.075 : 0.032; return (
               <div key={'tk' + y} style={{ position: 'absolute', left: x + 'px', top: 0, width: '1px', height: this.WH + 'px', background: 'linear-gradient(180deg,transparent 0,rgba(255,255,255,' + a + ') 2%,rgba(255,255,255,' + a + ') 98%,transparent)' }}></div>
             ); })}
+            {/* lane labels: positions and sizes per zoom tier come from bandCss() */}
+            {ok && <div data-band="stem" className="gx-band gx-band-stem" style={{ textShadow: LABEL_HALO }}><span className="gx-band-s">Antecedents</span><span className="gx-band-f">Antecedents · before 1865</span></div>}
             {ok && this.famOrder.map((k) => { const fam = this.FAM[k]; return (
-              <div key={'band' + k} data-band="" onClick={() => this.focusFamily(k)} style={{ ...TAG, position: 'absolute', left: this.bandX(k) + 'px', top: fam.y + 'px', transform: 'translate(-50%,-50%) translateX(calc((1 - var(--ls,1)) * 46px)) rotate(-90deg) scale(var(--bs,1))', transformOrigin: 'center', whiteSpace: 'nowrap', fontSize: '15px', fontWeight: 800, letterSpacing: '.05em', color: s.focusFam === k ? this.rgba(k, 1) : this.rgba(k, 0.8), cursor: 'pointer', pointerEvents: 'auto', transition: 'color .4s, transform .25s' }}>{fam.short}</div>
+              <div key={'band' + k} data-band={k} className={'gx-band' + ((s.focusFam ? s.focusFam !== k : (inJourney || !!active || s.bridgeMode)) ? ' gx-band-dim' : '') + (this.famYear[k] > year ? ' gx-band-off' : '')} onClick={() => this.focusFamily(k)} style={{ '--c': this.hex(k), textShadow: LABEL_HALO } as React.CSSProperties}><span className="gx-band-s">{fam.short.split(' ')[0]}</span><span className="gx-band-f">{fam.short}</span></div>
             ); })}
 
 
@@ -1135,18 +1252,31 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               const scale = !vis ? 0.4 : 1;
               const op = !vis ? 0 : (dim ? ((active && s.focusFam && g.fam === s.focusFam) ? 0.42 : DIM_INACTIVE) : 1);
               const hx = this.hex(g.fam);
-              // Flat discs; the shape carries the role. Solid = foundational / branch (foundational adds an outer ring),
-              // two-colour split = hybrid, hollow ring = revival, solid with a pulsing ring = rising.
-              let bg = hx, border = 'none', boxShadow = 'none';
-              if (g.role === 'hybrid' && g.fam2) bg = 'linear-gradient(135deg, ' + hx + ' 50%, ' + this.hex(g.fam2) + ' 50%)';
-              else if (g.role === 'revival') { bg = GROUND; border = Math.round(r * 0.24) + 'px solid ' + hx; }
-              if (glow) boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 6px #f7f6f5';
-              else if (g.role === 'foundational') boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 5px ' + hx;
+              // Luminous orbs: a lit sphere in the family colour with a soft glow that swells when the genre is selected
+              // or is the current journey step. The role shows in the make: foundational adds a halo ring, a hybrid
+              // blends its two families, a revival is a dashed shell, a rising genre carries a pulsing ring.
+              const sheen = 'radial-gradient(circle at 50% 26%, rgba(255,255,255,' + (glow ? 0.5 : 0.36) + '), rgba(255,255,255,0) 62%), ';
+              // what the disc is filled with while a pinch is live (.gx-perf): no gradients to re-rasterise on each step
+              const flat = g.role === 'revival' ? GROUND : (g.role === 'hybrid' && g.fam2) ? 'linear-gradient(135deg, ' + hx + ' 50%, ' + this.hex(g.fam2) + ' 50%)' : hx;
+              let bg: string, border: string, boxShadow: string;
+              if (g.role === 'hybrid' && g.fam2) {
+                bg = sheen + 'linear-gradient(135deg, ' + hx + ' 46%, ' + this.hex(g.fam2) + ' 54%)';
+                border = '1px solid ' + this.rgba(g.fam2, 0.9);
+              } else if (g.role === 'revival') {
+                bg = 'radial-gradient(circle at 50% 33%, ' + this.rgba(g.fam, glow ? 0.5 : 0.34) + ', ' + this.rgba(g.fam, 0.08) + ' 78%), ' + GROUND;
+                border = '1.5px dashed ' + this.rgba(g.fam, glow ? 1 : 0.85);
+              } else {
+                bg = sheen + 'radial-gradient(circle at 50% 50%, ' + hx + ' 48%, ' + this.rgba(g.fam, 0.72) + ' 100%), ' + GROUND;
+                border = '1px solid ' + this.rgba(g.fam, 0.9);
+              }
+              if (g.role === 'foundational') boxShadow = (glow ? '0 0 0 4px ' + this.rgba(g.fam, 0.26) + ', ' : '0 0 0 3px ' + this.rgba(g.fam, 0.2) + ', ') + '0 0 ' + (glow ? 40 : 14) + 'px ' + this.rgba(g.fam, glow ? 0.7 : 0.42);
+              else boxShadow = '0 0 ' + (glow ? 36 : 11) + 'px ' + this.rgba(g.fam, glow ? 0.7 : 0.36);
+              if (glow) boxShadow = '0 0 0 2px #f7f6f5, ' + boxShadow;
               const lit = vis && (glow || (!!rel && rel.has(g.id)) || (inJourney && !dim));
               return (
                 <div key={g.id} data-node="" className={lit ? 'gx-lit' : undefined} onClick={() => this.selectNode(g.id, false)} style={{ position: 'absolute', left: g.x + 'px', top: g.y + 'px', transform: 'translate(-50%,-50%) scale(' + scale + ')', opacity: op, pointerEvents: vis ? 'auto' : 'none', transition: 'opacity .22s ease, transform .35s cubic-bezier(.22,.61,.36,1)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', width: (2 * r + 64) + 'px', zIndex: isSel ? 600 : (cur ? 590 : 300 - this.rank[g.id]) }}>
-                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .25s ease' }}>
-                    {g.role === 'rising' && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: '2px solid ' + hx, opacity: 0.9, animation: 'gxpulse 2.6s ease-out infinite', pointerEvents: 'none' }}></div>}
+                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .3s ease, border-color .3s ease', '--flat': flat } as React.CSSProperties}>
+                    {(g.role === 'rising' || g.role === 'revival') && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: (g.role === 'revival' ? '1.5px dotted ' : '2px solid ') + hx, opacity: g.role === 'rising' ? 0.9 : 0.55, animation: g.role === 'rising' ? 'gxpulse 2.6s ease-out infinite' : 'none', pointerEvents: 'none' }}></div>}
                   </div>
                   <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>
                     <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 650, color: isSel ? '#ffffff' : (dim ? '#7e786d' : '#f3f1ee'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
@@ -1159,7 +1289,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           </div>
         </div>
 
-        <style>{LOD_CSS}</style>
+        <style>{LOD_CSS + (ok ? this.bandCss() : '')}</style>
         <svg width="0" height="0" aria-hidden="true" style={css('position:absolute;')}>
           <filter id="gx-melt" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.02" numOctaves="2" seed="4" /><feDisplacementMap in="SourceGraphic" scale="15" xChannelSelector="R" yChannelSelector="G" /></filter>
         </svg>
@@ -1175,7 +1305,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* title */}
         <div data-ui="" className="gx-title-wrap" style={css('position:absolute;top:22px;left:28px;z-index:20;pointer-events:none;')}>
-          <div className="gx-title-main" style={{ ...DISPLAY, fontSize: '25px', lineHeight: 1, color: '#f6f5f2' }}>The Music Genre Lineage Atlas</div>
+          <div className="gx-title-main" style={{ ...DISPLAY, fontSize: '25px', lineHeight: 1, color: '#f6f5f2' }}><span>The Music Genre</span> <span>Lineage Atlas</span></div>
           <div className="gx-title-sub" style={css("font-size:12.5px;font-weight:500;color:#9a958b;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{subtitle}</div>
         </div>
 
@@ -1221,7 +1351,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* breadcrumb */}
         {!inJourney && !s.bridgeMode && s.breadcrumb.length > 0 && (
-          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:rgba(20,19,17,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
+          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
             <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;margin-right:3px;text-transform:uppercase;")}>LINEAGE</span>
             {s.breadcrumb.map((id, i) => (
               <React.Fragment key={id + i}>
@@ -1234,7 +1364,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* family focus chip */}
         {s.focusFam && (
-          <div data-ui="" className="gx-focus" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:9px;background:rgba(20,19,17,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 8px 7px 14px;')}>
+          <div data-ui="" className="gx-focus" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:9px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 8px 7px 14px;')}>
             <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.FAM[s.focusFam].color }}></span>
             <span style={css('font-size:12.5px;color:#e5e2dc;')}>Focused · {this.FAM[s.focusFam].label}</span>
             <button onClick={() => this.setState({ focusFam: null })} className="hv-white" aria-label="Clear focus" style={css('background:rgba(255,255,255,.07);border:none;color:#b6b3ac;width:20px;height:20px;border-radius:50%;cursor:pointer;font-size:11px;line-height:1;')}>✕</button>
@@ -1242,9 +1372,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         )}
 
         {/* legend */}
-        <div data-ui="" className="gxscroll gx-legend" style={css('position:absolute;left:28px;bottom:28px;z-index:18;max-height:72vh;overflow-y:auto;background:rgba(18,17,15,.95);border:1px solid rgba(255,255,255,.08);border-radius:13px;width:228px;')}>
+        <div data-ui="" className="gxscroll gx-legend" style={css('position:absolute;left:28px;bottom:28px;z-index:18;max-height:72vh;overflow-y:auto;background:#12110f;border:1px solid rgba(255,255,255,.08);border-radius:13px;width:228px;')}>
           <button onClick={() => this.setState((p) => ({ legendOpen: !p.legendOpen } as State))} style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;color:#e5e2dc;cursor:pointer;padding:13px 15px;font-family:var(--f);")}>
-            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#9a958b;")}>Legend &amp; Filter</span>
+            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#9a958b;")}>Legend<span className="gx-lf"> &amp; Filter</span></span>
             <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.legendOpen ? 'rotate(0deg)' : 'rotate(180deg)', color: '#9a958b', fontSize: '12px' }}>⌃</span>
           </button>
           {s.legendOpen && (
@@ -1273,7 +1403,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                 <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#b6b3ac" strokeWidth="1.2"></circle><circle cx="8" cy="8" r="4.4" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Foundational</span></div>
                 <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="5.5" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Branch</span></div>
                 <div style={roleRow}><svg width="16" height="16"><path d="M4.1 11.9 A5.5 5.5 0 0 1 11.9 4.1 Z" fill="#edebe8"></path><path d="M11.9 4.1 A5.5 5.5 0 0 1 4.1 11.9 Z" fill="#7e786d"></path></svg><span style={roleTxt}>Hybrid</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="4.6" fill="none" stroke="#b6b3ac" strokeWidth="2.2"></circle></svg><span style={roleTxt}>Revival</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="5.6" fill="none" stroke="#b6b3ac" strokeWidth="1.5" strokeDasharray="2.4 2"></circle></svg><span style={roleTxt}>Revival</span></div>
                 <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#b6b3ac" strokeWidth="1" strokeDasharray="1.5 2"></circle><circle cx="8" cy="8" r="4" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Rising</span></div>
               </div>
               </>)}
@@ -1292,7 +1422,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* time slider */}
         {!inJourney && (
-          <div data-ui="" className="gx-slider" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(640px,62vw);z-index:18;background:rgba(20,19,17,.94);border:1px solid rgba(255,255,255,.08);border-radius:15px;padding:14px 22px 16px;')}>
+          <div data-ui="" className="gx-slider" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(640px,62vw);z-index:18;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:15px;padding:14px 22px 16px;')}>
             <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;')}>
               <button onClick={() => this.togglePlay()} className="hv-bg12" style={css("font-family:var(--f);font-size:12.5px;padding:7px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f3f1ee;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:7px;")}>{s.playing ? '❚❚ Pause' : '▶ Play history'}</button>
               <div style={css('text-align:right;')}>

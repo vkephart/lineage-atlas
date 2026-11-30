@@ -83,21 +83,39 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 
 ## Design rules
 
-- Dark and flat, in the manner of printed music: record sleeves, gig posters, family-tree charts. Warm near-black
-  ground, no vignettes, glows or translucent cards on the map. One typeface does the UI: Archivo (variable width),
+- Dark, in the manner of printed music: record sleeves, gig posters, family-tree charts. Warm near-black
+  ground, no vignettes or translucent cards on the map; the only glow is the nodes' own. One typeface does the UI: Archivo (variable width),
   condensed and heavy for names and headings, regular for prose, tabular figures for years. No monospace and no
   widely tracked capitals outside the title cards.
 - Family colours live in `data/families.json`; do not add new colours ad hoc. The nine were chosen so that rows
   that touch are far apart for normal and colour-blind vision. Before changing one, check the set in row order
   against the lightness band, chroma floor, neighbour separation (OKLab ΔE ≥ 15) and protan/deutan separation (≥ 8).
-- Nodes are flat discs and the shape carries the role: solid for foundational and branch (foundational adds an
-  outer ring), two-colour split for hybrid, hollow ring for revival, solid with a pulsing ring for rising. The
-  legend key must match.
+- Nodes are luminous orbs: a lit sphere in the family colour with a soft glow that swells when the genre is
+  selected or is the current journey step (the owner tried flat discs and found them too plain). The role shows in
+  the make: foundational adds a halo ring, a hybrid blends its two families, a revival is a dashed shell, a rising
+  genre carries a pulsing ring. The legend key must match.
 - Each genre's strongest parent link (the trunk) is drawn at rest so the lineage reads without selecting anything;
   every other edge stays a faint trace until a selection, hover, journey or focus lights it.
 - Genre names are drawn by zoom tier (`LOD_K` in `src/Atlas.tsx`): they keep a readable screen size at every zoom,
   landmarks are named first, and `computeLod` guarantees no two shown names overlap. The time ruler is pinned to
-  the viewport and follows the map (`syncRuler`).
+  the viewport and follows the map (`syncRuler`); the header band behind the title, toolbar and ruler is solid, so
+  the map never shows through it.
+- Lane labels (a family's name at the head of its row, the heading over the antecedents stem) follow the same
+  tiers: one word far out ("Soul"), spelled out close in ("Soul Lineage"), placed by `computeLod` clear of discs
+  and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size
+  nobody can read: scale it by tier or hide it (`.gx-near` hides the natural-size captions until they are legible).
+- Zooming must stay as cheap as panning on an iPhone, and this cannot be checked in Chromium: iPhone Safari
+  re-rasterises the map layer on every zoom step. After the redesign the page crashed on the owner's phone when
+  zooming; the cause was never confirmed on a device, so everything the redesign added to the zoom path was
+  removed. Keep it that way: names and lane labels switch tier in one step with no CSS transition, a name the
+  tier hides is `visibility:hidden` (not `opacity:0`, which is still painted), and text on the map never carries a
+  blurred shadow (`LABEL_HALO` is a hard outline). While a pinch is live (`.gx-perf`) the node glows, gradients,
+  text outlines and pulse animation are all dropped. Anything that changes what is drawn during a zoom should be
+  tried on a real iPhone before it reaches `main`; say so in the pull request when it has not been.
+- A phone lands on the whole map, edge to edge, between the ruler and the bottom controls (`fitView`, which also
+  sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
+  ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
+  offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
   genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
   simple pattern, and render it with a short and a long genre name before adding it.

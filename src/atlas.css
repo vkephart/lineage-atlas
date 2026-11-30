@@ -21,17 +21,34 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 .gx-side .gx-slider{left:calc(50vw - 109px) !important;width:clamp(360px, calc(100vw - 770px), 640px) !important;}
 
 /* perf degrade while a pinch is live: node glows are what blow the iOS tile re-raster budget when the scale changes */
-.gx-perf [data-node] div{box-shadow:none !important;transition:none !important;}
+.gx-perf [data-node] div{box-shadow:none !important;transition:none !important;text-shadow:none !important;animation:none !important;}
+.gx-perf [data-node] > div:first-child{background:var(--flat) !important;}
 
-/* Map names: drawn at the zoom tier's scale (--ls, set per tier by the rules Atlas.tsx generates) and anchored under
-   the disc. A genre lit by a selection, hover or journey always shows its name, whatever the tier. */
-.gx-nl{transform:scale(var(--ls,1));transform-origin:50% 0;transition:opacity .25s ease,transform .25s ease;}
-.gx-lit .gx-nl{opacity:1 !important;pointer-events:auto !important;}
+/* Map names: drawn at the zoom tier's scale (set per tier by the rules Atlas.tsx generates) and anchored under
+   the disc. A genre lit by a selection, hover or journey always shows its name, whatever the tier.
+   Names switch tier in one step, with no transition, and a name the tier hides is not painted at all
+   (visibility, not opacity): 251 names animating or painting unseen on every zoom step is what iPhone Safari cannot
+   afford. For the same reason nothing here may carry a blurred shadow. */
+.gx-nl{transform-origin:50% 0;}
+.gx-lit .gx-nl{visibility:visible !important;}
 
-/* Header scrim and time ruler: pinned to the viewport, never interactive, below the title and toolbar. */
-.gx-scrim{position:absolute;left:0;right:0;top:0;height:132px;z-index:11;pointer-events:none;background:linear-gradient(180deg,rgba(11,11,10,.96) 0,rgba(11,11,10,.9) 62%,rgba(11,11,10,0) 100%);}
-.gx-ruler{position:absolute;left:0;right:0;top:74px;height:34px;z-index:12;pointer-events:none;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.1);}
-.gx-tick{position:absolute;top:0;height:100%;width:0;transition:opacity .3s;}
+/* Lane labels: a family's name at the head of its row (right-hand end anchored at --bx/--by) and the heading of the
+   antecedents stem (left-hand end anchored). Position and scale per zoom tier are generated in Atlas.tsx (bandCss). */
+.gx-band{position:absolute;left:0;top:0;white-space:nowrap;font-stretch:80%;font-weight:800;font-size:15px;line-height:1.15;letter-spacing:.05em;text-transform:uppercase;cursor:pointer;color:var(--c);transform-origin:100% 50%;transform:translate(var(--bx,0px),var(--by,0px)) translate(-100%,-50%) scale(var(--bsc,1));transition:color .4s;}
+.gx-band-stem{color:#9a958b;cursor:default;pointer-events:none !important;transform-origin:0 50%;transform:translate(var(--bx,0px),var(--by,0px)) translate(0,-50%) scale(var(--bsc,1));}
+@supports (color:color-mix(in oklab,red 50%,white)){ .gx-band{color:color-mix(in oklab,var(--c) 80%,#fff);} }
+.gx-band-stem{color:#9a958b;}
+.gx-band-dim{color:#5f5b53;}
+.gx-band-off{visibility:hidden !important;}
+.gx-band-s{display:none;}
+
+/* Header band and time ruler: pinned to the viewport, never interactive, below the title and toolbar. The band is
+   solid down to the ruler's rule, so the map never shows through the title, toolbar or years. --rt / --rh are the
+   ruler's top and height; the phone and immersive rules below move them (and the band follows). */
+.gx-root{--rt:74px;--rh:34px;}
+.gx-scrim{position:absolute;left:0;right:0;top:0;height:calc(var(--rt) + var(--rh));z-index:11;pointer-events:none;background:#0e0d0c;}
+.gx-ruler{position:absolute;left:0;right:0;top:var(--rt);height:var(--rh);z-index:12;pointer-events:none;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.14);}
+.gx-tick{position:absolute;left:0;top:0;height:100%;width:0;will-change:transform;transition:opacity .3s;}
 .gx-tick::after{content:'';position:absolute;left:0;bottom:0;width:1px;height:6px;background:rgba(255,255,255,.28);}
 .gx-tick span{position:absolute;left:0;bottom:9px;transform:translateX(-50%);font-stretch:75%;font-weight:700;font-size:17px;line-height:1;font-variant-numeric:tabular-nums;color:#8d877b;}
 .gx-tick-major::after{height:9px;background:rgba(255,255,255,.55);}
@@ -68,22 +85,29 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
 @supports (height:100dvh){ .gx-root{ height:100dvh !important; } }
 
 @media (max-width:720px){
-  .gx-title-main{ font-size:18px !important; }
+  /* the title is set on two lines and sized to the room left of the toolbar, so it never runs under the search box */
+  .gx-title-main{ font-size:clamp(13px, calc((100vw - 272px) / 7.1), 18px) !important; }
+  .gx-title-main span{ display:block; white-space:nowrap; }
   .gx-title-sub{ display:none !important; }
-  .gx-scrim{ height:118px; }
-  .gx-ruler{ top:calc(env(safe-area-inset-top, 0px) + 62px); height:30px; }
+  .gx-root{ --rt:calc(env(safe-area-inset-top, 0px) + 62px); --rh:30px; }
   .gx-tick span{ font-size:14px; }
-  .gx-title-wrap{ top:calc(env(safe-area-inset-top, 0px) + 12px) !important; left:14px !important; max-width:46vw !important; }
+  .gx-title-wrap{ top:calc(env(safe-area-inset-top, 0px) + 12px) !important; left:14px !important; }
   .gx-top{ top:calc(env(safe-area-inset-top, 0px) + 10px) !important; right:12px !important; gap:6px !important; }
   .gx-top button{ font-size:11px !important; padding:8px 9px !important; }
-  .gx-search input{ width:118px !important; font-size:16px !important; padding:7px 26px 7px 10px !important; }
+  .gx-search input{ width:clamp(92px, 30vw, 118px) !important; font-size:16px !important; padding:7px 26px 7px 10px !important; }
   .gx-search input{ background:#1a1916 !important; backdrop-filter:none !important; }
   .gx-search input:focus{ width:172px !important; background:#1a1916 !important; }
   .gx-top button{ background:#1a1916 !important; }
   .gx-srch-dd{ position:fixed !important; left:12px !important; right:12px !important; top:calc(env(safe-area-inset-top, 0px) + 56px) !important; width:auto !important; max-height:46vh !important; }
   .gx-panel{ top:auto !important; bottom:0 !important; left:0 !important; right:0 !important; width:auto !important; height:60vh !important; border-left:none !important; border-top:1px solid rgba(255,255,255,.12) !important; border-radius:20px 20px 0 0 !important; box-shadow:0 -24px 70px rgba(0,0,0,.55) !important; }
-  .gx-legend{ width:182px !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 16px) !important; left:12px !important; }
-  .gx-ctrl{ right:12px !important; bottom:150px !important; }
+  /* The year slider is 107px tall and sits 14px above the safe area. The legend and the zoom buttons stand on it in
+     one row, so neither covers the map's edge. With a sheet or a journey card up, the buttons ride above that
+     instead (--peek-h is its measured height, see syncPeek) and the legend steps aside. */
+  .gx-legend{ width:min(182px, calc(100vw - 216px)) !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 133px) !important; left:12px !important; max-height:calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 250px) !important; }
+  .gx-ctrl{ flex-direction:row !important; right:12px !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 133px) !important; }
+  .gx-sheet .gx-legend, .gx-jour .gx-legend{ display:none !important; }
+  .gx-jour .gx-ctrl{ bottom:calc(env(safe-area-inset-bottom, 0px) + var(--peek-h, 200px) + 26px) !important; }
+  .gx-legend > button{ white-space:nowrap; }
   .gx-sheet .gx-ctrl{ bottom: calc(60vh + 14px) !important; }
   .gx-peek .gx-panel{ height:auto !important; max-height:222px !important; overflow:hidden !important; }
   /* a genre's collapsed sheet is its title card and nothing else, so it takes the card's height, whatever the style.
@@ -102,9 +126,13 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-focus span:nth-child(2){ flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .gx-crumb{ max-width:calc(100vw - 24px) !important; top:calc(env(safe-area-inset-top, 0px) + 104px) !important; left:12px !important; transform:none !important; overflow-x:auto; }
 }
+@media (max-width:340px){
+  .gx-title-main{ font-size:11px !important; }
+  .gx-search input{ width:84px !important; }
+  .gx-lf{ display:none; }
+}
 .gx-immersive .gx-top, .gx-immersive .gx-title-wrap, .gx-immersive .gx-legend, .gx-immersive .gx-crumb{ display:none !important; }
-.gx-immersive .gx-ruler{ top:8px; }
-.gx-immersive .gx-scrim{ height:64px; }
+.gx-immersive.gx-root{ --rt:calc(env(safe-area-inset-top, 0px) + 8px); }
 
 /* ── Title cards ─────────────────────────────────────────────────────────────────────────────────────────────────
    The head of a genre's panel, set in that genre's own print idiom. Which style a genre gets is decided in
