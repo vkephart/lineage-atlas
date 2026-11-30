@@ -6,6 +6,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Edge, Family, Genre, Journey, ArtistIndex, Rel, Role } from '../src/data/types';
+import { BY_STYLE } from '../src/titleStyles';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataDir = path.join(root, 'data');
@@ -136,6 +137,19 @@ Object.entries(artistIndex).forEach(([name, ids]) => {
   if (!Array.isArray(ids) || !ids.length) err(`artist "${name}": must map to a non-empty array of genre ids`);
   else ids.forEach((id) => { if (!byId.has(id)) err(`artist "${name}": unknown genre id "${id}"`); });
 });
+
+// ── title-card styles (src/titleStyles.ts) ────────────────────────────────
+{
+  const known = new Set(genres.map((g) => g.id));
+  const seen = new Map<string, string>();
+  Object.entries(BY_STYLE).forEach(([style, ids]) => {
+    (ids ?? '').split(/\s+/).filter(Boolean).forEach((id) => {
+      if (!known.has(id)) err(`titleStyles: "${id}" (style "${style}") is not a genre id`);
+      if (seen.has(id)) err(`titleStyles: "${id}" is listed under both "${seen.get(id)}" and "${style}"`);
+      seen.set(id, style);
+    });
+  });
+}
 
 // ── report ────────────────────────────────────────────────────────────────
 const summary = `${families.length} families · ${genres.length} genres · ${edges.length} edges · ${journeys.length} journeys · ${Object.keys(artistIndex).length} indexed artists`;

@@ -11,6 +11,7 @@ import React from 'react';
 import { atlasData } from './data';
 import type { Edge, Family, FamilyId, Genre, Journey, Rel, Role } from './data';
 import { css } from './css';
+import { titleScale, titleStyle } from './titleStyles';
 
 type GNode = Genre & { x: number; y: number; _root?: boolean };
 /** Edge with precomputed world-space geometry: _p = cubic control points [x0,y0,c1x,c1y,c2x,c2y,x1,y1], _bb = bbox. */
@@ -65,7 +66,7 @@ const TAG: React.CSSProperties = { fontFamily: UI, fontStretch: '80%', fontWeigh
 const DISPLAY: React.CSSProperties = { fontFamily: UI, fontStretch: '72%', fontWeight: 800, letterSpacing: '-.005em', textTransform: 'uppercase' };
 /** Running prose (definitions, journey narration, edge notes). */
 const PROSE: React.CSSProperties = { fontFamily: UI, fontWeight: 400 };
-const GROUND = '#0d1015';
+const GROUND = '#121110';
 
 /** Zoom-dependent map labels. Tier t applies while LOD_K[t] <= k < LOD_K[t+1]. Inside a tier every name is drawn
  *  LOD_S[t] times its world size, which keeps it between roughly 11 and 15 screen px however far out the map is
@@ -95,17 +96,17 @@ const LOD_CSS = LOD_K.map((_, t) => {
 const RULER_YEARS = [1865, 1880, 1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
 const rulerPri = (y: number) => (y % 50 === 0 ? 0 : y === 1865 ? 1 : y % 20 === 0 ? 2 : 3);
 /** Dark halo around label glyphs so names stay readable where edges cross them, without a box that hides the lines. */
-const LABEL_HALO = '0 0 2px #0a0c10, 0 0 2px #0a0c10, 0 0 4px #0a0c10, 0 1px 3px rgba(0,0,0,.9)';
+const LABEL_HALO = '0 0 2px #0e0d0c, 0 0 2px #0e0d0c, 0 0 4px #0e0d0c, 0 1px 3px rgba(0,0,0,.9)';
 
-const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#dbe0e6;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
-const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#e7eaee;border:1px solid #e7eaee;color:#11141a;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
-const ctrlBtn = css('width:40px;height:40px;border-radius:11px;background:rgba(15,17,22,.92);border:1px solid rgba(255,255,255,.11);color:#dbe0e6;font-size:19px;cursor:pointer;line-height:1;');
-const sectionHead = css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;margin:26px 0 12px;");
+const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
+const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#edebe8;border:1px solid #edebe8;color:#171614;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
+const ctrlBtn = css('width:40px;height:40px;border-radius:11px;background:rgba(20,19,17,.92);border:1px solid rgba(255,255,255,.11);color:#e5e2dc;font-size:19px;cursor:pointer;line-height:1;');
+const sectionHead = css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;margin:26px 0 12px;");
 const legendRow = css('display:flex;align-items:center;gap:9px;margin-bottom:7px;');
-const legendTxt = css('font-size:11.5px;color:#c8cdd4;');
+const legendTxt = css('font-size:11.5px;color:#d5d0c7;');
 const roleRow = css('display:flex;align-items:center;gap:7px;');
-const roleTxt = css('font-size:11px;color:#c8cdd4;');
-const panelStyle = css('position:absolute;top:0;right:0;height:100%;width:408px;z-index:34;background:#0d1014;border-left:1px solid rgba(255,255,255,.09);overflow-y:auto;box-shadow:-24px 0 70px rgba(0,0,0,.5);');
+const roleTxt = css('font-size:11px;color:#d5d0c7;');
+const panelStyle = css('position:absolute;top:0;right:0;height:100%;width:408px;z-index:34;background:#12110f;border-left:1px solid rgba(255,255,255,.09);overflow-y:auto;box-shadow:-24px 0 70px rgba(0,0,0,.5);');
 const sheetHandleBtn = css('display:flex;flex-direction:column;align-items:center;gap:7px;width:100%;background:none;border:none;cursor:pointer;padding:0 0 14px;margin-top:-12px;');
 
 export class Atlas extends React.Component<Record<string, never>, State> {
@@ -1025,7 +1026,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const svcPicker = (
       <>
         {SVCS.map((v) => { const on = s.svc === v.k; return (
-          <button key={v.k} onClick={() => this.setSvc(v.k)} style={{ fontFamily: UI, fontSize: '11px', padding: '5px 11px', borderRadius: '999px', cursor: 'pointer', transition: 'background .25s, color .25s', background: on ? v.c : 'rgba(255,255,255,.04)', color: on ? '#0a0c10' : '#aab0b8', border: '1px solid ' + (on ? v.c : 'rgba(255,255,255,.12)'), fontWeight: on ? 600 : 400 }}>{v.n}</button>
+          <button key={v.k} onClick={() => this.setSvc(v.k)} style={{ fontFamily: UI, fontSize: '11px', padding: '5px 11px', borderRadius: '999px', cursor: 'pointer', transition: 'background .25s, color .25s', background: on ? v.c : 'rgba(255,255,255,.04)', color: on ? '#0e0d0c' : '#b6b3ac', border: '1px solid ' + (on ? v.c : 'rgba(255,255,255,.12)'), fontWeight: on ? 600 : 400 }}>{v.n}</button>
         ); })}
       </>
     );
@@ -1036,11 +1037,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         <div key={key} style={css('margin-bottom:13px;')}>
           <div style={css('display:flex;align-items:center;gap:9px;cursor:pointer;')} onClick={() => this.selectNode(otherId, true)}>
             <span style={this.dot(o.fam)}></span>
-            <span style={css('flex:1;font-size:14.5px;color:#e7eaee;font-weight:500;')}>{o.name}</span>
-            <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#7b828d;")}>{Math.round(e.strength * 100)}%</span>
+            <span style={css('flex:1;font-size:14.5px;color:#edebe8;font-weight:500;')}>{o.name}</span>
+            <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#8d877b;")}>{Math.round(e.strength * 100)}%</span>
           </div>
           <div style={css('padding-left:18px;margin-top:6px;height:3px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden;')}><div style={{ width: Math.round(e.strength * 100) + '%', height: '100%', background: this.hex(o.fam), borderRadius: '2px', transition: 'width .4s' }}></div></div>
-          <div onClick={() => this.selectEdge(e._i)} className="hv-mid" style={css('padding-left:18px;margin-top:6px;font-size:11.5px;color:#868d97;cursor:pointer;')}>{REL_LABEL[e.rel]} ↗</div>
+          <div onClick={() => this.selectEdge(e._i)} className="hv-mid" style={css('padding-left:18px;margin-top:6px;font-size:11.5px;color:#969187;cursor:pointer;')}>{REL_LABEL[e.rel]} ↗</div>
         </div>
       );
     };
@@ -1056,10 +1057,10 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             <div key={e._i} onClick={() => this.selectEdge(e._i)} className="hv-bg03" style={css('margin-bottom:10px;padding:11px 12px;border:1px dashed rgba(255,255,255,.12);border-radius:11px;cursor:pointer;')}>
               <div style={css('display:flex;align-items:center;gap:8px;')}>
                 <span style={this.dot(o.fam)}></span>
-                <span style={css('flex:1;font-size:14px;color:#e7eaee;font-weight:500;')} onClick={(ev) => { ev.stopPropagation(); this.selectNode(otherId, true); }}>{o.name}</span>
+                <span style={css('flex:1;font-size:14px;color:#edebe8;font-weight:500;')} onClick={(ev) => { ev.stopPropagation(); this.selectNode(otherId, true); }}>{o.name}</span>
                 <span style={{ ...TAG, fontSize: '10.5px', color: this.hex(o.fam) }}>{REL_LABEL[e.rel]}</span>
               </div>
-              <div style={css('font-size:12px;color:#868d97;line-height:1.45;margin-top:6px;')}>{e.note}</div>
+              <div style={css('font-size:12px;color:#969187;line-height:1.45;margin-top:6px;')}>{e.note}</div>
             </div>,
           );
         } else {
@@ -1072,7 +1073,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const plq = sel ? (s.svc === 'spotify' ? sel.name + ' essential' : s.svc === 'youtube' ? sel.name + ' music mix' : sel.name) : '';
 
     return (
-      <div ref={this.rootRef} className={rootClass} style={css('position:fixed;inset:0;overflow:hidden;background:radial-gradient(125% 95% at 72% -5%, #11151c 0%, #0a0c10 52%, #07080b 100%);color:#e7eaee;')}>
+      <div ref={this.rootRef} className={rootClass} style={css('position:fixed;inset:0;overflow:hidden;background:#0e0d0c;color:#edebe8;')}>
 
         <div ref={this.viewportRef} style={css('position:absolute;inset:0;cursor:grab;overflow:hidden;touch-action:none;')}>
           <canvas ref={this.canvasRef} aria-hidden="true" style={css('position:absolute;left:0;top:0;pointer-events:none;')}></canvas>
@@ -1085,14 +1086,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             })}
 
             <div style={{ position: 'absolute', left: (this.RX - 170) + 'px', top: rs.y0 + 'px', width: '340px', height: (rs.y1 - rs.y0) + 'px', borderRadius: '26px', background: 'linear-gradient(180deg,rgba(255,255,255,.022),rgba(255,255,255,.012))', border: '1px solid rgba(255,255,255,.05)' }}></div>
-            <div style={{ position: 'absolute', left: this.RX + 'px', top: (rs.y0 + 26) + 'px', transform: 'translateX(-50%)', textAlign: 'center', ...TAG, color: '#7b828d', width: '290px', lineHeight: 1.35, textWrap: 'balance' } as React.CSSProperties}>
+            <div style={{ position: 'absolute', left: this.RX + 'px', top: (rs.y0 + 26) + 'px', transform: 'translateX(-50%)', textAlign: 'center', ...TAG, color: '#8d877b', width: '290px', lineHeight: 1.35, textWrap: 'balance' } as React.CSSProperties}>
               <div style={css('font-size:15px;')}>Antecedents · before 1865</div>
-              <div style={css('font-size:11px;color:#6b7280;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Western art-music traditions · read downward · not on the timeline</div>
+              <div style={css('font-size:11px;color:#7e786d;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Western art-music traditions · read downward · not on the timeline</div>
             </div>
             <div style={{ position: 'absolute', left: '700px', top: 0, width: '1px', height: this.WH + 'px', background: 'linear-gradient(180deg,transparent 0,rgba(255,255,255,.11) 2%,rgba(255,255,255,.11) 98%,transparent)' }}></div>
-            <div style={css("position:absolute;left:700px;top:52px;transform:translateX(-50%);text-align:center;font-family:var(--f);font-stretch:80%;font-weight:700;letter-spacing:.07em;color:#6b7280;white-space:nowrap;text-transform:uppercase;")}>
+            <div style={css("position:absolute;left:700px;top:52px;transform:translateX(-50%);text-align:center;font-family:var(--f);font-stretch:80%;font-weight:700;letter-spacing:.07em;color:#7e786d;white-space:nowrap;text-transform:uppercase;")}>
               <div style={css('font-size:15px;')}>1865 · the genre era begins</div>
-              <div style={css('font-size:11px;color:#6b7280;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Timeline, stretched toward now</div>
+              <div style={css('font-size:11px;color:#7e786d;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Timeline, stretched toward now</div>
             </div>
             {ok && RULER_YEARS.slice(1).map((y) => { const x = this.xFromYear(y), a = y % 50 === 0 ? 0.075 : 0.032; return (
               <div key={'tk' + y} style={{ position: 'absolute', left: x + 'px', top: 0, width: '1px', height: this.WH + 'px', background: 'linear-gradient(180deg,transparent 0,rgba(255,255,255,' + a + ') 2%,rgba(255,255,255,' + a + ') 98%,transparent)' }}></div>
@@ -1121,7 +1122,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               let bg = hx, border = 'none', boxShadow = 'none';
               if (g.role === 'hybrid' && g.fam2) bg = 'linear-gradient(135deg, ' + hx + ' 50%, ' + this.hex(g.fam2) + ' 50%)';
               else if (g.role === 'revival') { bg = GROUND; border = Math.round(r * 0.24) + 'px solid ' + hx; }
-              if (glow) boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 6px #f4f6f8';
+              if (glow) boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 6px #f7f6f5';
               else if (g.role === 'foundational') boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 5px ' + hx;
               const lit = vis && (glow || (!!rel && rel.has(g.id)) || (inJourney && !dim));
               return (
@@ -1130,8 +1131,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                     {g.role === 'rising' && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: '2px solid ' + hx, opacity: 0.9, animation: 'gxpulse 2.6s ease-out infinite', pointerEvents: 'none' }}></div>}
                   </div>
                   <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>
-                    <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 650, color: isSel ? '#ffffff' : (dim ? '#6b7280' : '#eef0f3'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
-                    <div className="gx-ny" style={{ fontVariantNumeric: 'tabular-nums', fontSize: '10.5px', fontWeight: 500, color: g.role === 'rising' ? hx : (dim ? '#4d545f' : '#8a919b'), marginTop: '2px', transition: 'color .4s', textShadow: LABEL_HALO }}>{g.role === 'rising' ? (this.fmtYear(g.year) + ' · rising') : this.fmtYear(g.year)}</div>
+                    <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 650, color: isSel ? '#ffffff' : (dim ? '#7e786d' : '#f3f1ee'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
+                    <div className="gx-ny" style={{ fontVariantNumeric: 'tabular-nums', fontSize: '10.5px', fontWeight: 500, color: g.role === 'rising' ? hx : (dim ? '#5c5850' : '#9a958b'), marginTop: '2px', transition: 'color .4s', textShadow: LABEL_HALO }}>{g.role === 'rising' ? (this.fmtYear(g.year) + ' · rising') : this.fmtYear(g.year)}</div>
                   </div>
                 </div>
               );
@@ -1141,6 +1142,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         </div>
 
         <style>{LOD_CSS}</style>
+        <svg width="0" height="0" aria-hidden="true" style={css('position:absolute;')}>
+          <filter id="gx-melt" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.02" numOctaves="2" seed="4" /><feDisplacementMap in="SourceGraphic" scale="15" xChannelSelector="R" yChannelSelector="G" /></filter>
+        </svg>
         {/* header scrim + time ruler (pinned to the viewport; positions are written in syncRuler) */}
         <div className="gx-scrim" aria-hidden="true"></div>
         <div className="gx-ruler" aria-hidden="true">
@@ -1153,45 +1157,45 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* title */}
         <div data-ui="" className="gx-title-wrap" style={css('position:absolute;top:22px;left:28px;z-index:20;pointer-events:none;')}>
-          <div className="gx-title-main" style={{ ...DISPLAY, fontSize: '25px', lineHeight: 1, color: '#f2f4f6' }}>The Music Genre Lineage Atlas</div>
-          <div className="gx-title-sub" style={css("font-size:12.5px;font-weight:500;color:#8a919b;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{subtitle}</div>
+          <div className="gx-title-main" style={{ ...DISPLAY, fontSize: '25px', lineHeight: 1, color: '#f6f5f2' }}>The Music Genre Lineage Atlas</div>
+          <div className="gx-title-sub" style={css("font-size:12.5px;font-weight:500;color:#9a958b;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{subtitle}</div>
         </div>
 
         {/* top bar: search + mode buttons */}
         <div data-ui="" className="gx-top" style={css('position:absolute;top:20px;right:26px;z-index:24;display:flex;gap:10px;')}>
           <div className="gx-search" style={css('position:relative;')}>
-            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder="Search genres or artists…" aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#eef0f3;border-radius:9px;outline:none;")} />
+            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder="Search genres or artists…" aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
             {q.length > 0 && (
               <>
-                <button onClick={() => this.setState({ query: '' })} className="hv-white" aria-label="Clear search" style={css('position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:#8a919b;font-size:12px;cursor:pointer;line-height:1;padding:4px;')}>✕</button>
-                <div className="gxscroll gx-srch-dd" style={css('position:absolute;top:44px;right:0;width:min(302px,88vw);max-height:56vh;overflow-y:auto;background:#13161c;border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:7px;box-shadow:0 24px 70px rgba(0,0,0,.6);z-index:40;')}>
+                <button onClick={() => this.setState({ query: '' })} className="hv-white" aria-label="Clear search" style={css('position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:#9a958b;font-size:12px;cursor:pointer;line-height:1;padding:4px;')}>✕</button>
+                <div className="gxscroll gx-srch-dd" style={css('position:absolute;top:44px;right:0;width:min(302px,88vw);max-height:56vh;overflow-y:auto;background:#191816;border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:7px;box-shadow:0 24px 70px rgba(0,0,0,.6);z-index:40;')}>
                   {sres.map((x) => { const g = x.g; return (
                     <button key={g.id} onClick={() => this.selectNode(g.id, false)} className="hv-bg06" style={css('display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:none;border-radius:9px;padding:9px 10px;cursor:pointer;')}>
                       <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.hex(g.fam), flex: '0 0 auto' }}></span>
                       <span style={css('flex:1;min-width:0;')}>
-                        <span style={css("display:block;font-family:var(--f);font-size:13.5px;color:#eef0f3;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{g.name}</span>
-                        <span style={css("display:block;font-variant-numeric:tabular-nums;font-size:11px;color:#7b828d;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{(x.via ? x.via + ' · ' : '') + this.fmtYear(g.year) + ' · ' + this.FAM[g.fam].short}</span>
+                        <span style={css("display:block;font-family:var(--f);font-size:13.5px;color:#f3f1ee;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{g.name}</span>
+                        <span style={css("display:block;font-variant-numeric:tabular-nums;font-size:11px;color:#8d877b;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{(x.via ? x.via + ' · ' : '') + this.fmtYear(g.year) + ' · ' + this.FAM[g.fam].short}</span>
                       </span>
                     </button>
                   ); })}
-                  {noRes && <div style={css('padding:12px 10px;font-size:12.5px;color:#8a919b;')}>No genres or artists match "{s.query}"</div>}
+                  {noRes && <div style={css('padding:12px 10px;font-size:12.5px;color:#9a958b;')}>No genres or artists match "{s.query}"</div>}
                 </div>
               </>
             )}
           </div>
           <button onClick={() => this.setState((p) => ({ showPaths: !p.showPaths } as State))} className="hv-bg10" style={btnStyle}><span style={{ opacity: .7 }}>◇</span>{s.isMobile ? '' : ' Guided Paths'}</button>
           <button onClick={() => this.toggleBridges()} className={s.bridgeMode ? '' : 'hv-bg10'} style={s.bridgeMode ? btnOnStyle : btnStyle}><span style={{ opacity: .8 }}>⤬</span>{s.isMobile ? '' : ' Bridges'}</button>
-          <button onClick={() => this.resetView()} className="hv-bg10" style={css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#dbe0e6;border-radius:9px;cursor:pointer;")}>{s.isMobile ? '↺' : 'Reset'}</button>
+          <button onClick={() => this.resetView()} className="hv-bg10" style={css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;")}>{s.isMobile ? '↺' : 'Reset'}</button>
         </div>
 
         {/* guided paths list */}
         {s.showPaths && (
-          <div data-ui="" className="gxscroll" style={css('position:absolute;top:68px;right:26px;width:318px;max-height:74vh;overflow-y:auto;z-index:30;background:#13161c;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.55);')}>
-            <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6b7280;text-transform:uppercase;margin-bottom:12px;")}>Curated Journeys</div>
+          <div data-ui="" className="gxscroll" style={css('position:absolute;top:68px;right:26px;width:318px;max-height:74vh;overflow-y:auto;z-index:30;background:#191816;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.55);')}>
+            <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#7e786d;text-transform:uppercase;margin-bottom:12px;")}>Curated Journeys</div>
             {this.JOURNEYS.map((j) => (
               <button key={j.id} onClick={() => this.startJourney(j.id)} className="hv-bg07" style={css('display:block;width:100%;text-align:left;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:11px;padding:13px 14px;margin-bottom:9px;cursor:pointer;')}>
-                <div style={{ fontStretch: '80%', fontWeight: 700, fontSize: '16.5px', lineHeight: 1.15, color: '#f2f4f6', marginBottom: '4px' }}>{j.title}</div>
-                <div style={css('font-size:12px;color:#8a919b;line-height:1.4;')}>{j.subtitle}</div>
+                <div style={{ fontStretch: '80%', fontWeight: 700, fontSize: '16.5px', lineHeight: 1.15, color: '#f6f5f2', marginBottom: '4px' }}>{j.title}</div>
+                <div style={css('font-size:12px;color:#9a958b;line-height:1.4;')}>{j.subtitle}</div>
               </button>
             ))}
           </div>
@@ -1199,12 +1203,12 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* breadcrumb */}
         {!inJourney && !s.bridgeMode && s.breadcrumb.length > 0 && (
-          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:rgba(15,17,22,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
-            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;margin-right:3px;text-transform:uppercase;")}>LINEAGE</span>
+          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:rgba(20,19,17,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
+            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;margin-right:3px;text-transform:uppercase;")}>LINEAGE</span>
             {s.breadcrumb.map((id, i) => (
               <React.Fragment key={id + i}>
-                <span style={css('color:#4a515c;font-size:13px;')}>{i === 0 ? '' : '›'}</span>
-                <button onClick={() => this.selectNode(id, true)} style={{ background: id === s.selectedNodeId ? 'rgba(255,255,255,.1)' : 'transparent', border: 'none', color: id === s.selectedNodeId ? '#f2f4f6' : '#aab0b8', fontSize: '13px', fontFamily: UI, padding: '3px 9px', borderRadius: '7px', cursor: 'pointer', whiteSpace: 'nowrap' }}>{this.byId[id].name}</button>
+                <span style={css('color:#59554d;font-size:13px;')}>{i === 0 ? '' : '›'}</span>
+                <button onClick={() => this.selectNode(id, true)} style={{ background: id === s.selectedNodeId ? 'rgba(255,255,255,.1)' : 'transparent', border: 'none', color: id === s.selectedNodeId ? '#f6f5f2' : '#b6b3ac', fontSize: '13px', fontFamily: UI, padding: '3px 9px', borderRadius: '7px', cursor: 'pointer', whiteSpace: 'nowrap' }}>{this.byId[id].name}</button>
               </React.Fragment>
             ))}
           </div>
@@ -1212,50 +1216,50 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* family focus chip */}
         {s.focusFam && (
-          <div data-ui="" className="gx-focus" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:9px;background:rgba(15,17,22,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 8px 7px 14px;')}>
+          <div data-ui="" className="gx-focus" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:9px;background:rgba(20,19,17,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 8px 7px 14px;')}>
             <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.FAM[s.focusFam].color }}></span>
-            <span style={css('font-size:12.5px;color:#dbe0e6;')}>Focused · {this.FAM[s.focusFam].label}</span>
-            <button onClick={() => this.setState({ focusFam: null })} className="hv-white" aria-label="Clear focus" style={css('background:rgba(255,255,255,.07);border:none;color:#aab0b8;width:20px;height:20px;border-radius:50%;cursor:pointer;font-size:11px;line-height:1;')}>✕</button>
+            <span style={css('font-size:12.5px;color:#e5e2dc;')}>Focused · {this.FAM[s.focusFam].label}</span>
+            <button onClick={() => this.setState({ focusFam: null })} className="hv-white" aria-label="Clear focus" style={css('background:rgba(255,255,255,.07);border:none;color:#b6b3ac;width:20px;height:20px;border-radius:50%;cursor:pointer;font-size:11px;line-height:1;')}>✕</button>
           </div>
         )}
 
         {/* legend */}
-        <div data-ui="" className="gxscroll gx-legend" style={css('position:absolute;left:28px;bottom:28px;z-index:18;max-height:72vh;overflow-y:auto;background:rgba(13,16,20,.95);border:1px solid rgba(255,255,255,.08);border-radius:13px;width:228px;')}>
-          <button onClick={() => this.setState((p) => ({ legendOpen: !p.legendOpen } as State))} style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;color:#dbe0e6;cursor:pointer;padding:13px 15px;font-family:var(--f);")}>
-            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#8a919b;")}>Legend &amp; Filter</span>
-            <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.legendOpen ? 'rotate(0deg)' : 'rotate(180deg)', color: '#8a919b', fontSize: '12px' }}>⌃</span>
+        <div data-ui="" className="gxscroll gx-legend" style={css('position:absolute;left:28px;bottom:28px;z-index:18;max-height:72vh;overflow-y:auto;background:rgba(18,17,15,.95);border:1px solid rgba(255,255,255,.08);border-radius:13px;width:228px;')}>
+          <button onClick={() => this.setState((p) => ({ legendOpen: !p.legendOpen } as State))} style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;color:#e5e2dc;cursor:pointer;padding:13px 15px;font-family:var(--f);")}>
+            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#9a958b;")}>Legend &amp; Filter</span>
+            <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.legendOpen ? 'rotate(0deg)' : 'rotate(180deg)', color: '#9a958b', fontSize: '12px' }}>⌃</span>
           </button>
           {s.legendOpen && (
             <div style={css('padding:2px 15px 15px;')}>
-              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#565d68;margin:6px 0 9px;text-transform:uppercase;")}>SUPER-FAMILY · tap to focus</div>
+              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#666158;margin:6px 0 9px;text-transform:uppercase;")}>SUPER-FAMILY · tap to focus</div>
               {this.famOrder.map((k) => { const fam = this.FAM[k], on = s.focusFam === k; return (
-                <button key={k} onClick={() => this.focusFamily(k)} style={{ display: 'flex', alignItems: 'center', gap: '9px', width: '100%', textAlign: 'left', background: on ? 'rgba(255,255,255,.07)' : 'none', border: 'none', borderRadius: '7px', padding: '5px 7px', marginBottom: '2px', cursor: 'pointer', color: on ? '#f2f4f6' : '#c8cdd4' }}>
+                <button key={k} onClick={() => this.focusFamily(k)} style={{ display: 'flex', alignItems: 'center', gap: '9px', width: '100%', textAlign: 'left', background: on ? 'rgba(255,255,255,.07)' : 'none', border: 'none', borderRadius: '7px', padding: '5px 7px', marginBottom: '2px', cursor: 'pointer', color: on ? '#f6f5f2' : '#d5d0c7' }}>
                   <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: fam.color, flex: '0 0 auto' }}></span>
                   <span style={css('font-size:12px;')}>{fam.short}</span>
                 </button>
               ); })}
-              <button onClick={() => this.setState((p) => ({ legendKey: !p.legendKey } as State))} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:1px solid rgba(255,255,255,.08);border-radius:8px;color:#8a919b;cursor:pointer;padding:7px 9px;margin-top:12px;font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;")}>
+              <button onClick={() => this.setState((p) => ({ legendKey: !p.legendKey } as State))} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:1px solid rgba(255,255,255,.08);border-radius:8px;color:#9a958b;cursor:pointer;padding:7px 9px;margin-top:12px;font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;")}>
                 <span>Key · lines &amp; shapes</span>
                 <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.legendKey ? 'rotate(180deg)' : 'rotate(0deg)', fontSize: '11px' }}>⌄</span>
               </button>
               {s.legendKey && (<>
-              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#565d68;margin:14px 0 9px;text-transform:uppercase;")}>EDGE TYPE</div>
-              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2"></line></svg><span style={legendTxt}>Historical origin</span></div>
-              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="9 7"></line></svg><span style={legendTxt}>Stylistic influence</span></div>
-              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="2 5"></line></svg><span style={legendTxt}>Production influence</span></div>
-              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="1 7"></line></svg><span style={legendTxt}>Scene adjacency</span></div>
-              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="11 5 2 5"></line></svg><span style={legendTxt}>Revival / reinterpretation</span></div>
-              <div style={css('display:flex;align-items:center;gap:9px;')}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#e7eaee" strokeWidth="3" strokeDasharray="13 5"></line></svg><span style={legendTxt}>Cross-family bridge</span></div>
-              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#565d68;margin:14px 0 9px;text-transform:uppercase;")}>NODE ROLE</div>
+              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#666158;margin:14px 0 9px;text-transform:uppercase;")}>EDGE TYPE</div>
+              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#aaa69d" strokeWidth="2"></line></svg><span style={legendTxt}>Historical origin</span></div>
+              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#aaa69d" strokeWidth="2" strokeDasharray="9 7"></line></svg><span style={legendTxt}>Stylistic influence</span></div>
+              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#aaa69d" strokeWidth="2" strokeDasharray="2 5"></line></svg><span style={legendTxt}>Production influence</span></div>
+              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#aaa69d" strokeWidth="2" strokeDasharray="1 7"></line></svg><span style={legendTxt}>Scene adjacency</span></div>
+              <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#aaa69d" strokeWidth="2" strokeDasharray="11 5 2 5"></line></svg><span style={legendTxt}>Revival / reinterpretation</span></div>
+              <div style={css('display:flex;align-items:center;gap:9px;')}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#edebe8" strokeWidth="3" strokeDasharray="13 5"></line></svg><span style={legendTxt}>Cross-family bridge</span></div>
+              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#666158;margin:14px 0 9px;text-transform:uppercase;")}>NODE ROLE</div>
               <div style={css('display:flex;flex-wrap:wrap;gap:9px 14px;')}>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#aab0b8" strokeWidth="1.2"></circle><circle cx="8" cy="8" r="4.4" fill="#aab0b8"></circle></svg><span style={roleTxt}>Foundational</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="5.5" fill="#aab0b8"></circle></svg><span style={roleTxt}>Branch</span></div>
-                <div style={roleRow}><svg width="16" height="16"><path d="M4.1 11.9 A5.5 5.5 0 0 1 11.9 4.1 Z" fill="#e7eaee"></path><path d="M11.9 4.1 A5.5 5.5 0 0 1 4.1 11.9 Z" fill="#6b7280"></path></svg><span style={roleTxt}>Hybrid</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="4.6" fill="none" stroke="#aab0b8" strokeWidth="2.2"></circle></svg><span style={roleTxt}>Revival</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#aab0b8" strokeWidth="1" strokeDasharray="1.5 2"></circle><circle cx="8" cy="8" r="4" fill="#aab0b8"></circle></svg><span style={roleTxt}>Rising</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#b6b3ac" strokeWidth="1.2"></circle><circle cx="8" cy="8" r="4.4" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Foundational</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="5.5" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Branch</span></div>
+                <div style={roleRow}><svg width="16" height="16"><path d="M4.1 11.9 A5.5 5.5 0 0 1 11.9 4.1 Z" fill="#edebe8"></path><path d="M11.9 4.1 A5.5 5.5 0 0 1 4.1 11.9 Z" fill="#7e786d"></path></svg><span style={roleTxt}>Hybrid</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="4.6" fill="none" stroke="#b6b3ac" strokeWidth="2.2"></circle></svg><span style={roleTxt}>Revival</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#b6b3ac" strokeWidth="1" strokeDasharray="1.5 2"></circle><circle cx="8" cy="8" r="4" fill="#b6b3ac"></circle></svg><span style={roleTxt}>Rising</span></div>
               </div>
               </>)}
-              <div style={css("font-variant-numeric:tabular-nums;font-size:10.5px;line-height:1.6;color:#565d68;margin-top:14px;")}>Drag to pan · mouse wheel or pinch to zoom · trackpad scroll to pan</div>
+              <div style={css("font-variant-numeric:tabular-nums;font-size:10.5px;line-height:1.6;color:#666158;margin-top:14px;")}>Drag to pan · mouse wheel or pinch to zoom · trackpad scroll to pan</div>
             </div>
           )}
         </div>
@@ -1270,16 +1274,16 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* time slider */}
         {!inJourney && (
-          <div data-ui="" className="gx-slider" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(640px,62vw);z-index:18;background:rgba(15,17,22,.94);border:1px solid rgba(255,255,255,.08);border-radius:15px;padding:14px 22px 16px;')}>
+          <div data-ui="" className="gx-slider" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(640px,62vw);z-index:18;background:rgba(20,19,17,.94);border:1px solid rgba(255,255,255,.08);border-radius:15px;padding:14px 22px 16px;')}>
             <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;')}>
-              <button onClick={() => this.togglePlay()} className="hv-bg12" style={css("font-family:var(--f);font-size:12.5px;padding:7px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#eef0f3;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:7px;")}>{s.playing ? '❚❚ Pause' : '▶ Play history'}</button>
+              <button onClick={() => this.togglePlay()} className="hv-bg12" style={css("font-family:var(--f);font-size:12.5px;padding:7px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f3f1ee;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:7px;")}>{s.playing ? '❚❚ Pause' : '▶ Play history'}</button>
               <div style={css('text-align:right;')}>
-                <div style={css("font-variant-numeric:tabular-nums;font-size:15px;color:#f2f4f6;")}>{s.year >= this.maxYear ? 'Present' : this.fmtYear(s.year)}</div>
-                <div style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#6b7280;")}>{visCount} of {this.GENRES.length} genres</div>
+                <div style={css("font-variant-numeric:tabular-nums;font-size:15px;color:#f6f5f2;")}>{s.year >= this.maxYear ? 'Present' : this.fmtYear(s.year)}</div>
+                <div style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#7e786d;")}>{visCount} of {this.GENRES.length} genres</div>
               </div>
             </div>
             <input type="range" className="gxr" min={0} max={1000} value={Math.round(this.posFromYear(s.year) * 1000)} aria-label="Year" onChange={(e) => { clearInterval(this._t); this.setState({ year: this.yearFromPos(+e.target.value / 1000), playing: false }); }} />
-            <div style={css("display:flex;justify-content:space-between;margin-top:3px;font-variant-numeric:tabular-nums;font-size:10.5px;color:#565d68;")}>
+            <div style={css("display:flex;justify-content:space-between;margin-top:3px;font-variant-numeric:tabular-nums;font-size:10.5px;color:#666158;")}>
               {[0, 0.2, 0.4, 0.6, 0.8, 1].map((pp) => <span key={pp}>{pp === 1 ? 'NOW' : this.fmtYear(this.yearFromPos(pp))}</span>)}
             </div>
           </div>
@@ -1290,20 +1294,20 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           const st = s.activeJourney!, step = st.steps[s.journeyStep], sn = this.byId[step.id];
           const last = s.journeyStep === st.steps.length - 1;
           return (
-            <div data-ui="" className="gx-journey" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(700px,72vw);z-index:26;background:#12151b;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:19px 24px 18px;box-shadow:0 28px 80px rgba(0,0,0,.6);')}>
+            <div data-ui="" className="gx-journey" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(700px,72vw);z-index:26;background:#181715;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:19px 24px 18px;box-shadow:0 28px 80px rgba(0,0,0,.6);')}>
               <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:11px;')}>
-                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6b7280;text-transform:uppercase;")}>{st.title} · {s.journeyStep + 1} / {st.steps.length}</div>
-                <button onClick={() => this.exitJourney()} className="hv-light" style={css("background:none;border:none;color:#8a919b;font-size:12px;cursor:pointer;font-family:var(--f);")}>Exit ✕</button>
+                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#7e786d;text-transform:uppercase;")}>{st.title} · {s.journeyStep + 1} / {st.steps.length}</div>
+                <button onClick={() => this.exitJourney()} className="hv-light" style={css("background:none;border:none;color:#9a958b;font-size:12px;cursor:pointer;font-family:var(--f);")}>Exit ✕</button>
               </div>
               <div style={{ ...DISPLAY, fontSize: '26px', lineHeight: 1, marginBottom: '9px', color: this.hex(sn.fam) }}>{sn.name}</div>
-              <div style={{ ...PROSE, fontSize: '15.5px', lineHeight: 1.5, color: '#cbd0d7', textWrap: 'pretty' } as React.CSSProperties}>{step.text}</div>
+              <div style={{ ...PROSE, fontSize: '15.5px', lineHeight: 1.5, color: '#d7d3cb', textWrap: 'pretty' } as React.CSSProperties}>{step.text}</div>
               <div style={css('display:flex;align-items:center;justify-content:space-between;margin-top:16px;')}>
                 <div style={css('display:flex;gap:6px;align-items:center;')}>
                   {st.steps.map((x, i) => <span key={x.id + i} style={{ width: '7px', height: '7px', borderRadius: '50%', background: i === s.journeyStep ? this.hex(this.byId[x.id].fam) : 'rgba(255,255,255,.2)', transition: 'background .3s' }}></span>)}
                 </div>
                 <div style={css('display:flex;gap:9px;')}>
-                  <button onClick={() => this.journeyGo(-1)} className="hv-bg10" style={css("font-family:var(--f);font-size:13px;padding:8px 16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#cbd0d7;border-radius:9px;cursor:pointer;")}>← Prev</button>
-                  <button onClick={() => (last ? this.exitJourney() : this.journeyGo(1))} className="hv-bright-white" style={css("font-family:var(--f);font-size:13px;padding:8px 18px;background:#e7eaee;border:1px solid #e7eaee;color:#11141a;border-radius:9px;cursor:pointer;font-weight:600;")}>{last ? 'Finish' : 'Next →'}</button>
+                  <button onClick={() => this.journeyGo(-1)} className="hv-bg10" style={css("font-family:var(--f);font-size:13px;padding:8px 16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#d7d3cb;border-radius:9px;cursor:pointer;")}>← Prev</button>
+                  <button onClick={() => (last ? this.exitJourney() : this.journeyGo(1))} className="hv-bright-white" style={css("font-family:var(--f);font-size:13px;padding:8px 18px;background:#edebe8;border:1px solid #edebe8;color:#171614;border-radius:9px;cursor:pointer;font-weight:600;")}>{last ? 'Finish' : 'Next →'}</button>
                 </div>
               </div>
             </div>
@@ -1317,47 +1321,50 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               {mobileSheet && (
                 <button onClick={() => this.setState((p) => ({ sheetFull: !p.sheetFull } as State))} style={sheetHandleBtn}>
                   <span style={css('width:44px;height:4px;border-radius:2px;background:rgba(255,255,255,.24);')}></span>
-                  <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#8a919b;text-transform:uppercase;")}>{sheetHint}</span>
+                  <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#9a958b;text-transform:uppercase;")}>{sheetHint}</span>
                 </button>
               )}
-              <div style={css('display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;')}>
-                <div style={css('display:flex;align-items:center;gap:7px;flex-wrap:wrap;')}>
-                  <span style={{ ...TAG, fontSize: '11px', color: this.hex(sel.fam), border: '1px solid ' + this.rgba(sel.fam, 0.45), padding: '3px 8px', borderRadius: '3px' }}>{this.FAM[sel.fam].label}</span>
-                  {sel.fam2 && <span style={{ ...TAG, fontSize: '11px', color: this.hex(sel.fam2), border: '1px solid ' + this.rgba(sel.fam2, 0.45), padding: '3px 8px', borderRadius: '3px' }}>+ {this.FAM[sel.fam2].label}</span>}
+              {/* title card: set in the genre's own print idiom (see titleStyles.ts and the title-card rules in atlas.css) */}
+              <div className={'gx-card gx-card-' + titleStyle(sel) + (mobileSheet ? '' : ' gx-card-flush')} style={{ '--fc': this.hex(sel.fam), '--fcr': this.FAM[sel.fam].rgb, '--fc2': this.hex(sel.fam2 || sel.fam), '--fc2r': this.FAM[sel.fam2 || sel.fam].rgb, '--nk': titleScale(sel.name) } as React.CSSProperties}>
+                <div className="gx-card-top">
+                  <div className="gx-card-tags">
+                    <span className="gx-tag">{this.FAM[sel.fam].label}</span>
+                    {sel.fam2 && <span className="gx-tag gx-tag-2">+ {this.FAM[sel.fam2].label}</span>}
+                  </div>
+                  <button onClick={() => this.closePanel()} className="gx-card-close" aria-label="Close">✕</button>
                 </div>
-                <button onClick={() => this.closePanel()} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#8a919b;font-size:18px;cursor:pointer;line-height:1;margin:-4px -4px 0 0;')}>✕</button>
+                <div className="gx-card-meta">
+                  <span className="gx-tag gx-tag-solid">{STATUS_MAP[sel.role] || 'Classic'}</span>
+                  <span className="gx-card-year">emerged {this.fmtYear(sel.year)}</span>
+                </div>
+                <h2 className="gx-card-name">{sel.name.split(' ').map((w, wi) => <React.Fragment key={wi}>{wi > 0 ? ' ' : ''}<span>{w}</span></React.Fragment>)}</h2>
               </div>
-              <div style={css('display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap;')}>
-                <span style={{ ...TAG, fontSize: '11px', color: '#0a0c10', background: this.hex(sel.fam), padding: '4px 8px', borderRadius: '3px' }}>{STATUS_MAP[sel.role] || 'Classic'}</span>
-                <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#7b828d;")}>emerged {this.fmtYear(sel.year)}</span>
-              </div>
-              <div style={{ ...DISPLAY, fontSize: '42px', lineHeight: 0.96, color: '#f4f6f8', marginBottom: '14px', textWrap: 'balance' } as React.CSSProperties}>{sel.name}</div>
-              <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#c4cad1', textWrap: 'pretty' } as React.CSSProperties}>{sel.def}</div>
+              <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#ceccc7', textWrap: 'pretty' } as React.CSSProperties}>{sel.def}</div>
 
               {sel.tempo && (
                 <div style={css('margin-top:16px;padding:11px 14px;border:1px solid rgba(255,255,255,.08);border-radius:10px;background:rgba(255,255,255,.02);')}>
                   <div style={css('display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;')}>
-                    <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Avg Tempo</span>
-                    <span style={css("font-variant-numeric:tabular-nums;font-size:13.5px;color:#eef0f3;")}>{sel.tempo}</span>
+                    <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;")}>Avg Tempo</span>
+                    <span style={css("font-variant-numeric:tabular-nums;font-size:13.5px;color:#f3f1ee;")}>{sel.tempo}</span>
                   </div>
-                  {sel.tempoNote && <div style={css('margin-top:7px;font-size:12px;line-height:1.5;color:#8a919b;')}>{sel.tempoNote}</div>}
+                  {sel.tempoNote && <div style={css('margin-top:7px;font-size:12px;line-height:1.5;color:#9a958b;')}>{sel.tempoNote}</div>}
                 </div>
               )}
 
               <div style={{ ...sectionHead, margin: '26px 0 11px' }}>Key Traits · tap to expand</div>
               {(sel.traits || []).map((t, i) => { const key = sel.id + ':' + i, open = s.openTrait === key; return (
                 <div key={key} style={css('margin-bottom:8px;border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden;background:rgba(255,255,255,.02);')}>
-                  <button onClick={() => this.toggleTrait(key)} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;cursor:pointer;padding:10px 13px;color:#dbe0e6;font-family:var(--f);")}>
+                  <button onClick={() => this.toggleTrait(key)} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;cursor:pointer;padding:10px 13px;color:#e5e2dc;font-family:var(--f);")}>
                     <span style={css('font-size:13px;font-weight:500;')}>{t.k}</span>
-                    <span style={{ display: 'inline-block', transition: 'transform .3s', transform: open ? 'rotate(180deg)' : 'rotate(0deg)', color: '#8a919b', fontSize: '12px' }}>⌄</span>
+                    <span style={{ display: 'inline-block', transition: 'transform .3s', transform: open ? 'rotate(180deg)' : 'rotate(0deg)', color: '#9a958b', fontSize: '12px' }}>⌄</span>
                   </button>
-                  {open && <div style={css('padding:0 13px 12px;font-size:13px;line-height:1.5;color:#9aa2ad;')}>{t.v}</div>}
+                  {open && <div style={css('padding:0 13px 12px;font-size:13px;line-height:1.5;color:#aaa69d;')}>{t.v}</div>}
                 </div>
               ); })}
 
               <div style={css('margin-top:24px;padding:16px 17px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:13px;')}>
                 <div style={{ ...TAG, fontSize: '11px', color: this.hex(sel.fam), marginBottom: '8px' }}>Why it sounds this way</div>
-                <div style={{ ...PROSE, fontSize: '15px', lineHeight: 1.5, color: '#d4d9df', textWrap: 'pretty' } as React.CSSProperties}>{sel.why}</div>
+                <div style={{ ...PROSE, fontSize: '15px', lineHeight: 1.5, color: '#dfdbd4', textWrap: 'pretty' } as React.CSSProperties}>{sel.why}</div>
               </div>
 
               {preds.length > 0 && (<><div style={sectionHead}>Predecessors</div>{preds}</>)}
@@ -1365,10 +1372,10 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               {cross.length > 0 && (<><div style={sectionHead}>Cross-Scene Connections</div>{cross}</>)}
 
               <div style={{ ...sectionHead, margin: '26px 0 10px' }}>Representative Artists</div>
-              <div style={css('font-size:14.5px;color:#cbd0d7;line-height:1.6;')}>{(sel.artists || []).join('  ·  ')}</div>
+              <div style={css('font-size:14.5px;color:#d7d3cb;line-height:1.6;')}>{(sel.artists || []).join('  ·  ')}</div>
 
               <div style={css('display:flex;align-items:center;gap:6px;margin:26px 0 0;flex-wrap:wrap;')}>
-                <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;margin-right:3px;")}>Listen via</span>
+                <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;margin-right:3px;")}>Listen via</span>
                 {svcPicker}
               </div>
               {(sel.albums || []).length > 0 && (
@@ -1378,8 +1385,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                     <a key={i} href={this.musicHref(al.t + ' ' + al.a)} onClick={this.goLink(al.t + ' ' + al.a)} target="_blank" rel="noopener noreferrer" className="hv-fade" style={css('display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);text-decoration:none;')}>
                       <span style={{ width: '34px', height: '34px', borderRadius: '5px', flex: '0 0 auto', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '14px', color: this.rgba(sel.fam, 0.9), background: 'linear-gradient(135deg,' + this.rgba(sel.fam, 0.22) + ',' + this.rgba(sel.fam, 0.05) + ')', border: '1px solid ' + this.rgba(sel.fam, 0.25) }}>◾</span>
                       <div style={css('flex:1;min-width:0;')}>
-                        <div style={css("font-size:14.5px;font-weight:600;color:#eef0f3;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{al.t}</div>
-                        <div style={css('font-size:11.5px;color:#868d97;')}>{al.a}</div>
+                        <div style={css("font-size:14.5px;font-weight:600;color:#f3f1ee;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{al.t}</div>
+                        <div style={css('font-size:11.5px;color:#969187;')}>{al.a}</div>
                       </div>
                       <span style={{ fontSize: '12px', color: curSvc.c, flex: '0 0 auto' }}>↗</span>
                     </a>
@@ -1388,23 +1395,23 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               )}
 
               <div style={css('display:flex;align-items:center;justify-content:space-between;margin:26px 0 4px;')}>
-                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Representative Tracks</div>
-                <button onClick={() => this.setState({ showListen: true })} className="hv-cyan" style={css("background:none;border:none;color:#54c6d6;font-size:11.5px;cursor:pointer;font-family:var(--f);")}>Listen ↗</button>
+                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;")}>Representative Tracks</div>
+                <button onClick={() => this.setState({ showListen: true })} className="hv-fade" style={{ background: 'none', border: 'none', color: this.hex(sel.fam), fontSize: '12px', fontWeight: 600, cursor: 'pointer' }}>Listen ↗</button>
               </div>
               {(sel.tracks || []).map((t, i) => (
                 <div key={i} style={css('padding:11px 0;border-bottom:1px solid rgba(255,255,255,.05);')}>
                   <a href={this.musicHref(t.t + ' ' + t.a)} onClick={this.goLink(t.t + ' ' + t.a)} target="_blank" rel="noopener noreferrer" className="hv-fade" style={css('display:flex;align-items:center;gap:12px;text-decoration:none;')}>
-                    <span style={{ width: '34px', height: '34px', borderRadius: '50%', background: curSvc.c, color: '#0a0c10', display: 'flex', alignItems: 'center', justifyContent: 'center', flex: '0 0 auto', fontSize: '12px', paddingLeft: '2px' }}>▶</span>
+                    <span style={{ width: '34px', height: '34px', borderRadius: '50%', background: curSvc.c, color: '#0e0d0c', display: 'flex', alignItems: 'center', justifyContent: 'center', flex: '0 0 auto', fontSize: '12px', paddingLeft: '2px' }}>▶</span>
                     <div style={css('flex:1;min-width:0;')}>
-                      <div style={css('font-size:13.5px;color:#e7eaee;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;')}>{t.t}</div>
-                      <div style={css('font-size:11.5px;color:#868d97;')}>{t.a}</div>
+                      <div style={css('font-size:13.5px;color:#edebe8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;')}>{t.t}</div>
+                      <div style={css('font-size:11.5px;color:#969187;')}>{t.a}</div>
                     </div>
                     <span style={{ ...TAG, fontSize: '10.5px', color: curSvc.c, flex: '0 0 auto' }}>{curSvc.n} ↗</span>
                   </a>
-                  {t.why && <div style={css('font-size:12px;color:#7e858f;line-height:1.45;margin:7px 0 0 46px;font-style:italic;')}>{t.why}</div>}
+                  {t.why && <div style={css('font-size:12px;color:#8f897e;line-height:1.45;margin:7px 0 0 46px;font-style:italic;')}>{t.why}</div>}
                 </div>
               ))}
-              <div style={css('font-size:10.5px;color:#565d68;line-height:1.5;margin-top:14px;')}>Listening links are discovery aids — representative, not a definition of lineage.</div>
+              <div style={css('font-size:10.5px;color:#666158;line-height:1.5;margin-top:14px;')}>Listening links are discovery aids — representative, not a definition of lineage.</div>
             </div>
           </div>
         )}
@@ -1418,25 +1425,25 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                 {mobileSheet && (
                   <button onClick={() => this.setState((p) => ({ sheetFull: !p.sheetFull } as State))} style={sheetHandleBtn}>
                     <span style={css('width:44px;height:4px;border-radius:2px;background:rgba(255,255,255,.24);')}></span>
-                    <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#8a919b;text-transform:uppercase;")}>{sheetHint}</span>
+                    <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#9a958b;text-transform:uppercase;")}>{sheetHint}</span>
                   </button>
                 )}
                 <div style={css('display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;')}>
-                  <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Influence Relationship</span>
-                  <button onClick={() => this.closePanel()} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#8a919b;font-size:18px;cursor:pointer;line-height:1;')}>✕</button>
+                  <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;")}>Influence Relationship</span>
+                  <button onClick={() => this.closePanel()} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#9a958b;font-size:18px;cursor:pointer;line-height:1;')}>✕</button>
                 </div>
                 <div style={css('display:flex;align-items:center;gap:11px;margin-bottom:24px;flex-wrap:wrap;')}>
-                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(ea.fam) }}></span><span style={css('font-size:15px;color:#e7eaee;font-weight:500;')}>{ea.name}</span></div>
-                  <span style={css('color:#5a626d;font-size:16px;')}>→</span>
-                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(eb.fam) }}></span><span style={css('font-size:15px;color:#e7eaee;font-weight:500;')}>{eb.name}</span></div>
+                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(ea.fam) }}></span><span style={css('font-size:15px;color:#edebe8;font-weight:500;')}>{ea.name}</span></div>
+                  <span style={css('color:#6a665d;font-size:16px;')}>→</span>
+                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(eb.fam) }}></span><span style={css('font-size:15px;color:#edebe8;font-weight:500;')}>{eb.name}</span></div>
                 </div>
-                <div style={{ ...DISPLAY, fontSize: '30px', lineHeight: 1, color: '#f4f6f8', marginBottom: '18px' }}>{REL_LABEL[selEdge.rel]}</div>
-                <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;')}><span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#7b828d;text-transform:uppercase;")}>STRENGTH OF INFLUENCE</span><span style={css("font-variant-numeric:tabular-nums;font-size:12px;color:#e7eaee;")}>{Math.round(selEdge.strength * 100)}%</span></div>
+                <div style={{ ...DISPLAY, fontSize: '30px', lineHeight: 1, color: '#f7f6f5', marginBottom: '18px' }}>{REL_LABEL[selEdge.rel]}</div>
+                <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;')}><span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#8d877b;text-transform:uppercase;")}>STRENGTH OF INFLUENCE</span><span style={css("font-variant-numeric:tabular-nums;font-size:12px;color:#edebe8;")}>{Math.round(selEdge.strength * 100)}%</span></div>
                 <div style={css('height:5px;background:rgba(255,255,255,.07);border-radius:3px;overflow:hidden;margin-bottom:26px;')}><div style={{ width: Math.round(selEdge.strength * 100) + '%', height: '100%', background: 'linear-gradient(90deg,' + this.hex(ea.fam) + ',' + this.hex(eb.fam) + ')', borderRadius: '3px' }}></div></div>
-                <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#c4cad1', textWrap: 'pretty' } as React.CSSProperties}>{selEdge.note}</div>
+                <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#ceccc7', textWrap: 'pretty' } as React.CSSProperties}>{selEdge.note}</div>
                 <div style={css('display:flex;gap:10px;margin-top:28px;')}>
-                  <button onClick={() => this.selectNode(selEdge.from, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#cbd0d7;border-radius:10px;cursor:pointer;")}>View {ea.name}</button>
-                  <button onClick={() => this.selectNode(selEdge.to, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#cbd0d7;border-radius:10px;cursor:pointer;")}>View {eb.name}</button>
+                  <button onClick={() => this.selectNode(selEdge.from, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#d7d3cb;border-radius:10px;cursor:pointer;")}>View {ea.name}</button>
+                  <button onClick={() => this.selectNode(selEdge.to, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#d7d3cb;border-radius:10px;cursor:pointer;")}>View {eb.name}</button>
                 </div>
               </div>
             </div>
@@ -1445,22 +1452,22 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* listen modal */}
         {s.showListen && sel && (
-          <div data-ui="" onClick={() => this.setState({ showListen: false })} style={css('position:absolute;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(4,5,7,.72);')}>
-            <div onClick={(e) => e.stopPropagation()} className="gxscroll" style={css('width:min(470px,90vw);max-height:84vh;overflow-y:auto;background:#13161c;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:28px;box-shadow:0 40px 110px rgba(0,0,0,.6);')}>
+          <div data-ui="" onClick={() => this.setState({ showListen: false })} style={css('position:absolute;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(6,6,5,.72);')}>
+            <div onClick={(e) => e.stopPropagation()} className="gxscroll" style={css('width:min(470px,90vw);max-height:84vh;overflow-y:auto;background:#191816;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:28px;box-shadow:0 40px 110px rgba(0,0,0,.6);')}>
               <div style={css('display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;')}>
-                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Representative Listening</div>
-                <button onClick={() => this.setState({ showListen: false })} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#8a919b;font-size:18px;cursor:pointer;line-height:1;margin-top:-4px;')}>✕</button>
+                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;")}>Representative Listening</div>
+                <button onClick={() => this.setState({ showListen: false })} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#9a958b;font-size:18px;cursor:pointer;line-height:1;margin-top:-4px;')}>✕</button>
               </div>
-              <div style={{ ...DISPLAY, fontSize: '32px', lineHeight: 1, color: '#f4f6f8', marginBottom: '14px' }}>{sel.name}</div>
+              <div style={{ ...DISPLAY, fontSize: '32px', lineHeight: 1, color: '#f7f6f5', marginBottom: '14px' }}>{sel.name}</div>
               <div style={css('display:flex;align-items:center;gap:6px;margin-bottom:18px;flex-wrap:wrap;')}>{svcPicker}</div>
               <a href={this.musicHref(plq)} onClick={this.goLink(plq)} target="_blank" rel="noopener noreferrer" className="hv-border35" style={{ borderRadius: '14px', padding: '20px', background: 'linear-gradient(135deg, ' + curSvc.tint + ', rgba(255,255,255,.02)), repeating-linear-gradient(45deg, rgba(255,255,255,.025) 0 10px, transparent 10px 20px)', border: '1px solid rgba(255,255,255,.09)', display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '20px', textDecoration: 'none' }}>
-                <div style={{ width: '46px', height: '46px', borderRadius: '50%', background: curSvc.c, display: 'flex', alignItems: 'center', justifyContent: 'center', flex: '0 0 auto', color: '#0a0c10', fontSize: '18px', paddingLeft: '2px' }}>▶</div>
-                <div style={css('flex:1;')}><div style={css('font-size:14px;color:#e7eaee;font-weight:600;')}>Open the {sel.name} playlist</div><div style={{ fontSize: '12px', color: curSvc.c, marginTop: '3px' }}>Search on {curSvc.n} ↗</div></div>
+                <div style={{ width: '46px', height: '46px', borderRadius: '50%', background: curSvc.c, display: 'flex', alignItems: 'center', justifyContent: 'center', flex: '0 0 auto', color: '#0e0d0c', fontSize: '18px', paddingLeft: '2px' }}>▶</div>
+                <div style={css('flex:1;')}><div style={css('font-size:14px;color:#edebe8;font-weight:600;')}>Open the {sel.name} playlist</div><div style={{ fontSize: '12px', color: curSvc.c, marginTop: '3px' }}>Search on {curSvc.n} ↗</div></div>
               </a>
               {(sel.tracks || []).map((t, i) => (
                 <a key={i} href={this.musicHref(t.t + ' ' + t.a)} onClick={this.goLink(t.t + ' ' + t.a)} target="_blank" rel="noopener noreferrer" className="hv-fade" style={css('display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.05);text-decoration:none;')}>
-                  <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#565d68;width:18px;flex:0 0 auto;")}>{(i + 1 < 10 ? '0' : '') + (i + 1)}</span>
-                  <div style={css('flex:1;min-width:0;')}><div style={css('font-size:13.5px;color:#e7eaee;')}>{t.t}</div><div style={css('font-size:11.5px;color:#868d97;')}>{t.a}</div></div>
+                  <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#666158;width:18px;flex:0 0 auto;")}>{(i + 1 < 10 ? '0' : '') + (i + 1)}</span>
+                  <div style={css('flex:1;min-width:0;')}><div style={css('font-size:13.5px;color:#edebe8;')}>{t.t}</div><div style={css('font-size:11.5px;color:#969187;')}>{t.a}</div></div>
                   <span style={{ color: curSvc.c, fontSize: '11px', flex: '0 0 auto' }}>↗</span>
                 </a>
               ))}

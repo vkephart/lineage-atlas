@@ -14,7 +14,8 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `data/journeys.json` | Curated guided paths (ordered genre steps with narration). |
 | `data/artist-index.json` | Artist name → genre ids, most specific first. Drives artist search. |
 | `src/Atlas.tsx` | The whole interactive component (map, panels, search, journeys, gestures). |
-| `src/atlas.css` | Global styles, keyframes, hover states and the `max-width:720px` mobile rules. |
+| `src/atlas.css` | Global styles, keyframes, hover states, the title-card styles and the `max-width:720px` mobile rules. |
+| `src/titleStyles.ts` | Which title-card style each genre's panel uses (family default plus per-genre exceptions). |
 | `src/data/types.ts` | TypeScript types for every data record. |
 | `scripts/validate-data.ts` | Data integrity check. `npm run validate`. Runs in CI and before every build. |
 | `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + edits) to `data/`. |
@@ -50,6 +51,8 @@ npm run build        # validate + typecheck + production build into dist/
    - Trait keys in use: `Rhythm / groove`, `Harmony`, `Melody`, `Texture / timbre`, `Vocal approach`,
      `Song structure`, `Production`, `Scene / context`.
    - Omit `tempo` where BPM is meaningless (ambient, drone, free jazz, classical traditions).
+   - The panel's title card takes the family's default style. If another fits the genre better (a punk offshoot in
+     the rock family, an ambient genre in the jazz family), add its id under that style in `src/titleStyles.ts`.
 3. **Wire it in** with edges in `data/edges.json`. Every genre needs at least one edge, and anything after 1900
    should have a predecessor. `rel` is one of `origin` (direct historical descent), `stylistic`, `production`,
    `scene` (adjacency, not descent), `revival`, `bridge` (cross-family link). `strength` is 0.3–0.9.
@@ -80,8 +83,24 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 
 ## Design rules
 
-- Dark, editorial, atmospheric. Fonts: Spectral (serif, definitions and titles), Schibsted Grotesk (UI),
-  JetBrains Mono (labels and metadata). Family colours live in `data/families.json`; do not add new colours ad hoc.
+- Dark and flat, in the manner of printed music: record sleeves, gig posters, family-tree charts. Warm near-black
+  ground, no vignettes, glows or translucent cards on the map. One typeface does the UI: Archivo (variable width),
+  condensed and heavy for names and headings, regular for prose, tabular figures for years. No monospace and no
+  widely tracked capitals outside the title cards.
+- Family colours live in `data/families.json`; do not add new colours ad hoc. The nine were chosen so that rows
+  that touch are far apart for normal and colour-blind vision. Before changing one, check the set in row order
+  against the lightness band, chroma floor, neighbour separation (OKLab ΔE ≥ 15) and protan/deutan separation (≥ 8).
+- Nodes are flat discs and the shape carries the role: solid for foundational and branch (foundational adds an
+  outer ring), two-colour split for hybrid, hollow ring for revival, solid with a pulsing ring for rising. The
+  legend key must match.
+- Each genre's strongest parent link (the trunk) is drawn at rest so the lineage reads without selecting anything;
+  every other edge stays a faint trace until a selection, hover, journey or focus lights it.
+- Genre names are drawn by zoom tier (`LOD_K` in `src/Atlas.tsx`): they keep a readable screen size at every zoom,
+  landmarks are named first, and `computeLod` guarantees no two shown names overlap. The time ruler is pinned to
+  the viewport and follows the map (`syncRuler`).
+- Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
+  genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
+  simple pattern, and render it with a short and a long genre name before adding it.
 - Edge style encodes the relation type (solid origin, dashed stylistic, dotted production, sparse dots scene,
   dash-dot revival, heavy dash bridge). Line weight encodes strength. Keep that mapping intact.
 - The map transform, pinch/pan and hover highlighting are imperative DOM writes on purpose (see the comment at the
