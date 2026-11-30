@@ -935,7 +935,24 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     setTimeout(() => { this.doFit(); }, 360);
   }
 
+  /** The collapsed phone sheet is as tall as its content (a genre's title card varies by style and by web-font load),
+   *  so its height is measured and published as --peek-h for the controls that sit above it. */
+  private _peekEl: HTMLElement | null = null;
+  private _peekRO: ResizeObserver | null = null;
+  private syncPeek() {
+    const root = this.rootRef.current; if (!root) return;
+    const el = root.classList.contains('gx-peek') ? root.querySelector<HTMLElement>('.gx-panel') : null;
+    if (el === this._peekEl) return;
+    if (this._peekRO) this._peekRO.disconnect();
+    this._peekEl = el;
+    if (!el) { root.style.removeProperty('--peek-h'); return; }
+    const write = () => { const r = this.rootRef.current, e = this._peekEl; if (r && e) r.style.setProperty('--peek-h', e.offsetHeight + 'px'); };
+    write();
+    if (typeof ResizeObserver !== 'undefined') { if (!this._peekRO) this._peekRO = new ResizeObserver(write); this._peekRO.observe(el); }
+  }
+
   componentDidUpdate() {
+    this.syncPeek();
     if (this._ready && !this._fitDone) { this.doFit(); return; }
     const w = this.worldRef.current;
     if (w && !w.style.transform) { this.applyTransform(false); }
@@ -944,6 +961,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   componentWillUnmount() {
     clearInterval(this._t); clearTimeout(this._hoverT); this._stopGlide(); clearInterval(this._focusTick);
+    if (this._peekRO) { this._peekRO.disconnect(); this._peekRO = null; } this._peekEl = null;
     if (this._drawReq != null) { cancelAnimationFrame(this._drawReq); this._drawReq = null; } // StrictMode remounts this instance
     const vp = this.viewportRef.current;
     if (vp) vp.removeEventListener('click', this._onClickCapture, true);
@@ -1316,7 +1334,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* genre detail panel */}
         {sel && (
-          <div data-ui="" className="gxscroll gx-panel" style={panelStyle}>
+          <div data-ui="" className="gxscroll gx-panel gx-panel-genre" style={panelStyle}>
             <div style={css('padding:26px 26px 48px;')}>
               {mobileSheet && (
                 <button onClick={() => this.setState((p) => ({ sheetFull: !p.sheetFull } as State))} style={sheetHandleBtn}>

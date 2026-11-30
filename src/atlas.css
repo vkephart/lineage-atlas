@@ -86,7 +86,14 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-ctrl{ right:12px !important; bottom:150px !important; }
   .gx-sheet .gx-ctrl{ bottom: calc(60vh + 14px) !important; }
   .gx-peek .gx-panel{ height:auto !important; max-height:222px !important; overflow:hidden !important; }
-  .gx-peek .gx-ctrl{ bottom:236px !important; }
+  /* a genre's collapsed sheet is its title card and nothing else, so it takes the card's height, whatever the style.
+     --peek-h is the sheet's measured height (syncPeek in Atlas.tsx); the zoom buttons ride above it. */
+  .gx-peek .gx-panel-genre{ max-height:64vh !important; }
+  .gx-peek .gx-panel-genre > div{ padding-bottom:0 !important; }
+  .gx-peek .gx-card{ margin-bottom:0; border-bottom:none; padding-bottom:calc(22px + env(safe-area-inset-bottom, 0px)); }
+  .gx-peek .gx-card ~ *{ display:none !important; }
+  .gx-peek .gx-card-stark .gx-card-name, .gx-peek .gx-card-air .gx-card-name{ margin-top:26px; }
+  .gx-peek .gx-ctrl{ bottom:calc(var(--peek-h, 222px) + 14px) !important; }
   .gx-ctrl button{ width:38px !important; height:38px !important; }
   .gx-slider{ width:auto !important; left:12px !important; right:12px !important; transform:none !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 14px) !important; }
   .gx-journey{ width:auto !important; left:12px !important; right:12px !important; transform:none !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 14px) !important; }
@@ -117,7 +124,7 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
 .gx-card-name{margin:18px 0 0;font-size:calc(var(--nb,44px) * var(--nk,1));line-height:.98;font-weight:400;text-wrap:balance;overflow-wrap:break-word;}
 
 /* colour-block cards: ink on the family colour; a hybrid's second family takes the corner, like its split disc */
-.gx-card-gig,.gx-card-jazz,.gx-card-showcard{background:linear-gradient(118deg,var(--fc) 68%,var(--fc2) 68%);color:var(--ink);--tc:var(--ink);--tb:var(--fc);--tm:rgba(14,13,12,.72);}
+.gx-card-gig,.gx-card-jazz,.gx-card-showcard{background:linear-gradient(118deg,var(--fc) 68%,var(--fc2) 68%);color:var(--ink);--tc:var(--ink);--tb:var(--fc);--tm:rgba(14,13,12,.9);}
 .gx-card-gig .gx-tag-2,.gx-card-jazz .gx-tag-2,.gx-card-showcard .gx-tag-2{--tc:var(--ink);}
 .gx-card-gig .gx-card-name{--nb:60px;font-stretch:66%;font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.01em;}
 .gx-card-jazz .gx-card-name{--nb:52px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;line-height:1;letter-spacing:-.01em;}
