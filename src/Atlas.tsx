@@ -45,6 +45,8 @@ interface State {
 /** Display tweaks that were exposed as editor props in the prototype. */
 const DIM_INACTIVE = 0.22;
 const ALWAYS_LABELS = false;
+/** Resting opacity of the trunk lineage (each genre's main parent link); every other edge stays a faint trace. */
+const REST_TRUNK = 0.5;
 
 const REL_LABEL: Record<Rel, string> = { origin: 'Historical origin', stylistic: 'Stylistic influence', production: 'Production influence', scene: 'Scene adjacency', revival: 'Revival / reinterpretation', bridge: 'Cross-family bridge' };
 const STATUS_MAP: Record<Role, string> = { foundational: 'Foundational', branch: 'Branch-forming', classic: 'Classic', hybrid: 'Hybrid genre', revival: 'Revivalist', rising: 'Emerging' };
@@ -54,15 +56,51 @@ const SVCS = [
   { k: 'bandcamp', n: 'Bandcamp', c: '#63b1c0', tint: 'rgba(99,177,192,.14)' },
   { k: 'youtube', n: 'YouTube', c: '#ff4e45', tint: 'rgba(255,78,69,.14)' },
 ];
-const MONO = "'JetBrains Mono',monospace";
+/** One variable-width grotesque does everything: condensed + heavy for names and headings, regular for prose and UI,
+ *  tabular figures for years. Width is set with font-stretch, never by swapping families. */
+const UI = "'Archivo',system-ui,sans-serif";
+/** Small condensed capitals used for section heads and metadata tags. */
+const TAG: React.CSSProperties = { fontFamily: UI, fontStretch: '80%', fontWeight: 700, letterSpacing: '.07em', textTransform: 'uppercase' };
+/** Condensed display face for genre names and titles. */
+const DISPLAY: React.CSSProperties = { fontFamily: UI, fontStretch: '72%', fontWeight: 800, letterSpacing: '-.005em', textTransform: 'uppercase' };
+/** Running prose (definitions, journey narration, edge notes). */
+const PROSE: React.CSSProperties = { fontFamily: UI, fontWeight: 400 };
+const GROUND = '#0d1015';
+
+/** Zoom-dependent map labels. Tier t applies while LOD_K[t] <= k < LOD_K[t+1]. Inside a tier every name is drawn
+ *  LOD_S[t] times its world size, which keeps it between roughly 11 and 15 screen px however far out the map is
+ *  zoomed; the last tier is the natural size. Which names fit at each tier is decided once in computeLod(). The
+ *  tier is a data attribute on the world layer and everything else is CSS, so a pinch only restyles the labels
+ *  when it crosses a threshold. */
+const LOD_K = [0, 0.16, 0.215, 0.29, 0.39, 0.52, 0.70, 0.92];
+const LOD_LAST = LOD_K.length - 1;
+const LOD_S = LOD_K.map((k, i) => (i === LOD_LAST ? 1 : Math.round((11.5 / (12.5 * Math.max(k, 0.125))) * 100) / 100));
+/** The year under a name is dropped while names are drawn larger than this. */
+const LOD_YEAR_MAX_S = 2;
+/** Far-out tiers name landmarks only: the first N genres in priority order may be named at each tier, so empty
+ *  corners of the map are not filled with minor names while the map is small. */
+const LOD_CAP = [45, 60, 85, 125, 175];
+/** Family row labels scale with the tier too, but stop here so neighbouring rows' labels never collide. */
+const LOD_BAND_MAX_S = 2;
+const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
+const LOD_CSS = LOD_K.map((_, t) => {
+  const hidden = LOD_K.map((__, u) => u).filter((u) => u > t).map((u) => '[data-lod="' + t + '"] [data-lt="' + u + '"]').join(',');
+  return '[data-lod="' + t + '"]{--ls:' + LOD_S[t] + ';--bs:' + Math.min(LOD_S[t], LOD_BAND_MAX_S) + ';}'
+    + (hidden ? hidden + '{opacity:0;pointer-events:none;}' : '')
+    // a name the tier would hide but a selection, hover or journey lights up is drawn a step smaller than the landmarks
+    + (hidden ? hidden.replace(/\] \[data-lt/g, '] .gx-lit [data-lt') + '{transform:scale(' + Math.max(1, Math.round(LOD_S[t] * 72) / 100) + ');}' : '')
+    + (LOD_S[t] > LOD_YEAR_MAX_S ? '[data-lod="' + t + '"] .gx-ny{visibility:hidden;}' : '');
+}).join('\n');
+/** Years on the time ruler; the first is where the dated timeline starts. */
+const RULER_YEARS = [1865, 1880, 1900, 1910, 1920, 1930, 1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020];
+const rulerPri = (y: number) => (y % 50 === 0 ? 0 : y === 1865 ? 1 : y % 20 === 0 ? 2 : 3);
 /** Dark halo around label glyphs so names stay readable where edges cross them, without a box that hides the lines. */
 const LABEL_HALO = '0 0 2px #0a0c10, 0 0 2px #0a0c10, 0 0 4px #0a0c10, 0 1px 3px rgba(0,0,0,.9)';
-const SERIF = "'Spectral',serif";
 
-const btnStyle = css("font-family:'Schibsted Grotesk';font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#dbe0e6;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
-const btnOnStyle = css("font-family:'Schibsted Grotesk';font-size:12.5px;padding:9px 15px;background:#e7eaee;border:1px solid #e7eaee;color:#11141a;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
+const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#dbe0e6;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
+const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#e7eaee;border:1px solid #e7eaee;color:#11141a;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
 const ctrlBtn = css('width:40px;height:40px;border-radius:11px;background:rgba(15,17,22,.92);border:1px solid rgba(255,255,255,.11);color:#dbe0e6;font-size:19px;cursor:pointer;line-height:1;');
-const sectionHead = css("font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.2em;color:#5a626d;text-transform:uppercase;margin:26px 0 12px;");
+const sectionHead = css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;margin:26px 0 12px;");
 const legendRow = css('display:flex;align-items:center;gap:9px;margin-bottom:7px;');
 const legendTxt = css('font-size:11.5px;color:#c8cdd4;');
 const roleRow = css('display:flex;align-items:center;gap:7px;');
@@ -75,6 +113,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   worldRef = React.createRef<HTMLDivElement>();
   rootRef = React.createRef<HTMLDivElement>();
   canvasRef = React.createRef<HTMLCanvasElement>();
+  rulerRef = React.createRef<HTMLDivElement>();
 
   view = { x: 0, y: 0, k: 0.5 };
   dragging = false;
@@ -91,6 +130,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   outDeg: Record<string, number> = {};
   inDeg: Record<string, number> = {};
   backbone: Record<string, boolean> = {};
+  /** Each genre's single strongest incoming link (origin and same-family preferred): the lineage drawn at rest. */
+  trunk: Record<string, boolean> = {};
+  /** Label priority order (0 = most prominent) and the coarsest zoom tier at which each genre's name is shown. */
+  rank: Record<string, number> = {};
+  labelTier: Record<string, number> = {};
   artistMap: Record<string, { name: string; ids: string[] }> = {};
   rootSpan = { y0: 0, y1: 0 };
 
@@ -124,6 +168,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   private _animUntil = 0;
   private _perfOn = false;
   private _fitDone = false;
+  private _rulerK = -1;
   private _onDown!: (e: PointerEvent) => void;
   private _onMove!: (e: PointerEvent) => void;
   private _onUp!: (e: PointerEvent) => void;
@@ -189,6 +234,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const sc = (e.rel === 'origin' ? 10 : 0) + (e.strength || 0); const cur = bestIn[e.to]; if (!cur || sc > cur.sc) bestIn[e.to] = { e, sc };
     });
     Object.keys(bestIn).forEach((k) => { this.backbone[bestIn[k].e._i] = true; });
+    this.trunk = {};
+    const bestAny: Record<string, { e: GEdge; sc: number }> = {};
+    this.EDGES.forEach((e) => {
+      if (e.rel === 'scene' || e.rel === 'bridge') return; // adjacency and cross-family links are not descent
+      const a = this.byId[e.from], b = this.byId[e.to];
+      const sc = (e.rel === 'origin' ? 10 : 0) + (a.fam === b.fam ? 3 : 0) + (e.strength || 0); const cur = bestAny[e.to]; if (!cur || sc > cur.sc) bestAny[e.to] = { e, sc };
+    });
+    Object.keys(bestAny).forEach((k) => { this.trunk[bestAny[k].e._i] = true; });
+    this.computeLod();
     // Artist search index: curated index (primary genre first, parents as roll-up) merged with each genre's representative artists
     this.artistMap = {};
     const addArtist = (name: string, gid: string) => { if (!this.byId[gid]) return; const k = name.toLowerCase(); const rec = this.artistMap[k] || (this.artistMap[k] = { name, ids: [] }); if (rec.ids.indexOf(gid) < 0) rec.ids.push(gid); };
@@ -238,6 +292,47 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       n.g.x = best.x; n.g.y = best.y; n.x = best.x; n.y = best.y; placed.push(n);
     });
   }
+
+  /** Decide, for every zoom tier, which genre names can be drawn at that tier's label scale without colliding.
+   *  Names are placed in priority order (foundational and well-connected genres first). A name is rejected when it
+   *  would touch a name already placed or the disc of a more prominent genre (discs stack in the same priority
+   *  order, so those are the discs that could cover it), or, at the closer tiers, when it would sit across the middle of any other disc. Tiers are nested: a name shown
+   *  at one zoom stays shown at every closer zoom. */
+  computeLod() {
+    type B = [number, number, number, number];
+    const deg = (g: GNode) => (this.outDeg[g.id] || 0) + (this.inDeg[g.id] || 0);
+    const pri = (g: GNode) => deg(g) + (g.role === 'foundational' ? 8 : 0);
+    const order = this.GENRES.slice().sort((a, b) => (pri(b) - pri(a)) || (a.year - b.year));
+    this.rank = {}; this.labelTier = {};
+    const geo = order.map((g, i) => {
+      this.rank[g.id] = i;
+      const r = this.nodeR(g), maxW = 2 * r + 150, est = g.name.length * 6.5 + 8, lines = Math.ceil(est / maxW);
+      const top = g.y - (2 * r + 8 + lines * 14 + 15) / 2; // the node container (disc, 8px gap, name + year) is centred on (g.x, g.y)
+      const cy = top + r, c = r * 0.5;
+      return { g, w: Math.min(est, maxW), nameH: lines * 14, ly: top + 2 * r + 8, disc: [g.x - r, top, g.x + r, top + 2 * r] as B, core: [g.x - c, cy - c, g.x + c, cy + c] as B };
+    });
+    const hit = (a: B, b: B) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+    const tier = geo.map(() => LOD_LAST);
+    for (let t = 0; t < LOD_LAST; t++) {
+      const sc = LOD_S[t], yearH = sc <= LOD_YEAR_MAX_S ? 15 : 0;
+      const box = (n: typeof geo[number]): B => [n.g.x - (n.w / 2 + 4) * sc, n.ly - sc, n.g.x + (n.w / 2 + 4) * sc, n.ly + (n.nameH + yearH + 3) * sc];
+      const placed: { b: B; i: number }[] = [], cap = LOD_CAP[t] || geo.length;
+      geo.forEach((n, i) => { if (tier[i] < t) placed.push({ b: box(n), i }); });
+      geo.forEach((n, i) => {
+        if (tier[i] < t || i >= cap) return;
+        const b = box(n);
+        if (b[0] < 8 || b[2] > this.WW - 8) return; // never run off the edge of the map
+        for (let j = 0; j < i; j++) if (hit(b, geo[j].disc)) return;
+        // Once names are near their natural size they may graze a lesser disc but never sit on it. Further out a
+        // name is several discs wide, so that rule would leave the landmarks unnamed.
+        if (sc <= 3.2) for (let j = i + 1; j < geo.length; j++) if (hit(b, geo[j].core)) return;
+        for (const p of placed) if (hit(b, p.b) || (p.i > i && hit(b, geo[p.i].disc))) return;
+        tier[i] = t; placed.push({ b, i });
+      });
+    }
+    geo.forEach((n, i) => { this.labelTier[n.g.id] = tier[i]; });
+  }
+  bandX(k: string) { return Math.max(this.LBX, (this.famStart[k] || this.MX0) - 100); }
 
   /** Where each family's content begins (x of its earliest node) so row labels sit next to the lineage, not in empty space. */
   famStart: Record<string, number> = {};
@@ -319,6 +414,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const w = this.worldRef.current; if (!w) return;
     w.style.transition = animated ? 'transform .7s cubic-bezier(.22,.61,.36,1)' : 'none';
     w.style.transform = 'translate(' + this.view.x + 'px,' + this.view.y + 'px) scale(' + this.view.k + ')';
+    const lod = String(lodFor(this.view.k)); if (w.dataset.lod !== lod) w.dataset.lod = lod;
     // The edge canvas follows the world's *rendered* transform, so during an animated move it keeps redrawing until the CSS transition ends.
     if (animated) this._animUntil = performance.now() + 760;
     this.requestDraw();
@@ -353,6 +449,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const ctx = c.getContext('2d'); if (!ctx) return;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, r.width, r.height);
     const view = this._renderedView();
+    this.syncRuler(view);
     const animating = this._animUntil > performance.now(), transient = animating || !!this._pinch;
     const off = this._off;
     if (!this._edgesDirty && !this._opAnim && off) {
@@ -371,11 +468,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const octx = oc.getContext('2d'); if (!octx) return;
     octx.setTransform(dpr, 0, 0, dpr, 0, 0); octx.clearRect(0, 0, ow, oh);
     const { x: vx, y: vy, k } = o;
-    const perf = this._perfOn, fontPx = 12.5 * k, showLabels = !perf && fontPx >= 6;
+    const perf = this._perfOn, fontPx = Math.max(10.5, 12.5 * k), showLabels = !perf; // captions never drop below a readable size
     let more = false;
     const E = this.EDGES, T = this._edgeTarget, C = this._edgeCur, S = this._edgeStyle;
     octx.lineCap = 'round';
-    if (showLabels) { octx.font = fontPx + 'px ' + MONO; octx.textAlign = 'center'; }
+    if (showLabels) { octx.font = '600 ' + fontPx + 'px ' + UI; octx.textAlign = 'center'; }
     let lastDash: number[] | null = null;
     const labels: { e: GEdge; a: number; pri: number }[] = [];
     for (let i = 0; i < E.length; i++) {
@@ -385,7 +482,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const e = E[i], bb = e._bb;
       if (bb[2] * k + vx < -24 || bb[0] * k + vx > ow + 24 || bb[3] * k + vy < -24 || bb[1] * k + vy > oh + 24) continue;
       const st = S[i], p = e._p;
-      octx.globalAlpha = cur; octx.strokeStyle = e._color; octx.lineWidth = st.w * k;
+      octx.globalAlpha = cur; octx.strokeStyle = e._color; octx.lineWidth = Math.max(st.w * k, tgt >= 0.3 ? 1.1 : 0.5);
       // dashes are the expensive part of stroking: drop them in perf mode and when the pattern is sub-pixel anyway
       const dash = (perf || (e._dash.length && (e._dash[0] + e._dash[1]) * k < 3)) ? [] : e._dash;
       if (dash !== lastDash) { octx.setLineDash(dash.length ? dash.map((v) => v * k) : []); lastDash = dash; }
@@ -398,6 +495,19 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     ctx.drawImage(oc, -mX, -mY, ow, oh);
     if (more || animating) this.requestDraw();
   };
+  /** The time ruler is pinned to the top of the viewport and follows the map's rendered x transform: one translate
+   *  per frame while panning, and tick positions and label culling only when the zoom changes. */
+  syncRuler(view: { x: number; k: number }) {
+    const el = this.rulerRef.current; if (!el) return;
+    el.style.transform = 'translate3d(' + view.x + 'px,0,0)';
+    if (view.k === this._rulerK) return;
+    this._rulerK = view.k;
+    const ticks = Array.prototype.slice.call(el.children) as HTMLElement[];
+    const xs = RULER_YEARS.map((y) => this.xFromYear(y) * view.k);
+    const gap = this.state.isMobile ? 40 : 50, shown: number[] = [];
+    RULER_YEARS.map((y, i) => i).sort((a, b) => rulerPri(RULER_YEARS[a]) - rulerPri(RULER_YEARS[b])).forEach((i) => { if (shown.every((j) => Math.abs(xs[i] - xs[j]) >= gap)) shown.push(i); });
+    ticks.forEach((t, i) => { t.style.left = xs[i] + 'px'; (t.firstChild as HTMLElement).style.visibility = shown.indexOf(i) >= 0 ? 'visible' : 'hidden'; });
+  }
   /** Edge labels are placed strongest-first and skipped when they would overlap a genre disc, a genre name or a label
    *  already placed, so a hub with fifteen lit relationships does not print fifteen overlapping captions. The relation
    *  is always still readable in the side panel and by tapping the line. */
@@ -406,6 +516,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const hit = (a: Rect, b: Rect) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
     const obstacles: Rect[] = [];
     const year = this.state.year, lit = this._litHover || this._litRender;
+    const ls = LOD_S[lodFor(k)], yearH = ls <= LOD_YEAR_MAX_S ? 14 : 0; // names are drawn at the zoom tier's scale
     this.GENRES.forEach((g) => {
       if (!g._root && g.year > year) return;
       if (lit && !lit.has(g.id)) return; // dimmed background nodes do not block captions
@@ -415,7 +526,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const r = r0 * k, x = g.x * k + vx, cy = (g.y - (8 + lh) / 2) * k + vy;
       const lw = Math.min(g.name.length * 7.2 + 14, 2 * r0 + 150) * k;
       obstacles.push([x - r - 2, cy - r - 2, x + r + 2, cy + r + 2]);                                   // disc
-      obstacles.push([x - lw / 2, cy + r + 6 * k, x + lw / 2, cy + r + (8 + lh + 4) * k]);              // name + year
+      obstacles.push([x - lw * ls / 2, cy + r + 6 * k, x + lw * ls / 2, cy + r + (8 + (14 * lines + yearH) * ls + 4) * k]); // name + year
     });
     labels.sort((p, q) => q.pri - p.pri);
     const placed: Rect[] = [];
@@ -487,7 +598,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const anyMode = inJourney || s.bridgeMode || active || s.focusFam;
       const dim = anyMode ? !act : false;
       const selE = e._i === s.selectedEdgeId, hot = act || selE;
-      let op = !vis ? 0 : (side ? ((a.fam === b.fam) ? 0.16 : 0.07) : (dim ? 0.04 : (hot ? 0.95 : (e.rel === 'bridge' ? 0.12 : 0.08))));
+      let op = !vis ? 0 : (side ? ((a.fam === b.fam) ? 0.16 : 0.07) : (dim ? 0.04 : (hot ? 0.95 : (this.trunk[e._i] ? REST_TRUNK : (e.rel === 'bridge' ? 0.12 : 0.07)))));
       const lop = !vis ? 0 : ((hot && !famOnly) || selE ? 0.92 : (ALWAYS_LABELS && !dim ? 0.38 : 0));
       if (famOnly && act && famElapsed < famRank[e._i] * famStep) { op = vis ? 0.04 : 0; }
       this._edgeTarget[i] = op;
@@ -507,7 +618,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const k = Math.max(0.42, Math.min(0.9, (r.width - 64) / (x1 - x0)));
     const topY = this.FAM[this.famOrder[0]].y - 240;
     const vx = (r.width - (x1 - x0) * k) / 2 - x0 * k;
-    this.view = { x: vx, y: 96 - topY * k, k };
+    this.view = { x: vx, y: 128 - topY * k, k };
     this.applyTransform(animated);
   }
 
@@ -528,7 +639,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   fitNodes(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number } = {}) {
     const vp = this.viewportRef.current; if (!vp || !list || !list.length) return false;
     const r = vp.getBoundingClientRect(); const mob = this.state.isMobile;
-    let top = mob ? 80 : 72, bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
+    let top = mob ? 112 : 116, bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
     const root: ParentNode = this.rootRef.current || document;
     const els = Array.prototype.slice.call(root.querySelectorAll('[data-ui]')) as HTMLElement[];
     els.forEach((el) => {
@@ -608,7 +719,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this._litHover = null;
     if (this._hoverEdgeId) { this._hoverEdgeId = null; if (this._ready) { this.edgeTargets(null); this.requestDraw(); } }
     const E = this._hEls; if (!E) return;
-    E.nodes.forEach((el) => { el.style.opacity = ''; });
+    E.nodes.forEach((el) => { el.style.opacity = ''; el.classList.remove('gx-lit'); });
   }
   private _applyHover(id: string | null) {
     const s = this.state;
@@ -619,7 +730,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const rel = new Set([id]);
     this.EDGES.forEach((e) => { if (e.from === id) rel.add(e.to); if (e.to === id) rel.add(e.from); });
     this._hoverDimOn = true;
-    this.GENRES.forEach((g, i) => { const el = E.nodes[i]; if (!el || (!g._root && g.year > s.year)) return; el.style.opacity = rel.has(g.id) ? '1' : String(DIM_INACTIVE); });
+    this.GENRES.forEach((g, i) => { const el = E.nodes[i]; if (!el || (!g._root && g.year > s.year)) return; const on = rel.has(g.id); el.style.opacity = on ? '1' : String(DIM_INACTIVE); el.classList.toggle('gx-lit', on); });
     this._hoverEdgeId = id; this._litHover = rel; this.edgeTargets(id); this.requestDraw();
   }
   setHover(id: string | null) {
@@ -852,7 +963,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     for (let i = 0; i < this.state.journeyStep; i++) { const f = steps[i].id, t = steps[i + 1].id; if ((e.from === f && e.to === t) || (e.from === t && e.to === f)) return true; }
     return false;
   }
-  dot(fam: string): React.CSSProperties { return { width: '9px', height: '9px', borderRadius: '50%', background: this.hex(fam), flex: '0 0 auto', boxShadow: '0 0 10px ' + this.rgba(fam, 0.6) }; }
+  dot(fam: string): React.CSSProperties { return { width: '9px', height: '9px', borderRadius: '50%', background: this.hex(fam), flex: '0 0 auto' }; }
 
   // ── render ───────────────────────────────────────────────────────────────
   render() {
@@ -876,7 +987,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const sel = s.selectedNodeId ? this.byId[s.selectedNodeId] : null;
     const selEdge = s.selectedEdgeId ? this.EDGES.find((x) => x._i === s.selectedEdgeId) : null;
     const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-sheet' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-side' : '');
-    const subtitle = s.bridgeMode ? 'Cross-Family Bridge Mode' : (s.focusFam ? this.FAM[s.focusFam].label : 'Genre Evolution · 1865 — Now');
+    const subtitle = s.bridgeMode ? 'Cross-family bridges' : (s.focusFam ? this.FAM[s.focusFam].label : 'How genres descend from one another · 1865 to now');
     const q = s.query.trim().toLowerCase();
     const rs = this.rootSpan;
     const mobileSheet = s.isMobile && (!!s.selectedNodeId || !!s.selectedEdgeId);
@@ -914,7 +1025,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const svcPicker = (
       <>
         {SVCS.map((v) => { const on = s.svc === v.k; return (
-          <button key={v.k} onClick={() => this.setSvc(v.k)} style={{ fontFamily: "'Schibsted Grotesk'", fontSize: '11px', padding: '5px 11px', borderRadius: '999px', cursor: 'pointer', transition: 'background .25s, color .25s', background: on ? v.c : 'rgba(255,255,255,.04)', color: on ? '#0a0c10' : '#aab0b8', border: '1px solid ' + (on ? v.c : 'rgba(255,255,255,.12)'), fontWeight: on ? 600 : 400 }}>{v.n}</button>
+          <button key={v.k} onClick={() => this.setSvc(v.k)} style={{ fontFamily: UI, fontSize: '11px', padding: '5px 11px', borderRadius: '999px', cursor: 'pointer', transition: 'background .25s, color .25s', background: on ? v.c : 'rgba(255,255,255,.04)', color: on ? '#0a0c10' : '#aab0b8', border: '1px solid ' + (on ? v.c : 'rgba(255,255,255,.12)'), fontWeight: on ? 600 : 400 }}>{v.n}</button>
         ); })}
       </>
     );
@@ -926,7 +1037,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           <div style={css('display:flex;align-items:center;gap:9px;cursor:pointer;')} onClick={() => this.selectNode(otherId, true)}>
             <span style={this.dot(o.fam)}></span>
             <span style={css('flex:1;font-size:14.5px;color:#e7eaee;font-weight:500;')}>{o.name}</span>
-            <span style={css("font-family:'JetBrains Mono',monospace;font-size:10px;color:#7b828d;")}>{Math.round(e.strength * 100)}%</span>
+            <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#7b828d;")}>{Math.round(e.strength * 100)}%</span>
           </div>
           <div style={css('padding-left:18px;margin-top:6px;height:3px;background:rgba(255,255,255,.07);border-radius:2px;overflow:hidden;')}><div style={{ width: Math.round(e.strength * 100) + '%', height: '100%', background: this.hex(o.fam), borderRadius: '2px', transition: 'width .4s' }}></div></div>
           <div onClick={() => this.selectEdge(e._i)} className="hv-mid" style={css('padding-left:18px;margin-top:6px;font-size:11.5px;color:#868d97;cursor:pointer;')}>{REL_LABEL[e.rel]} ↗</div>
@@ -946,7 +1057,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               <div style={css('display:flex;align-items:center;gap:8px;')}>
                 <span style={this.dot(o.fam)}></span>
                 <span style={css('flex:1;font-size:14px;color:#e7eaee;font-weight:500;')} onClick={(ev) => { ev.stopPropagation(); this.selectNode(otherId, true); }}>{o.name}</span>
-                <span style={{ fontFamily: MONO, fontSize: '9px', letterSpacing: '.06em', color: this.hex(o.fam), textTransform: 'uppercase' }}>{REL_LABEL[e.rel]}</span>
+                <span style={{ ...TAG, fontSize: '10.5px', color: this.hex(o.fam) }}>{REL_LABEL[e.rel]}</span>
               </div>
               <div style={css('font-size:12px;color:#868d97;line-height:1.45;margin-top:6px;')}>{e.note}</div>
             </div>,
@@ -974,23 +1085,20 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             })}
 
             <div style={{ position: 'absolute', left: (this.RX - 170) + 'px', top: rs.y0 + 'px', width: '340px', height: (rs.y1 - rs.y0) + 'px', borderRadius: '26px', background: 'linear-gradient(180deg,rgba(255,255,255,.022),rgba(255,255,255,.012))', border: '1px solid rgba(255,255,255,.05)' }}></div>
-            <div style={{ position: 'absolute', left: this.RX + 'px', top: (rs.y0 + 26) + 'px', transform: 'translateX(-50%)', textAlign: 'center', fontFamily: MONO, letterSpacing: '.16em', color: '#6b727d', width: '290px', lineHeight: 1.6, textWrap: 'balance', textTransform: 'uppercase' } as React.CSSProperties}>
-              <div style={css('font-size:12.5px;')}>Antecedents · before 1865</div>
-              <div style={css('font-size:9.5px;color:#565d68;margin-top:5px;letter-spacing:.12em;')}>Western art-music traditions · read downward · not on the timeline</div>
+            <div style={{ position: 'absolute', left: this.RX + 'px', top: (rs.y0 + 26) + 'px', transform: 'translateX(-50%)', textAlign: 'center', ...TAG, color: '#7b828d', width: '290px', lineHeight: 1.35, textWrap: 'balance' } as React.CSSProperties}>
+              <div style={css('font-size:15px;')}>Antecedents · before 1865</div>
+              <div style={css('font-size:11px;color:#6b7280;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Western art-music traditions · read downward · not on the timeline</div>
             </div>
             <div style={{ position: 'absolute', left: '700px', top: 0, width: '1px', height: this.WH + 'px', background: 'linear-gradient(180deg,transparent 0,rgba(255,255,255,.11) 2%,rgba(255,255,255,.11) 98%,transparent)' }}></div>
-            <div style={css("position:absolute;left:700px;top:52px;transform:translateX(-50%);text-align:center;font-family:'JetBrains Mono',monospace;letter-spacing:.2em;color:#6b7280;white-space:nowrap;text-transform:uppercase;")}>
-              <div style={css('font-size:12.5px;')}>1865 · the genre era begins ▶</div>
-              <div style={css('font-size:9.5px;color:#4d545f;margin-top:5px;')}>timeline · stretched toward now</div>
+            <div style={css("position:absolute;left:700px;top:52px;transform:translateX(-50%);text-align:center;font-family:var(--f);font-stretch:80%;font-weight:700;letter-spacing:.07em;color:#6b7280;white-space:nowrap;text-transform:uppercase;")}>
+              <div style={css('font-size:15px;')}>1865 · the genre era begins</div>
+              <div style={css('font-size:11px;color:#6b7280;margin-top:5px;font-weight:500;text-transform:none;letter-spacing:.01em;')}>Timeline, stretched toward now</div>
             </div>
-            {ok && [1900, 1925, 1950, 1975, 2000, 2026].map((y) => { const x = this.xFromYear(y); return (
-              <React.Fragment key={'tk' + y}>
-                <div style={{ position: 'absolute', left: x + 'px', top: 0, width: '1px', height: this.WH + 'px', background: 'linear-gradient(180deg,transparent 0,rgba(255,255,255,.035) 2%,rgba(255,255,255,.035) 98%,transparent)' }}></div>
-                <div style={{ position: 'absolute', left: x + 'px', top: '56px', transform: 'translateX(-50%)', fontFamily: MONO, fontSize: '11px', letterSpacing: '.18em', color: '#4d545f' }}>{y === 2026 ? 'NOW' : '' + y}</div>
-              </React.Fragment>
+            {ok && RULER_YEARS.slice(1).map((y) => { const x = this.xFromYear(y), a = y % 50 === 0 ? 0.075 : 0.032; return (
+              <div key={'tk' + y} style={{ position: 'absolute', left: x + 'px', top: 0, width: '1px', height: this.WH + 'px', background: 'linear-gradient(180deg,transparent 0,rgba(255,255,255,' + a + ') 2%,rgba(255,255,255,' + a + ') 98%,transparent)' }}></div>
             ); })}
             {ok && this.famOrder.map((k) => { const fam = this.FAM[k]; return (
-              <div key={'band' + k} data-band="" onClick={() => this.focusFamily(k)} style={{ position: 'absolute', left: Math.max(this.LBX, (this.famStart[k] || this.MX0) - 100) + 'px', top: fam.y + 'px', transform: 'translate(-50%,-50%) rotate(-90deg)', transformOrigin: 'center', whiteSpace: 'nowrap', fontFamily: SERIF, fontSize: '13px', letterSpacing: '.12em', color: s.focusFam === k ? this.rgba(k, 1) : this.rgba(k, 0.62), cursor: 'pointer', pointerEvents: 'auto', transition: 'color .4s' }}>{fam.short.toUpperCase()}</div>
+              <div key={'band' + k} data-band="" onClick={() => this.focusFamily(k)} style={{ ...TAG, position: 'absolute', left: this.bandX(k) + 'px', top: fam.y + 'px', transform: 'translate(-50%,-50%) translateX(calc((1 - var(--ls,1)) * 46px)) rotate(-90deg) scale(var(--bs,1))', transformOrigin: 'center', whiteSpace: 'nowrap', fontSize: '15px', fontWeight: 800, letterSpacing: '.05em', color: s.focusFam === k ? this.rgba(k, 1) : this.rgba(k, 0.8), cursor: 'pointer', pointerEvents: 'auto', transition: 'color .4s, transform .25s' }}>{fam.short}</div>
             ); })}
 
 
@@ -1008,29 +1116,22 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               const scale = !vis ? 0.4 : 1;
               const op = !vis ? 0 : (dim ? ((active && s.focusFam && g.fam === s.focusFam) ? 0.42 : DIM_INACTIVE) : 1);
               const hx = this.hex(g.fam);
-              let bg: string, border: string, boxShadow: string;
-              if (g.role === 'hybrid' && g.fam2) {
-                bg = 'linear-gradient(135deg, ' + this.rgba(g.fam, glow ? 0.62 : 0.5) + ', ' + this.rgba(g.fam2, glow ? 0.6 : 0.46) + ')';
-                border = '1px solid ' + this.rgba(g.fam2, glow ? 0.95 : 0.5);
-              } else if (g.role === 'revival') {
-                bg = 'radial-gradient(circle at 50% 33%, ' + this.rgba(g.fam, glow ? 0.4 : 0.22) + ', ' + this.rgba(g.fam, 0.05) + ' 78%)';
-                border = '1.5px dashed ' + this.rgba(g.fam, glow ? 0.95 : 0.6);
-              } else {
-                bg = 'radial-gradient(circle at 50% 33%, ' + this.rgba(g.fam, glow ? 0.64 : 0.46) + ', ' + this.rgba(g.fam, 0.06) + ' 76%)';
-                border = '1px solid ' + this.rgba(g.fam, glow ? 0.95 : 0.45);
-              }
-              bg += ', #0d1015';
-              if (g.role === 'foundational') boxShadow = (glow ? '0 0 0 4px ' + this.rgba(g.fam, 0.12) + ', ' : '0 0 0 3px ' + this.rgba(g.fam, 0.07) + ', ') + '0 0 ' + (glow ? 40 : 12) + 'px ' + this.rgba(g.fam, glow ? 0.5 : 0.24);
-              else boxShadow = '0 0 ' + (glow ? 36 : 9) + 'px ' + this.rgba(g.fam, glow ? 0.5 : 0.18);
-              const ringOn = g.role === 'rising' || g.role === 'revival';
+              // Flat discs; the shape carries the role. Solid = foundational / branch (foundational adds an outer ring),
+              // two-colour split = hybrid, hollow ring = revival, solid with a pulsing ring = rising.
+              let bg = hx, border = 'none', boxShadow = 'none';
+              if (g.role === 'hybrid' && g.fam2) bg = 'linear-gradient(135deg, ' + hx + ' 50%, ' + this.hex(g.fam2) + ' 50%)';
+              else if (g.role === 'revival') { bg = GROUND; border = Math.round(r * 0.24) + 'px solid ' + hx; }
+              if (glow) boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 6px #f4f6f8';
+              else if (g.role === 'foundational') boxShadow = '0 0 0 3px ' + GROUND + ', 0 0 0 5px ' + hx;
+              const lit = vis && (glow || (!!rel && rel.has(g.id)) || (inJourney && !dim));
               return (
-                <div key={g.id} data-node="" onClick={() => this.selectNode(g.id, false)} style={{ position: 'absolute', left: g.x + 'px', top: g.y + 'px', transform: 'translate(-50%,-50%) scale(' + scale + ')', opacity: op, pointerEvents: vis ? 'auto' : 'none', transition: 'opacity .22s ease, transform .35s cubic-bezier(.22,.61,.36,1)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', width: (2 * r + 64) + 'px', zIndex: isSel ? 7 : (cur ? 6 : 2) }}>
-                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .3s ease, border-color .3s ease' }}>
-                    <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: (g.role === 'revival' ? '1.5px dotted ' : '2px solid ') + hx, opacity: ringOn ? (g.role === 'rising' ? 0.9 : 0.55) : 0, display: ringOn ? 'block' : 'none', animation: g.role === 'rising' ? 'gxpulse 2.6s ease-out infinite' : 'none', pointerEvents: 'none' }}></div>
+                <div key={g.id} data-node="" className={lit ? 'gx-lit' : undefined} onClick={() => this.selectNode(g.id, false)} style={{ position: 'absolute', left: g.x + 'px', top: g.y + 'px', transform: 'translate(-50%,-50%) scale(' + scale + ')', opacity: op, pointerEvents: vis ? 'auto' : 'none', transition: 'opacity .22s ease, transform .35s cubic-bezier(.22,.61,.36,1)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', width: (2 * r + 64) + 'px', zIndex: isSel ? 600 : (cur ? 590 : 300 - this.rank[g.id]) }}>
+                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .25s ease' }}>
+                    {g.role === 'rising' && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: '2px solid ' + hx, opacity: 0.9, animation: 'gxpulse 2.6s ease-out infinite', pointerEvents: 'none' }}></div>}
                   </div>
-                  <div style={{ textAlign: 'center', transition: 'opacity .4s', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>
-                    <div style={{ fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 600, color: isSel ? '#ffffff' : (dim ? '#5a626d' : '#e7eaee'), letterSpacing: '.005em', lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
-                    <div style={{ fontFamily: MONO, fontSize: '9.5px', color: g.role === 'rising' ? hx : (dim ? '#454c56' : '#7b828d'), letterSpacing: '.06em', marginTop: '2px', transition: 'color .4s', textShadow: LABEL_HALO }}>{g.role === 'rising' ? (this.fmtYear(g.year) + ' · rising') : this.fmtYear(g.year)}</div>
+                  <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>
+                    <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 650, color: isSel ? '#ffffff' : (dim ? '#6b7280' : '#eef0f3'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
+                    <div className="gx-ny" style={{ fontVariantNumeric: 'tabular-nums', fontSize: '10.5px', fontWeight: 500, color: g.role === 'rising' ? hx : (dim ? '#4d545f' : '#8a919b'), marginTop: '2px', transition: 'color .4s', textShadow: LABEL_HALO }}>{g.role === 'rising' ? (this.fmtYear(g.year) + ' · rising') : this.fmtYear(g.year)}</div>
                   </div>
                 </div>
               );
@@ -1039,26 +1140,37 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           </div>
         </div>
 
+        <style>{LOD_CSS}</style>
+        {/* header scrim + time ruler (pinned to the viewport; positions are written in syncRuler) */}
+        <div className="gx-scrim" aria-hidden="true"></div>
+        <div className="gx-ruler" aria-hidden="true">
+          <div ref={this.rulerRef} style={css('position:absolute;left:0;top:0;height:100%;will-change:transform;')}>
+            {RULER_YEARS.map((y) => (
+              <div key={y} className={'gx-tick' + (y % 50 === 0 || y === 1865 ? ' gx-tick-major' : '')} style={{ opacity: y > year && y !== 1865 ? 0.3 : 1 }}><span>{y}</span></div>
+            ))}
+          </div>
+        </div>
+
         {/* title */}
         <div data-ui="" className="gx-title-wrap" style={css('position:absolute;top:22px;left:28px;z-index:20;pointer-events:none;')}>
-          <div className="gx-title-main" style={css("font-family:'Spectral',serif;font-size:22px;color:#f2f4f6;letter-spacing:.005em;")}>The Music Genre Lineage Atlas</div>
-          <div className="gx-title-sub" style={css("font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.22em;color:#6b7280;text-transform:uppercase;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{subtitle}</div>
+          <div className="gx-title-main" style={{ ...DISPLAY, fontSize: '25px', lineHeight: 1, color: '#f2f4f6' }}>The Music Genre Lineage Atlas</div>
+          <div className="gx-title-sub" style={css("font-size:12.5px;font-weight:500;color:#8a919b;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{subtitle}</div>
         </div>
 
         {/* top bar: search + mode buttons */}
         <div data-ui="" className="gx-top" style={css('position:absolute;top:20px;right:26px;z-index:24;display:flex;gap:10px;')}>
           <div className="gx-search" style={css('position:relative;')}>
-            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder="Search genres or artists…" aria-label="Search genres or artists" style={css("font-family:'Schibsted Grotesk';font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#eef0f3;border-radius:9px;outline:none;")} />
+            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder="Search genres or artists…" aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#eef0f3;border-radius:9px;outline:none;")} />
             {q.length > 0 && (
               <>
                 <button onClick={() => this.setState({ query: '' })} className="hv-white" aria-label="Clear search" style={css('position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:#8a919b;font-size:12px;cursor:pointer;line-height:1;padding:4px;')}>✕</button>
                 <div className="gxscroll gx-srch-dd" style={css('position:absolute;top:44px;right:0;width:min(302px,88vw);max-height:56vh;overflow-y:auto;background:#13161c;border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:7px;box-shadow:0 24px 70px rgba(0,0,0,.6);z-index:40;')}>
                   {sres.map((x) => { const g = x.g; return (
                     <button key={g.id} onClick={() => this.selectNode(g.id, false)} className="hv-bg06" style={css('display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:none;border-radius:9px;padding:9px 10px;cursor:pointer;')}>
-                      <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.hex(g.fam), boxShadow: '0 0 8px ' + this.rgba(g.fam, 0.6), flex: '0 0 auto' }}></span>
+                      <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.hex(g.fam), flex: '0 0 auto' }}></span>
                       <span style={css('flex:1;min-width:0;')}>
-                        <span style={css("display:block;font-family:'Schibsted Grotesk';font-size:13.5px;color:#eef0f3;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{g.name}</span>
-                        <span style={css("display:block;font-family:'JetBrains Mono',monospace;font-size:9.5px;color:#7b828d;margin-top:2px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{(x.via ? x.via + ' · ' : '') + this.fmtYear(g.year) + ' · ' + this.FAM[g.fam].short}</span>
+                        <span style={css("display:block;font-family:var(--f);font-size:13.5px;color:#eef0f3;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{g.name}</span>
+                        <span style={css("display:block;font-variant-numeric:tabular-nums;font-size:11px;color:#7b828d;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{(x.via ? x.via + ' · ' : '') + this.fmtYear(g.year) + ' · ' + this.FAM[g.fam].short}</span>
                       </span>
                     </button>
                   ); })}
@@ -1069,16 +1181,16 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           </div>
           <button onClick={() => this.setState((p) => ({ showPaths: !p.showPaths } as State))} className="hv-bg10" style={btnStyle}><span style={{ opacity: .7 }}>◇</span>{s.isMobile ? '' : ' Guided Paths'}</button>
           <button onClick={() => this.toggleBridges()} className={s.bridgeMode ? '' : 'hv-bg10'} style={s.bridgeMode ? btnOnStyle : btnStyle}><span style={{ opacity: .8 }}>⤬</span>{s.isMobile ? '' : ' Bridges'}</button>
-          <button onClick={() => this.resetView()} className="hv-bg10" style={css("font-family:'Schibsted Grotesk';font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#dbe0e6;border-radius:9px;cursor:pointer;")}>{s.isMobile ? '↺' : 'Reset'}</button>
+          <button onClick={() => this.resetView()} className="hv-bg10" style={css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#dbe0e6;border-radius:9px;cursor:pointer;")}>{s.isMobile ? '↺' : 'Reset'}</button>
         </div>
 
         {/* guided paths list */}
         {s.showPaths && (
           <div data-ui="" className="gxscroll" style={css('position:absolute;top:68px;right:26px;width:318px;max-height:74vh;overflow-y:auto;z-index:30;background:#13161c;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.55);')}>
-            <div style={css("font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.2em;color:#6b7280;text-transform:uppercase;margin-bottom:12px;")}>Curated Journeys</div>
+            <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6b7280;text-transform:uppercase;margin-bottom:12px;")}>Curated Journeys</div>
             {this.JOURNEYS.map((j) => (
               <button key={j.id} onClick={() => this.startJourney(j.id)} className="hv-bg07" style={css('display:block;width:100%;text-align:left;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:11px;padding:13px 14px;margin-bottom:9px;cursor:pointer;')}>
-                <div style={css("font-family:'Spectral',serif;font-size:15.5px;color:#f2f4f6;margin-bottom:3px;")}>{j.title}</div>
+                <div style={{ fontStretch: '80%', fontWeight: 700, fontSize: '16.5px', lineHeight: 1.15, color: '#f2f4f6', marginBottom: '4px' }}>{j.title}</div>
                 <div style={css('font-size:12px;color:#8a919b;line-height:1.4;')}>{j.subtitle}</div>
               </button>
             ))}
@@ -1088,11 +1200,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         {/* breadcrumb */}
         {!inJourney && !s.bridgeMode && s.breadcrumb.length > 0 && (
           <div data-ui="" className="gx-crumb" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:rgba(15,17,22,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
-            <span style={css("font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.18em;color:#5a626d;margin-right:3px;")}>LINEAGE</span>
+            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;margin-right:3px;text-transform:uppercase;")}>LINEAGE</span>
             {s.breadcrumb.map((id, i) => (
               <React.Fragment key={id + i}>
                 <span style={css('color:#4a515c;font-size:13px;')}>{i === 0 ? '' : '›'}</span>
-                <button onClick={() => this.selectNode(id, true)} style={{ background: id === s.selectedNodeId ? 'rgba(255,255,255,.1)' : 'transparent', border: 'none', color: id === s.selectedNodeId ? '#f2f4f6' : '#aab0b8', fontSize: '13px', fontFamily: "'Schibsted Grotesk'", padding: '3px 9px', borderRadius: '7px', cursor: 'pointer', whiteSpace: 'nowrap' }}>{this.byId[id].name}</button>
+                <button onClick={() => this.selectNode(id, true)} style={{ background: id === s.selectedNodeId ? 'rgba(255,255,255,.1)' : 'transparent', border: 'none', color: id === s.selectedNodeId ? '#f2f4f6' : '#aab0b8', fontSize: '13px', fontFamily: UI, padding: '3px 9px', borderRadius: '7px', cursor: 'pointer', whiteSpace: 'nowrap' }}>{this.byId[id].name}</button>
               </React.Fragment>
             ))}
           </div>
@@ -1101,7 +1213,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         {/* family focus chip */}
         {s.focusFam && (
           <div data-ui="" className="gx-focus" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:9px;background:rgba(15,17,22,.94);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 8px 7px 14px;')}>
-            <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.FAM[s.focusFam].color, boxShadow: '0 0 9px ' + this.FAM[s.focusFam].color }}></span>
+            <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.FAM[s.focusFam].color }}></span>
             <span style={css('font-size:12.5px;color:#dbe0e6;')}>Focused · {this.FAM[s.focusFam].label}</span>
             <button onClick={() => this.setState({ focusFam: null })} className="hv-white" aria-label="Clear focus" style={css('background:rgba(255,255,255,.07);border:none;color:#aab0b8;width:20px;height:20px;border-radius:50%;cursor:pointer;font-size:11px;line-height:1;')}>✕</button>
           </div>
@@ -1109,41 +1221,41 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* legend */}
         <div data-ui="" className="gxscroll gx-legend" style={css('position:absolute;left:28px;bottom:28px;z-index:18;max-height:72vh;overflow-y:auto;background:rgba(13,16,20,.95);border:1px solid rgba(255,255,255,.08);border-radius:13px;width:228px;')}>
-          <button onClick={() => this.setState((p) => ({ legendOpen: !p.legendOpen } as State))} style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;color:#dbe0e6;cursor:pointer;padding:13px 15px;font-family:'Schibsted Grotesk';")}>
-            <span style={css("font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#8a919b;")}>Legend &amp; Filter</span>
+          <button onClick={() => this.setState((p) => ({ legendOpen: !p.legendOpen } as State))} style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;color:#dbe0e6;cursor:pointer;padding:13px 15px;font-family:var(--f);")}>
+            <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#8a919b;")}>Legend &amp; Filter</span>
             <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.legendOpen ? 'rotate(0deg)' : 'rotate(180deg)', color: '#8a919b', fontSize: '12px' }}>⌃</span>
           </button>
           {s.legendOpen && (
             <div style={css('padding:2px 15px 15px;')}>
-              <div style={css("font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.18em;color:#565d68;margin:6px 0 9px;")}>SUPER-FAMILY · tap to focus</div>
+              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#565d68;margin:6px 0 9px;text-transform:uppercase;")}>SUPER-FAMILY · tap to focus</div>
               {this.famOrder.map((k) => { const fam = this.FAM[k], on = s.focusFam === k; return (
                 <button key={k} onClick={() => this.focusFamily(k)} style={{ display: 'flex', alignItems: 'center', gap: '9px', width: '100%', textAlign: 'left', background: on ? 'rgba(255,255,255,.07)' : 'none', border: 'none', borderRadius: '7px', padding: '5px 7px', marginBottom: '2px', cursor: 'pointer', color: on ? '#f2f4f6' : '#c8cdd4' }}>
-                  <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: fam.color, boxShadow: '0 0 8px ' + this.rgba(k, 0.6), flex: '0 0 auto' }}></span>
+                  <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: fam.color, flex: '0 0 auto' }}></span>
                   <span style={css('font-size:12px;')}>{fam.short}</span>
                 </button>
               ); })}
-              <button onClick={() => this.setState((p) => ({ legendKey: !p.legendKey } as State))} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:1px solid rgba(255,255,255,.08);border-radius:8px;color:#8a919b;cursor:pointer;padding:7px 9px;margin-top:12px;font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;")}>
-                <span>Key · edge types &amp; node roles</span>
+              <button onClick={() => this.setState((p) => ({ legendKey: !p.legendKey } as State))} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:1px solid rgba(255,255,255,.08);border-radius:8px;color:#8a919b;cursor:pointer;padding:7px 9px;margin-top:12px;font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;")}>
+                <span>Key · lines &amp; shapes</span>
                 <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.legendKey ? 'rotate(180deg)' : 'rotate(0deg)', fontSize: '11px' }}>⌄</span>
               </button>
               {s.legendKey && (<>
-              <div style={css("font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.18em;color:#565d68;margin:14px 0 9px;")}>EDGE TYPE</div>
+              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#565d68;margin:14px 0 9px;text-transform:uppercase;")}>EDGE TYPE</div>
               <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2"></line></svg><span style={legendTxt}>Historical origin</span></div>
               <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="9 7"></line></svg><span style={legendTxt}>Stylistic influence</span></div>
               <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="2 5"></line></svg><span style={legendTxt}>Production influence</span></div>
               <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="1 7"></line></svg><span style={legendTxt}>Scene adjacency</span></div>
               <div style={legendRow}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#9aa2ad" strokeWidth="2" strokeDasharray="11 5 2 5"></line></svg><span style={legendTxt}>Revival / reinterpretation</span></div>
               <div style={css('display:flex;align-items:center;gap:9px;')}><svg width="26" height="6"><line x1="1" y1="3" x2="25" y2="3" stroke="#e7eaee" strokeWidth="3" strokeDasharray="13 5"></line></svg><span style={legendTxt}>Cross-family bridge</span></div>
-              <div style={css("font-family:'JetBrains Mono',monospace;font-size:8.5px;letter-spacing:.18em;color:#565d68;margin:14px 0 9px;")}>NODE ROLE</div>
+              <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#565d68;margin:14px 0 9px;text-transform:uppercase;")}>NODE ROLE</div>
               <div style={css('display:flex;flex-wrap:wrap;gap:9px 14px;')}>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="6" fill="none" stroke="#aab0b8" strokeWidth="1.4"></circle><circle cx="8" cy="8" r="3" fill="#aab0b8"></circle></svg><span style={roleTxt}>Foundational</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="4.5" fill="#aab0b8"></circle></svg><span style={roleTxt}>Branch</span></div>
-                <div style={roleRow}><svg width="16" height="16"><rect x="3.5" y="3.5" width="9" height="9" transform="rotate(45 8 8)" fill="#aab0b8"></rect></svg><span style={roleTxt}>Hybrid</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="6" fill="none" stroke="#aab0b8" strokeWidth="1.4" strokeDasharray="2 2"></circle></svg><span style={roleTxt}>Revival</span></div>
-                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="6" fill="none" stroke="#aab0b8" strokeWidth="1"></circle><circle cx="8" cy="8" r="3.5" fill="#aab0b8"></circle></svg><span style={roleTxt}>Rising</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#aab0b8" strokeWidth="1.2"></circle><circle cx="8" cy="8" r="4.4" fill="#aab0b8"></circle></svg><span style={roleTxt}>Foundational</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="5.5" fill="#aab0b8"></circle></svg><span style={roleTxt}>Branch</span></div>
+                <div style={roleRow}><svg width="16" height="16"><path d="M4.1 11.9 A5.5 5.5 0 0 1 11.9 4.1 Z" fill="#e7eaee"></path><path d="M11.9 4.1 A5.5 5.5 0 0 1 4.1 11.9 Z" fill="#6b7280"></path></svg><span style={roleTxt}>Hybrid</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="4.6" fill="none" stroke="#aab0b8" strokeWidth="2.2"></circle></svg><span style={roleTxt}>Revival</span></div>
+                <div style={roleRow}><svg width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#aab0b8" strokeWidth="1" strokeDasharray="1.5 2"></circle><circle cx="8" cy="8" r="4" fill="#aab0b8"></circle></svg><span style={roleTxt}>Rising</span></div>
               </div>
               </>)}
-              <div style={css("font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.06em;line-height:1.6;color:#565d68;margin-top:14px;")}>Drag to pan · mouse wheel or pinch to zoom · trackpad scroll to pan</div>
+              <div style={css("font-variant-numeric:tabular-nums;font-size:10.5px;line-height:1.6;color:#565d68;margin-top:14px;")}>Drag to pan · mouse wheel or pinch to zoom · trackpad scroll to pan</div>
             </div>
           )}
         </div>
@@ -1160,14 +1272,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         {!inJourney && (
           <div data-ui="" className="gx-slider" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(640px,62vw);z-index:18;background:rgba(15,17,22,.94);border:1px solid rgba(255,255,255,.08);border-radius:15px;padding:14px 22px 16px;')}>
             <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;')}>
-              <button onClick={() => this.togglePlay()} className="hv-bg12" style={css("font-family:'Schibsted Grotesk';font-size:12.5px;padding:7px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#eef0f3;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:7px;")}>{s.playing ? '❚❚ Pause' : '▶ Play history'}</button>
+              <button onClick={() => this.togglePlay()} className="hv-bg12" style={css("font-family:var(--f);font-size:12.5px;padding:7px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#eef0f3;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:7px;")}>{s.playing ? '❚❚ Pause' : '▶ Play history'}</button>
               <div style={css('text-align:right;')}>
-                <div style={css("font-family:'JetBrains Mono',monospace;font-size:15px;color:#f2f4f6;letter-spacing:.04em;")}>{s.year >= this.maxYear ? 'Present' : this.fmtYear(s.year)}</div>
-                <div style={css("font-family:'JetBrains Mono',monospace;font-size:9.5px;color:#6b7280;letter-spacing:.1em;")}>{visCount} of {this.GENRES.length} genres</div>
+                <div style={css("font-variant-numeric:tabular-nums;font-size:15px;color:#f2f4f6;")}>{s.year >= this.maxYear ? 'Present' : this.fmtYear(s.year)}</div>
+                <div style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#6b7280;")}>{visCount} of {this.GENRES.length} genres</div>
               </div>
             </div>
             <input type="range" className="gxr" min={0} max={1000} value={Math.round(this.posFromYear(s.year) * 1000)} aria-label="Year" onChange={(e) => { clearInterval(this._t); this.setState({ year: this.yearFromPos(+e.target.value / 1000), playing: false }); }} />
-            <div style={css("display:flex;justify-content:space-between;margin-top:3px;font-family:'JetBrains Mono',monospace;font-size:9px;color:#565d68;letter-spacing:.05em;")}>
+            <div style={css("display:flex;justify-content:space-between;margin-top:3px;font-variant-numeric:tabular-nums;font-size:10.5px;color:#565d68;")}>
               {[0, 0.2, 0.4, 0.6, 0.8, 1].map((pp) => <span key={pp}>{pp === 1 ? 'NOW' : this.fmtYear(this.yearFromPos(pp))}</span>)}
             </div>
           </div>
@@ -1180,18 +1292,18 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           return (
             <div data-ui="" className="gx-journey" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(700px,72vw);z-index:26;background:#12151b;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:19px 24px 18px;box-shadow:0 28px 80px rgba(0,0,0,.6);')}>
               <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:11px;')}>
-                <div style={css("font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.2em;color:#6b7280;text-transform:uppercase;")}>{st.title} · {s.journeyStep + 1} / {st.steps.length}</div>
-                <button onClick={() => this.exitJourney()} className="hv-light" style={css("background:none;border:none;color:#8a919b;font-size:12px;cursor:pointer;font-family:'Schibsted Grotesk';")}>Exit ✕</button>
+                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6b7280;text-transform:uppercase;")}>{st.title} · {s.journeyStep + 1} / {st.steps.length}</div>
+                <button onClick={() => this.exitJourney()} className="hv-light" style={css("background:none;border:none;color:#8a919b;font-size:12px;cursor:pointer;font-family:var(--f);")}>Exit ✕</button>
               </div>
-              <div style={{ fontFamily: SERIF, fontSize: '21px', marginBottom: '8px', color: this.hex(sn.fam) }}>{sn.name}</div>
-              <div style={{ fontFamily: SERIF, fontSize: '16px', lineHeight: 1.55, color: '#cbd0d7', textWrap: 'pretty' } as React.CSSProperties}>{step.text}</div>
+              <div style={{ ...DISPLAY, fontSize: '26px', lineHeight: 1, marginBottom: '9px', color: this.hex(sn.fam) }}>{sn.name}</div>
+              <div style={{ ...PROSE, fontSize: '15.5px', lineHeight: 1.5, color: '#cbd0d7', textWrap: 'pretty' } as React.CSSProperties}>{step.text}</div>
               <div style={css('display:flex;align-items:center;justify-content:space-between;margin-top:16px;')}>
                 <div style={css('display:flex;gap:6px;align-items:center;')}>
                   {st.steps.map((x, i) => <span key={x.id + i} style={{ width: '7px', height: '7px', borderRadius: '50%', background: i === s.journeyStep ? this.hex(this.byId[x.id].fam) : 'rgba(255,255,255,.2)', transition: 'background .3s' }}></span>)}
                 </div>
                 <div style={css('display:flex;gap:9px;')}>
-                  <button onClick={() => this.journeyGo(-1)} className="hv-bg10" style={css("font-family:'Schibsted Grotesk';font-size:13px;padding:8px 16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#cbd0d7;border-radius:9px;cursor:pointer;")}>← Prev</button>
-                  <button onClick={() => (last ? this.exitJourney() : this.journeyGo(1))} className="hv-bright-white" style={css("font-family:'Schibsted Grotesk';font-size:13px;padding:8px 18px;background:#e7eaee;border:1px solid #e7eaee;color:#11141a;border-radius:9px;cursor:pointer;font-weight:600;")}>{last ? 'Finish' : 'Next →'}</button>
+                  <button onClick={() => this.journeyGo(-1)} className="hv-bg10" style={css("font-family:var(--f);font-size:13px;padding:8px 16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#cbd0d7;border-radius:9px;cursor:pointer;")}>← Prev</button>
+                  <button onClick={() => (last ? this.exitJourney() : this.journeyGo(1))} className="hv-bright-white" style={css("font-family:var(--f);font-size:13px;padding:8px 18px;background:#e7eaee;border:1px solid #e7eaee;color:#11141a;border-radius:9px;cursor:pointer;font-weight:600;")}>{last ? 'Finish' : 'Next →'}</button>
                 </div>
               </div>
             </div>
@@ -1205,28 +1317,28 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               {mobileSheet && (
                 <button onClick={() => this.setState((p) => ({ sheetFull: !p.sheetFull } as State))} style={sheetHandleBtn}>
                   <span style={css('width:44px;height:4px;border-radius:2px;background:rgba(255,255,255,.24);')}></span>
-                  <span style={css("font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;color:#8a919b;text-transform:uppercase;")}>{sheetHint}</span>
+                  <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#8a919b;text-transform:uppercase;")}>{sheetHint}</span>
                 </button>
               )}
               <div style={css('display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;')}>
                 <div style={css('display:flex;align-items:center;gap:7px;flex-wrap:wrap;')}>
-                  <span style={{ fontSize: '10.5px', fontFamily: MONO, letterSpacing: '.08em', textTransform: 'uppercase', color: this.hex(sel.fam), background: this.rgba(sel.fam, 0.12), border: '1px solid ' + this.rgba(sel.fam, 0.3), padding: '4px 9px', borderRadius: '6px' }}>{this.FAM[sel.fam].label}</span>
-                  {sel.fam2 && <span style={{ fontSize: '10.5px', fontFamily: MONO, letterSpacing: '.08em', textTransform: 'uppercase', color: this.hex(sel.fam2), background: this.rgba(sel.fam2, 0.1), border: '1px solid ' + this.rgba(sel.fam2, 0.28), padding: '4px 9px', borderRadius: '6px' }}>+ {this.FAM[sel.fam2].label}</span>}
+                  <span style={{ ...TAG, fontSize: '11px', color: this.hex(sel.fam), border: '1px solid ' + this.rgba(sel.fam, 0.45), padding: '3px 8px', borderRadius: '3px' }}>{this.FAM[sel.fam].label}</span>
+                  {sel.fam2 && <span style={{ ...TAG, fontSize: '11px', color: this.hex(sel.fam2), border: '1px solid ' + this.rgba(sel.fam2, 0.45), padding: '3px 8px', borderRadius: '3px' }}>+ {this.FAM[sel.fam2].label}</span>}
                 </div>
                 <button onClick={() => this.closePanel()} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#8a919b;font-size:18px;cursor:pointer;line-height:1;margin:-4px -4px 0 0;')}>✕</button>
               </div>
               <div style={css('display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap;')}>
-                <span style={{ fontSize: '10.5px', fontFamily: MONO, letterSpacing: '.08em', textTransform: 'uppercase', color: '#0a0c10', background: this.hex(sel.fam), padding: '4px 9px', borderRadius: '6px', fontWeight: 500 }}>{STATUS_MAP[sel.role] || 'Classic'}</span>
-                <span style={css("font-family:'JetBrains Mono',monospace;font-size:11px;color:#7b828d;")}>emerged {this.fmtYear(sel.year)}</span>
+                <span style={{ ...TAG, fontSize: '11px', color: '#0a0c10', background: this.hex(sel.fam), padding: '4px 8px', borderRadius: '3px' }}>{STATUS_MAP[sel.role] || 'Classic'}</span>
+                <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#7b828d;")}>emerged {this.fmtYear(sel.year)}</span>
               </div>
-              <div style={css("font-family:'Spectral',serif;font-size:33px;line-height:1.05;color:#f4f6f8;margin-bottom:14px;")}>{sel.name}</div>
-              <div style={{ fontFamily: SERIF, fontSize: '16.5px', lineHeight: 1.6, color: '#b6bcc4', textWrap: 'pretty' } as React.CSSProperties}>{sel.def}</div>
+              <div style={{ ...DISPLAY, fontSize: '42px', lineHeight: 0.96, color: '#f4f6f8', marginBottom: '14px', textWrap: 'balance' } as React.CSSProperties}>{sel.name}</div>
+              <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#c4cad1', textWrap: 'pretty' } as React.CSSProperties}>{sel.def}</div>
 
               {sel.tempo && (
                 <div style={css('margin-top:16px;padding:11px 14px;border:1px solid rgba(255,255,255,.08);border-radius:10px;background:rgba(255,255,255,.02);')}>
                   <div style={css('display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;')}>
-                    <span style={css("font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.18em;color:#5a626d;text-transform:uppercase;")}>Avg Tempo</span>
-                    <span style={css("font-family:'JetBrains Mono',monospace;font-size:13.5px;color:#eef0f3;letter-spacing:.03em;")}>{sel.tempo}</span>
+                    <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Avg Tempo</span>
+                    <span style={css("font-variant-numeric:tabular-nums;font-size:13.5px;color:#eef0f3;")}>{sel.tempo}</span>
                   </div>
                   {sel.tempoNote && <div style={css('margin-top:7px;font-size:12px;line-height:1.5;color:#8a919b;')}>{sel.tempoNote}</div>}
                 </div>
@@ -1235,7 +1347,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               <div style={{ ...sectionHead, margin: '26px 0 11px' }}>Key Traits · tap to expand</div>
               {(sel.traits || []).map((t, i) => { const key = sel.id + ':' + i, open = s.openTrait === key; return (
                 <div key={key} style={css('margin-bottom:8px;border:1px solid rgba(255,255,255,.08);border-radius:10px;overflow:hidden;background:rgba(255,255,255,.02);')}>
-                  <button onClick={() => this.toggleTrait(key)} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;cursor:pointer;padding:10px 13px;color:#dbe0e6;font-family:'Schibsted Grotesk';")}>
+                  <button onClick={() => this.toggleTrait(key)} className="hv-bg03" style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;cursor:pointer;padding:10px 13px;color:#dbe0e6;font-family:var(--f);")}>
                     <span style={css('font-size:13px;font-weight:500;')}>{t.k}</span>
                     <span style={{ display: 'inline-block', transition: 'transform .3s', transform: open ? 'rotate(180deg)' : 'rotate(0deg)', color: '#8a919b', fontSize: '12px' }}>⌄</span>
                   </button>
@@ -1244,8 +1356,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               ); })}
 
               <div style={css('margin-top:24px;padding:16px 17px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:13px;')}>
-                <div style={{ fontFamily: MONO, fontSize: '9px', letterSpacing: '.18em', color: this.hex(sel.fam), textTransform: 'uppercase', marginBottom: '9px' }}>◷ Why it sounds this way</div>
-                <div style={{ fontFamily: SERIF, fontSize: '15.5px', lineHeight: 1.55, color: '#d4d9df', textWrap: 'pretty' } as React.CSSProperties}>{sel.why}</div>
+                <div style={{ ...TAG, fontSize: '11px', color: this.hex(sel.fam), marginBottom: '8px' }}>Why it sounds this way</div>
+                <div style={{ ...PROSE, fontSize: '15px', lineHeight: 1.5, color: '#d4d9df', textWrap: 'pretty' } as React.CSSProperties}>{sel.why}</div>
               </div>
 
               {preds.length > 0 && (<><div style={sectionHead}>Predecessors</div>{preds}</>)}
@@ -1256,7 +1368,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               <div style={css('font-size:14.5px;color:#cbd0d7;line-height:1.6;')}>{(sel.artists || []).join('  ·  ')}</div>
 
               <div style={css('display:flex;align-items:center;gap:6px;margin:26px 0 0;flex-wrap:wrap;')}>
-                <span style={css("font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.16em;color:#5a626d;text-transform:uppercase;margin-right:3px;")}>Listen via</span>
+                <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:10.5px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;margin-right:3px;")}>Listen via</span>
                 {svcPicker}
               </div>
               {(sel.albums || []).length > 0 && (
@@ -1266,18 +1378,18 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                     <a key={i} href={this.musicHref(al.t + ' ' + al.a)} onClick={this.goLink(al.t + ' ' + al.a)} target="_blank" rel="noopener noreferrer" className="hv-fade" style={css('display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);text-decoration:none;')}>
                       <span style={{ width: '34px', height: '34px', borderRadius: '5px', flex: '0 0 auto', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '14px', color: this.rgba(sel.fam, 0.9), background: 'linear-gradient(135deg,' + this.rgba(sel.fam, 0.22) + ',' + this.rgba(sel.fam, 0.05) + ')', border: '1px solid ' + this.rgba(sel.fam, 0.25) }}>◾</span>
                       <div style={css('flex:1;min-width:0;')}>
-                        <div style={css("font-family:'Spectral',serif;font-size:14.5px;color:#eef0f3;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{al.t}</div>
+                        <div style={css("font-size:14.5px;font-weight:600;color:#eef0f3;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{al.t}</div>
                         <div style={css('font-size:11.5px;color:#868d97;')}>{al.a}</div>
                       </div>
-                      <span style={{ fontFamily: MONO, fontSize: '11px', color: curSvc.c, flex: '0 0 auto' }}>↗</span>
+                      <span style={{ fontSize: '12px', color: curSvc.c, flex: '0 0 auto' }}>↗</span>
                     </a>
                   ))}
                 </>
               )}
 
               <div style={css('display:flex;align-items:center;justify-content:space-between;margin:26px 0 4px;')}>
-                <div style={css("font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.2em;color:#5a626d;text-transform:uppercase;")}>Representative Tracks</div>
-                <button onClick={() => this.setState({ showListen: true })} className="hv-cyan" style={css("background:none;border:none;color:#54c6d6;font-size:11.5px;cursor:pointer;font-family:'Schibsted Grotesk';")}>Listen ↗</button>
+                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Representative Tracks</div>
+                <button onClick={() => this.setState({ showListen: true })} className="hv-cyan" style={css("background:none;border:none;color:#54c6d6;font-size:11.5px;cursor:pointer;font-family:var(--f);")}>Listen ↗</button>
               </div>
               {(sel.tracks || []).map((t, i) => (
                 <div key={i} style={css('padding:11px 0;border-bottom:1px solid rgba(255,255,255,.05);')}>
@@ -1287,7 +1399,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                       <div style={css('font-size:13.5px;color:#e7eaee;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;')}>{t.t}</div>
                       <div style={css('font-size:11.5px;color:#868d97;')}>{t.a}</div>
                     </div>
-                    <span style={{ fontFamily: MONO, fontSize: '9px', color: curSvc.c, letterSpacing: '.08em', flex: '0 0 auto' }}>{curSvc.n.toUpperCase()} ↗</span>
+                    <span style={{ ...TAG, fontSize: '10.5px', color: curSvc.c, flex: '0 0 auto' }}>{curSvc.n} ↗</span>
                   </a>
                   {t.why && <div style={css('font-size:12px;color:#7e858f;line-height:1.45;margin:7px 0 0 46px;font-style:italic;')}>{t.why}</div>}
                 </div>
@@ -1306,25 +1418,25 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                 {mobileSheet && (
                   <button onClick={() => this.setState((p) => ({ sheetFull: !p.sheetFull } as State))} style={sheetHandleBtn}>
                     <span style={css('width:44px;height:4px;border-radius:2px;background:rgba(255,255,255,.24);')}></span>
-                    <span style={css("font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;color:#8a919b;text-transform:uppercase;")}>{sheetHint}</span>
+                    <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#8a919b;text-transform:uppercase;")}>{sheetHint}</span>
                   </button>
                 )}
                 <div style={css('display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;')}>
-                  <span style={css("font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.2em;color:#5a626d;text-transform:uppercase;")}>Influence Relationship</span>
+                  <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Influence Relationship</span>
                   <button onClick={() => this.closePanel()} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#8a919b;font-size:18px;cursor:pointer;line-height:1;')}>✕</button>
                 </div>
                 <div style={css('display:flex;align-items:center;gap:11px;margin-bottom:24px;flex-wrap:wrap;')}>
-                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(ea.fam), boxShadow: '0 0 11px ' + this.hex(ea.fam) }}></span><span style={css('font-size:15px;color:#e7eaee;font-weight:500;')}>{ea.name}</span></div>
+                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(ea.fam) }}></span><span style={css('font-size:15px;color:#e7eaee;font-weight:500;')}>{ea.name}</span></div>
                   <span style={css('color:#5a626d;font-size:16px;')}>→</span>
-                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(eb.fam), boxShadow: '0 0 11px ' + this.hex(eb.fam) }}></span><span style={css('font-size:15px;color:#e7eaee;font-weight:500;')}>{eb.name}</span></div>
+                  <div style={css('display:flex;align-items:center;gap:7px;')}><span style={{ width: '11px', height: '11px', borderRadius: '50%', background: this.hex(eb.fam) }}></span><span style={css('font-size:15px;color:#e7eaee;font-weight:500;')}>{eb.name}</span></div>
                 </div>
-                <div style={css("font-family:'Spectral',serif;font-size:25px;color:#f4f6f8;margin-bottom:18px;")}>{REL_LABEL[selEdge.rel]}</div>
-                <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;')}><span style={css("font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.14em;color:#7b828d;")}>STRENGTH OF INFLUENCE</span><span style={css("font-family:'JetBrains Mono',monospace;font-size:12px;color:#e7eaee;")}>{Math.round(selEdge.strength * 100)}%</span></div>
+                <div style={{ ...DISPLAY, fontSize: '30px', lineHeight: 1, color: '#f4f6f8', marginBottom: '18px' }}>{REL_LABEL[selEdge.rel]}</div>
+                <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;')}><span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#7b828d;text-transform:uppercase;")}>STRENGTH OF INFLUENCE</span><span style={css("font-variant-numeric:tabular-nums;font-size:12px;color:#e7eaee;")}>{Math.round(selEdge.strength * 100)}%</span></div>
                 <div style={css('height:5px;background:rgba(255,255,255,.07);border-radius:3px;overflow:hidden;margin-bottom:26px;')}><div style={{ width: Math.round(selEdge.strength * 100) + '%', height: '100%', background: 'linear-gradient(90deg,' + this.hex(ea.fam) + ',' + this.hex(eb.fam) + ')', borderRadius: '3px' }}></div></div>
-                <div style={{ fontFamily: SERIF, fontSize: '17px', lineHeight: 1.6, color: '#c4cad1', textWrap: 'pretty' } as React.CSSProperties}>{selEdge.note}</div>
+                <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#c4cad1', textWrap: 'pretty' } as React.CSSProperties}>{selEdge.note}</div>
                 <div style={css('display:flex;gap:10px;margin-top:28px;')}>
-                  <button onClick={() => this.selectNode(selEdge.from, true)} className="hv-bg09" style={css("flex:1;font-family:'Schibsted Grotesk';font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#cbd0d7;border-radius:10px;cursor:pointer;")}>View {ea.name}</button>
-                  <button onClick={() => this.selectNode(selEdge.to, true)} className="hv-bg09" style={css("flex:1;font-family:'Schibsted Grotesk';font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#cbd0d7;border-radius:10px;cursor:pointer;")}>View {eb.name}</button>
+                  <button onClick={() => this.selectNode(selEdge.from, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#cbd0d7;border-radius:10px;cursor:pointer;")}>View {ea.name}</button>
+                  <button onClick={() => this.selectNode(selEdge.to, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#cbd0d7;border-radius:10px;cursor:pointer;")}>View {eb.name}</button>
                 </div>
               </div>
             </div>
@@ -1336,18 +1448,18 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           <div data-ui="" onClick={() => this.setState({ showListen: false })} style={css('position:absolute;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(4,5,7,.72);')}>
             <div onClick={(e) => e.stopPropagation()} className="gxscroll" style={css('width:min(470px,90vw);max-height:84vh;overflow-y:auto;background:#13161c;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:28px;box-shadow:0 40px 110px rgba(0,0,0,.6);')}>
               <div style={css('display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:6px;')}>
-                <div style={css("font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.2em;color:#5a626d;text-transform:uppercase;")}>Representative Listening</div>
+                <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#5a626d;text-transform:uppercase;")}>Representative Listening</div>
                 <button onClick={() => this.setState({ showListen: false })} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#8a919b;font-size:18px;cursor:pointer;line-height:1;margin-top:-4px;')}>✕</button>
               </div>
-              <div style={css("font-family:'Spectral',serif;font-size:27px;color:#f4f6f8;margin-bottom:14px;")}>{sel.name}</div>
+              <div style={{ ...DISPLAY, fontSize: '32px', lineHeight: 1, color: '#f4f6f8', marginBottom: '14px' }}>{sel.name}</div>
               <div style={css('display:flex;align-items:center;gap:6px;margin-bottom:18px;flex-wrap:wrap;')}>{svcPicker}</div>
               <a href={this.musicHref(plq)} onClick={this.goLink(plq)} target="_blank" rel="noopener noreferrer" className="hv-border35" style={{ borderRadius: '14px', padding: '20px', background: 'linear-gradient(135deg, ' + curSvc.tint + ', rgba(255,255,255,.02)), repeating-linear-gradient(45deg, rgba(255,255,255,.025) 0 10px, transparent 10px 20px)', border: '1px solid rgba(255,255,255,.09)', display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '20px', textDecoration: 'none' }}>
                 <div style={{ width: '46px', height: '46px', borderRadius: '50%', background: curSvc.c, display: 'flex', alignItems: 'center', justifyContent: 'center', flex: '0 0 auto', color: '#0a0c10', fontSize: '18px', paddingLeft: '2px' }}>▶</div>
-                <div style={css('flex:1;')}><div style={css('font-size:14px;color:#e7eaee;font-weight:600;')}>Open the {sel.name} playlist</div><div style={{ fontSize: '11.5px', color: curSvc.c, fontFamily: MONO, marginTop: '3px' }}>Search on {curSvc.n} ↗</div></div>
+                <div style={css('flex:1;')}><div style={css('font-size:14px;color:#e7eaee;font-weight:600;')}>Open the {sel.name} playlist</div><div style={{ fontSize: '12px', color: curSvc.c, marginTop: '3px' }}>Search on {curSvc.n} ↗</div></div>
               </a>
               {(sel.tracks || []).map((t, i) => (
                 <a key={i} href={this.musicHref(t.t + ' ' + t.a)} onClick={this.goLink(t.t + ' ' + t.a)} target="_blank" rel="noopener noreferrer" className="hv-fade" style={css('display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.05);text-decoration:none;')}>
-                  <span style={css("font-family:'JetBrains Mono',monospace;font-size:11px;color:#565d68;width:18px;flex:0 0 auto;")}>{(i + 1 < 10 ? '0' : '') + (i + 1)}</span>
+                  <span style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#565d68;width:18px;flex:0 0 auto;")}>{(i + 1 < 10 ? '0' : '') + (i + 1)}</span>
                   <div style={css('flex:1;min-width:0;')}><div style={css('font-size:13.5px;color:#e7eaee;')}>{t.t}</div><div style={css('font-size:11.5px;color:#868d97;')}>{t.a}</div></div>
                   <span style={{ color: curSvc.c, fontSize: '11px', flex: '0 0 auto' }}>↗</span>
                 </a>
