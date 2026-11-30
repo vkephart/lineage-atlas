@@ -97,7 +97,16 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   every other edge stays a faint trace until a selection, hover, journey or focus lights it.
 - Genre names are drawn by zoom tier (`LOD_K` in `src/Atlas.tsx`): they keep a readable screen size at every zoom,
   landmarks are named first, and `computeLod` guarantees no two shown names overlap. The time ruler is pinned to
-  the viewport and follows the map (`syncRuler`).
+  the viewport and follows the map (`syncRuler`); the header band behind the title, toolbar and ruler is solid, so
+  the map never shows through it.
+- Lane labels (a family's name at the head of its row, the heading over the antecedents stem) follow the same
+  tiers: one word far out ("Soul"), spelled out close in ("Soul Lineage"), placed by `computeLod` clear of discs
+  and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size
+  nobody can read: scale it by tier or hide it (`.gx-near` hides the natural-size captions until they are legible).
+- A phone lands on the whole map, edge to edge, between the ruler and the bottom controls (`fitView`, which also
+  sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
+  ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
+  offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
   genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
   simple pattern, and render it with a short and a long genre name before adding it.
