@@ -24,6 +24,11 @@ async function snapshot(out, shotDir) {
     await page.goto(URL);
     await page.waitForSelector('[data-node]');
     await page.waitForTimeout(1500);
+    // Names are drawn enlarged, and some hidden, while the map is zoomed out (the zoom tiers in src/Atlas.tsx).
+    // The layout is judged at the names' natural size, so switch the tier off while measuring. A no-op on
+    // builds without tiers.
+    const tier = await page.evaluate(() => { const w = document.querySelector('[data-lod]'); if (!w) return null; const t = w.dataset.lod; w.dataset.lod = 'natural'; return t; });
+    if (tier !== null) await page.waitForTimeout(400);
     const nodes = await page.$$eval('[data-node]', (els) => els.map((e) => {
       const kids = [...e.children].map((c) => c.getBoundingClientRect());
       return {
@@ -42,6 +47,7 @@ async function snapshot(out, shotDir) {
       }
     }
     res[name] = { nodes: nodes.map(({ name: n, x, y }) => ({ name: n, x, y })), overlaps };
+    if (tier !== null) { await page.evaluate((t) => { document.querySelector('[data-lod]').dataset.lod = t; }, tier); await page.waitForTimeout(400); }
     if (shotDir) await page.screenshot({ path: path.join(shotDir, `layout-${name}.png`) });
     await page.close();
   }
