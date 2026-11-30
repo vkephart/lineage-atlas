@@ -88,11 +88,11 @@ const BAND_PX = 15, BAND_CW = 8.9, BAND_H = 17, BAND_FULL_MAX_S = 1.8;
 const BAND_S = LOD_K.map((k, i) => (i === LOD_LAST ? 1 : Math.max(1, Math.round((10.5 / (BAND_PX * Math.max(k, 0.105))) * 100) / 100)));
 /** Captions written on the map at their natural size (the notes on the stem and on the 1865 line) are only shown
  *  from this tier in; further out they would be a few unreadable pixels. */
-const LOD_NEAR_T = 5;
+const LOD_NEAR_T = 6;
 const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
 const LOD_CSS = LOD_K.map((_, t) => {
   const hidden = LOD_K.map((__, u) => u).filter((u) => u > t).map((u) => '[data-lod="' + t + '"] [data-lt="' + u + '"]').join(',');
-  return '[data-lod="' + t + '"]{--ls:' + LOD_S[t] + ';}'
+  return '[data-lod="' + t + '"] .gx-nl{transform:scale(' + LOD_S[t] + ');}' // a rule per tier, not an inherited variable: only the names restyle
     + (t < LOD_NEAR_T ? '[data-lod="' + t + '"] .gx-near{visibility:hidden;}' : '')
     + (BAND_S[t] > BAND_FULL_MAX_S ? '[data-lod="' + t + '"] .gx-band-f{display:none;}[data-lod="' + t + '"] .gx-band-s{display:inline;}' : '')
     + (hidden ? hidden + '{visibility:hidden;}' : '')
@@ -106,7 +106,7 @@ const rulerPri = (y: number) => (y === 1865 ? -1 : y % 50 === 0 ? 0 : y % 20 ===
 /** Dark halo around label glyphs so names stay readable where edges cross them, without a box that hides the lines. */
 // A hard outline in the ground colour, with no blur: names are drawn several times their natural size when the map
 // is small, and a blurred shadow that large has to be re-rasterised on every zoom step (it stalls iPhone Safari).
-const LABEL_HALO = [[1.2, 0], [-1.2, 0], [0, 1.2], [0, -1.2], [0.9, 0.9], [-0.9, 0.9], [0.9, -0.9], [-0.9, -0.9]].map((o) => o[0] + 'px ' + o[1] + 'px 0 #0e0d0c').join(', ');
+const LABEL_HALO = [[1, 1], [-1, 1], [1, -1], [-1, -1]].map((o) => o[0] + 'px ' + o[1] + 'px 0 #0e0d0c').join(', ');
 
 const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
 const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#edebe8;border:1px solid #edebe8;color:#171614;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
@@ -492,6 +492,10 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
     const lod = lodFor(this.view.k), cur = w.dataset.lod;
     if (cur === String(lod)) return;
+    // While two fingers are down the names ride the zoom like the rest of the map and settle when the pinch ends:
+    // every tier switch is a restyle and repaint of the whole map, and an iPhone is already re-rasterising it on
+    // each step. Only a tier two or more away is corrected mid-pinch, so names never get far from their size.
+    if (this._pinch && cur != null && Math.abs(lod - +cur) < 2) return;
     if (animated && cur != null && lod < +cur) { this._lodT = setTimeout(() => { this._lodT = null; this.setLod(false); }, 720); return; }
     w.dataset.lod = String(lod);
   }
@@ -582,6 +586,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   };
   /** The time ruler is pinned to the top of the viewport and follows the map's rendered x transform: one translate
    *  per frame while panning, and tick positions and label culling only when the zoom changes. */
+  private _rulerOn: boolean[] = [];
   syncRuler(view: { x: number; k: number }) {
     const el = this.rulerRef.current; if (!el) return;
     el.style.transform = 'translate3d(' + view.x + 'px,0,0)';
@@ -591,7 +596,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const xs = RULER_YEARS.map((y) => this.xFromYear(y) * view.k);
     const gap = this.state.isMobile ? 40 : 50, shown: number[] = [];
     RULER_YEARS.map((y, i) => i).sort((a, b) => rulerPri(RULER_YEARS[a]) - rulerPri(RULER_YEARS[b])).forEach((i) => { if (shown.every((j) => Math.abs(xs[i] - xs[j]) >= gap)) shown.push(i); });
-    ticks.forEach((t, i) => { t.style.left = xs[i] + 'px'; (t.firstChild as HTMLElement).style.visibility = shown.indexOf(i) >= 0 ? 'visible' : 'hidden'; });
+    // Each tick is its own small layer moved by transform, so a zoom step repositions the ruler on the compositor
+    // without laying out or repainting anything; a label is only touched when it appears or disappears.
+    ticks.forEach((t, i) => {
+      t.style.transform = 'translate3d(' + xs[i] + 'px,0,0)';
+      const on = shown.indexOf(i) >= 0;
+      if (this._rulerOn[i] !== on) { this._rulerOn[i] = on; (t.firstChild as HTMLElement).style.visibility = on ? 'visible' : 'hidden'; }
+    });
   }
   /** Edge labels are placed strongest-first and skipped when they would overlap a genre disc, a genre name or a label
    *  already placed, so a hub with fifteen lit relationships does not print fifteen overlapping captions. The relation
@@ -731,9 +742,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const mob = this.state.isMobile, c = this.clearances(r, mob), top = c.top + 14, bottom = c.bottom + 12;
     x0 = this.LBX - 24; x1 = mob ? this.WW - 8 : x1 + 150; y0 -= 150; y1 += 130;
     const cw = x1 - x0, ch = y1 - y0, ah = Math.max(120, r.height - top - bottom);
-    const k = Math.max(0.09, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
+    // Never below 0.105: under that, names and lane labels drop below 10px. On a short screen the map then runs
+    // past the bottom controls rather than under the header, and the rest is a pan away.
+    const k = Math.max(0.105, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
     this.kMin = Math.min(0.16, k);
-    this.view = { x: (r.width - cw * k) / 2 - x0 * k, y: top + (ah - ch * k) / 2 - y0 * k, k };
+    this.view = { x: (r.width - cw * k) / 2 - x0 * k, y: top + Math.max(0, (ah - ch * k) / 2) - y0 * k, k };
     this.applyTransform(animated);
   }
 
@@ -883,7 +896,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   journeyGo(delta: number) {
     this.setState((p) => { const ns = Math.max(0, Math.min(p.activeJourney!.steps.length - 1, p.journeyStep + delta)); return { journeyStep: ns } as State; }, () => { requestAnimationFrame(() => { this.fitJourney(); }); });
   }
-  exitJourney() { this.setState({ mode: 'explore', activeJourney: null, journeyStep: 0 }); this.fitView(true); }
+  exitJourney() { this.setState({ mode: 'explore', activeJourney: null, journeyStep: 0 }, () => { requestAnimationFrame(() => { this.fitView(true); }); }); }
   toggleBridges() { clearInterval(this._t); this.setState((p) => ({ bridgeMode: !p.bridgeMode, focusFam: null, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [] as string[], mode: 'explore' as const, activeJourney: null, showPaths: false, playing: false })); }
   focusFamily(k: FamilyId) {
     this._focusT = Date.now(); clearInterval(this._focusTick);
@@ -894,7 +907,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       requestAnimationFrame(() => { this.fitNodes(list, { maxK: 0.95 }); });
     });
   }
-  resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }); this.homeView(true); }
+  resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }, () => { requestAnimationFrame(() => { this.homeView(true); }); }); } // fit once the sheet or journey card is gone: the fit measures what stands at the bottom
   toggleImmersive() { this.setState((p) => ({ immersive: !p.immersive } as State), () => { this.fitView(true); }); }
   toggleFs() {
     const el: any = this.rootRef.current || document.documentElement, d: any = document;
@@ -964,7 +977,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this._onUp = (e) => {
       delete this._ptrs[e.pointerId];
       const ids = Object.keys(this._ptrs);
-      if (ids.length < 2) this._pinch = null;
+      if (ids.length < 2 && this._pinch) { this._pinch = null; this.setLod(false); }
       if (ids.length === 1) { const rem = this._ptrs[ids[0]]; this.dragging = true; this._moved = true; this._start = { x: rem.x, y: rem.y, vx: this.view.x, vy: this.view.y }; this._vel = { x: 0, y: 0 }; this._last = { x: rem.x, y: rem.y, t: performance.now() }; return; }
       if (ids.length === 0 && this.dragging) {
         this.dragging = false; vp.style.cursor = 'grab';
@@ -1006,7 +1019,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     window.addEventListener('pointermove', this._onMove);
     window.addEventListener('pointerup', this._onUp);
     this._onCancel = (e) => {
-      delete this._ptrs[e.pointerId]; this._pinch = null;
+      delete this._ptrs[e.pointerId]; if (this._pinch) { this._pinch = null; this.setLod(false); }
       const ids = Object.keys(this._ptrs);
       if (ids.length === 1) { const rem = this._ptrs[ids[0]]; this.dragging = true; this._moved = true; this._start = { x: rem.x, y: rem.y, vx: this.view.x, vy: this.view.y }; }
       else if (ids.length === 0) { this.dragging = false; this._moved = true; vp.style.cursor = 'grab'; const w2 = this.worldRef.current; if (w2) w2.style.pointerEvents = ''; this._setPerf(false); }
@@ -1243,6 +1256,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               // or is the current journey step. The role shows in the make: foundational adds a halo ring, a hybrid
               // blends its two families, a revival is a dashed shell, a rising genre carries a pulsing ring.
               const sheen = 'radial-gradient(circle at 50% 26%, rgba(255,255,255,' + (glow ? 0.5 : 0.36) + '), rgba(255,255,255,0) 62%), ';
+              // what the disc is filled with while a pinch is live (.gx-perf): no gradients to re-rasterise on each step
+              const flat = g.role === 'revival' ? GROUND : (g.role === 'hybrid' && g.fam2) ? 'linear-gradient(135deg, ' + hx + ' 50%, ' + this.hex(g.fam2) + ' 50%)' : hx;
               let bg: string, border: string, boxShadow: string;
               if (g.role === 'hybrid' && g.fam2) {
                 bg = sheen + 'linear-gradient(135deg, ' + hx + ' 46%, ' + this.hex(g.fam2) + ' 54%)';
@@ -1260,7 +1275,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               const lit = vis && (glow || (!!rel && rel.has(g.id)) || (inJourney && !dim));
               return (
                 <div key={g.id} data-node="" className={lit ? 'gx-lit' : undefined} onClick={() => this.selectNode(g.id, false)} style={{ position: 'absolute', left: g.x + 'px', top: g.y + 'px', transform: 'translate(-50%,-50%) scale(' + scale + ')', opacity: op, pointerEvents: vis ? 'auto' : 'none', transition: 'opacity .22s ease, transform .35s cubic-bezier(.22,.61,.36,1)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', width: (2 * r + 64) + 'px', zIndex: isSel ? 600 : (cur ? 590 : 300 - this.rank[g.id]) }}>
-                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .3s ease, border-color .3s ease' }}>
+                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .3s ease, border-color .3s ease', '--flat': flat } as React.CSSProperties}>
                     {(g.role === 'rising' || g.role === 'revival') && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: (g.role === 'revival' ? '1.5px dotted ' : '2px solid ') + hx, opacity: g.role === 'rising' ? 0.9 : 0.55, animation: g.role === 'rising' ? 'gxpulse 2.6s ease-out infinite' : 'none', pointerEvents: 'none' }}></div>}
                   </div>
                   <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>

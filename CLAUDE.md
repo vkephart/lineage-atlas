@@ -105,11 +105,13 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size
   nobody can read: scale it by tier or hide it (`.gx-near` hides the natural-size captions until they are legible).
 - Zooming must stay as cheap as panning on an iPhone, and this cannot be checked in Chromium: iPhone Safari
-  re-rasterises the map layer on every zoom step. So names and lane labels switch tier in one step with no CSS
-  transition, a hidden name is `visibility:hidden` (never `opacity:0`, which is still painted), and text on the map
-  never carries a blurred shadow (`LABEL_HALO` is a hard outline; a blur on a name drawn at seven times its size
-  stalled and killed the page on the owner's phone). Node glows are stripped while a pinch is live (`.gx-perf`).
-  Anything that changes what is drawn during a zoom needs a test on a real iPhone before it is merged.
+  re-rasterises the map layer on every zoom step. After the redesign the page crashed on the owner's phone when
+  zooming; the cause was never confirmed on a device, so everything the redesign added to the zoom path was
+  removed. Keep it that way: names and lane labels switch tier in one step with no CSS transition, a name the
+  tier hides is `visibility:hidden` (not `opacity:0`, which is still painted), and text on the map never carries a
+  blurred shadow (`LABEL_HALO` is a hard outline). While a pinch is live (`.gx-perf`) the node glows, gradients,
+  text outlines and pulse animation are all dropped. Anything that changes what is drawn during a zoom should be
+  tried on a real iPhone before it reaches `main`; say so in the pull request when it has not been.
 - A phone lands on the whole map, edge to edge, between the ruler and the bottom controls (`fitView`, which also
   sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
   ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
