@@ -140,6 +140,12 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   keyed on it must be tried after a sheet or journey card has been shown, with the legend open (`clearances`
   skips an overlay that reaches into the top 35% of the screen, so that fit is a different one), and on desktop
   after the fit button.
+- The legend on a phone is a popover: a tap outside it puts it away and does nothing else, so a family picked in
+  it stays focused, and it takes the next tap away to let the focus go (the owner's expectation; it used to drop
+  the focus and leave the legend open). While the view is still the one the focus made, putting the legend away
+  frames the family again for the room that frees, and letting the focus go returns the map to where it was before
+  the focus; once the user has moved the map, neither happens (`followFocus`). On desktop the legend is a standing
+  panel and a click on the map leaves it alone.
 - The owner runs the atlas from the iPhone home screen. There iOS lays the page out short of the screen by the
   height of the top inset (812pt of 874pt on their phone) and leaves the strip at the bottom empty. `syncAppHeight`
   makes the page as tall as the screen only where it measures exactly that, and undoes it if the engine does not
