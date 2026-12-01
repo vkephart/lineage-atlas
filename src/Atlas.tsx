@@ -1498,7 +1498,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         )}
 
         {/* breadcrumb */}
-        {!inJourney && !s.bridgeMode && s.breadcrumb.length > 0 && (
+        {!inJourney && !s.bridgeMode && !s.focusFam && s.breadcrumb.length > 0 && ( /* not with the focus chip: they stand in the same place */
           <div data-ui="" className="gx-crumb" style={css('position:absolute;top:calc(var(--rt) + var(--rh) + 12px);left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
             <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;margin-right:3px;text-transform:uppercase;")}>LINEAGE</span>
             {s.breadcrumb.map((id, i) => (

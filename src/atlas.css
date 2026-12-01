@@ -22,6 +22,8 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
    --rh). They used to stand in the header row at the centre of the screen, where on anything narrower than about
    1500px the toolbar lay over them (the owner's iPad). With the side panel open the map's centre is further left. */
 .gx-side .gx-crumb, .gx-side .gx-focus{left:calc((100% - 408px) / 2) !important;}
+/* ...and a long trail is no wider than that map (it scrolls sideways), or it ran off the left and under the panel */
+.gx-side .gx-crumb{max-width:calc(100vw - 432px) !important;overflow-x:auto !important;}
 .gx-side .gx-slider{left:calc(50vw - 109px) !important;width:clamp(360px, calc(100vw - 770px), 640px) !important;}
 
 /* perf degrade while a pinch is live: node glows are what blow the iOS tile re-raster budget when the scale changes */
