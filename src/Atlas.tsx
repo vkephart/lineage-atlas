@@ -997,13 +997,36 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
   exitJourney() { this.setState({ mode: 'explore', activeJourney: null, journeyStep: 0 }, () => { requestAnimationFrame(() => { this.fitView(true); }); }); }
   toggleBridges() { clearInterval(this._t); this.setState((p) => ({ bridgeMode: !p.bridgeMode, focusFam: null, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [] as string[], mode: 'explore' as const, activeJourney: null, showPaths: false, playing: false })); }
+  /** A family's focus frames the map on that family. On a phone the frame is kept honest while the view is still
+   *  the one the focus made (the user has not moved the map since): when the legend the family was picked in is
+   *  put away, the family is framed again for the room that frees (under the open legend the frame is squeezed
+   *  into what the legend leaves, usually the smallest zoom pushed to one side); and when the focus is let go of
+   *  with nothing else taking over, the map goes back to where it was before the focus. Once the user has moved
+   *  the map it is theirs, and neither happens. */
+  private _focusFrom: { x: number; y: number; k: number } | null = null;
+  private _focusView: { x: number; y: number; k: number } | null = null;
+  private frameFocus() {
+    const f = this.state.focusFam; if (!f) return;
+    const yr = this.state.year, list = this.GENRES.filter((g) => g.fam === f && g.year <= yr);
+    this.fitNodes(list, { maxK: 0.95 }); this._focusView = { ...this.view };
+  }
+  private followFocus(prev: State) {
+    const s = this.state, at = this._focusView, v = this.view;
+    const still = !!at && Math.abs(v.k - at.k) < 1e-4 && Math.abs(v.x - at.x) < 0.5 && Math.abs(v.y - at.y) < 0.5;
+    if (prev.focusFam && !s.focusFam) {
+      const from = this._focusFrom; this._focusFrom = this._focusView = null;
+      if (s.isMobile && still && from && !s.selectedNodeId && !s.selectedEdgeId && !s.bridgeMode && s.mode !== 'journey') { this._stopGlide(); this.view = from; this.applyTransform(true); }
+    } else if (s.isMobile && s.focusFam && prev.focusFam === s.focusFam && prev.legendOpen && !s.legendOpen && still) {
+      requestAnimationFrame(() => { this.frameFocus(); });
+    }
+  }
   focusFamily(k: FamilyId) {
+    if (!this.state.focusFam) this._focusFrom = { ...this.view };
     this._focusT = Date.now(); clearInterval(this._focusTick);
     this._focusTick = setInterval(() => { if (Date.now() - this._focusT > 3600 || !this.state.focusFam) { clearInterval(this._focusTick); } this.forceUpdate(); }, 90);
     this.setState((p) => ({ focusFam: p.focusFam === k ? null : k, bridgeMode: false, selectedNodeId: null, selectedEdgeId: null } as State), () => {
-      const f = this.state.focusFam; if (!f) return;
-      const yr = this.state.year, list = this.GENRES.filter((g) => g.fam === f && g.year <= yr);
-      requestAnimationFrame(() => { this.fitNodes(list, { maxK: 0.95 }); });
+      if (!this.state.focusFam) return;
+      requestAnimationFrame(() => { this.frameFocus(); });
     });
   }
   resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }, () => { requestAnimationFrame(() => { this.homeView(true); }); }); } // fit once the sheet or journey card is gone: the fit measures what stands at the bottom
@@ -1089,6 +1112,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         const s = this.state;
         if (!this._moved) {
           const tgt = e.target as Element;
+          // A tap outside the open legend on a phone puts the legend away and does nothing else: a family picked in
+          // it stays focused, and it takes the next tap away to let go of that. (Only where the legend is really
+          // on screen: under a sheet, a journey card or immersive mode it is hidden while still counted open.)
+          if (s.isMobile && s.legendOpen && !(tgt.closest && tgt.closest('[data-node],[data-band]'))) {
+            const lg = this.rootRef.current && this.rootRef.current.querySelector('.gx-legend');
+            if (lg && getComputedStyle(lg).display !== 'none') { this.setState({ legendOpen: false }); return; }
+          }
           if (!(tgt.closest && tgt.closest('[data-node],[data-band]'))) { const hit = this.hitEdge(e.clientX, e.clientY); if (hit) { this.selectEdge(hit); return; } }
           if (s.mode !== 'journey' && (s.selectedNodeId || s.selectedEdgeId || s.showListen || s.showPaths || s.focusFam)) { this.setState({ selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], showListen: false, showPaths: false, focusFam: null }); }
         }
@@ -1171,6 +1201,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   componentDidUpdate(_p: unknown, prev: State) {
     this.syncPeek();
     if (this.state.isMobile && this.overlayUp(prev) && !this.overlayUp(this.state)) requestAnimationFrame(() => { this.settleOut(); });
+    this.followFocus(prev);
     if (this._ready && !this._fitDone) { this.doFit(); return; }
     const w = this.worldRef.current;
     if (w && !w.style.transform) { this.applyTransform(false); }
