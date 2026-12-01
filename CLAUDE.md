@@ -105,7 +105,10 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   sitting on a mat of cables. Loudness is the thing to watch in this design: when everything is bright and heavy at
   once (solid discs, thick lines, bold names) it reads as crowded and cheap.
 - Genre names are drawn by zoom tier (`LOD_K` in `src/Atlas.tsx`): they keep a readable screen size at every zoom,
-  landmarks are named first, and `computeLod` guarantees no two shown names overlap. The time ruler is pinned to
+  landmarks are named first, and `computeLod` guarantees no two shown names overlap. The five antecedents are
+  the exception to landmarks-first: they are a set, so all five are named at every zoom (two anonymous dots beside
+  three named ones read as a bug to the owner); long ones wrap to two lines (`ROOT_NAME_W`) and the stem's spacing
+  (`ROOT_GAP`) is what that needs at the farthest tier. The time ruler is pinned to
   the viewport and follows the map (`syncRuler`); the header band behind the title, toolbar and ruler is solid, so
   the map never shows through it.
 - Lane labels (a family's name at the head of its row, the heading over the antecedents stem) follow the same
