@@ -849,8 +849,16 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
 
   // Fit a set of nodes into the viewport area not covered by overlays (header, legend, panel, slider).
-  fitNodes(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number } = {}) {
-    const vp = this.viewportRef.current; if (!vp || !list || !list.length) return false;
+  fitNodes(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[] } = {}) {
+    const f = this.frameOf(list, opts); if (!f) return false;
+    this.view = { x: f.x, y: f.y, k: f.k }; this.applyTransform(true);
+    return true;
+  }
+  /** The view fitNodes would move to, without moving. `box` is a rectangle of the map ([x0, y0, x1, y1]) that has
+   *  to be in the frame as well, taken as it is (the nodes get room for their names added). `room` is the part of
+   *  the viewport the frame was fitted into ([left, top, right, bottom]): what the header and the overlays leave. */
+  private frameOf(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[] } = {}) {
+    const vp = this.viewportRef.current; if (!vp || !list || !list.length) return null;
     const r = vp.getBoundingClientRect(); const mob = this.state.isMobile;
     let top = Math.max(mob ? 112 : 116, this.clearances(r).top + 10), bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
     const root: ParentNode = this.rootRef.current || document;
@@ -875,14 +883,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     });
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
     list.forEach((g) => { const rr = 'id' in g && g.id ? this.nodeR(this.byId[g.id]) : 30; x0 = Math.min(x0, g.x - rr - 60); x1 = Math.max(x1, g.x + rr + 60); y0 = Math.min(y0, g.y - rr - 20); y1 = Math.max(y1, g.y + rr + 56); });
+    if (opts.box) { x0 = Math.min(x0, opts.box[0]); y0 = Math.min(y0, opts.box[1]); x1 = Math.max(x1, opts.box[2]); y1 = Math.max(y1, opts.box[3]); }
     const aw = Math.max(80, r.width - left - right), ah = Math.max(80, r.height - top - bottom);
     let k = Math.min(aw / (x1 - x0), ah / (y1 - y0));
-    if (opts.minK && k < opts.minK) return false;
+    if (opts.minK && k < opts.minK) return null;
     k = Math.max(this.kMin, Math.min(this.KMAX, opts.maxK || 1.1, k));
     const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
-    this.view = { x: left + aw / 2 - cx * k, y: top + ah / 2 - cy * k, k };
-    this.applyTransform(true);
-    return true;
+    return { x: left + aw / 2 - cx * k, y: top + ah / 2 - cy * k, k, room: [left, top, r.width - right, r.height - bottom] };
   }
   fitJourney() {
     const j = this.state.activeJourney; if (!j) return;
@@ -1008,7 +1015,23 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   private frameFocus() {
     const f = this.state.focusFam; if (!f) return;
     const yr = this.state.year, list = this.GENRES.filter((g) => g.fam === f && g.year <= yr);
-    this.fitNodes(list, { maxK: 0.95 }); this._focusView = { ...this.view };
+    // The family's name at the head of its row belongs in the frame too. It stands left of the first genre, and
+    // how large it is drawn (and whether it is spelled out) depends on the zoom tier the frame ends in. So: frame
+    // the genres; if the name as it is at that zoom is not inside the room the frame was fitted into, frame again
+    // with it; and look again, because that can change the tier and with it the name (spelled out at one tier,
+    // one word at the next one out, which is the smaller: there the wider frame already holds it).
+    const label = (k: number) => {
+      const t = lodFor(k), bp = this.bandPos[f] && this.bandPos[f][t]; if (!bp || bp.hide) return undefined;
+      const short = this.FAM[f].short, w = ((bp.s > BAND_FULL_MAX_S ? short.split(' ')[0].length : short.length) * BAND_CW + 2) * bp.s, h = BAND_H * bp.s;
+      return [bp.x - w, bp.y - h / 2, bp.x, bp.y + h / 2];
+    };
+    let v = this.frameOf(list, { maxK: 0.95 }); if (!v) return;
+    for (let i = 0; i < 3; i++) {
+      const b = label(v.k); if (!b) break;
+      const k = v.k, rm = v.room; if (b[0] * k + v.x >= rm[0] - 0.5 && b[2] * k + v.x <= rm[2] + 0.5 && b[1] * k + v.y >= rm[1] - 0.5 && b[3] * k + v.y <= rm[3] + 0.5) break;
+      const v2 = this.frameOf(list, { maxK: 0.95, box: b }); if (!v2) break; v = v2;
+    }
+    this._stopGlide(); this.view = { x: v.x, y: v.y, k: v.k }; this.applyTransform(true); this._focusView = { ...this.view };
   }
   private followFocus(prev: State) {
     const s = this.state, at = this._focusView, v = this.view;
