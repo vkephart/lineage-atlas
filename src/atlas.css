@@ -39,6 +39,9 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 .gx-hc2 .gx-title-sub{display:none !important;}
 .gx-hc3 .gx-title-wrap{display:none !important;}
 .gx-hc3 .gx-search input{width:112px !important;}
+/* ...and there the search results take the map's width under the toolbar (as on a phone): hung from the right of
+   a box that narrow they ran off the left edge of the screen */
+.gx-hc3 .gx-srch-dd{position:fixed !important;left:12px !important;right:420px !important;top:64px !important;width:auto !important;}
 .gx-side .gx-slider{left:calc(50vw - 109px) !important;width:clamp(360px, calc(100vw - 770px), 640px) !important;}
 
 /* perf degrade while a pinch is live: node glows are what blow the iOS tile re-raster budget when the scale changes */
