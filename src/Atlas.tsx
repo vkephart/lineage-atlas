@@ -89,8 +89,8 @@ const BAND_S = LOD_K.map((k, i) => (i === LOD_LAST ? 1 : Math.max(1, Math.round(
  *  from this tier in; further out they would be a few unreadable pixels. */
 const LOD_NEAR_T = 6;
 /** How dense a disc's glass is at each tier: [colour at the lit top, colour at the rim, border]. Far out a disc is a
- *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so the
- *  lines behind it show through and a crowd of discs does not turn into a wall of colour. */
+ *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so a
+ *  crowd of discs does not turn into a wall of colour. (The disc sits on the ground colour: lines stop at its rim.) */
 const DISC_GLASS = [[0.96, 0.6, 0.9], [0.93, 0.5, 0.86], [0.88, 0.4, 0.82], [0.82, 0.3, 0.76], [0.76, 0.22, 0.7], [0.7, 0.16, 0.66], [0.66, 0.13, 0.62], [0.62, 0.11, 0.6]];
 const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
 const LOD_CSS = LOD_K.map((_, t) => {
@@ -732,6 +732,60 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   /** The smallest zoom: 0.16, or less where the whole-map fit needs less (a phone, a short window). Set in fitView. */
   kMin = 0.16;
+  private _insetProbe: HTMLElement | null = null;
+  private _tall = false;
+  /** A sheet, a journey card or the open legend stands on a phone's screen: the map is framed for that (or the fit
+   *  would be worked out around it), and the whole-map settle keeps out of it. */
+  private overlayUp(s: State) { return !!(s.selectedNodeId || s.selectedEdgeId || (s.mode === 'journey' && s.activeJourney) || s.legendOpen); }
+  /** Zoomed all the way out on a phone is the whole map, so after a pinch, a drag, the minus button or closing a
+   *  sheet it comes to rest where the fit frames it, not wherever the gesture left it (hard under the ruler, behind
+   *  the controls). The fit is worked out afresh each time: what fitView last left behind was computed under
+   *  whatever stood on screen then. Not on desktop, not while a sheet, a journey card or the open legend is up, not
+   *  while a family is focused (the map is framed on that family, and the whole-map fit would put it under the
+   *  "Focused" chip), and not on a screen too short for the whole map, where the rest of it is a pan away. */
+  private settleOut(redraw = false) {
+    if (!this.state.isMobile || this.overlayUp(this.state)) return false;
+    const f = this.fitCalc(); if (!f) return false;
+    this.kMin = Math.min(0.16, f.k); // the floor a fit left behind while something stood on screen may be too high or too low
+    if (this.state.focusFam || !f.whole || this.view.k > f.k * 1.01) return false;
+    this._stopGlide();
+    // `redraw`: the caller has changed the view without drawing it (the minus button), so the move must be made
+    // even when the view already reads as the fit
+    if (redraw || Math.abs(this.view.k - f.k) > 1e-4 || Math.abs(this.view.x - f.x) > 0.5 || Math.abs(this.view.y - f.y) > 0.5) this.fitView(true);
+    return true; // also when it is already there: the caller must not glide it away
+  }
+  /** A drag or pinch that starts while an animated move is still running takes hold of the map where it is drawn,
+   *  not where the move was heading (which made it jump). */
+  private grab() {
+    if (this._animUntil <= performance.now()) return;
+    const v = this._renderedView(); this.view = { x: v.x, y: v.y, k: v.k }; this._animUntil = 0; this.applyTransform(false);
+  }
+  /** An iPhone home-screen app with a translucent status bar is laid out short: the page ends above the bottom of
+   *  the screen by exactly the height of the top inset and the strip below stays empty (the owner's phone: an 812pt
+   *  page on an 874pt screen with a 62pt inset), which leaves the map no room. Only where exactly that is measured
+   *  is the page made as tall as the screen, and it is kept that way only if the engine then counts the bottom of
+   *  the screen as part of the page. Everywhere else (Safari, Android, desktop, an iOS that lays it out right) this
+   *  does nothing. It cannot be reproduced off the phone: a change here needs the owner to try it. */
+  private syncAppHeight() {
+    const root = this.rootRef.current; if (!root) return;
+    const html = document.documentElement;
+    const clear = () => { root.style.removeProperty('height'); html.style.removeProperty('min-height'); this._tall = false; };
+    clear();
+    if ((navigator as any).standalone !== true || window.innerHeight <= window.innerWidth) return;
+    if (!this._insetProbe) {
+      const d = this._insetProbe = document.createElement('div');
+      d.style.cssText = 'position:fixed;left:0;top:0;width:0;height:env(safe-area-inset-top,0px);visibility:hidden;pointer-events:none;';
+      document.body.appendChild(d);
+    }
+    const full = window.screen.height, inset = this._insetProbe.offsetHeight;
+    if (inset < 1 || Math.abs(full - root.getBoundingClientRect().height - inset) > 2) return;
+    html.style.setProperty('min-height', full + 'px'); root.style.setProperty('height', full + 'px', 'important');
+    const el = document.elementFromPoint(window.innerWidth / 2, full - 3);
+    if (!el || !root.contains(el)) clear(); else this._tall = true;
+  }
+  /** If the engine's own page height stayed short after all, the taller document could scroll under the fixed
+   *  root: put it back. */
+  private _onScroll = () => { if (this._tall && (window.scrollY || document.documentElement.scrollTop)) window.scrollTo(0, 0); };
   /** How far the header band (to the ruler's rule) and the bottom overlays (slider, journey card, sheet, and on a
    *  phone the legend that stands on the slider) reach into the viewport. */
   private clearances(r: DOMRect, withLegend = false) {
@@ -744,8 +798,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     });
     return { top, bottom };
   }
-  fitView(animated: boolean) {
-    const vp = this.viewportRef.current; if (!vp || !this.GENRES.length) return;
+  /** The whole-map fit for what stands on screen now; `whole` is false where the screen is too short to hold it. */
+  private fitCalc() {
+    const vp = this.viewportRef.current; if (!vp || !this.GENRES.length) return null;
     const r = vp.getBoundingClientRect();
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
     this.GENRES.forEach((g) => { x0 = Math.min(x0, g.x); y0 = Math.min(y0, g.y); x1 = Math.max(x1, g.x); y1 = Math.max(y1, g.y); });
@@ -757,8 +812,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // Never below 0.105: under that, names and lane labels drop below 10px. On a short screen the map then runs
     // past the bottom controls rather than under the header, and the rest is a pan away.
     const k = Math.max(0.105, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
-    this.kMin = Math.min(0.16, k);
-    this.view = { x: (r.width - cw * k) / 2 - x0 * k, y: top + Math.max(0, (ah - ch * k) / 2) - y0 * k, k };
+    // whole: short at most by the blank margin under the lowest disc
+    return { x: (r.width - cw * k) / 2 - x0 * k, y: top + Math.max(0, (ah - ch * k) / 2) - y0 * k, k, whole: ch * k - ah <= 130 * k + 1 };
+  }
+  fitView(animated: boolean) {
+    const f = this.fitCalc(); if (!f) return;
+    this.kMin = Math.min(0.16, f.k);
+    this.view = { x: f.x, y: f.y, k: f.k };
     this.applyTransform(animated);
   }
 
@@ -822,6 +882,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const wx = (mx - this.view.x) / this.view.k, wy = (my - this.view.y) / this.view.k;
     const nk = Math.min(this.KMAX, Math.max(this.kMin, this.view.k * f));
     this.view = { x: mx - wx * nk, y: my - wy * nk, k: nk };
+    if (f < 1 && this.settleOut(true)) return;
     this.applyTransform(true);
   }
 
@@ -932,7 +993,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     } catch { this.toggleImmersive(); }
   }
   toggleTrait(key: string) { this.setState((p) => ({ openTrait: p.openTrait === key ? null : key } as State)); }
-  doFit() { const vp = this.viewportRef.current; if (!vp) return false; const r = vp.getBoundingClientRect(); if (r.width < 60 || r.height < 60) return false; this.homeView(false); this._fitDone = true; return true; }
+  doFit() { const vp = this.viewportRef.current; if (!vp) return false; const r = vp.getBoundingClientRect(); if (r.width < 60 || r.height < 60) return false; this.syncAppHeight(); this.homeView(false); this._fitDone = true; return true; }
 
   // ── lifecycle: pointer / wheel / gesture plumbing ────────────────────────
   componentDidMount() {
@@ -964,7 +1025,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         const dist = Math.hypot(a.x - b.x, a.y - b.y); if (dist < 1) return;
         const r = vp.getBoundingClientRect();
         const midX = (a.x + b.x) / 2 - r.left, midY = (a.y + b.y) / 2 - r.top;
-        if (!this._pinch) { this._pinch = { dist, k: this.view.k, vx: this.view.x, vy: this.view.y }; this._setPerf(true, true); return; }
+        if (!this._pinch) { this.grab(); this._pinch = { dist, k: this.view.k, vx: this.view.x, vy: this.view.y }; this._setPerf(true, true); return; }
         const nk = Math.min(this.KMAX, Math.max(Math.min(0.12, this.kMin), this._pinch.k * (dist / this._pinch.dist)));
         const wx = (midX - this._pinch.vx) / this._pinch.k, wy = (midY - this._pinch.vy) / this._pinch.k;
         this.view = { x: midX - wx * nk, y: midY - wy * nk, k: nk }; this.applyTransform(false);
@@ -975,6 +1036,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const thresh = e.pointerType === 'mouse' ? 4 : 7;
       if (!this._moved && Math.abs(dx) + Math.abs(dy) > thresh) {
         this._moved = true; this._suppressClick = true;
+        if (this._animUntil > performance.now()) { this.grab(); this._start.vx = this.view.x - dx; this._start.vy = this.view.y - dy; }
         // plain pans need no perf mode any more: the node layer is compositor-moved and the edges are blitted from cache
         const w0 = this.worldRef.current; if (w0) w0.style.pointerEvents = 'none';
       }
@@ -984,6 +1046,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         this._vel = { x: this._vel.x * 0.7 + vx * 0.3, y: this._vel.y * 0.7 + vy * 0.3 };
         this._last = { x: e.clientX, y: e.clientY, t };
       }
+      if (!this._moved && this._animUntil > performance.now()) return; // a touch that has not become a drag leaves a running move alone
       this.view.x = this._start.vx + dx; this.view.y = this._start.vy + dy; this.applyTransform(false);
     };
     this._onUp = (e) => {
@@ -994,7 +1057,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       if (ids.length === 0 && this.dragging) {
         this.dragging = false; vp.style.cursor = 'grab';
         const w1 = this.worldRef.current; if (w1) w1.style.pointerEvents = '';
-        if (this._moved) { this._startGlide(); }
+        if (this._moved && !this.settleOut()) { this._startGlide(); }
         if (!this._glide) this._setPerf(false);
         const s = this.state;
         if (!this._moved) {
@@ -1034,7 +1097,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       delete this._ptrs[e.pointerId]; if (this._pinch) { this._pinch = null; this.setLod(false); }
       const ids = Object.keys(this._ptrs);
       if (ids.length === 1) { const rem = this._ptrs[ids[0]]; this.dragging = true; this._moved = true; this._start = { x: rem.x, y: rem.y, vx: this.view.x, vy: this.view.y }; }
-      else if (ids.length === 0) { this.dragging = false; this._moved = true; vp.style.cursor = 'grab'; const w2 = this.worldRef.current; if (w2) w2.style.pointerEvents = ''; this._setPerf(false); }
+      else if (ids.length === 0) { this.dragging = false; this._moved = true; vp.style.cursor = 'grab'; const w2 = this.worldRef.current; if (w2) w2.style.pointerEvents = ''; this._setPerf(false); this.settleOut(); }
     };
     window.addEventListener('pointercancel', this._onCancel);
     vp.addEventListener('wheel', this._onWheel, { passive: false });
@@ -1048,8 +1111,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this._onTm = (e) => { const te = e as TouchEvent & { scale?: number }; if (te.scale !== undefined && te.scale !== 1) e.preventDefault(); };
     vp.addEventListener('touchmove', this._onTm, { passive: false });
 
-    this._onResize = () => { const m = window.innerWidth <= 720, refit = () => requestAnimationFrame(() => { this.homeView(false); }); if (m !== this.state.isMobile) this.setState({ isMobile: m }, refit); else refit(); }; // refit only once the layout for the new width is in place
+    this._onResize = () => { const m = window.innerWidth <= 720, refit = () => requestAnimationFrame(() => { this.syncAppHeight(); this.homeView(false); }); if (m !== this.state.isMobile) this.setState({ isMobile: m }, refit); else refit(); }; // refit only once the layout for the new width is in place
     window.addEventListener('resize', this._onResize);
+    window.addEventListener('scroll', this._onScroll, { passive: true });
     this._onFs = () => { const d: any = document; this.setState({ isFs: !!(d.fullscreenElement || d.webkitFullscreenElement) }); requestAnimationFrame(() => { this.fitView(false); }); };
     document.addEventListener('fullscreenchange', this._onFs);
     document.addEventListener('webkitfullscreenchange', this._onFs);
@@ -1077,8 +1141,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (typeof ResizeObserver !== 'undefined') { if (!this._peekRO) this._peekRO = new ResizeObserver(write); this._peekRO.observe(el); }
   }
 
-  componentDidUpdate() {
+  componentDidUpdate(_p: unknown, prev: State) {
     this.syncPeek();
+    if (this.state.isMobile && this.overlayUp(prev) && !this.overlayUp(this.state)) requestAnimationFrame(() => { this.settleOut(); });
     if (this._ready && !this._fitDone) { this.doFit(); return; }
     const w = this.worldRef.current;
     if (w && !w.style.transform) { this.applyTransform(false); }
@@ -1087,6 +1152,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   componentWillUnmount() {
     clearInterval(this._t); clearTimeout(this._hoverT); this._stopGlide(); clearInterval(this._focusTick);
+    if (this._insetProbe) { this._insetProbe.remove(); this._insetProbe = null; }
     if (this._peekRO) { this._peekRO.disconnect(); this._peekRO = null; } this._peekEl = null;
     if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
     if (this._drawReq != null) { cancelAnimationFrame(this._drawReq); this._drawReq = null; } // StrictMode remounts this instance
@@ -1095,7 +1161,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     window.removeEventListener('pointermove', this._onMove);
     window.removeEventListener('pointerup', this._onUp);
     window.removeEventListener('pointercancel', this._onCancel);
-    window.removeEventListener('resize', this._onResize);
+    window.removeEventListener('resize', this._onResize); window.removeEventListener('scroll', this._onScroll);
     document.removeEventListener('fullscreenchange', this._onFs);
     document.removeEventListener('webkitfullscreenchange', this._onFs);
     ['gesturestart', 'gesturechange', 'gestureend'].forEach((n) => { document.removeEventListener(n, this._onGesture); });
@@ -1264,7 +1330,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               const scale = !vis ? 0.4 : 1;
               const op = !vis ? 0 : (dim ? ((active && s.focusFam && g.fam === s.focusFam) ? 0.42 : DIM_INACTIVE) : 1);
               const hx = this.hex(g.fam);
-              // Luminous orbs: a lit sphere in the family colour with a soft glow that swells when the genre is selected
+              // Tinted-glass discs (.gx-disc): lit from above in the family colour, with a soft glow that swells when selected
               // or is the current journey step. The role shows in the make: foundational adds a halo ring, a hybrid
               // blends its two families, a revival is a dashed shell, a rising genre carries a pulsing ring.
               // The disc's material is CSS (.gx-disc in atlas.css): tinted glass lit from above, with a soft glow. It

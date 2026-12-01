@@ -26,7 +26,9 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 /* Discs: tinted glass lit from above with a soft glow in the family colour (--c, --c2 are "r,g,b"). --a1 / --a2 / --ab
    (colour at the top, at the rim, and of the border) are set per zoom tier by the rules Atlas.tsx generates. A
    selected or current-step disc brightens and its glow swells. */
-.gx-disc{position:relative;border-radius:50%;--a1:.52;--a2:.07;--ab:.5;background:radial-gradient(circle at 50% 33%,rgba(var(--c),var(--a1)),rgba(var(--c),var(--a2)) 76%),#0e0d0c;border:1px solid rgba(var(--c),var(--ab));box-shadow:0 0 10px rgba(var(--c),.2);transition:box-shadow .3s ease,border-color .3s ease;}
+/* Only the glow eases. The rim's alpha changes with the zoom tier (--ab), so a transition on border-color would start
+   four per disc, about a thousand in all, on every tier change. */
+.gx-disc{position:relative;border-radius:50%;--a1:.52;--a2:.07;--ab:.5;background:radial-gradient(circle at 50% 33%,rgba(var(--c),var(--a1)),rgba(var(--c),var(--a2)) 76%),#0e0d0c;border:1px solid rgba(var(--c),var(--ab));box-shadow:0 0 10px rgba(var(--c),.2);transition:box-shadow .3s ease;}
 .gx-disc-found{box-shadow:0 0 0 3px rgba(var(--c),.09),0 0 13px rgba(var(--c),.26);}
 .gx-disc-hybrid{background:linear-gradient(135deg,rgba(var(--c),var(--a1)),rgba(var(--c2),var(--a1))),#0e0d0c;border-color:rgba(var(--c2),var(--ab));}
 .gx-disc-revival{background:radial-gradient(circle at 50% 33%,rgba(var(--c),calc(var(--a1) * .45)),rgba(var(--c),.05) 78%),#0e0d0c;border:1.5px dashed rgba(var(--c),.66);}

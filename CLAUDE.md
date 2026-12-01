@@ -92,8 +92,9 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 - Family colours live in `data/families.json`; do not add new colours ad hoc. The nine were chosen so that rows
   that touch are far apart for normal and colour-blind vision. Before changing one, check the set in row order
   against the lightness band, chroma floor, neighbour separation (OKLab ΔE ≥ 15) and protan/deutan separation (≥ 8).
-- Nodes are tinted glass, not solid balls: a disc lit from above in the family colour, thin rim, soft glow, with
-  the lines behind showing through (`.gx-disc` in `src/atlas.css`). The glass is denser far out, where a disc is a
+- Nodes are tinted glass, not solid balls: a disc lit from above in the family colour, thin rim, soft glow, over the
+  ground colour so the lines stop at its rim (`.gx-disc` in `src/atlas.css`). Only the glow eases: the rim's alpha
+  changes with the zoom tier, so a transition on it would start about a thousand on every tier change. The glass is denser far out, where a disc is a
   few pixels and must read as a dot of colour, and thins close in (`DISC_GLASS`). A selected or current-step disc
   brightens and its glow swells. The role shows in the make: foundational adds a halo ring, a hybrid blends its two
   families, a revival is a dashed shell, a rising genre carries a pulsing ring. The legend key must match. The
@@ -125,7 +126,19 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 - A phone lands on the whole map, edge to edge, between the ruler and the bottom controls (`fitView`, which also
   sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
   ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
-  offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does.
+  offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does. Zoomed all the way
+  out on a phone is that same framed view: after a pinch, a drag, the minus button or closing a sheet the map
+  settles back to the fit (`settleOut`). Not on desktop, not while a sheet, a journey card or the open legend is up, not while a family is focused, and not on a
+  screen too short to hold the whole map, where the rest stays a pan away. `settleOut` works the fit out afresh
+  (`fitCalc`): what `fitView` last left in `kMin` was computed under whatever stood on screen then, so anything
+  keyed on it must be tried after a sheet or journey card has been shown, with the legend open (`clearances`
+  skips an overlay that reaches into the top 35% of the screen, so that fit is a different one), and on desktop
+  after the fit button.
+- The owner runs the atlas from the iPhone home screen. There iOS lays the page out short of the screen by the
+  height of the top inset (812pt of 874pt on their phone) and leaves the strip at the bottom empty. `syncAppHeight`
+  makes the page as tall as the screen only where it measures exactly that, and undoes it if the engine does not
+  then count the bottom of the screen as part of the page. No emulator or desktop WebKit has this mode: a change to
+  it, or to how the root is sized, can only be confirmed on the phone.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
   genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
   simple pattern, and render it with a short and a long genre name before adding it.
@@ -167,7 +180,11 @@ them on the PR branch and reports back (as a PR comment) before merge:
    `node scripts/webkit-check.cjs <url> <outDir>` against both (`apt-get install -y webkit2gtk-driver xvfb` if
    `WebKitWebDriver` is missing). It must report `ok: true`; compare `peakMemoryMB` with `main` and look at its
    three screenshots. It is software-rendered desktop WebKit: it has no notch and no iOS memory limit, so say in
-   the report that it is not a phone, and for anything touching zoom, pan or layout ask the owner to try it.
+   the report that it is not a phone, and for anything touching zoom, pan or layout ask the owner to try it on the phone before it
+   is merged and say in the PR that this is still to do. Run one WebKit session at a time (two compete and the
+   memory figures stop being comparable; identical runs already differ by about 0.2GB), keep other servers off ports
+   4460–4489, which the script draws its driver port from, and stop only the processes you started: a `pkill` by
+   name also ends another agent's run.
 4. **In the browser** at both widths (the dev server is fine; use `npm run build && npx vite preview` for anything
    that might differ in production): search for each new or changed genre, select it, and check that
    its panel, predecessors and lit edges render. For UI changes, also exercise the touched interaction (pan,
