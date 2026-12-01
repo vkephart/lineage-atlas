@@ -1135,10 +1135,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         const s = this.state;
         if (!this._moved) {
           const tgt = e.target as Element;
-          // A tap outside the open legend on a phone puts the legend away and does nothing else: a family picked in
-          // it stays focused, and it takes the next tap away to let go of that. (Only where the legend is really
-          // on screen: under a sheet, a journey card or immersive mode it is hidden while still counted open.)
-          if (s.isMobile && s.legendOpen && !(tgt.closest && tgt.closest('[data-node],[data-band]'))) {
+          // A tap outside the open legend puts the legend away and does nothing else: a family picked in it stays
+          // focused, and it takes the next tap away to let go of that. On a phone the legend is a popover and any
+          // tap outside puts it away; on a wider screen it is a standing panel, open from the start, and goes only
+          // once a family is focused (it has been used; a stray click must not take the key away). (Only where
+          // the legend is really on screen: under a sheet, a journey card or immersive mode it is hidden while
+          // still counted open.)
+          if (s.legendOpen && (s.isMobile || s.focusFam) && !(tgt.closest && tgt.closest('[data-node],[data-band]'))) {
             const lg = this.rootRef.current && this.rootRef.current.querySelector('.gx-legend');
             if (lg && getComputedStyle(lg).display !== 'none') { this.setState({ legendOpen: false }); return; }
           }
@@ -1495,8 +1498,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         )}
 
         {/* breadcrumb */}
-        {!inJourney && !s.bridgeMode && s.breadcrumb.length > 0 && (
-          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
+        {!inJourney && !s.bridgeMode && !s.focusFam && s.breadcrumb.length > 0 && ( /* not with the focus chip: they stand in the same place */
+          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:calc(var(--rt) + var(--rh) + 12px);left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
             <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;margin-right:3px;text-transform:uppercase;")}>LINEAGE</span>
             {s.breadcrumb.map((id, i) => (
               <React.Fragment key={id + i}>
@@ -1509,7 +1512,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* family focus chip */}
         {s.focusFam && (
-          <div data-ui="" className="gx-focus" style={css('position:absolute;top:26px;left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:9px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 8px 7px 14px;')}>
+          <div data-ui="" className="gx-focus" style={css('position:absolute;top:calc(var(--rt) + var(--rh) + 12px);left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:9px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 8px 7px 14px;')}>
             <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.FAM[s.focusFam].color }}></span>
             <span style={css('font-size:12.5px;color:#e5e2dc;')}>Focused · {this.FAM[s.focusFam].label}</span>
             <button onClick={() => this.setState({ focusFam: null })} className="hv-white" aria-label="Clear focus" style={css('background:rgba(255,255,255,.07);border:none;color:#b6b3ac;width:20px;height:20px;border-radius:50%;cursor:pointer;font-size:11px;line-height:1;')}>✕</button>
