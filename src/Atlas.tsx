@@ -114,6 +114,15 @@ const rulerPri = (y: number) => (y === 1865 ? -1 : y % 50 === 0 ? 0 : y % 20 ===
 // is small, and a blurred shadow that large has to be re-rasterised on every zoom step (it stalls iPhone Safari).
 const LABEL_HALO = [[1, 1], [-1, 1], [1, -1], [-1, -1]].map((o) => o[0] + 'px ' + o[1] + 'px 0 #0e0d0c').join(', ');
 
+/* The Bridges button's mark: a filled disc and an open one, joined. Two genres of different families, linked. Drawn,
+   not a character: the arrow glyph it replaced (U+292C) fell back on the iPhone to a font in which it is a small ×
+   and read as "clear the search". (Two discs under an arch were tried first and read as headphones.) */
+const BRIDGE_ICON = (
+  <svg width="1.25em" height="1.25em" viewBox="0 0 16 16" aria-hidden="true" style={{ flex: '0 0 auto' }}>
+    <path d="M5.6 5.6L10.2 10.2" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+    <circle cx="4" cy="4" r="2.3" fill="currentColor" /><circle cx="12" cy="12" r="2.1" fill="none" stroke="currentColor" strokeWidth="1.4" />
+  </svg>
+);
 const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;display:flex;align-items:center;gap:7px;");
 const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#edebe8;border:1px solid #edebe8;color:#171614;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
 const ctrlBtn = css('width:40px;height:40px;border-radius:11px;background:#141311;border:1px solid rgba(255,255,255,.11);color:#e5e2dc;font-size:19px;cursor:pointer;line-height:1;');
@@ -1396,7 +1405,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             )}
           </div>
           <button onClick={() => this.setState((p) => ({ showPaths: !p.showPaths } as State))} className="hv-bg10" style={btnStyle}><span style={{ opacity: .7 }}>◇</span>{s.isMobile ? '' : ' Guided Paths'}</button>
-          <button onClick={() => this.toggleBridges()} className={s.bridgeMode ? '' : 'hv-bg10'} style={s.bridgeMode ? btnOnStyle : btnStyle}><span style={{ opacity: .8 }}>⤬</span>{s.isMobile ? '' : ' Bridges'}</button>
+          <button onClick={() => this.toggleBridges()} className={s.bridgeMode ? '' : 'hv-bg10'} aria-label="Cross-family bridges" aria-pressed={s.bridgeMode} style={s.bridgeMode ? btnOnStyle : btnStyle}>{BRIDGE_ICON}{s.isMobile ? '' : ' Bridges'}</button>
           <button onClick={() => this.resetView()} className="hv-bg10" style={css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;")}>{s.isMobile ? '↺' : 'Reset'}</button>
         </div>
 
