@@ -66,7 +66,6 @@ const TAG: React.CSSProperties = { fontFamily: UI, fontStretch: '80%', fontWeigh
 const DISPLAY: React.CSSProperties = { fontFamily: UI, fontStretch: '72%', fontWeight: 800, letterSpacing: '-.005em', textTransform: 'uppercase' };
 /** Running prose (definitions, journey narration, edge notes). */
 const PROSE: React.CSSProperties = { fontFamily: UI, fontWeight: 400 };
-const GROUND = '#121110';
 
 /** Zoom-dependent map labels. Tier t applies while LOD_K[t] <= k < LOD_K[t+1]. Inside a tier every name is drawn
  *  LOD_S[t] times its world size, which keeps it between roughly 11 and 15 screen px however far out the map is
@@ -89,15 +88,22 @@ const BAND_S = LOD_K.map((k, i) => (i === LOD_LAST ? 1 : Math.max(1, Math.round(
 /** Captions written on the map at their natural size (the notes on the stem and on the 1865 line) are only shown
  *  from this tier in; further out they would be a few unreadable pixels. */
 const LOD_NEAR_T = 6;
+/** How dense a disc's glass is at each tier: [colour at the lit top, colour at the rim, border]. Far out a disc is a
+ *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so the
+ *  lines behind it show through and a crowd of discs does not turn into a wall of colour. */
+const DISC_GLASS = [[0.96, 0.6, 0.9], [0.93, 0.5, 0.86], [0.88, 0.4, 0.82], [0.82, 0.3, 0.76], [0.76, 0.22, 0.7], [0.7, 0.16, 0.66], [0.66, 0.13, 0.62], [0.62, 0.11, 0.6]];
 const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
 const LOD_CSS = LOD_K.map((_, t) => {
   const hidden = LOD_K.map((__, u) => u).filter((u) => u > t).map((u) => '[data-lod="' + t + '"] [data-lt="' + u + '"]').join(',');
   return '[data-lod="' + t + '"] .gx-nl{transform:scale(' + LOD_S[t] + ');}' // a rule per tier, not an inherited variable: only the names restyle
+    + '[data-lod="' + t + '"] .gx-disc{--a1:' + DISC_GLASS[t][0] + ';--a2:' + DISC_GLASS[t][1] + ';--ab:' + DISC_GLASS[t][2] + ';}'
     + (t < LOD_NEAR_T ? '[data-lod="' + t + '"] .gx-near{visibility:hidden;}' : '')
     + (BAND_S[t] > BAND_FULL_MAX_S ? '[data-lod="' + t + '"] .gx-band-f{display:none;}[data-lod="' + t + '"] .gx-band-s{display:inline;}' : '')
     + (hidden ? hidden + '{visibility:hidden;}' : '')
     // a name the tier would hide but a selection, hover or journey lights up is drawn a step smaller than the landmarks
     + (hidden ? hidden.replace(/\] \[data-lt/g, '] .gx-lit [data-lt') + '{transform:scale(' + Math.max(1, Math.round(LOD_S[t] * 72) / 100) + ');}' : '')
+    // ...except the selected genre (or the current journey step), whose name is always full size
+    + '[data-lod="' + t + '"] .gx-sel .gx-nl{transform:scale(' + LOD_S[t] + ') !important;}'
     + (LOD_S[t] > LOD_YEAR_MAX_S ? '[data-lod="' + t + '"] .gx-ny{visibility:hidden;}' : '');
 }).join('\n');
 /** Years on the time ruler; the first is where the dated timeline starts. */
@@ -324,6 +330,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       return { g, w: Math.min(est, maxW), nameH: lines * 14, ly: top + 2 * r + 8, disc: [g.x - r, top, g.x + r, top + 2 * r] as B, core: [g.x - c, cy - c, g.x + c, cy + c] as B };
     });
     const hit = (a: B, b: B) => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1];
+    // Rising genres stack above every other disc (see the node render): their pulsing ring is an animated layer, and
+    // anything drawn over an animated layer has to become a layer of its own. On top, nothing is drawn over them.
+    const rising: number[] = []; geo.forEach((n, i) => { if (n.g.role === 'rising') rising.push(i); });
     const tier = geo.map(() => LOD_LAST);
     // Lane labels: a family's name sits just left of its first genre, the stem's heading above its box. At each tier
     // they take the first spot (nearest first) that is clear of every disc, the stem, the names already showing and
@@ -386,6 +395,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         const b = box(n);
         if (b[0] < 8 || b[2] > this.WW - 8) return; // never run off the edge of the map
         for (let j = 0; j < i; j++) if (hit(b, geo[j].disc)) return;
+        for (const j of rising) if (j > i && hit(b, geo[j].disc)) return;
         // Once names are near their natural size they may graze a lesser disc but never sit on it. Further out a
         // name is several discs wide, so that rule would leave the landmarks unnamed.
         if (sc <= 3.2) for (let j = i + 1; j < geo.length; j++) if (hit(b, geo[j].core)) return;
@@ -484,19 +494,16 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     };
     this._glide = requestAnimationFrame(step);
   }
-  /** Set the zoom tier for the current view. An animated zoom out keeps the closer tier until it lands: the coarser
-   *  tier's names are sized for the smaller map and would flash oversized (and cost a full repaint) on the large one. */
+  /** Set the zoom tier for the current view. */
   private _lodT: ReturnType<typeof setTimeout> | null = null;
   private setLod(animated: boolean) {
     const w = this.worldRef.current; if (!w) return;
     if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
     const lod = lodFor(this.view.k), cur = w.dataset.lod;
     if (cur === String(lod)) return;
-    // While two fingers are down the names ride the zoom like the rest of the map and settle when the pinch ends:
-    // every tier switch is a restyle and repaint of the whole map, and an iPhone is already re-rasterising it on
-    // each step. Only a tier two or more away is corrected mid-pinch, so names never get far from their size.
-    if (this._pinch && cur != null && Math.abs(lod - +cur) < 2) return;
-    if (animated && cur != null && lod < +cur) { this._lodT = setTimeout(() => { this._lodT = null; this.setLod(false); }, 720); return; }
+    // A long animated zoom out (the fit button from close in) would flash the far tier's names several times too large
+    // if it switched at once, so it switches once the move is most of the way there. One tier is switched at once.
+    if (animated && cur != null && lod < +cur - 1) { this._lodT = setTimeout(() => { this._lodT = null; this.setLod(false); }, 340); return; }
     w.dataset.lod = String(lod);
   }
   applyTransform(animated: boolean) {
@@ -563,6 +570,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     octx.lineCap = 'round';
     if (showLabels) { octx.font = '600 ' + fontPx + 'px ' + UI; octx.textAlign = 'center'; }
     let lastDash: number[] | null = null;
+    const restFade = k <= 0.2 ? 1 : k >= 0.8 ? 0.5 : 1 - 0.5 * (k - 0.2) / 0.6;
     const labels: { e: GEdge; a: number; pri: number }[] = [];
     for (let i = 0; i < E.length; i++) {
       let cur = C[i]; const tgt = T[i];
@@ -571,7 +579,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const e = E[i], bb = e._bb;
       if (bb[2] * k + vx < -24 || bb[0] * k + vx > ow + 24 || bb[3] * k + vy < -24 || bb[1] * k + vy > oh + 24) continue;
       const st = S[i], p = e._p;
-      octx.globalAlpha = cur; octx.strokeStyle = e._color; octx.lineWidth = Math.max(st.w * k, tgt >= 0.3 ? 1.1 : 0.5);
+      // A trunk at rest is a guide, not a statement: far out it is what makes the lineage readable, close in it thins
+      // and fades so the discs and names are not sitting on a mat of cables. A lit edge keeps its full weight.
+      const resting = tgt === REST_TRUNK;
+      octx.globalAlpha = resting ? cur * restFade : cur; octx.strokeStyle = e._color;
+      octx.lineWidth = resting ? Math.min(Math.max(st.w * k, 1.1), 1.7) : Math.max(st.w * k, tgt >= 0.3 ? 1.1 : 0.5);
       // dashes are the expensive part of stroking: drop them in perf mode and when the pattern is sub-pixel anyway
       const dash = (perf || (e._dash.length && (e._dash[0] + e._dash[1]) * k < 3)) ? [] : e._dash;
       if (dash !== lastDash) { octx.setLineDash(dash.length ? dash.map((v) => v * k) : []); lastDash = dash; }
@@ -1255,31 +1267,17 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               // Luminous orbs: a lit sphere in the family colour with a soft glow that swells when the genre is selected
               // or is the current journey step. The role shows in the make: foundational adds a halo ring, a hybrid
               // blends its two families, a revival is a dashed shell, a rising genre carries a pulsing ring.
-              const sheen = 'radial-gradient(circle at 50% 26%, rgba(255,255,255,' + (glow ? 0.5 : 0.36) + '), rgba(255,255,255,0) 62%), ';
-              // what the disc is filled with while a pinch is live (.gx-perf): no gradients to re-rasterise on each step
-              const flat = g.role === 'revival' ? GROUND : (g.role === 'hybrid' && g.fam2) ? 'linear-gradient(135deg, ' + hx + ' 50%, ' + this.hex(g.fam2) + ' 50%)' : hx;
-              let bg: string, border: string, boxShadow: string;
-              if (g.role === 'hybrid' && g.fam2) {
-                bg = sheen + 'linear-gradient(135deg, ' + hx + ' 46%, ' + this.hex(g.fam2) + ' 54%)';
-                border = '1px solid ' + this.rgba(g.fam2, 0.9);
-              } else if (g.role === 'revival') {
-                bg = 'radial-gradient(circle at 50% 33%, ' + this.rgba(g.fam, glow ? 0.5 : 0.34) + ', ' + this.rgba(g.fam, 0.08) + ' 78%), ' + GROUND;
-                border = '1.5px dashed ' + this.rgba(g.fam, glow ? 1 : 0.85);
-              } else {
-                bg = sheen + 'radial-gradient(circle at 50% 50%, ' + hx + ' 48%, ' + this.rgba(g.fam, 0.72) + ' 100%), ' + GROUND;
-                border = '1px solid ' + this.rgba(g.fam, 0.9);
-              }
-              if (g.role === 'foundational') boxShadow = (glow ? '0 0 0 4px ' + this.rgba(g.fam, 0.26) + ', ' : '0 0 0 3px ' + this.rgba(g.fam, 0.2) + ', ') + '0 0 ' + (glow ? 40 : 14) + 'px ' + this.rgba(g.fam, glow ? 0.7 : 0.42);
-              else boxShadow = '0 0 ' + (glow ? 36 : 11) + 'px ' + this.rgba(g.fam, glow ? 0.7 : 0.36);
-              if (glow) boxShadow = '0 0 0 2px #f7f6f5, ' + boxShadow;
+              // The disc's material is CSS (.gx-disc in atlas.css): tinted glass lit from above, with a soft glow. It
+              // only needs the family colours here; how dense the glass is follows the zoom tier.
+              const discClass = 'gx-disc' + (g.role === 'hybrid' && g.fam2 ? ' gx-disc-hybrid' : g.role === 'revival' ? ' gx-disc-revival' : '') + (g.role === 'foundational' ? ' gx-disc-found' : '') + (glow ? ' gx-disc-on' : '');
               const lit = vis && (glow || (!!rel && rel.has(g.id)) || (inJourney && !dim));
               return (
-                <div key={g.id} data-node="" className={lit ? 'gx-lit' : undefined} onClick={() => this.selectNode(g.id, false)} style={{ position: 'absolute', left: g.x + 'px', top: g.y + 'px', transform: 'translate(-50%,-50%) scale(' + scale + ')', opacity: op, pointerEvents: vis ? 'auto' : 'none', transition: 'opacity .22s ease, transform .35s cubic-bezier(.22,.61,.36,1)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', width: (2 * r + 64) + 'px', zIndex: isSel ? 600 : (cur ? 590 : 300 - this.rank[g.id]) }}>
-                  <div onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ position: 'relative', width: (2 * r) + 'px', height: (2 * r) + 'px', borderRadius: '50%', background: bg, border, boxShadow, transition: 'box-shadow .3s ease, border-color .3s ease', '--flat': flat } as React.CSSProperties}>
+                <div key={g.id} data-node="" className={(lit ? 'gx-lit' : '') + (glow ? ' gx-sel' : '') || undefined} onClick={() => this.selectNode(g.id, false)} style={{ position: 'absolute', left: g.x + 'px', top: g.y + 'px', transform: 'translate(-50%,-50%) scale(' + scale + ')', opacity: op, pointerEvents: vis ? 'auto' : 'none', transition: 'opacity .22s ease, transform .35s cubic-bezier(.22,.61,.36,1)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '8px', width: (2 * r + 64) + 'px', zIndex: isSel ? 600 : (cur ? 590 : (g.role === 'rising' ? 560 : 300) - this.rank[g.id]) }}>
+                  <div className={discClass} onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ width: (2 * r) + 'px', height: (2 * r) + 'px', '--c': this.FAM[g.fam].rgb, '--c2': this.FAM[g.fam2 || g.fam].rgb } as React.CSSProperties}>
                     {(g.role === 'rising' || g.role === 'revival') && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: (g.role === 'revival' ? '1.5px dotted ' : '2px solid ') + hx, opacity: g.role === 'rising' ? 0.9 : 0.55, animation: g.role === 'rising' ? 'gxpulse 2.6s ease-out infinite' : 'none', pointerEvents: 'none' }}></div>}
                   </div>
                   <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>
-                    <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 650, color: isSel ? '#ffffff' : (dim ? '#7e786d' : '#f3f1ee'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
+                    <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 600, color: isSel ? '#ffffff' : (dim ? '#7e786d' : '#ebe8e2'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
                     <div className="gx-ny" style={{ fontVariantNumeric: 'tabular-nums', fontSize: '10.5px', fontWeight: 500, color: g.role === 'rising' ? hx : (dim ? '#5c5850' : '#9a958b'), marginTop: '2px', transition: 'color .4s', textShadow: LABEL_HALO }}>{g.role === 'rising' ? (this.fmtYear(g.year) + ' · rising') : this.fmtYear(g.year)}</div>
                   </div>
                 </div>
