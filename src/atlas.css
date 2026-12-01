@@ -116,6 +116,7 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-search input{ background:#1a1916 !important; backdrop-filter:none !important; }
   .gx-search input:focus{ width:172px !important; background:#1a1916 !important; }
   .gx-top button{ background:#1a1916 !important; }
+  .gx-top button[aria-pressed="true"]{ background:#edebe8 !important; } /* Bridges switched on: without this the rule above left its dark mark on a dark button */
   .gx-srch-dd{ position:fixed !important; left:12px !important; right:12px !important; top:calc(var(--st) + 50px) !important; width:auto !important; max-height:46vh !important; }
   .gx-paths{ top:calc(var(--st) + 50px) !important; left:12px !important; right:12px !important; width:auto !important; max-height:calc(100dvh - var(--st) - env(safe-area-inset-bottom, 0px) - 80px) !important; }
   .gx-panel{ top:auto !important; bottom:0 !important; left:0 !important; right:0 !important; width:auto !important; height:60vh !important; border-left:none !important; border-top:1px solid rgba(255,255,255,.12) !important; border-radius:20px 20px 0 0 !important; box-shadow:0 -24px 70px rgba(0,0,0,.55) !important; }
@@ -148,6 +149,7 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
 @media (max-width:340px){
   .gx-title-main{ font-size:11px !important; }
   .gx-search input{ width:84px !important; }
+  .gx-search input:placeholder-shown{ padding-right:8px !important; } /* room for the whole word; the clear button only comes with a query */
   .gx-lf{ display:none; }
 }
 .gx-immersive .gx-top, .gx-immersive .gx-title-wrap, .gx-immersive .gx-legend, .gx-immersive .gx-crumb{ display:none !important; }
