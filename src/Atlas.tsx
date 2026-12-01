@@ -806,7 +806,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.GENRES.forEach((g) => { x0 = Math.min(x0, g.x); y0 = Math.min(y0, g.y); x1 = Math.max(x1, g.x); y1 = Math.max(y1, g.y); });
     // The whole map, centred in the room between the ruler and whatever stands at the bottom. A phone is narrower
     // than the map at the usual smallest zoom, so there the fit goes edge to edge and sets the smallest zoom itself.
-    const mob = this.state.isMobile, c = this.clearances(r, mob), top = c.top + 14, bottom = c.bottom + 12;
+    const mob = this.state.isMobile, c = this.clearances(r, mob), top = c.top + (mob ? 6 : 14), bottom = c.bottom + 12;
     x0 = this.LBX - 24; x1 = mob ? this.WW - 8 : x1 + 150; y0 -= 150; y1 += 130;
     const cw = x1 - x0, ch = y1 - y0, ah = Math.max(120, r.height - top - bottom);
     // Never below 0.105: under that, names and lane labels drop below 10px. On a short screen the map then runs
@@ -1376,7 +1376,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         {/* top bar: search + mode buttons */}
         <div data-ui="" className="gx-top" style={css('position:absolute;top:20px;right:26px;z-index:24;display:flex;gap:10px;')}>
           <div className="gx-search" style={css('position:relative;')}>
-            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder="Search genres or artists…" aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
+            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder={s.isMobile ? 'Search' : 'Search genres or artists…'} aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
             {q.length > 0 && (
               <>
                 <button onClick={() => this.setState({ query: '' })} className="hv-white" aria-label="Clear search" style={css('position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:#9a958b;font-size:12px;cursor:pointer;line-height:1;padding:4px;')}>✕</button>
@@ -1402,7 +1402,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* guided paths list */}
         {s.showPaths && (
-          <div data-ui="" className="gxscroll" style={css('position:absolute;top:68px;right:26px;width:318px;max-height:74vh;overflow-y:auto;z-index:30;background:#191816;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.55);')}>
+          <div data-ui="" className="gxscroll gx-paths" style={css('position:absolute;top:68px;right:26px;width:318px;max-height:74vh;overflow-y:auto;z-index:30;background:#191816;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.55);')}>
             <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#7e786d;text-transform:uppercase;margin-bottom:12px;")}>Curated Journeys</div>
             {this.JOURNEYS.map((j) => (
               <button key={j.id} onClick={() => this.startJourney(j.id)} className="hv-bg07" style={css('display:block;width:100%;text-align:left;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:11px;padding:13px 14px;margin-bottom:9px;cursor:pointer;')}>
