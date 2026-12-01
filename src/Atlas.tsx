@@ -1301,7 +1301,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               const scale = !vis ? 0.4 : 1;
               const op = !vis ? 0 : (dim ? ((active && s.focusFam && g.fam === s.focusFam) ? 0.42 : DIM_INACTIVE) : 1);
               const hx = this.hex(g.fam);
-              // Luminous orbs: a lit sphere in the family colour with a soft glow that swells when the genre is selected
+              // Tinted-glass discs (.gx-disc): lit from above in the family colour, with a soft glow that swells when selected
               // or is the current journey step. The role shows in the make: foundational adds a halo ring, a hybrid
               // blends its two families, a revival is a dashed shell, a rising genre carries a pulsing ring.
               // The disc's material is CSS (.gx-disc in atlas.css): tinted glass lit from above, with a soft glow. It

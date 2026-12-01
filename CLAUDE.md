@@ -92,8 +92,9 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 - Family colours live in `data/families.json`; do not add new colours ad hoc. The nine were chosen so that rows
   that touch are far apart for normal and colour-blind vision. Before changing one, check the set in row order
   against the lightness band, chroma floor, neighbour separation (OKLab ΔE ≥ 15) and protan/deutan separation (≥ 8).
-- Nodes are tinted glass, not solid balls: a disc lit from above in the family colour, thin rim, soft glow, with
-  the lines behind showing through (`.gx-disc` in `src/atlas.css`). The glass is denser far out, where a disc is a
+- Nodes are tinted glass, not solid balls: a disc lit from above in the family colour, thin rim, soft glow, over the
+  ground colour so the lines stop at its rim (`.gx-disc` in `src/atlas.css`). Only the glow eases: the rim's alpha
+  changes with the zoom tier, so a transition on it would start about a thousand on every tier change. The glass is denser far out, where a disc is a
   few pixels and must read as a dot of colour, and thins close in (`DISC_GLASS`). A selected or current-step disc
   brightens and its glow swells. The role shows in the make: foundational adds a halo ring, a hybrid blends its two
   families, a revival is a dashed shell, a rising genre carries a pulsing ring. The legend key must match. The
@@ -174,7 +175,11 @@ them on the PR branch and reports back (as a PR comment) before merge:
    `node scripts/webkit-check.cjs <url> <outDir>` against both (`apt-get install -y webkit2gtk-driver xvfb` if
    `WebKitWebDriver` is missing). It must report `ok: true`; compare `peakMemoryMB` with `main` and look at its
    three screenshots. It is software-rendered desktop WebKit: it has no notch and no iOS memory limit, so say in
-   the report that it is not a phone, and for anything touching zoom, pan or layout ask the owner to try it.
+   the report that it is not a phone, and for anything touching zoom, pan or layout ask the owner to try it on the phone before it
+   is merged and say in the PR that this is still to do. Run one WebKit session at a time (two compete and the
+   memory figures stop being comparable; identical runs already differ by about 0.2GB), keep other servers off ports
+   4460–4489, which the script draws its driver port from, and stop only the processes you started: a `pkill` by
+   name also ends another agent's run.
 4. **In the browser** at both widths (the dev server is fine; use `npm run build && npx vite preview` for anything
    that might differ in production): search for each new or changed genre, select it, and check that
    its panel, predecessors and lit edges render. For UI changes, also exercise the touched interaction (pan,
