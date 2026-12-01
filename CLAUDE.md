@@ -128,7 +128,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
   offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does. Zoomed all the way
   out on a phone is that same framed view: after a pinch, a drag, the minus button or closing a sheet the map
-  settles back to the fit (`settleOut`). Not on desktop, not while a sheet, a journey card or the open legend is up, and not on a
+  settles back to the fit (`settleOut`). Not on desktop, not while a sheet, a journey card or the open legend is up, not while a family is focused, and not on a
   screen too short to hold the whole map, where the rest stays a pan away. `settleOut` works the fit out afresh
   (`fitCalc`): what `fitView` last left in `kMin` was computed under whatever stood on screen then, so anything
   keyed on it must be tried after a sheet or journey card has been shown, with the legend open (`clearances`

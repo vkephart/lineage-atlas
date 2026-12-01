@@ -740,13 +740,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   /** Zoomed all the way out on a phone is the whole map, so after a pinch, a drag, the minus button or closing a
    *  sheet it comes to rest where the fit frames it, not wherever the gesture left it (hard under the ruler, behind
    *  the controls). The fit is worked out afresh each time: what fitView last left behind was computed under
-   *  whatever stood on screen then. Not on desktop, not while a sheet or journey card is up, and not on a screen too
-   *  short for the whole map, where the rest of it is a pan away. */
+   *  whatever stood on screen then. Not on desktop, not while a sheet, a journey card or the open legend is up, not
+   *  while a family is focused (the map is framed on that family, and the whole-map fit would put it under the
+   *  "Focused" chip), and not on a screen too short for the whole map, where the rest of it is a pan away. */
   private settleOut(redraw = false) {
     if (!this.state.isMobile || this.overlayUp(this.state)) return false;
     const f = this.fitCalc(); if (!f) return false;
     this.kMin = Math.min(0.16, f.k); // the floor a fit left behind while something stood on screen may be too high or too low
-    if (!f.whole || this.view.k > f.k * 1.01) return false;
+    if (this.state.focusFam || !f.whole || this.view.k > f.k * 1.01) return false;
     this._stopGlide();
     // `redraw`: the caller has changed the view without drawing it (the minus button), so the move must be made
     // even when the view already reads as the fit
