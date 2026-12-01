@@ -88,6 +88,11 @@ const BAND_S = LOD_K.map((k, i) => (i === LOD_LAST ? 1 : Math.max(1, Math.round(
 /** Captions written on the map at their natural size (the notes on the stem and on the 1865 line) are only shown
  *  from this tier in; further out they would be a few unreadable pixels. */
 const LOD_NEAR_T = 6;
+/** The five antecedents are a set: all of them are named at every zoom, or the stem reads as three anonymous dots
+ *  and two named ones. Far out a name is drawn about seven times its world size next to the left edge of the map, so
+ *  a long one ("Renaissance Polyphony") is set on two lines, ROOT_NAME_W wide at most, and the discs stand ROOT_GAP
+ *  apart, which is what two lines at the farthest tier need to clear the disc below. */
+const ROOT_NAME_W = 96, ROOT_GAP = 320;
 /** How dense a disc's glass is at each tier: [colour at the lit top, colour at the rim, border]. Far out a disc is a
  *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so a
  *  crowd of discs does not turn into a wall of colour. (The disc sits on the ground colour: lines stop at its rim.) */
@@ -241,7 +246,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.declutter();
     this.famOrder.forEach((k) => { let sx = Infinity; this.GENRES.forEach((g) => { if (g.fam === k && !g._root) sx = Math.min(sx, g.x); }); this.famStart[k] = sx === Infinity ? this.MX0 : sx; });
     this.famOrder.forEach((k) => { let fy = Infinity; this.GENRES.forEach((g) => { if (g.fam === k && !g._root) fy = Math.min(fy, g.year); }); this.famYear[k] = fy; });
-    const mid = (this.FAM[this.famOrder[0]].y + this.FAM[this.famOrder[this.famOrder.length - 1]].y) / 2, gap = 250;
+    const mid = (this.FAM[this.famOrder[0]].y + this.FAM[this.famOrder[this.famOrder.length - 1]].y) / 2, gap = ROOT_GAP;
     const ry0 = mid - (roots.length - 1) * gap / 2;
     roots.forEach((g, i) => { g.x = this.RX; g.y = ry0 + i * gap; });
     this.rootSpan = { y0: ry0 - 150, y1: ry0 + (roots.length - 1) * gap + 120 };
@@ -333,7 +338,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.rank = {}; this.labelTier = {};
     const geo = order.map((g, i) => {
       this.rank[g.id] = i;
-      const r = this.nodeR(g), maxW = 2 * r + 150, est = g.name.length * 6.5 + 8, lines = Math.ceil(est / maxW);
+      const r = this.nodeR(g);
+      let maxW = 2 * r + 150, est = g.name.length * 6.5 + 8, lines = Math.ceil(est / maxW);
+      if (g._root) { // set on as many lines as ROOT_NAME_W makes of it; its width is that of the longest (about 6px a character)
+        let cur = 0, best = 0; lines = 1;
+        g.name.split(' ').forEach((wd) => { const l = wd.length * 6; if (cur && cur + 6 + l > ROOT_NAME_W - 8) { best = Math.max(best, cur); cur = l; lines++; } else cur = cur ? cur + 6 + l : l; });
+        est = maxW = Math.max(best, cur) + 2;
+      }
       const top = g.y - (2 * r + 8 + lines * 14 + 15) / 2; // the node container (disc, 8px gap, name + year) is centred on (g.x, g.y)
       const cy = top + r, c = r * 0.5;
       return { g, w: Math.min(est, maxW), nameH: lines * 14, ly: top + 2 * r + 8, disc: [g.x - r, top, g.x + r, top + 2 * r] as B, core: [g.x - c, cy - c, g.x + c, cy + c] as B };
@@ -342,7 +353,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // Rising genres stack above every other disc (see the node render): their pulsing ring is an animated layer, and
     // anything drawn over an animated layer has to become a layer of its own. On top, nothing is drawn over them.
     const rising: number[] = []; geo.forEach((n, i) => { if (n.g.role === 'rising') rising.push(i); });
-    const tier = geo.map(() => LOD_LAST);
+    const tier = geo.map((n) => (n.g._root ? 0 : LOD_LAST)); // the antecedents are named from the farthest tier (ROOT_NAME_W)
     // Lane labels: a family's name sits just left of its first genre, the stem's heading above its box. At each tier
     // they take the first spot (nearest first) that is clear of every disc, the stem, the names already showing and
     // each other, and that does not sit where a foundational genre's name goes; the names placed after keep off them.
@@ -357,7 +368,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const sc = LOD_S[t], yearH = sc <= LOD_YEAR_MAX_S ? 15 : 0;
       const box = (n: typeof geo[number]): B => [n.g.x - (n.w / 2 + 4) * sc, n.ly - sc, n.g.x + (n.w / 2 + 4) * sc, n.ly + (n.nameH + yearH + 3) * sc];
       const placed: { b: B; i: number }[] = [], cap = LOD_CAP[t] || geo.length;
-      geo.forEach((n, i) => { if (tier[i] < t || t === LOD_LAST) placed.push({ b: box(n), i }); });
+      geo.forEach((n, i) => { if (tier[i] < t || t === LOD_LAST || n.g._root) placed.push({ b: box(n), i }); });
 
       const bs = BAND_S[t], bh = BAND_H * bs, bw = (chars: number) => (chars * BAND_CW + 2) * bs;
       const bandFree = (b: B, own: boolean) => {
@@ -400,7 +411,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       if (t === LOD_LAST) break;
 
       geo.forEach((n, i) => {
-        if (tier[i] < t || i >= cap) return;
+        if (tier[i] < t || i >= cap || n.g._root) return;
         const b = box(n);
         if (b[0] < 8 || b[2] > this.WW - 8) return; // never run off the edge of the map
         for (let j = 0; j < i; j++) if (hit(b, geo[j].disc)) return;
@@ -821,7 +832,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // The whole map, centred in the room between the ruler and whatever stands at the bottom. A phone is narrower
     // than the map at the usual smallest zoom, so there the fit goes edge to edge and sets the smallest zoom itself.
     const mob = this.state.isMobile, c = this.clearances(r, mob), top = c.top + (mob ? 6 : 14), bottom = c.bottom + 12;
-    x0 = this.LBX - 24; x1 = mob ? this.WW - 8 : x1 + 150; y0 -= 150; y1 += 130;
+    // on a phone the left edge is where the antecedents' names end at the farthest tier (they are wider than the stem)
+    x0 = this.LBX - (mob ? 60 : 24); x1 = mob ? this.WW - 8 : x1 + 150; y0 -= 150; y1 += 130;
     const cw = x1 - x0, ch = y1 - y0, ah = Math.max(120, r.height - top - bottom);
     // Never below 0.105: under that, names and lane labels drop below 10px. On a short screen the map then runs
     // past the bottom controls rather than under the header, and the rest is a pan away.
@@ -1357,7 +1369,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                   <div className={discClass} onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ width: (2 * r) + 'px', height: (2 * r) + 'px', '--c': this.FAM[g.fam].rgb, '--c2': this.FAM[g.fam2 || g.fam].rgb } as React.CSSProperties}>
                     {(g.role === 'rising' || g.role === 'revival') && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: (g.role === 'revival' ? '1.5px dotted ' : '2px solid ') + hx, opacity: g.role === 'rising' ? 0.9 : 0.55, animation: g.role === 'rising' ? 'gxpulse 2.6s ease-out infinite' : 'none', pointerEvents: 'none' }}></div>}
                   </div>
-                  <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (2 * r + 150) + 'px', padding: '0 4px' }}>
+                  <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (g._root ? ROOT_NAME_W : 2 * r + 150) + 'px', padding: '0 4px' }}>
                     <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 600, color: isSel ? '#ffffff' : (dim ? '#7e786d' : '#ebe8e2'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
                     <div className="gx-ny" style={{ fontVariantNumeric: 'tabular-nums', fontSize: '10.5px', fontWeight: 500, color: g.role === 'rising' ? hx : (dim ? '#5c5850' : '#9a958b'), marginTop: '2px', transition: 'color .4s', textShadow: LABEL_HALO }}>{g.role === 'rising' ? (this.fmtYear(g.year) + ' · rising') : this.fmtYear(g.year)}</div>
                   </div>
