@@ -773,24 +773,29 @@ export class Atlas extends React.Component<Record<string, never>, State> {
    *  the screen by exactly the height of the top inset and the strip below stays empty (the owner's phone: an 812pt
    *  page on an 874pt screen with a 62pt inset), which leaves the map no room. Only where exactly that is measured
    *  is the page made as tall as the screen, and it is kept that way only if the engine then counts the bottom of
-   *  the screen as part of the page. Everywhere else (Safari, Android, desktop, an iOS that lays it out right) this
-   *  does nothing. It cannot be reproduced off the phone: a change here needs the owner to try it. */
+   *  the screen as part of the page. On the owner's phone it is not: the page stays short. Its bottom edge is then
+   *  the top inset's height above the screen's, well clear of the home indicator, so the room the phone rules keep
+   *  for the indicator (--sb, the bottom inset) is given back to the map and the controls stand lower. Everywhere
+   *  else (Safari, Android, desktop, an iOS that lays it out right) this does nothing. It cannot be reproduced off
+   *  the phone: a change here needs the owner to try it. */
   private syncAppHeight() {
     const root = this.rootRef.current; if (!root) return;
     const html = document.documentElement;
     const clear = () => { root.style.removeProperty('height'); html.style.removeProperty('min-height'); this._tall = false; };
-    clear();
+    clear(); root.style.removeProperty('--sb');
     if ((navigator as any).standalone !== true || window.innerHeight <= window.innerWidth) return;
     if (!this._insetProbe) {
       const d = this._insetProbe = document.createElement('div');
       d.style.cssText = 'position:fixed;left:0;top:0;width:0;height:env(safe-area-inset-top,0px);visibility:hidden;pointer-events:none;';
       document.body.appendChild(d);
     }
-    const full = window.screen.height, inset = this._insetProbe.offsetHeight;
-    if (inset < 1 || Math.abs(full - root.getBoundingClientRect().height - inset) > 2) return;
+    const full = window.screen.height, inset = this._insetProbe.offsetHeight, short = full - root.getBoundingClientRect().height;
+    if (inset < 1 || Math.abs(short - inset) > 2) return;
     html.style.setProperty('min-height', full + 'px'); root.style.setProperty('height', full + 'px', 'important');
     const el = document.elementFromPoint(window.innerWidth / 2, full - 3);
-    if (!el || !root.contains(el)) clear(); else this._tall = true;
+    if (el && root.contains(el)) { this._tall = true; return; }
+    clear();
+    root.style.setProperty('--sb', 'max(0px, calc(env(safe-area-inset-bottom, 0px) - ' + Math.round(short) + 'px))');
   }
   /** If the engine's own page height stayed short after all, the taller document could scroll under the fixed
    *  root: put it back. */
@@ -1006,6 +1011,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   // ── lifecycle: pointer / wheel / gesture plumbing ────────────────────────
   componentDidMount() {
+    this.syncAppHeight(); // before the first paint, so the bottom controls do not start in one place and move
     this.ensureData();
     const vp = this.viewportRef.current!;
     this._onDown = (e) => {
