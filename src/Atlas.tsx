@@ -89,8 +89,8 @@ const BAND_S = LOD_K.map((k, i) => (i === LOD_LAST ? 1 : Math.max(1, Math.round(
  *  from this tier in; further out they would be a few unreadable pixels. */
 const LOD_NEAR_T = 6;
 /** How dense a disc's glass is at each tier: [colour at the lit top, colour at the rim, border]. Far out a disc is a
- *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so the
- *  lines behind it show through and a crowd of discs does not turn into a wall of colour. */
+ *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so a
+ *  crowd of discs does not turn into a wall of colour. (The disc sits on the ground colour: lines stop at its rim.) */
 const DISC_GLASS = [[0.96, 0.6, 0.9], [0.93, 0.5, 0.86], [0.88, 0.4, 0.82], [0.82, 0.3, 0.76], [0.76, 0.22, 0.7], [0.7, 0.16, 0.66], [0.66, 0.13, 0.62], [0.62, 0.11, 0.6]];
 const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
 const LOD_CSS = LOD_K.map((_, t) => {
@@ -732,17 +732,26 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   /** The smallest zoom: 0.16, or less where the whole-map fit needs less (a phone, a short window). Set in fitView. */
   kMin = 0.16;
-  /** The zoom of the last whole-map fit. Where it is also the smallest zoom (a phone), zooming all the way out
-   *  ends on the fitted view: see settleOut. */
-  private _fitK = 0;
-  private _fitWhole = false;
   private _insetProbe: HTMLElement | null = null;
-  /** Zoomed all the way out on a phone is the whole map, so after a pinch, a drag or the minus button it comes to
-   *  rest where the fit frames it, not wherever the gesture left it (hard under the ruler, behind the controls).
-   *  Not on a screen too short for the whole map: there the rest of it is a pan away. */
+  private _tall = false;
+  /** A sheet or a journey card is up: the map is framed for that, and the whole-map settle keeps out of it. */
+  private overlayUp(s: State) { return !!(s.selectedNodeId || s.selectedEdgeId || (s.mode === 'journey' && s.activeJourney)); }
+  /** Zoomed all the way out on a phone is the whole map, so after a pinch, a drag, the minus button or closing a
+   *  sheet it comes to rest where the fit frames it, not wherever the gesture left it (hard under the ruler, behind
+   *  the controls). The fit is worked out afresh each time: what fitView last left behind was computed under
+   *  whatever stood on screen then. Not on desktop, not while a sheet or journey card is up, and not on a screen too
+   *  short for the whole map, where the rest of it is a pan away. */
   private settleOut() {
-    if (!this._fitWhole || this._fitK > this.kMin + 1e-6 || this.view.k > this.kMin * 1.01) return false; // a map that does not fit must stay pannable
+    if (!this.state.isMobile || this.overlayUp(this.state)) return false;
+    const f = this.fitCalc(); if (!f || !f.whole || this.view.k > f.k * 1.01) return false;
+    if (Math.abs(this.view.k - f.k) < 1e-4 && Math.abs(this.view.x - f.x) < 0.5 && Math.abs(this.view.y - f.y) < 0.5) return false;
     this._stopGlide(); this.fitView(true); return true;
+  }
+  /** A drag or pinch that starts while an animated move is still running takes hold of the map where it is drawn,
+   *  not where the move was heading (which made it jump). */
+  private grab() {
+    if (this._animUntil <= performance.now()) return;
+    const v = this._renderedView(); this.view = { x: v.x, y: v.y, k: v.k }; this._animUntil = 0; this.applyTransform(false);
   }
   /** An iPhone home-screen app with a translucent status bar is laid out short: the page ends above the bottom of
    *  the screen by exactly the height of the top inset and the strip below stays empty (the owner's phone: an 812pt
@@ -753,7 +762,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   private syncAppHeight() {
     const root = this.rootRef.current; if (!root) return;
     const html = document.documentElement;
-    const clear = () => { root.style.removeProperty('height'); html.style.removeProperty('min-height'); };
+    const clear = () => { root.style.removeProperty('height'); html.style.removeProperty('min-height'); this._tall = false; };
     clear();
     if ((navigator as any).standalone !== true || window.innerHeight <= window.innerWidth) return;
     if (!this._insetProbe) {
@@ -765,8 +774,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (inset < 1 || Math.abs(full - root.getBoundingClientRect().height - inset) > 2) return;
     html.style.setProperty('min-height', full + 'px'); root.style.setProperty('height', full + 'px', 'important');
     const el = document.elementFromPoint(window.innerWidth / 2, full - 3);
-    if (!el || !root.contains(el)) clear();
+    if (!el || !root.contains(el)) clear(); else this._tall = true;
   }
+  /** If the engine's own page height stayed short after all, the taller document could scroll under the fixed
+   *  root: put it back. */
+  private _onScroll = () => { if (this._tall && (window.scrollY || document.documentElement.scrollTop)) window.scrollTo(0, 0); };
   /** How far the header band (to the ruler's rule) and the bottom overlays (slider, journey card, sheet, and on a
    *  phone the legend that stands on the slider) reach into the viewport. */
   private clearances(r: DOMRect, withLegend = false) {
@@ -779,8 +791,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     });
     return { top, bottom };
   }
-  fitView(animated: boolean) {
-    const vp = this.viewportRef.current; if (!vp || !this.GENRES.length) return;
+  /** The whole-map fit for what stands on screen now; `whole` is false where the screen is too short to hold it. */
+  private fitCalc() {
+    const vp = this.viewportRef.current; if (!vp || !this.GENRES.length) return null;
     const r = vp.getBoundingClientRect();
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
     this.GENRES.forEach((g) => { x0 = Math.min(x0, g.x); y0 = Math.min(y0, g.y); x1 = Math.max(x1, g.x); y1 = Math.max(y1, g.y); });
@@ -792,8 +805,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // Never below 0.105: under that, names and lane labels drop below 10px. On a short screen the map then runs
     // past the bottom controls rather than under the header, and the rest is a pan away.
     const k = Math.max(0.105, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
-    this.kMin = Math.min(0.16, k); this._fitK = k; this._fitWhole = ch * k - ah <= 130 * k + 1; // short only by the blank margin under the lowest disc
-    this.view = { x: (r.width - cw * k) / 2 - x0 * k, y: top + Math.max(0, (ah - ch * k) / 2) - y0 * k, k };
+    // whole: short at most by the blank margin under the lowest disc
+    return { x: (r.width - cw * k) / 2 - x0 * k, y: top + Math.max(0, (ah - ch * k) / 2) - y0 * k, k, whole: ch * k - ah <= 130 * k + 1 };
+  }
+  fitView(animated: boolean) {
+    const f = this.fitCalc(); if (!f) return;
+    this.kMin = Math.min(0.16, f.k);
+    this.view = { x: f.x, y: f.y, k: f.k };
     this.applyTransform(animated);
   }
 
@@ -1000,7 +1018,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         const dist = Math.hypot(a.x - b.x, a.y - b.y); if (dist < 1) return;
         const r = vp.getBoundingClientRect();
         const midX = (a.x + b.x) / 2 - r.left, midY = (a.y + b.y) / 2 - r.top;
-        if (!this._pinch) { this._pinch = { dist, k: this.view.k, vx: this.view.x, vy: this.view.y }; this._setPerf(true, true); return; }
+        if (!this._pinch) { this.grab(); this._pinch = { dist, k: this.view.k, vx: this.view.x, vy: this.view.y }; this._setPerf(true, true); return; }
         const nk = Math.min(this.KMAX, Math.max(Math.min(0.12, this.kMin), this._pinch.k * (dist / this._pinch.dist)));
         const wx = (midX - this._pinch.vx) / this._pinch.k, wy = (midY - this._pinch.vy) / this._pinch.k;
         this.view = { x: midX - wx * nk, y: midY - wy * nk, k: nk }; this.applyTransform(false);
@@ -1011,6 +1029,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const thresh = e.pointerType === 'mouse' ? 4 : 7;
       if (!this._moved && Math.abs(dx) + Math.abs(dy) > thresh) {
         this._moved = true; this._suppressClick = true;
+        if (this._animUntil > performance.now()) { this.grab(); this._start.vx = this.view.x - dx; this._start.vy = this.view.y - dy; }
         // plain pans need no perf mode any more: the node layer is compositor-moved and the edges are blitted from cache
         const w0 = this.worldRef.current; if (w0) w0.style.pointerEvents = 'none';
       }
@@ -1020,6 +1039,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         this._vel = { x: this._vel.x * 0.7 + vx * 0.3, y: this._vel.y * 0.7 + vy * 0.3 };
         this._last = { x: e.clientX, y: e.clientY, t };
       }
+      if (!this._moved && this._animUntil > performance.now()) return; // a touch that has not become a drag leaves a running move alone
       this.view.x = this._start.vx + dx; this.view.y = this._start.vy + dy; this.applyTransform(false);
     };
     this._onUp = (e) => {
@@ -1070,7 +1090,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       delete this._ptrs[e.pointerId]; if (this._pinch) { this._pinch = null; this.setLod(false); }
       const ids = Object.keys(this._ptrs);
       if (ids.length === 1) { const rem = this._ptrs[ids[0]]; this.dragging = true; this._moved = true; this._start = { x: rem.x, y: rem.y, vx: this.view.x, vy: this.view.y }; }
-      else if (ids.length === 0) { this.dragging = false; this._moved = true; vp.style.cursor = 'grab'; const w2 = this.worldRef.current; if (w2) w2.style.pointerEvents = ''; this._setPerf(false); }
+      else if (ids.length === 0) { this.dragging = false; this._moved = true; vp.style.cursor = 'grab'; const w2 = this.worldRef.current; if (w2) w2.style.pointerEvents = ''; this._setPerf(false); this.settleOut(); }
     };
     window.addEventListener('pointercancel', this._onCancel);
     vp.addEventListener('wheel', this._onWheel, { passive: false });
@@ -1086,6 +1106,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
     this._onResize = () => { const m = window.innerWidth <= 720, refit = () => requestAnimationFrame(() => { this.syncAppHeight(); this.homeView(false); }); if (m !== this.state.isMobile) this.setState({ isMobile: m }, refit); else refit(); }; // refit only once the layout for the new width is in place
     window.addEventListener('resize', this._onResize);
+    window.addEventListener('scroll', this._onScroll, { passive: true });
     this._onFs = () => { const d: any = document; this.setState({ isFs: !!(d.fullscreenElement || d.webkitFullscreenElement) }); requestAnimationFrame(() => { this.fitView(false); }); };
     document.addEventListener('fullscreenchange', this._onFs);
     document.addEventListener('webkitfullscreenchange', this._onFs);
@@ -1113,8 +1134,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (typeof ResizeObserver !== 'undefined') { if (!this._peekRO) this._peekRO = new ResizeObserver(write); this._peekRO.observe(el); }
   }
 
-  componentDidUpdate() {
+  componentDidUpdate(_p: unknown, prev: State) {
     this.syncPeek();
+    if (this.state.isMobile && this.overlayUp(prev) && !this.overlayUp(this.state)) requestAnimationFrame(() => { this.settleOut(); });
     if (this._ready && !this._fitDone) { this.doFit(); return; }
     const w = this.worldRef.current;
     if (w && !w.style.transform) { this.applyTransform(false); }
@@ -1132,7 +1154,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     window.removeEventListener('pointermove', this._onMove);
     window.removeEventListener('pointerup', this._onUp);
     window.removeEventListener('pointercancel', this._onCancel);
-    window.removeEventListener('resize', this._onResize);
+    window.removeEventListener('resize', this._onResize); window.removeEventListener('scroll', this._onScroll);
     document.removeEventListener('fullscreenchange', this._onFs);
     document.removeEventListener('webkitfullscreenchange', this._onFs);
     ['gesturestart', 'gesturechange', 'gestureend'].forEach((n) => { document.removeEventListener(n, this._onGesture); });
