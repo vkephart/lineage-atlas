@@ -125,7 +125,14 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 - A phone lands on the whole map, edge to edge, between the ruler and the bottom controls (`fitView`, which also
   sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
   ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
-  offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does.
+  offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does. Zoomed all the way
+  out on a phone is that same framed view: after a pinch, a drag or the minus button the map settles back to the
+  fit (`settleOut`), except on a screen too short to hold the whole map, where the rest stays a pan away.
+- The owner runs the atlas from the iPhone home screen. There iOS lays the page out short of the screen by the
+  height of the top inset (812pt of 874pt on their phone) and leaves the strip at the bottom empty. `syncAppHeight`
+  makes the page as tall as the screen only where it measures exactly that, and undoes it if the engine does not
+  then count the bottom of the screen as part of the page. No emulator or desktop WebKit has this mode: a change to
+  it, or to how the root is sized, can only be confirmed on the phone.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
   genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
   simple pattern, and render it with a short and a long genre name before adding it.
