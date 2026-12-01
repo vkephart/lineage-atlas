@@ -144,8 +144,10 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   it stays focused, and it takes the next tap away to let the focus go (the owner's expectation; it used to drop
   the focus and leave the legend open). While the view is still the one the focus made, putting the legend away
   frames the family again for the room that frees, and letting the focus go returns the map to where it was before
-  the focus; once the user has moved the map, neither happens (`followFocus`). On desktop the legend is a standing
-  panel and a click on the map leaves it alone.
+  the focus; once the user has moved the map, neither happens (`followFocus`). On a wider screen (desktop, a tablet)
+  the legend is a standing panel, open from the start: a click on the map leaves it alone until a family is focused,
+  and then puts it away in the same two steps (the owner expected that on an iPad). The focus chip and the
+  breadcrumb stand under the ruler at every width: in the header row the toolbar lay over them on an iPad.
 - The owner runs the atlas from the iPhone home screen. There iOS lays the page out short of the screen by the
   height of the top inset (812pt of 874pt on their phone) and leaves the strip at the bottom empty. `syncAppHeight`
   makes the page as tall as the screen only where it measures exactly that, and undoes it if the engine does not

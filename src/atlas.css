@@ -18,6 +18,10 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
    as it already did at those widths with no panel open. */
 @media (min-width:721px){ .gx-ctrl,.gx-slider{transition:right .25s cubic-bezier(.22,.61,.36,1),bottom .25s cubic-bezier(.22,.61,.36,1),left .25s cubic-bezier(.22,.61,.36,1),width .25s cubic-bezier(.22,.61,.36,1);} }
 .gx-side .gx-ctrl{right:434px !important;bottom:156px !important;}
+/* The focus chip and the breadcrumb stand under the ruler, centred on the map (their top is set inline from --rt and
+   --rh). They used to stand in the header row at the centre of the screen, where on anything narrower than about
+   1500px the toolbar lay over them (the owner's iPad). With the side panel open the map's centre is further left. */
+.gx-side .gx-crumb, .gx-side .gx-focus{left:calc((100% - 408px) / 2) !important;}
 .gx-side .gx-slider{left:calc(50vw - 109px) !important;width:clamp(360px, calc(100vw - 770px), 640px) !important;}
 
 /* perf degrade while a pinch is live: node glows are what blow the iOS tile re-raster budget when the scale changes */
