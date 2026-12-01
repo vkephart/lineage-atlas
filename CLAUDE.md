@@ -19,6 +19,8 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `src/data/types.ts` | TypeScript types for every data record. |
 | `scripts/validate-data.ts` | Data integrity check. `npm run validate`. Runs in CI and before every build. |
 | `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + edits) to `data/`. |
+| `scripts/check-layout.cjs` | Layout regression check in Chromium (see *Verifying a pull request*). |
+| `scripts/webkit-check.cjs` | Runs the atlas in WebKit, iPhone Safari's engine family, and exercises zooming. |
 | `design-handoff/` | The original Claude Design export (prototype HTML, dataset, 50 chat transcripts). Reference only; never edited. |
 
 ## Commands
@@ -90,12 +92,17 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 - Family colours live in `data/families.json`; do not add new colours ad hoc. The nine were chosen so that rows
   that touch are far apart for normal and colour-blind vision. Before changing one, check the set in row order
   against the lightness band, chroma floor, neighbour separation (OKLab ΔE ≥ 15) and protan/deutan separation (≥ 8).
-- Nodes are luminous orbs: a lit sphere in the family colour with a soft glow that swells when the genre is
-  selected or is the current journey step (the owner tried flat discs and found them too plain). The role shows in
-  the make: foundational adds a halo ring, a hybrid blends its two families, a revival is a dashed shell, a rising
-  genre carries a pulsing ring. The legend key must match.
+- Nodes are tinted glass, not solid balls: a disc lit from above in the family colour, thin rim, soft glow, with
+  the lines behind showing through (`.gx-disc` in `src/atlas.css`). The glass is denser far out, where a disc is a
+  few pixels and must read as a dot of colour, and thins close in (`DISC_GLASS`). A selected or current-step disc
+  brightens and its glow swells. The role shows in the make: foundational adds a halo ring, a hybrid blends its two
+  families, a revival is a dashed shell, a rising genre carries a pulsing ring. The legend key must match. The
+  owner rejected both flat discs ("very basic") and opaque glossy balls ("janky"); keep the restraint.
 - Each genre's strongest parent link (the trunk) is drawn at rest so the lineage reads without selecting anything;
-  every other edge stays a faint trace until a selection, hover, journey or focus lights it.
+  every other edge stays a faint trace until a selection, hover, journey or focus lights it. A resting trunk is a
+  guide: it thins and fades as you zoom in (`restFade` in `drawEdges`), so close up the discs and names are not
+  sitting on a mat of cables. Loudness is the thing to watch in this design: when everything is bright and heavy at
+  once (solid discs, thick lines, bold names) it reads as crowded and cheap.
 - Genre names are drawn by zoom tier (`LOD_K` in `src/Atlas.tsx`): they keep a readable screen size at every zoom,
   landmarks are named first, and `computeLod` guarantees no two shown names overlap. The time ruler is pinned to
   the viewport and follows the map (`syncRuler`); the header band behind the title, toolbar and ruler is solid, so
@@ -104,14 +111,17 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   tiers: one word far out ("Soul"), spelled out close in ("Soul Lineage"), placed by `computeLod` clear of discs
   and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size
   nobody can read: scale it by tier or hide it (`.gx-near` hides the natural-size captions until they are legible).
-- Zooming must stay as cheap as panning on an iPhone, and this cannot be checked in Chromium: iPhone Safari
-  re-rasterises the map layer on every zoom step. After the redesign the page crashed on the owner's phone when
-  zooming; the cause was never confirmed on a device, so everything the redesign added to the zoom path was
-  removed. Keep it that way: names and lane labels switch tier in one step with no CSS transition, a name the
-  tier hides is `visibility:hidden` (not `opacity:0`, which is still painted), and text on the map never carries a
-  blurred shadow (`LABEL_HALO` is a hard outline). While a pinch is live (`.gx-perf`) the node glows, gradients,
-  text outlines and pulse animation are all dropped. Anything that changes what is drawn during a zoom should be
-  tried on a real iPhone before it reaches `main`; say so in the pull request when it has not been.
+- Zooming must stay cheap on an iPhone, and Chromium cannot tell you whether it is: iPhone Safari re-rasterises
+  the map layer on every zoom step. The first redesign crashed the page on the owner's phone when zooming; in
+  WebKit that build peaked at about 2.1GB against 1.5GB before it (`scripts/webkit-check.cjs`). The rules that
+  came out of that: names and lane labels switch tier in one step with no CSS transition; a name the tier hides is
+  `visibility:hidden` (not `opacity:0`, which is still painted); text on the map never carries a blurred shadow
+  (`LABEL_HALO` is a hard outline); rising genres stack above every other disc, so nothing is drawn over their
+  animated ring and forced into a layer of its own.
+- Nothing may visibly change state because a gesture started. While a pinch is live (`.gx-perf`) the disc glows
+  are dropped and the pulse is paused, as they always were, and that is all: names stay at their tier's size
+  (tiers switch live during the pinch) and discs keep their glass. Flattening the discs or letting names ride the
+  zoom and snap back on release was tried and read as jank.
 - A phone lands on the whole map, edge to edge, between the ruler and the bottom controls (`fitView`, which also
   sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
   ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
@@ -150,13 +160,19 @@ them on the PR branch and reports back (as a PR comment) before merge:
    node scripts/check-layout.cjs compare /tmp/before.json /tmp/after.json
    ```
    It fails on any new overlapping node pair at desktop (1440px) or phone (390px) width and lists displaced nodes
-   for review. Its screenshots show only the initial fitted view, so new nodes are checked in step 3. Stop the
+   for review. Its screenshots show only the initial fitted view, so new nodes are checked in step 4. Stop the
    servers and `git worktree remove --force /tmp/verify-main` afterwards.
-3. **In the browser** at both widths (the dev server is fine; use `npm run build && npx vite preview` for anything
+3. **In WebKit.** The owner uses the atlas on an iPhone, and Chromium has passed changes that broke there. Build
+   the branch and `main` (`npx vite build --base=./`), serve each with `npx vite preview`, and run
+   `node scripts/webkit-check.cjs <url> <outDir>` against both (`apt-get install -y webkit2gtk-driver xvfb` if
+   `WebKitWebDriver` is missing). It must report `ok: true`; compare `peakMemoryMB` with `main` and look at its
+   three screenshots. It is software-rendered desktop WebKit: it has no notch and no iOS memory limit, so say in
+   the report that it is not a phone, and for anything touching zoom, pan or layout ask the owner to try it.
+4. **In the browser** at both widths (the dev server is fine; use `npm run build && npx vite preview` for anything
    that might differ in production): search for each new or changed genre, select it, and check that
    its panel, predecessors and lit edges render. For UI changes, also exercise the touched interaction (pan,
    pinch, journeys).
-4. **Data review**: each new genre follows *Adding or changing a genre* and *Editorial tone*. Check the
+5. **Data review**: each new genre follows *Adding or changing a genre* and *Editorial tone*. Check the
    date is the first canonical record, there are exactly 3 tracks, the edges are plausible with no duplicate
    `from`/`to`, and the artist-index entries are correct. Spot-check facts by search, and flag anything doubtful
    rather than silently fixing it.
