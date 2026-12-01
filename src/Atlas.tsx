@@ -1194,7 +1194,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this._onTm = (e) => { const te = e as TouchEvent & { scale?: number }; if (te.scale !== undefined && te.scale !== 1) e.preventDefault(); };
     vp.addEventListener('touchmove', this._onTm, { passive: false });
 
-    this._onResize = () => { const m = window.innerWidth <= 720, refit = () => requestAnimationFrame(() => { this.syncAppHeight(); this.homeView(false); }); if (m !== this.state.isMobile) this.setState({ isMobile: m }, refit); else refit(); }; // refit only once the layout for the new width is in place
+    this._onResize = () => { const m = window.innerWidth <= 720, refit = () => requestAnimationFrame(() => { this.syncAppHeight(); this.homeView(false); }); if (m !== this.state.isMobile) this.setState({ isMobile: m }, refit); else { this.forceUpdate(); refit(); } }; // (the header is laid out from the width at render: see headTight) // refit only once the layout for the new width is in place
     window.addEventListener('resize', this._onResize);
     window.addEventListener('scroll', this._onScroll, { passive: true });
     this._onFs = () => { const d: any = document; this.setState({ isFs: !!(d.fullscreenElement || d.webkitFullscreenElement) }); requestAnimationFrame(() => { this.fitView(false); }); };
@@ -1228,6 +1228,10 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.syncPeek();
     if (this.state.isMobile && this.overlayUp(prev) && !this.overlayUp(this.state)) requestAnimationFrame(() => { this.settleOut(); });
     this.followFocus(prev);
+    // a lineage trail too long for its room scrolls sideways (.gx-crumb): show its newest step, not its first
+    if (prev.breadcrumb !== this.state.breadcrumb || prev.selectedNodeId !== this.state.selectedNodeId || prev.focusFam !== this.state.focusFam) {
+      const c = this.rootRef.current && this.rootRef.current.querySelector('.gx-crumb'); if (c) c.scrollLeft = c.scrollWidth;
+    }
     if (this._ready && !this._fitDone) { this.doFit(); return; }
     const w = this.worldRef.current;
     if (w && !w.style.transform) { this.applyTransform(false); }
@@ -1282,7 +1286,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const visCount = this.GENRES.filter((g) => g._root || g.year <= year).length;
     const sel = s.selectedNodeId ? this.byId[s.selectedNodeId] : null;
     const selEdge = s.selectedEdgeId ? this.EDGES.find((x) => x._i === s.selectedEdgeId) : null;
-    const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-sheet' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-side' : '') + ((s.isMobile && s.mode === 'journey' && s.activeJourney) ? ' gx-jour' : '');
+    // The header on a wide screen: the title on the left, the toolbar on the right, and with a genre or a link open
+    // the side panel takes 408px off the right, so the toolbar stands left of it (the panel used to lie over it). How
+    // much the header gives up depends on the width that leaves: 0 nothing; 1 the toolbar's buttons lose their words
+    // and the search box narrows; 2 the title also goes onto two lines; 3 the title goes (a tablet held upright with
+    // the panel open has room for the toolbar or the title, and the toolbar is the one that does something).
+    const headW = s.isMobile ? 0 : window.innerWidth - ((s.selectedNodeId || s.selectedEdgeId) ? 408 : 0);
+    const headTight = s.isMobile ? 0 : headW >= 940 ? 0 : headW >= 716 ? 1 : headW >= 530 ? 2 : 3; // what each needs, with 20px between title and toolbar
+    const iconsOnly = s.isMobile || headTight > 0;
+    const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-sheet' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-side' : '') + ((s.isMobile && s.mode === 'journey' && s.activeJourney) ? ' gx-jour' : '') + (headTight ? ' gx-hc gx-hc' + headTight : '');
     const subtitle = s.bridgeMode ? 'Cross-family bridges' : (s.focusFam ? this.FAM[s.focusFam].label : 'How genres descend from one another · 1865 to now');
     const q = s.query.trim().toLowerCase();
     const rs = this.rootSpan;
@@ -1460,7 +1472,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         {/* top bar: search + mode buttons */}
         <div data-ui="" className="gx-top" style={css('position:absolute;top:20px;right:26px;z-index:24;display:flex;gap:10px;')}>
           <div className="gx-search" style={css('position:relative;')}>
-            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder={s.isMobile ? 'Search' : 'Search genres or artists…'} aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
+            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder={iconsOnly ? 'Search' : 'Search genres or artists…'} aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
             {q.length > 0 && (
               <>
                 <button onClick={() => this.setState({ query: '' })} className="hv-white" aria-label="Clear search" style={css('position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:#9a958b;font-size:12px;cursor:pointer;line-height:1;padding:4px;')}>✕</button>
@@ -1479,9 +1491,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               </>
             )}
           </div>
-          <button onClick={() => this.setState((p) => ({ showPaths: !p.showPaths } as State))} className="hv-bg10" style={btnStyle}><span style={{ opacity: .7 }}>◇</span>{s.isMobile ? '' : ' Guided Paths'}</button>
-          <button onClick={() => this.toggleBridges()} className={s.bridgeMode ? '' : 'hv-bg10'} aria-label="Cross-family bridges" aria-pressed={s.bridgeMode} style={s.bridgeMode ? btnOnStyle : btnStyle}>{BRIDGE_ICON}{s.isMobile ? '' : ' Bridges'}</button>
-          <button onClick={() => this.resetView()} className="hv-bg10" style={css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;")}>{s.isMobile ? '↺' : 'Reset'}</button>
+          <button onClick={() => this.setState((p) => ({ showPaths: !p.showPaths } as State))} className="hv-bg10" aria-label="Guided paths" style={btnStyle}><span style={{ opacity: .7 }}>◇</span>{iconsOnly ? '' : ' Guided Paths'}</button>
+          <button onClick={() => this.toggleBridges()} className={s.bridgeMode ? '' : 'hv-bg10'} aria-label="Cross-family bridges" aria-pressed={s.bridgeMode} style={s.bridgeMode ? btnOnStyle : btnStyle}>{BRIDGE_ICON}{iconsOnly ? '' : ' Bridges'}</button>
+          <button onClick={() => this.resetView()} className="hv-bg10" style={css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#e5e2dc;border-radius:9px;cursor:pointer;")} aria-label="Reset">{iconsOnly ? '↺' : 'Reset'}</button>
         </div>
 
         {/* guided paths list */}
@@ -1499,7 +1511,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* breadcrumb */}
         {!inJourney && !s.bridgeMode && !s.focusFam && s.breadcrumb.length > 0 && ( /* not with the focus chip: they stand in the same place */
-          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:calc(var(--rt) + var(--rh) + 12px);left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;overflow:hidden;')}>
+          <div data-ui="" className="gx-crumb" style={css('position:absolute;top:calc(var(--rt) + var(--rh) + 12px);left:50%;transform:translateX(-50%);z-index:18;display:flex;align-items:center;gap:6px;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:7px 15px;max-width:54vw;')}>
             <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;margin-right:3px;text-transform:uppercase;")}>LINEAGE</span>
             {s.breadcrumb.map((id, i) => (
               <React.Fragment key={id + i}>
