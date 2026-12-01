@@ -56,8 +56,14 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 
 /* Header band and time ruler: pinned to the viewport, never interactive, below the title and toolbar. The band is
    solid down to the ruler's rule, so the map never shows through the title, toolbar or years. --rt / --rh are the
-   ruler's top and height; the phone and immersive rules below move them (and the band follows). */
-.gx-root{--rt:74px;--rh:34px;}
+   ruler's top and height; the phone and immersive rules below move them (and the band follows).
+   --st is where the page's own top starts. Under a status bar the page runs beneath (a home-screen app on an iPhone)
+   that is not the safe-area inset but some way below it: iOS blurs and dims whatever the page draws in a band that
+   reaches about 32pt under the inset, measured on the owner's phone, where the first line of the title and the top
+   of the toolbar were smeared. So wherever there is an inset at all, --st is 24px below it, and the phone rules add
+   their own 9-10px. Anything placed from the top of the screen is placed from --st. No emulator draws that band:
+   scripts can only check that nothing sits above inset + 32px. */
+.gx-root{--rt:74px;--rh:34px;--st:calc(env(safe-area-inset-top, 0px) + min(env(safe-area-inset-top, 0px) * 100, 24px));}
 .gx-scrim{position:absolute;left:0;right:0;top:0;height:calc(var(--rt) + var(--rh));z-index:11;pointer-events:none;background:#0e0d0c;}
 .gx-ruler{position:absolute;left:0;right:0;top:var(--rt);height:var(--rh);z-index:12;pointer-events:none;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.14);}
 .gx-tick{position:absolute;left:0;top:0;height:100%;width:0;will-change:transform;transition:opacity .3s;}
@@ -101,21 +107,22 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-title-main{ font-size:clamp(13px, calc((100vw - 272px) / 7.1), 18px) !important; }
   .gx-title-main span{ display:block; white-space:nowrap; }
   .gx-title-sub{ display:none !important; }
-  .gx-root{ --rt:calc(env(safe-area-inset-top, 0px) + 62px); --rh:30px; }
+  .gx-root{ --rt:calc(var(--st) + 50px); --rh:26px; }
   .gx-tick span{ font-size:14px; }
-  .gx-title-wrap{ top:calc(env(safe-area-inset-top, 0px) + 12px) !important; left:14px !important; }
-  .gx-top{ top:calc(env(safe-area-inset-top, 0px) + 10px) !important; right:12px !important; gap:6px !important; }
+  .gx-title-wrap{ top:calc(var(--st) + 9px) !important; left:14px !important; }
+  .gx-top{ top:calc(var(--st) + 10px) !important; right:12px !important; gap:6px !important; }
   .gx-top button{ font-size:11px !important; padding:8px 9px !important; }
   .gx-search input{ width:clamp(92px, 30vw, 118px) !important; font-size:16px !important; padding:7px 26px 7px 10px !important; }
   .gx-search input{ background:#1a1916 !important; backdrop-filter:none !important; }
   .gx-search input:focus{ width:172px !important; background:#1a1916 !important; }
   .gx-top button{ background:#1a1916 !important; }
-  .gx-srch-dd{ position:fixed !important; left:12px !important; right:12px !important; top:calc(env(safe-area-inset-top, 0px) + 56px) !important; width:auto !important; max-height:46vh !important; }
+  .gx-srch-dd{ position:fixed !important; left:12px !important; right:12px !important; top:calc(var(--st) + 50px) !important; width:auto !important; max-height:46vh !important; }
+  .gx-paths{ top:calc(var(--st) + 50px) !important; left:12px !important; right:12px !important; width:auto !important; max-height:calc(100dvh - var(--st) - env(safe-area-inset-bottom, 0px) - 80px) !important; }
   .gx-panel{ top:auto !important; bottom:0 !important; left:0 !important; right:0 !important; width:auto !important; height:60vh !important; border-left:none !important; border-top:1px solid rgba(255,255,255,.12) !important; border-radius:20px 20px 0 0 !important; box-shadow:0 -24px 70px rgba(0,0,0,.55) !important; }
   /* The year slider is 107px tall and sits 14px above the safe area. The legend and the zoom buttons stand on it in
      one row, so neither covers the map's edge. With a sheet or a journey card up, the buttons ride above that
      instead (--peek-h is its measured height, see syncPeek) and the legend steps aside. */
-  .gx-legend{ width:min(182px, calc(100vw - 216px)) !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 133px) !important; left:12px !important; max-height:calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 250px) !important; }
+  .gx-legend{ width:min(182px, calc(100vw - 216px)) !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 133px) !important; left:12px !important; max-height:calc(100dvh - var(--st) - env(safe-area-inset-bottom, 0px) - 250px) !important; }
   .gx-ctrl{ flex-direction:row !important; right:12px !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 133px) !important; }
   .gx-sheet .gx-legend, .gx-jour .gx-legend{ display:none !important; }
   .gx-jour .gx-ctrl{ bottom:calc(env(safe-area-inset-bottom, 0px) + var(--peek-h, 200px) + 26px) !important; }
@@ -133,10 +140,10 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-ctrl button{ width:38px !important; height:38px !important; }
   .gx-slider{ width:auto !important; left:12px !important; right:12px !important; transform:none !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 14px) !important; }
   .gx-journey{ width:auto !important; left:12px !important; right:12px !important; transform:none !important; bottom:calc(env(safe-area-inset-bottom, 0px) + 14px) !important; }
-  .gx-focus{ top:calc(env(safe-area-inset-top, 0px) + 104px) !important; left:12px !important; transform:none !important; max-width:calc(100vw - 24px) !important; }
+  .gx-focus{ top:calc(var(--st) + 88px) !important; left:12px !important; transform:none !important; max-width:calc(100vw - 24px) !important; }
   .gx-focus span{ flex:0 0 auto; }
   .gx-focus span:nth-child(2){ flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .gx-crumb{ max-width:calc(100vw - 24px) !important; top:calc(env(safe-area-inset-top, 0px) + 104px) !important; left:12px !important; transform:none !important; overflow-x:auto; }
+  .gx-crumb{ max-width:calc(100vw - 24px) !important; top:calc(var(--st) + 88px) !important; left:12px !important; transform:none !important; overflow-x:auto; }
 }
 @media (max-width:340px){
   .gx-title-main{ font-size:11px !important; }
@@ -144,7 +151,7 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-lf{ display:none; }
 }
 .gx-immersive .gx-top, .gx-immersive .gx-title-wrap, .gx-immersive .gx-legend, .gx-immersive .gx-crumb{ display:none !important; }
-.gx-immersive.gx-root{ --rt:calc(env(safe-area-inset-top, 0px) + 8px); }
+.gx-immersive.gx-root{ --rt:calc(var(--st) + 8px); }
 
 /* ── Title cards ─────────────────────────────────────────────────────────────────────────────────────────────────
    The head of a genre's panel, set in that genre's own print idiom. Which style a genre gets is decided in
