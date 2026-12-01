@@ -734,18 +734,24 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   kMin = 0.16;
   private _insetProbe: HTMLElement | null = null;
   private _tall = false;
-  /** A sheet or a journey card is up: the map is framed for that, and the whole-map settle keeps out of it. */
-  private overlayUp(s: State) { return !!(s.selectedNodeId || s.selectedEdgeId || (s.mode === 'journey' && s.activeJourney)); }
+  /** A sheet, a journey card or the open legend stands on a phone's screen: the map is framed for that (or the fit
+   *  would be worked out around it), and the whole-map settle keeps out of it. */
+  private overlayUp(s: State) { return !!(s.selectedNodeId || s.selectedEdgeId || (s.mode === 'journey' && s.activeJourney) || s.legendOpen); }
   /** Zoomed all the way out on a phone is the whole map, so after a pinch, a drag, the minus button or closing a
    *  sheet it comes to rest where the fit frames it, not wherever the gesture left it (hard under the ruler, behind
    *  the controls). The fit is worked out afresh each time: what fitView last left behind was computed under
    *  whatever stood on screen then. Not on desktop, not while a sheet or journey card is up, and not on a screen too
    *  short for the whole map, where the rest of it is a pan away. */
-  private settleOut() {
+  private settleOut(redraw = false) {
     if (!this.state.isMobile || this.overlayUp(this.state)) return false;
-    const f = this.fitCalc(); if (!f || !f.whole || this.view.k > f.k * 1.01) return false;
-    if (Math.abs(this.view.k - f.k) < 1e-4 && Math.abs(this.view.x - f.x) < 0.5 && Math.abs(this.view.y - f.y) < 0.5) return false;
-    this._stopGlide(); this.fitView(true); return true;
+    const f = this.fitCalc(); if (!f) return false;
+    this.kMin = Math.min(0.16, f.k); // the floor a fit left behind while something stood on screen may be too high or too low
+    if (!f.whole || this.view.k > f.k * 1.01) return false;
+    this._stopGlide();
+    // `redraw`: the caller has changed the view without drawing it (the minus button), so the move must be made
+    // even when the view already reads as the fit
+    if (redraw || Math.abs(this.view.k - f.k) > 1e-4 || Math.abs(this.view.x - f.x) > 0.5 || Math.abs(this.view.y - f.y) > 0.5) this.fitView(true);
+    return true; // also when it is already there: the caller must not glide it away
   }
   /** A drag or pinch that starts while an animated move is still running takes hold of the map where it is drawn,
    *  not where the move was heading (which made it jump). */
@@ -875,7 +881,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const wx = (mx - this.view.x) / this.view.k, wy = (my - this.view.y) / this.view.k;
     const nk = Math.min(this.KMAX, Math.max(this.kMin, this.view.k * f));
     this.view = { x: mx - wx * nk, y: my - wy * nk, k: nk };
-    if (f < 1 && this.settleOut()) return;
+    if (f < 1 && this.settleOut(true)) return;
     this.applyTransform(true);
   }
 

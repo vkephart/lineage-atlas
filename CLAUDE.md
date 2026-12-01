@@ -128,10 +128,12 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
   offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does. Zoomed all the way
   out on a phone is that same framed view: after a pinch, a drag, the minus button or closing a sheet the map
-  settles back to the fit (`settleOut`). Not on desktop, not while a sheet or journey card is up, and not on a
+  settles back to the fit (`settleOut`). Not on desktop, not while a sheet, a journey card or the open legend is up, and not on a
   screen too short to hold the whole map, where the rest stays a pan away. `settleOut` works the fit out afresh
   (`fitCalc`): what `fitView` last left in `kMin` was computed under whatever stood on screen then, so anything
-  keyed on it must be tried after a sheet or journey card has been shown, and on desktop after the fit button.
+  keyed on it must be tried after a sheet or journey card has been shown, with the legend open (`clearances`
+  skips an overlay that reaches into the top 35% of the screen, so that fit is a different one), and on desktop
+  after the fit button.
 - The owner runs the atlas from the iPhone home screen. There iOS lays the page out short of the screen by the
   height of the top inset (812pt of 874pt on their phone) and leaves the strip at the bottom empty. `syncAppHeight`
   makes the page as tall as the screen only where it measures exactly that, and undoes it if the engine does not
