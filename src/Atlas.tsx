@@ -239,7 +239,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.JOURNEYS = D.journeys;
     this.byId = {}; this.outDeg = {}; this.inDeg = {};
     // Densest rows (rock, electronic) get extra height so the declutter pass can separate them without crossing dividers.
-    const extra: Record<string, number> = { rock: 90, metal: 90, electronic: 70, roots: 70 };
+    // The first row gets headroom: declutter may seat a genre up to SPILL above its row, and above the first row
+    // that has to stay inside the map (a disc above y=0 stands under the header on a desktop landing).
+    const extra: Record<string, number> = { soul: 130, rock: 90, metal: 90, electronic: 70, roots: 70 };
     let acc = 0;
     this.famOrder.forEach((k) => { acc += extra[k] || 0; this.FAM[k].y += acc; });
     this.WH = this.FAM[this.famOrder[this.famOrder.length - 1]].y + 440;
@@ -753,10 +755,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const vp = this.viewportRef.current; if (!vp || !this.GENRES.length) return;
     if (this.state.isMobile) { this.fitView(animated); return; }
     const r = vp.getBoundingClientRect();
-    let x1 = -Infinity; this.GENRES.forEach((g) => { if (!g._root) x1 = Math.max(x1, g.x); });
-    const x0 = this.xFromYear(1896) - 60; x1 += 110;
+    let x1 = -Infinity, yMin = Infinity; this.GENRES.forEach((g) => { if (!g._root) { x1 = Math.max(x1, g.x); yMin = Math.min(yMin, g.y); } });
+    // The frame runs to the newest genre or a little past the present, whichever is further: genres used to be
+    // drawn up to a decade late, which is what set this zoom, and the landing should not change with where they sit.
+    const x0 = this.xFromYear(1896) - 60; x1 = Math.max(x1, this.xFromYear(this.maxYear) + 100) + 110;
     const k = Math.max(0.42, Math.min(0.9, (r.width - 64) / (x1 - x0)));
-    const topY = this.FAM[this.famOrder[0]].y - 240;
+    // from the top of the first row, or from the highest genre where declutter has seated one above its row
+    const topY = Math.min(this.FAM[this.famOrder[0]].y - 240, yMin - 50);
     const vx = (r.width - (x1 - x0) * k) / 2 - x0 * k;
     this.view = { x: vx, y: 128 - topY * k, k };
     this.applyTransform(animated);
