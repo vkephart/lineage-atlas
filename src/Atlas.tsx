@@ -150,7 +150,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   dragging = false;
   WW = 3600; WH = 3760; PX0 = 160; PX1 = 560; MX0 = 760; RX = 360; LBX = 156; KMAX = 2.0;
   minYear = 1865; maxYear = 2026;
-  CP: [number, number][] = [[1865, 0], [1897, 0.09], [1915, 0.17], [1935, 0.27], [1945, 0.34], [1955, 0.42], [1965, 0.50], [1972, 0.58], [1978, 0.65], [1985, 0.73], [1992, 0.81], [2000, 0.88], [2010, 0.94], [2026, 1]];
+  // The time scale: [year, fraction of the map's width]. It is not linear: each stretch gets width for the genres in
+  // it. 1865–1945 holds 16 genres and is narrow; 2000–2026 holds over 60 and is wide. The map itself cannot get wider
+  // (WW): on a phone the whole-map fit is already at the smallest scale that keeps names readable (see fitCalc), so
+  // width for one stretch has to come from another. 1945–1992 keep the widths the rock row was laid out with.
+  CP: [number, number][] = [[1865, 0], [1897, 0.049], [1915, 0.097], [1935, 0.165], [1945, 0.21], [1955, 0.29], [1965, 0.37], [1972, 0.45], [1978, 0.52], [1985, 0.60], [1992, 0.68], [2000, 0.758], [2010, 0.867], [2026, 1]];
 
   FAM: Record<string, Fam> = {};
   famOrder: FamilyId[] = [];
