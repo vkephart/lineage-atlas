@@ -489,5 +489,40 @@
         "text": "By 2019 urbano's swagger has crossed into Mexico's oldest storytelling form. Natanael Cano and Peso Pluma keep the acoustic guitars and tololoche and sing the corrido like trap."
       }
     ]
+  },
+  {
+    "id": "afterthedrop",
+    "title": "After the Drop",
+    "subtitle": "Where pop EDM went once big room faded",
+    "steps": [
+      {
+        "id": "house",
+        "text": "Chicago, the mid-1980s: a drum machine's four-on-the-floor kick, a bassline and a DJ. Every later stop on this path keeps that frame."
+      },
+      {
+        "id": "electrohouse",
+        "text": "In the 2000s house hardens around a distorted, pumping bass riff. By 2009 its producers are writing for pop radio, and American festivals fill up."
+      },
+      {
+        "id": "bigroom",
+        "text": "2011: the sound the United States comes to call EDM. A trance-sized breakdown, a snare-roll build and a drop of one enormous kick, written for crowds of tens of thousands. By 2015 the crowds have heard it enough."
+      },
+      {
+        "id": "futurehouse",
+        "text": "The first way out. From 2013 Tchami and Oliver Heldens keep the festival drop and fill it with a bouncing, metallic bassline taken from deep house and UK garage."
+      },
+      {
+        "id": "tropicalhouse",
+        "text": "The other way out is slower and sweeter: marimba and flute leads at a walking pace. By 2016 Kygo's palette is all over chart pop, and the drop has become a hummable riff."
+      },
+      {
+        "id": "slaphouse",
+        "text": "Then the bass takes over again, as one short, slapping note between the kicks. Born in Brazil and named in Europe, it is the sound of dance radio while the festivals are shut in 2020."
+      },
+      {
+        "id": "y2kdance",
+        "text": "The 2020s close the loop: slap-house bass and festival production under choruses lifted from 1990s Eurodance, made by the same producers who once headlined on big room."
+      }
+    ]
   }
 ]

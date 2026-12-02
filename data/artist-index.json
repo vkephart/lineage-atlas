@@ -1377,14 +1377,16 @@
   "Tiësto": [
     "trance",
     "proghouse",
-    "bigroom"
+    "bigroom",
+    "slaphouse"
   ],
   "Solomun": [
     "melodictechno",
     "deephouse"
   ],
   "Tale of Us": [
-    "melodictechno"
+    "melodictechno",
+    "techno"
   ],
   "Charli XCX": [
     "hyperpop",
@@ -3227,6 +3229,7 @@
   ],
   "John Summit": [
     "techhouse",
+    "proghouse",
     "house"
   ],
   "The Chainsmokers": [
@@ -3367,7 +3370,8 @@
     "electrohouse",
     "bigroom",
     "y2kdance",
-    "house"
+    "house",
+    "futurerave"
   ],
   "Calvin Harris": [
     "electrohouse",
@@ -3386,7 +3390,8 @@
   ],
   "Hardwell": [
     "bigroom",
-    "electrohouse"
+    "electrohouse",
+    "futurerave"
   ],
   "Martin Garrix": [
     "bigroom",
@@ -3520,6 +3525,7 @@
     "futurebass"
   ],
   "Illenium": [
+    "melodicdubstep",
     "futurebass"
   ],
   "Kygo": [
@@ -3552,5 +3558,92 @@
   ],
   "Propellerheads": [
     "bigbeat"
+  ],
+  "Seven Lions": [
+    "melodicdubstep",
+    "trance"
+  ],
+  "Slander": [
+    "melodicdubstep",
+    "edmtrap"
+  ],
+  "Adventure Club": [
+    "melodicdubstep",
+    "brostep"
+  ],
+  "Said the Sky": [
+    "melodicdubstep",
+    "futurebass"
+  ],
+  "Excision": [
+    "brostep"
+  ],
+  "Subtronics": [
+    "brostep"
+  ],
+  "Tchami": [
+    "futurehouse",
+    "house"
+  ],
+  "Oliver Heldens": [
+    "futurehouse",
+    "house"
+  ],
+  "Don Diablo": [
+    "futurehouse",
+    "house"
+  ],
+  "Jauz": [
+    "futurehouse",
+    "brostep"
+  ],
+  "Alok": [
+    "slaphouse",
+    "house"
+  ],
+  "Vintage Culture": [
+    "slaphouse",
+    "house"
+  ],
+  "Dynoro": [
+    "slaphouse"
+  ],
+  "Imanbek": [
+    "slaphouse"
+  ],
+  "Meduza": [
+    "house",
+    "slaphouse"
+  ],
+  "Topic": [
+    "slaphouse"
+  ],
+  "MORTEN": [
+    "futurerave"
+  ],
+  "Maddix": [
+    "futurerave",
+    "techno"
+  ],
+  "Fisher": [
+    "techhouse",
+    "house"
+  ],
+  "Chris Lake": [
+    "techhouse",
+    "house"
+  ],
+  "Dom Dolla": [
+    "techhouse",
+    "house"
+  ],
+  "Anyma": [
+    "melodictechno"
+  ],
+  "Sara Landry": [
+    "techno"
+  ],
+  "Charlotte de Witte": [
+    "techno"
   ]
 }

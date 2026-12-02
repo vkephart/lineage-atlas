@@ -522,15 +522,17 @@
         "v": "Stripped, dry, functional sound design."
       },
       {
-        "k": "Orientation",
-        "v": "DJ-functional dancefloor tool."
+        "k": "Scene / context",
+        "v": "British clubs in the mid-1990s; a DJ's working tool for twenty years, and from 2018 the leading sound of American festivals through Fisher, Chris Lake, John Summit and Dom Dolla."
       }
     ],
     "why": "It keeps house's groove as a backbone while borrowing techno's stripped, hypnotic restraint.",
     "artists": [
       "Mr. C",
       "Terry Francis",
-      "Eats Everything"
+      "Eats Everything",
+      "Fisher",
+      "John Summit"
     ],
     "albums": [],
     "tracks": [
@@ -544,8 +546,9 @@
         "a": "Eats Everything"
       },
       {
-        "t": "The Size",
-        "a": "Eats Everything"
+        "t": "Losing It",
+        "a": "Fisher",
+        "why": "2018: the record that took tech house from clubs to American festival main stages."
       }
     ],
     "tempo": "120–128 BPM"
@@ -752,7 +755,7 @@
     "fam2": "jazz",
     "year": 1992,
     "role": "hybrid",
-    "yOff": 190,
+    "yOff": 310,
     "def": "Techno's pulse softened into atmosphere — beats present but gentle, wrapped in ambient pads and deep space.",
     "traits": [
       {
@@ -819,15 +822,16 @@
         "v": "Lush analog pads over warm, driving percussion."
       },
       {
-        "k": "Orientation",
-        "v": "Dancefloor, festival."
+        "k": "Scene / context",
+        "v": "Carried from clubs to arenas by Tale of Us and their Afterlife label and events; in 2024–25 Anyma, one half of the duo, played the first electronic residency at the Las Vegas Sphere."
       }
     ],
     "why": "It fuses trance's emotive arpeggios with techno's drive into long, cinematic, festival-scaled builds.",
     "artists": [
       "Tale of Us",
       "Stephan Bodzin",
-      "Maceo Plex"
+      "Maceo Plex",
+      "Anyma"
     ],
     "albums": [],
     "tracks": [
@@ -909,7 +913,7 @@
     "fam": "electronic",
     "year": 2010,
     "role": "branch",
-    "yOff": -10,
+    "yOff": 210,
     "def": "A retro-futurist revival of 80s film-score and synth-pop sounds — analog arpeggios, gated-reverb drums and neon nostalgia born on internet blogs.",
     "traits": [
       {
@@ -1395,7 +1399,7 @@
     "fam": "electronic",
     "year": 2021,
     "role": "rising",
-    "yOff": 200,
+    "yOff": 90,
     "def": "Eurodance and Hands Up returning as chart pop — sampled or re-sung 90s club hooks, 128 BPM four-on-the-floor and glossy modern production, spread by TikTok and festival main stages.",
     "traits": [
       {
@@ -2129,7 +2133,7 @@
     "fam": "electronic",
     "year": 2009,
     "role": "branch",
-    "yOff": 270,
+    "yOff": 70,
     "aka": "UK Bass · Bass Music · Future Garage",
     "def": "The scattering of dubstep after 2009: producers keep its sub-bass and space but bring back garage swing, house tempos and chords, and pitched R&B vocal fragments, in tracks that range from club tools to near-songs.",
     "traits": [
@@ -2193,7 +2197,7 @@
     "fam": "electronic",
     "year": 2010,
     "role": "branch",
-    "yOff": -160,
+    "yOff": 150,
     "aka": "Eccojams · Mallsoft",
     "def": "Internet-born sample music that slows, loops and smears 1980s and 90s smooth jazz, muzak, R&B and corporate jingles into an uneasy nostalgic haze, part tribute to consumer culture and part satire of it.",
     "traits": [
@@ -2507,7 +2511,7 @@
     "fam": "electronic",
     "year": 2011,
     "role": "branch",
-    "yOff": -180,
+    "yOff": 250,
     "def": "Bass music turned bright and melodic: wide, detuned supersaw chords that swell and wobble in volume and filter, pitched vocal chops and glassy arpeggios over half-time drums borrowed from trap.",
     "traits": [
       {
@@ -2571,7 +2575,7 @@
     "fam": "electronic",
     "year": 2013,
     "role": "branch",
-    "yOff": 160,
+    "yOff": 390,
     "aka": "Trop House",
     "def": "Deep house slowed down and sweetened for daylight: a soft four-on-the-floor beat under marimba, steel-pan and pan-flute synth leads, saxophone or acoustic guitar, and wistful pop vocals.",
     "traits": [
@@ -2690,5 +2694,252 @@
     ],
     "tempo": "140–160 BPM",
     "tempoNote": "Felt at half-time; some hits, such as 'Turn Down for What', sit near 100 BPM."
+  },
+  {
+    "id": "melodicdubstep",
+    "name": "Melodic Dubstep",
+    "fam": "electronic",
+    "year": 2012,
+    "role": "branch",
+    "yOff": 450,
+    "aka": "Melodic Bass · Trancestep",
+    "def": "Dubstep's half-time weight carrying trance's emotion: sung verses and long, pad-filled breakdowns that rise into a drop of wide, harmonised bass chords where brostep would put a growl.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Half-time kick and snare at 140–150 BPM, as in dubstep, with fills and risers borrowed from trance."
+      },
+      {
+        "k": "Harmony",
+        "v": "Full chord progressions, usually minor and bittersweet, played by the bass sounds themselves in the drop."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "A guest singer and a complete song: verses, a pre-chorus and a lyric about loss or rescue, with the drop as the chorus."
+      },
+      {
+        "k": "Scene / context",
+        "v": "North American, from Skrillex's Owsla label in 2012 (Seven Lions) to Illenium's arena shows; by the late 2010s it had run together with future bass under the name 'melodic bass'."
+      }
+    ],
+    "why": "It keeps the physical drop of brostep but writes it in chords, so the heaviest moment of the track is also the most tuneful.",
+    "artists": [
+      "Seven Lions",
+      "Illenium",
+      "Slander",
+      "Adventure Club",
+      "Said the Sky"
+    ],
+    "albums": [
+      {
+        "t": "Days to Come",
+        "a": "Seven Lions"
+      },
+      {
+        "t": "Awake",
+        "a": "Illenium"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Days to Come",
+        "a": "Seven Lions feat. Fiora",
+        "why": "The title track of the October 2012 Owsla EP: a trance vocal and breakdown over a dubstep drop."
+      },
+      {
+        "t": "Rush Over Me",
+        "a": "Seven Lions, Illenium & Said the Sky feat. HALIENE",
+        "why": "October 2016: three of the style’s main names on one record, a sung ballad that breaks into harmonised bass chords."
+      },
+      {
+        "t": "Good Things Fall Apart",
+        "a": "Illenium & Jon Bellion",
+        "why": "2019: the style as a radio single."
+      }
+    ],
+    "tempo": "140–150 BPM",
+    "tempoNote": "Felt at half-time, around 70–75 BPM."
+  },
+  {
+    "id": "futurehouse",
+    "name": "Future House",
+    "fam": "electronic",
+    "year": 2013,
+    "role": "branch",
+    "yOff": 70,
+    "aka": "Bass House",
+    "def": "House at club tempo built on a bouncing, metallic bassline that carries the hook, with garage-style organ stabs, chopped vocals and a drop that grooves where big room's hammers.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor at 120–128 BPM with a swung, syncopated bassline answering the kick."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Hollow, modulated bass plucks with a metallic ring, detuned organ and piano stabs, pitched vocal cuts; bass house roughens the same bass toward dubstep."
+      },
+      {
+        "k": "Song structure",
+        "v": "The festival form is kept, breakdown, build and drop, but the drop is a bassline groove with room to dance in."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Tchami coined the name for a 2013 remix; Oliver Heldens, a Dutch big room producer, took the sound to number one in Britain in 2014, and Don Diablo and Spinnin' Records made it a mainstay of European festival sets."
+      }
+    ],
+    "why": "It was the first way out of big room: the same stage and the same drop, with deep house and UK garage's bass movement put back in.",
+    "artists": [
+      "Tchami",
+      "Oliver Heldens",
+      "Don Diablo",
+      "Jauz"
+    ],
+    "albums": [
+      {
+        "t": "Year Zero",
+        "a": "Tchami"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Promesses",
+        "a": "Tchami feat. Kaleem Taylor",
+        "why": "First given away in July 2013: a gospel-tinged vocal over the ringing bass that named the style."
+      },
+      {
+        "t": "Gecko (Overdrive)",
+        "a": "Oliver Heldens & Becky Hill",
+        "why": "A UK number one in June 2014, a vocal version of the instrumental that broke the sound."
+      },
+      {
+        "t": "On My Mind",
+        "a": "Don Diablo",
+        "why": "The bright, poppier form the style took on Spinnin' Records."
+      }
+    ],
+    "tempo": "120–128 BPM"
+  },
+  {
+    "id": "slaphouse",
+    "name": "Slap House",
+    "fam": "electronic",
+    "year": 2018,
+    "role": "branch",
+    "yOff": 450,
+    "aka": "Brazilian Bass",
+    "def": "Deep house reduced to a short, percussive bass note on every off-beat, dry and loud, under a pitched or whispered vocal: slow-rolling, minimal and made as much for cars and phones as for clubs.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor at 120–126 BPM; the 'slap' bass plays short notes between the kicks, so the track bounces without many parts."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "A plucked, heavily side-chained bass with a hard attack, little else in the low end, a muted kick and a vocal treated with pitch-shifting or heavy reverb."
+      },
+      {
+        "k": "Production",
+        "v": "Often a remake: an older song's vocal or hook, pitched and re-harmonised over the new bassline."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Its source is Brazilian bass, made in Brasília in the mid-2010s and carried abroad by Alok in 2016; Lithuanian producers took it up in 2017, and Dynoro’s ‘In My Mind’ gave it a European hit and its name in 2018. By 2020 it was the default sound of dance radio (Imanbek’s ‘Roses’ remix, Tiësto’s ‘The Business’)."
+      }
+    ],
+    "why": "With one bass sound doing the work of bassline, groove and hook, it survives small speakers and streaming playlists, which is where dance hits were made once the festivals shut in 2020.",
+    "artists": [
+      "Alok",
+      "Vintage Culture",
+      "Dynoro",
+      "Imanbek",
+      "Tiësto"
+    ],
+    "albums": [
+      {
+        "t": "Drive",
+        "a": "Tiësto"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "In My Mind",
+        "a": "Dynoro & Gigi D'Agostino",
+        "why": "June 2018: a 2012 house vocal and a 1999 trance hook over the slap bass, and a number one in Germany."
+      },
+      {
+        "t": "Roses (Imanbek Remix)",
+        "a": "SAINt JHN",
+        "why": "A 2019 bedroom remix that reached number one in Britain in 2020 and spent 23 weeks atop the US dance chart."
+      },
+      {
+        "t": "The Business",
+        "a": "Tiësto",
+        "why": "September 2020: a big room headliner’s turn to the sound, and a hit while the festivals were shut."
+      }
+    ],
+    "tempo": "120–126 BPM"
+  },
+  {
+    "id": "futurerave",
+    "name": "Future Rave",
+    "fam": "electronic",
+    "year": 2019,
+    "role": "branch",
+    "yOff": 570,
+    "aka": "Mainstage Techno · Big Room Techno",
+    "def": "Big room rebuilt on techno: a hard, rolling kick and dark, sawing synth leads in a minor key, with the pop chorus gone or reduced to a sample, and the breakdown and build still sized for a festival main stage.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A driving four-on-the-floor around 126–132 BPM with techno's rolling low end in place of big room's single booming kick."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Detuned, metallic lead synths, acid lines and long filtered risers; colder and darker than the EDM it replaced."
+      },
+      {
+        "k": "Song structure",
+        "v": "Breakdown, build and drop as in big room, with a progressive-house sense of melody in the breakdown."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Named by David Guetta and MORTEN, whose 'Never Be Alone' (2019) and New Rave EP (2020) set it out; Hardwell came back in 2022, after more than three years away, playing a harder version of it, and festival main stages followed."
+      }
+    ],
+    "why": "As the audience drifted toward techno, the EDM headliners kept their stage and their song form and changed the sounds.",
+    "artists": [
+      "David Guetta",
+      "MORTEN",
+      "Hardwell",
+      "Maddix"
+    ],
+    "albums": [
+      {
+        "t": "New Rave",
+        "a": "David Guetta & MORTEN"
+      },
+      {
+        "t": "Rebels Never Die",
+        "a": "Hardwell"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Never Be Alone",
+        "a": "David Guetta & MORTEN feat. Aloe Blacc",
+        "why": "July 2019: the first record in the style, before it had the name."
+      },
+      {
+        "t": "Kill Me Slow",
+        "a": "David Guetta & MORTEN",
+        "why": "The lead track of the 2020 New Rave EP."
+      },
+      {
+        "t": "Into the Unknown",
+        "a": "Hardwell",
+        "why": "One of the two records that opened his 2022 return at Ultra, where he left his big room hits out."
+      }
+    ],
+    "tempo": "126–132 BPM"
   }
 ]
