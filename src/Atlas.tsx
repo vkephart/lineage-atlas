@@ -150,7 +150,12 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   dragging = false;
   WW = 3600; WH = 3760; PX0 = 160; PX1 = 560; MX0 = 760; RX = 360; LBX = 156; KMAX = 2.0;
   minYear = 1865; maxYear = 2026;
-  CP: [number, number][] = [[1865, 0], [1897, 0.09], [1915, 0.17], [1935, 0.27], [1945, 0.34], [1955, 0.42], [1965, 0.50], [1972, 0.58], [1978, 0.65], [1985, 0.73], [1992, 0.81], [2000, 0.88], [2010, 0.94], [2026, 1]];
+  // The time scale: [year, fraction of the map's width]. It is not linear: a stretch gets width for the genres in it.
+  // The map itself cannot get wider (WW): on a phone the whole-map fit is already at the smallest scale that keeps
+  // names readable (see fitCalc), so width for one stretch comes from another. 1897–1945 is narrow (15 genres) and
+  // 2000–2026 wide (over 60). 1865–1897 keeps 0.08: with less, Ragtime stands beside the antecedents' names and the
+  // Jazz lane label has nowhere to go at the far zoom tiers. 1945–1992 have the widths the rock row was laid out with.
+  CP: [number, number][] = [[1865, 0], [1897, 0.08], [1915, 0.13], [1935, 0.195], [1945, 0.24], [1955, 0.32], [1965, 0.40], [1972, 0.48], [1978, 0.55], [1985, 0.63], [1992, 0.71], [2000, 0.788], [2010, 0.883], [2026, 1]];
 
   FAM: Record<string, Fam> = {};
   famOrder: FamilyId[] = [];
@@ -285,7 +290,12 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
 
   // Push apart nodes whose disc + label boxes overlap. Greedy placement: most-connected genres first,
-  // each takes the free spot nearest its authored position, inside its own family row.
+  // each takes the free spot nearest its authored position. Nearest is judged with the date first: a sideways step
+  // is costed by the years it stands for (SIDE_PX a year: where the scale is tighter than that a pixel is dearer),
+  // so a genre is moved up or down before it is moved off its year. For the same reason it may leave its family's
+  // row, by at most SPILL px and at a price (SPILL_COST), when the row is full around its year. Not upward from the
+  // first row (TOP_SPILL): above it is the top of the map, and the desktop landing (homeView) starts just over that
+  // row, so a genre seated higher stood under the header.
   declutter() {
     const fo = this.famOrder, F = this.FAM;
     const band: Record<string, { lo: number; hi: number }> = {};
@@ -301,7 +311,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const lo = Math.min(bd.lo + r + 8, g.y), hi = Math.max(bd.hi - r - 28, g.y);
       return { g, r, hw: Math.max(r + 8, lw / 2), top: r + 6, bot: r + 20 + lines * 15 + 14, x0: g.x, y0: g.y, b: { lo, hi }, x: g.x, y: g.y };
     });
-    const XR = 160, GX = 8, GY = 6;
+    const XR = 160, GX = 8, GY = 6, SIDE_PX = 60, SPILL = 160, SPILL_COST = 2000, TOP_SPILL = 20;
     N.sort((a, b) => { const da = (this.outDeg[a.g.id] || 0) + (this.inDeg[a.g.id] || 0), db = (this.outDeg[b.g.id] || 0) + (this.inDeg[b.g.id] || 0); return (db - da) || (a.x0 - b.x0); });
     const placed: NP[] = [];
     const hits = (n: NP, x: number, y: number, list: NP[]) => {
@@ -316,7 +326,12 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     N.forEach((n) => {
       const near = placed.filter((p) => Math.abs(p.x - n.x0) < XR + n.hw + p.hw + GX);
       const cands: { x: number; y: number; c: number }[] = [];
-      for (let dy = -(n.y0 - n.b.lo); dy <= n.b.hi - n.y0 + 0.01; dy += 10) { for (let dx = -XR; dx <= XR; dx += 12) { cands.push({ x: n.x0 + dx, y: n.y0 + dy, c: dy * dy + 2.2 * dx * dx }); } }
+      const side = SIDE_PX / Math.max(1, this.xFromYear(n.g.year + 0.5) - this.xFromYear(n.g.year - 0.5));
+      const up = n.g.fam === fo[0] ? TOP_SPILL : SPILL;
+      for (let dy = -(n.y0 - n.b.lo) - up; dy <= n.b.hi - n.y0 + SPILL + 0.01; dy += 10) {
+        const out = Math.max(0, n.b.lo - (n.y0 + dy), n.y0 + dy - n.b.hi), spill = out > 0 ? SPILL_COST + out * out : 0;
+        for (let dx = -XR; dx <= XR; dx += 12) { const sx = dx * side; cands.push({ x: n.x0 + dx, y: n.y0 + dy, c: dy * dy + 2.2 * sx * sx + spill }); }
+      }
       cands.push({ x: n.x0, y: n.y0, c: -1 });
       cands.sort((a, b) => a.c - b.c);
       let best = cands[0], bestHit = Infinity;
@@ -741,10 +756,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const vp = this.viewportRef.current; if (!vp || !this.GENRES.length) return;
     if (this.state.isMobile) { this.fitView(animated); return; }
     const r = vp.getBoundingClientRect();
-    let x1 = -Infinity; this.GENRES.forEach((g) => { if (!g._root) x1 = Math.max(x1, g.x); });
-    const x0 = this.xFromYear(1896) - 60; x1 += 110;
+    let x1 = -Infinity, yMin = Infinity; this.GENRES.forEach((g) => { if (!g._root) { x1 = Math.max(x1, g.x); yMin = Math.min(yMin, g.y); } });
+    // The frame runs to the newest genre or a little past the present, whichever is further: genres used to be
+    // drawn up to a decade late, which is what set this zoom, and the landing should not change with where they sit.
+    const x0 = this.xFromYear(1896) - 60; x1 = Math.max(x1, this.xFromYear(this.maxYear) + 100) + 110;
     const k = Math.max(0.42, Math.min(0.9, (r.width - 64) / (x1 - x0)));
-    const topY = this.FAM[this.famOrder[0]].y - 240;
+    // from the top of the first row (or from the highest genre, should one ever be authored above that)
+    const topY = Math.min(this.FAM[this.famOrder[0]].y - 240, yMin - 50);
     const vx = (r.width - (x1 - x0) * k) / 2 - x0 * k;
     this.view = { x: vx, y: 128 - topY * k, k };
     this.applyTransform(animated);
