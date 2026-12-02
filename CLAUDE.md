@@ -148,6 +148,13 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   the legend is a standing panel, open from the start: a click on the map leaves it alone until a family is focused,
   and then puts it away in the same two steps (the owner expected that on an iPad). The focus chip and the
   breadcrumb stand under the ruler at every width: in the header row the toolbar lay over them on an iPad.
+- The header on a wide screen is the title on the left and the toolbar on the right, and the side panel (408px,
+  with a genre or a link open) takes its width off the right: the toolbar stands left of the panel, never under
+  it. What the header gives up depends on the width that leaves (`headTight` in `src/Atlas.tsx`, classes `gx-hc1`
+  to `gx-hc3`): first the toolbar's buttons lose their words and the search box narrows, then the title goes onto
+  two lines, then (a tablet held upright with the panel open) the title goes. A lineage trail longer than its room
+  scrolls sideways and opens at its newest step. Check a header change from 721px to 1440px wide with and without
+  the panel: the owner uses an iPad (1180x820) as well as the phone.
 - The owner runs the atlas from the iPhone home screen. There iOS lays the page out short of the screen by the
   height of the top inset (812pt of 874pt on their phone) and leaves the strip at the bottom empty. `syncAppHeight`
   makes the page as tall as the screen only where it measures exactly that, and undoes it if the engine does not
