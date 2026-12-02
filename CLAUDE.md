@@ -111,6 +111,17 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   (`ROOT_GAP`) is what that needs at the farthest tier. The time ruler is pinned to
   the viewport and follows the map (`syncRuler`); the header band behind the title, toolbar and ruler is solid, so
   the map never shows through it.
+- Where a genre is drawn puts its date first. The time scale (`CP` in `src/Atlas.tsx`) is not linear: a stretch of
+  years gets width for the genres in it, so 1897–1945 is narrow and 2000–2026 wide. The map cannot get wider to make
+  room (on a phone the whole-map fit is already at the smallest scale that keeps names readable, `fitCalc`), so width
+  for one stretch comes from another, and 1865–1897 keeps what it has: with less, Ragtime stands beside the
+  antecedents' names and the Jazz lane label has nowhere to go far out. The de-overlap pass (`declutter`) costs a
+  sideways step by the years it stands for, so a genre is moved up or down before it is moved off its year, and lets
+  it leave its family's row by a capped distance when the row is full around its date. The owner chose this ("true
+  year first, with a cap"): a disc a little outside its lane reads better than one drawn years late. Any change to
+  the scale, the pass or a crowded row re-deals the neighbours: before calling it an improvement, measure every genre
+  in years off its date against `main`, list the ones that got worse, and count the lane labels at each phone zoom
+  tier.
 - Lane labels (a family's name at the head of its row, the heading over the antecedents stem) follow the same
   tiers: one word far out ("Soul"), spelled out close in ("Soul Lineage"), placed by `computeLod` clear of discs
   and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size

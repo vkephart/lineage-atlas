@@ -582,7 +582,7 @@
     "fam": "hiphop",
     "year": 2003,
     "role": "branch",
-    "yOff": -40,
+    "yOff": 60,
     "aka": "Trap Rap · Trap Music",
     "def": "Atlanta hip-hop named for the drug house: slow, heavy beats of booming, tuned 808 bass, crisp snares and rattling hi-hat rolls under ominous minor-key synths, strings and brass, with terse street reportage on top.",
     "traits": [
@@ -640,71 +640,5 @@
     ],
     "tempo": "130–170 BPM",
     "tempoNote": "Felt at half-time, around 65–85 BPM."
-  },
-  {
-    "id": "edmtrap",
-    "name": "Trap (EDM)",
-    "fam": "hiphop",
-    "fam2": "electronic",
-    "year": 2012,
-    "role": "hybrid",
-    "yOff": 400,
-    "aka": "EDM Trap · Festival Trap · Trap Rave",
-    "def": "Trap's drum language without the rapper: dance producers take the 808 sub, snares and hi-hat rolls, add brass stabs, pitched vocal chops and dubstep-style build-ups, and arrange it all around a festival drop.",
-    "traits": [
-      {
-        "k": "Rhythm / groove",
-        "v": "Half-time with rolling, stuttering hi-hats and 808 kicks that slide in pitch."
-      },
-      {
-        "k": "Texture / timbre",
-        "v": "Sub-bass, blaring synth horns, pitched-down vocal shouts, sirens and risers; some of it borrows hardstyle kicks and Dutch house leads."
-      },
-      {
-        "k": "Song structure",
-        "v": "Build and drop, as in brostep; the drop is often sparse, a beat and one hook."
-      },
-      {
-        "k": "Scene / context",
-        "v": "Emerged in 2012 around TNGHT (Hudson Mohawke and Lunice), Baauer and Flosstradamus, and the labels LuckyMe, Mad Decent and Fool's Gold. 'Harlem Shake' reached the US number one in 2013 on the back of a video meme."
-      }
-    ],
-    "why": "It gave festival crowds hip-hop's low end and swagger in the build-and-drop form they already knew.",
-    "artists": [
-      "TNGHT",
-      "Baauer",
-      "RL Grime",
-      "Flosstradamus",
-      "DJ Snake"
-    ],
-    "albums": [
-      {
-        "t": "TNGHT",
-        "a": "TNGHT"
-      },
-      {
-        "t": "Void",
-        "a": "RL Grime"
-      }
-    ],
-    "tracks": [
-      {
-        "t": "Higher Ground",
-        "a": "TNGHT",
-        "why": "July 2012: a looped vocal chop, hi-hat rolls and the horn riff that set the style's brass."
-      },
-      {
-        "t": "Harlem Shake",
-        "a": "Baauer",
-        "why": "Released in 2012; a US number one in early 2013 once the videos took off."
-      },
-      {
-        "t": "Turn Down for What",
-        "a": "DJ Snake & Lil Jon",
-        "why": "December 2013: one shouted hook and a squealing drop, and the style's biggest crossover."
-      }
-    ],
-    "tempo": "140–160 BPM",
-    "tempoNote": "Felt at half-time; some hits, such as 'Turn Down for What', sit near 100 BPM."
   }
 ]
