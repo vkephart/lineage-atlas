@@ -242,6 +242,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const extra: Record<string, number> = { rock: 90, metal: 90, electronic: 70, roots: 70 };
     let acc = 0;
     this.famOrder.forEach((k) => { acc += extra[k] || 0; this.FAM[k].y += acc; });
+    // A row's lane runs from midway to the row above to midway to the row below. The rows that hold the most genres
+    // (rock 72, electronic 48, against 9 to 34 elsewhere) then run further down (GROW): the same room per genre as
+    // the others is what lets a genre sit in its own row on its own year. A row grows downward only, so its top, the
+    // line its yOff values are measured from and every row above it stay where they were; rows below start lower.
+    const GROW: Record<string, number> = { rock: 400, electronic: 300 };
+    const fo0 = this.famOrder; this.LANE = {};
+    fo0.forEach((k, i) => { const y = this.FAM[k].y, py = i > 0 ? this.FAM[fo0[i - 1]].y : y - 420, ny = i < fo0.length - 1 ? this.FAM[fo0[i + 1]].y : y + 420; this.LANE[k] = { lo: (py + y) / 2, hi: (y + ny) / 2 }; });
+    let down = 0;
+    fo0.forEach((k) => { this.FAM[k].y += down; this.LANE[k].lo += down; down += GROW[k] || 0; this.LANE[k].hi += down; });
     this.WH = this.FAM[this.famOrder[this.famOrder.length - 1]].y + 440;
     this.GENRES.forEach((g) => { this.byId[g.id] = g; g.x = this.xFromYear(g.year); g.y = this.FAM[g.fam].y + (g.yOff || 0); });
     // Pre-1865 art-music roots form a single vertical stem (positioned after the rows are compacted below)
@@ -297,12 +306,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   // first row (TOP_SPILL): above it is the top of the map, and the desktop landing (homeView) starts just over that
   // row, so a genre seated higher stood under the header.
   declutter() {
-    const fo = this.famOrder, F = this.FAM;
-    const band: Record<string, { lo: number; hi: number }> = {};
-    fo.forEach((k, i) => {
-      const y = F[k].y, py = i > 0 ? F[fo[i - 1]].y : y - 420, ny = i < fo.length - 1 ? F[fo[i + 1]].y : y + 420;
-      band[k] = { lo: (py + y) / 2, hi: (y + ny) / 2 };
-    });
+    const fo = this.famOrder;
+    const band = this.LANE;
     const G = this.GENRES.filter((g) => !g._root);
     type NP = { g: GNode; r: number; hw: number; top: number; bot: number; x0: number; y0: number; b: { lo: number; hi: number }; x: number; y: number };
     const N: NP[] = G.map((g) => {
@@ -375,8 +380,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const fo = this.famOrder, rs = this.rootSpan, stemBox: B = [this.RX - 170, rs.y0, this.RX + 170, rs.y1];
     const lanes = fo.map((k, fi) => {
       let first = -1; geo.forEach((n, i) => { if (n.g.fam === k && !n.g._root && (first < 0 || n.g.x < geo[first].g.x)) first = i; });
-      const y = this.FAM[k].y, py = fi > 0 ? this.FAM[fo[fi - 1]].y : y - 420, ny = fi < fo.length - 1 ? this.FAM[fo[fi + 1]].y : y + 420;
-      return { key: k as string, first, sLen: this.FAM[k].short.split(' ')[0].length, fLen: this.FAM[k].short.length, lo: (py + y) / 2, hi: (y + ny) / 2 };
+      return { key: k as string, first, sLen: this.FAM[k].short.split(' ')[0].length, fLen: this.FAM[k].short.length, lo: this.LANE[k].lo, hi: this.LANE[k].hi };
     });
     this.bandPos = { stem: [] }; lanes.forEach((l) => { this.bandPos[l.key] = []; });
     for (let t = 0; t <= LOD_LAST; t++) {
@@ -453,6 +457,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   /** Where each family's content begins (x of its earliest node) so row labels sit next to the lineage, not in empty space. */
   famStart: Record<string, number> = {};
+  /** Each family row's lane on the map: its upper and lower edge. */
+  LANE: Record<string, { lo: number; hi: number }> = {};
   /** The year of each family's first genre: its lane label appears with it when history is played. */
   famYear: Record<string, number> = {};
   fFromYear(y: number) {
@@ -1406,7 +1412,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           <div ref={this.worldRef} style={{ position: 'absolute', left: 0, top: 0, width: this.WW + 'px', height: this.WH + 'px', transformOrigin: '0 0', willChange: 'transform', backfaceVisibility: 'hidden' }}>
 
             {ok && this.famOrder.slice(0, -1).map((k, di) => {
-              const y = (this.FAM[k].y + this.FAM[this.famOrder[di + 1]].y) / 2;
+              const y = this.LANE[k].hi;
               const x0 = Math.min(this.famStart[k] || this.MX0, this.famStart[this.famOrder[di + 1]] || this.MX0) - 170;
               return <div key={'dv' + k} style={{ position: 'absolute', left: x0 + 'px', top: y + 'px', width: (this.WW - x0) + 'px', height: '1px', background: 'linear-gradient(90deg,transparent,rgba(255,255,255,.045) 12%,rgba(255,255,255,.045),transparent)' }}></div>;
             })}
