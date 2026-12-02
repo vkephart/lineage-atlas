@@ -461,7 +461,7 @@
     "fam": "electronic",
     "year": 2018,
     "role": "rising",
-    "yOff": 115,
+    "yOff": 800,
     "def": "A raw, stripped revival of early-90s trance — hypnotic acid lines and hard kicks over euphoric melody, born in underground hard-dance scenes.",
     "traits": [
       {
@@ -523,19 +523,24 @@
       },
       {
         "k": "Scene / context",
-        "v": "British clubs in the mid-1990s; a DJ's working tool for twenty years, and from 2018 the leading sound of American festivals through Fisher, Chris Lake, John Summit and Dom Dolla."
+        "v": "London parties of the early 1990s (Wiggle, Mr. C's The Drop), where it was a way of DJing before there were records; a DJ's working tool for twenty years, and through Ibiza and Jamie Jones's Hot Creations label the default club sound of the 2010s. Its festival-sized offspring is Festival Tech House."
       }
     ],
     "why": "It keeps house's groove as a backbone while borrowing techno's stripped, hypnotic restraint.",
     "artists": [
+      "Eddie Richards",
       "Mr. C",
       "Terry Francis",
-      "Eats Everything",
-      "Fisher",
-      "John Summit"
+      "Jamie Jones",
+      "Eats Everything"
     ],
     "albums": [],
     "tracks": [
+      {
+        "t": "And On",
+        "a": "Animus Amor",
+        "why": "Autumn 1993 on Plink Plonk, with Mr. C among its makers: Beatport's history of the genre names it the first tech house record."
+      },
       {
         "t": "Heater",
         "a": "Samim",
@@ -544,11 +549,6 @@
       {
         "t": "Space Golf",
         "a": "Eats Everything"
-      },
-      {
-        "t": "Losing It",
-        "a": "Fisher",
-        "why": "2018: the record that took tech house from clubs to American festival main stages."
       }
     ],
     "tempo": "120–128 BPM"
@@ -2941,5 +2941,69 @@
       }
     ],
     "tempo": "126–132 BPM"
+  },
+  {
+    "id": "festivaltechhouse",
+    "name": "Festival Tech House",
+    "fam": "electronic",
+    "year": 2017,
+    "role": "branch",
+    "yOff": 330,
+    "aka": "Big Room Tech House · Mainstage Tech House · Americanized Tech House",
+    "def": "Tech house rebuilt for festival crowds: the genre's dry, rolling drum groove kept at 124–128 BPM, under a heavy bassline riff that carries the hook, a spoken or sampled vocal catchphrase, and big room's snare-roll build and drop.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor at 124–128 BPM with tech house's shuffling hats and off-beat percussion; the bassline is a short, syncopated riff, loud enough to be the tune."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "A catchphrase, not a song: one spoken, pitched or sampled line looped as the hook, often lifted from an older R&B or house record."
+      },
+      {
+        "k": "Song structure",
+        "v": "Breakdown, white-noise riser and snare roll, then a drop back into the groove: the festival form that 1990s tech house did without."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Fisher's 2017 singles on Dirtybird opened it, and 'Losing It' (2018) put it on American main stages as the big room audience moved over; the press of the day called it 'Americanized tech house' and 'the new EDM'. The scene itself just says tech house. Chris Lake, Dom Dolla and John Summit took it to arenas and festival headline slots."
+      }
+    ],
+    "why": "It keeps tech house's groove and takes the rest from the festival: one bassline hook, one vocal line, and a build and drop sized for the crowd big room left behind.",
+    "artists": [
+      "Fisher",
+      "Chris Lake",
+      "John Summit",
+      "Dom Dolla",
+      "ACRAZE"
+    ],
+    "albums": [
+      {
+        "t": "Chemistry",
+        "a": "Chris Lake"
+      },
+      {
+        "t": "Comfort in Chaos",
+        "a": "John Summit"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Losing It",
+        "a": "Fisher",
+        "why": "2018, on his own Catch & Release label: Beatport's best-selling track of the year and a Grammy nominee, played by big room headliners in their own sets."
+      },
+      {
+        "t": "Deep End",
+        "a": "John Summit",
+        "why": "2020 on Defected: Beatport's longest-running number one of that year, and the record that made his name."
+      },
+      {
+        "t": "Do It To It",
+        "a": "ACRAZE feat. Cherish",
+        "why": "August 2021: a 2006 R&B hit re-cut over a tech house bassline, number three on Billboard's dance chart."
+      }
+    ],
+    "tempo": "124–128 BPM"
   }
 ]

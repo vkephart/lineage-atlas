@@ -6221,5 +6221,33 @@
     "rel": "stylistic",
     "strength": 0.5,
     "note": "The long melodic build and the emotional breakdown are progressive house's, slowed and darkened."
+  },
+  {
+    "from": "techhouse",
+    "to": "festivaltechhouse",
+    "rel": "origin",
+    "strength": 0.85,
+    "note": "The drum groove, the tempo and the name are tech house's; the festival wave added the bassline hook and the drop."
+  },
+  {
+    "from": "bigroom",
+    "to": "festivaltechhouse",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Its white-noise builds, snare rolls and drop are big room's, and so was its audience: by 2018 big room headliners were playing 'Losing It'."
+  },
+  {
+    "from": "electrohouse",
+    "to": "festivaltechhouse",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "The loud, synthetic bass tone is electro house's; Beatport's history of the genre calls Fisher's sound 'electro house-tinged'."
+  },
+  {
+    "from": "futurehouse",
+    "to": "festivaltechhouse",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Future house and its rougher twin, bass house, had already put a bassline hook on a house groove for festival crowds; festival tech house dries the same idea out."
   }
 ]

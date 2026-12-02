@@ -246,7 +246,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // (rock 72, electronic 52, against 9 to 34 elsewhere) then run further down (GROW): the same room per genre as
     // the others is what lets a genre sit in its own row on its own year. A row grows downward only, so its top, the
     // line its yOff values are measured from and every row above it stay where they were; rows below start lower.
-    const GROW: Record<string, number> = { rock: 400, electronic: 500 };
+    const GROW: Record<string, number> = { rock: 400, electronic: 700 };
     const fo0 = this.famOrder; this.LANE = {};
     fo0.forEach((k, i) => { const y = this.FAM[k].y, py = i > 0 ? this.FAM[fo0[i - 1]].y : y - 420, ny = i < fo0.length - 1 ? this.FAM[fo0[i + 1]].y : y + 420; this.LANE[k] = { lo: (py + y) / 2, hi: (y + ny) / 2 }; });
     let down = 0;
