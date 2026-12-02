@@ -767,66 +767,6 @@
     "tempo": "100–140 BPM"
   },
   {
-    "id": "southernrock",
-    "name": "Southern Rock",
-    "fam": "rock",
-    "fam2": "roots",
-    "year": 1971,
-    "role": "hybrid",
-    "yOff": -360,
-    "def": "Blues rock played with Southern country phrasing and jam-band stamina — harmonised twin lead guitars, slide, boogie shuffles and solos stretched to fill a live set.",
-    "traits": [
-      {
-        "k": "Texture / timbre",
-        "v": "Harmonised twin or triple lead guitars, bottleneck slide and Hammond organ."
-      },
-      {
-        "k": "Rhythm / groove",
-        "v": "Blues shuffle and boogie with a loping country lilt; double drummers in the Allmans model."
-      },
-      {
-        "k": "Song structure",
-        "v": "Verse-chorus openings giving way to long modal jams and traded solos."
-      },
-      {
-        "k": "Scene / context",
-        "v": "Macon, Muscle Shoals and Jacksonville; Capricorn Records and the touring circuit."
-      }
-    ],
-    "why": "It welds the electric blues riff to country phrasing and jazz-length improvisation — two leads moving in thirds over a shuffle, with the jam, not the hook, as the destination.",
-    "artists": [
-      "The Allman Brothers Band",
-      "Lynyrd Skynyrd",
-      "ZZ Top"
-    ],
-    "albums": [
-      {
-        "t": "At Fillmore East",
-        "a": "The Allman Brothers Band"
-      },
-      {
-        "t": "(Pronounced 'Lĕh-'nérd 'Skin-'nérd)",
-        "a": "Lynyrd Skynyrd"
-      }
-    ],
-    "tracks": [
-      {
-        "t": "Whipping Post",
-        "a": "The Allman Brothers Band",
-        "why": "The Fillmore East reading — a blues in 11/4 stretched past twenty minutes of interlocking lead guitar."
-      },
-      {
-        "t": "Free Bird",
-        "a": "Lynyrd Skynyrd",
-        "why": "A country-gospel ballad that detonates into a three-guitar coda — the genre's two halves in one song."
-      },
-      {
-        "t": "Statesboro Blues",
-        "a": "The Allman Brothers Band"
-      }
-    ]
-  },
-  {
     "id": "heartland",
     "name": "Heartland Rock",
     "fam": "rock",
