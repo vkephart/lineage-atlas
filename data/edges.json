@@ -6088,5 +6088,138 @@
     "rel": "stylistic",
     "strength": 0.35,
     "note": "Its Caribbean colour is borrowed: steel-pan timbres and, in the pop hits it led to, dancehall's syncopation."
+  },
+  {
+    "from": "brostep",
+    "to": "melodicdubstep",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "The half-time beat, the build and the drop are brostep's; melodic dubstep fills the drop with chords."
+  },
+  {
+    "from": "trance",
+    "to": "melodicdubstep",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Seven Lions came to notice remixing Above & Beyond: trance's vocals, pads and long breakdowns set over dubstep's low end."
+  },
+  {
+    "from": "futurebass",
+    "to": "melodicdubstep",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "From about 2015 the two ran together as 'melodic bass': Illenium and Said the Sky work in both."
+  },
+  {
+    "from": "bigroom",
+    "to": "futurehouse",
+    "rel": "scene",
+    "strength": 0.45,
+    "note": "Future house was the first way out of big room, on the same stages: Oliver Heldens left the one for the other in 2013 and kept the festival drop."
+  },
+  {
+    "from": "deephouse",
+    "to": "futurehouse",
+    "rel": "origin",
+    "strength": 0.6,
+    "note": "The tempo, the chopped soul vocals and the bassline-led groove come from the deep house revival of the early 2010s."
+  },
+  {
+    "from": "ukgarage",
+    "to": "futurehouse",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The organ stabs, the swing and the pitched-up vocal cuts are UK garage's; Heldens named old UK house as his source for 'Gecko'."
+  },
+  {
+    "from": "electrohouse",
+    "to": "futurehouse",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Its metallic, modulated bass is fidget and electro house sound design at a gentler tempo."
+  },
+  {
+    "from": "futurehouse",
+    "to": "tropicalhouse",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "The two quieter answers to big room arrived within a year of each other and shared festival afternoons and the 'deep house' tag in 2014."
+  },
+  {
+    "from": "futurehouse",
+    "to": "slaphouse",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Slap house keeps future house's idea of a bass sound as the hook and strips away the rest."
+  },
+  {
+    "from": "deephouse",
+    "to": "slaphouse",
+    "rel": "origin",
+    "strength": 0.6,
+    "note": "Brazilian bass grew out of deep house: the same tempo and restraint, with the bassline hardened into a single percussive sound."
+  },
+  {
+    "from": "techhouse",
+    "to": "slaphouse",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Its dry, minimal drum programming and rolling low end come from tech house."
+  },
+  {
+    "from": "tropicalhouse",
+    "to": "slaphouse",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Slap house took tropical house's place on pop radio around 2019: the same unhurried tempo and vocal-first songs, with a harder bass."
+  },
+  {
+    "from": "slaphouse",
+    "to": "y2kdance",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "The revival runs on slap house's bass and on its habit of remaking old hits; 'In My Mind' was built on a 1999 Gigi D'Agostino hook."
+  },
+  {
+    "from": "bigroom",
+    "to": "futurerave",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "The same producers, stages and build-and-drop form, with big room's bright leads and booming kick exchanged for techno's."
+  },
+  {
+    "from": "melodictechno",
+    "to": "futurerave",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Its dark minor-key leads and rolling bass are taken from the melodic techno that was drawing the festival audience away."
+  },
+  {
+    "from": "techno",
+    "to": "futurerave",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "The kick, the acid lines and the tempo are techno's, simplified for a main stage."
+  },
+  {
+    "from": "proghouse",
+    "to": "futurerave",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Guetta and MORTEN described the sound as techno with progressive house's melodies in the breakdown."
+  },
+  {
+    "from": "bigroom",
+    "to": "melodictechno",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "In the 2020s melodic techno took big room's place at the top of festival bills, with staging on the same scale: Anyma played the first electronic residency at the Las Vegas Sphere."
+  },
+  {
+    "from": "proghouse",
+    "to": "melodictechno",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The long melodic build and the emotional breakdown are progressive house's, slowed and darkened."
   }
 ]
