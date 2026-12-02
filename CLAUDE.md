@@ -111,12 +111,6 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   (`ROOT_GAP`) is what that needs at the farthest tier. The time ruler is pinned to
   the viewport and follows the map (`syncRuler`); the header band behind the title, toolbar and ruler is solid, so
   the map never shows through it.
-- The time scale (`CP` in `src/Atlas.tsx`) is not linear: each stretch of years gets width for the genres in it, so
-  1865–1945 (16 genres) is narrow and 2000–2026 (over 60) is wide. The map itself cannot get wider to make room: on
-  a phone the whole-map fit is already at the smallest scale that keeps names readable (`fitCalc`), so width for one
-  stretch has to come from another. Changing it moves every genre: judge the result by how far genres sit from their
-  true year, in years, as well as by `scripts/check-layout.cjs`. Width does not add height: the electronic row holds
-  13 genres after 2010 and its lane takes about ten, so a few sit just above or below it on their true year.
 - Lane labels (a family's name at the head of its row, the heading over the antecedents stem) follow the same
   tiers: one word far out ("Soul"), spelled out close in ("Soul Lineage"), placed by `computeLod` clear of discs
   and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size

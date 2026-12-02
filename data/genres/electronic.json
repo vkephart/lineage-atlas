@@ -1346,7 +1346,7 @@
     "fam": "electronic",
     "year": 2003,
     "role": "branch",
-    "yOff": -210,
+    "yOff": 460,
     "def": "Dutch hard dance — a distorted, pitched reverse-bass kick at 150 BPM, euphoric trance melodies in the breakdown and a stadium-rave scale that now fills Defqon.1 and Tomorrowland.",
     "traits": [
       {
@@ -1492,7 +1492,7 @@
     "fam": "electronic",
     "year": 2015,
     "role": "branch",
-    "yOff": 60,
+    "yOff": 200,
     "aka": "Organic House / Downtempo · Ethnic House · Playa Tech",
     "def": "A slow, meditative strain of deep house that sets a soft four-on-the-floor kick under hand drums, plucked and blown acoustic instruments and field recordings, favouring hypnotic, unhurried journeys over peak-time drops.",
     "traits": [
@@ -1622,7 +1622,7 @@
     "fam": "electronic",
     "year": 1990,
     "role": "branch",
-    "yOff": -300,
+    "yOff": -280,
     "aka": "Hardcore · Rave · Oldskool",
     "def": "The UK rave sound of 1990–92: sped-up hip-hop breakbeats looped under house pianos, 'hoover' and stab synths, pitched-up vocal samples and sub-bass, running faster with every month.",
     "traits": [
@@ -2316,7 +2316,7 @@
     "fam2": "rock",
     "year": 1994,
     "role": "hybrid",
-    "yOff": 360,
+    "yOff": 340,
     "def": "Dance music with a rock band's attack: loud, compressed hip-hop breakbeats, distorted acid basslines, guitar riffs and shouted sample hooks, arranged as singles with verses and choruses rather than as DJ tools.",
     "traits": [
       {
@@ -2379,7 +2379,7 @@
     "fam": "electronic",
     "year": 2002,
     "role": "branch",
-    "yOff": -140,
+    "yOff": -420,
     "aka": "Dutch House · Complextro · Fidget House",
     "def": "House hardened around a distorted, buzzing sawtooth bassline that ducks under a heavy four-on-the-floor kick, with short breakdowns and blunt, riff-like hooks in place of soulful chords.",
     "traits": [
@@ -2443,7 +2443,7 @@
     "fam": "electronic",
     "year": 2011,
     "role": "branch",
-    "yOff": -400,
+    "yOff": 340,
     "aka": "EDM · Festival EDM · Mainstage House",
     "def": "The mainstage sound of the 2010s EDM boom: a trance-sized breakdown and snare-roll build that drops into a booming, reverberant kick and a bare synth lead of a few notes, mixed to carry across a festival field.",
     "traits": [
@@ -2507,7 +2507,7 @@
     "fam": "electronic",
     "year": 2011,
     "role": "branch",
-    "yOff": 230,
+    "yOff": -320,
     "def": "Bass music turned bright and melodic: wide, detuned supersaw chords that swell and wobble in volume and filter, pitched vocal chops and glassy arpeggios over half-time drums borrowed from trap.",
     "traits": [
       {
@@ -2571,7 +2571,7 @@
     "fam": "electronic",
     "year": 2013,
     "role": "branch",
-    "yOff": 80,
+    "yOff": -440,
     "aka": "Trop House",
     "def": "Deep house slowed down and sweetened for daylight: a soft four-on-the-floor beat under marimba, steel-pan and pan-flute synth leads, saxophone or acoustic guitar, and wistful pop vocals.",
     "traits": [
@@ -2624,71 +2624,5 @@
       }
     ],
     "tempo": "100–115 BPM"
-  },
-  {
-    "id": "edmtrap",
-    "name": "Trap (EDM)",
-    "fam": "electronic",
-    "fam2": "hiphop",
-    "year": 2012,
-    "role": "hybrid",
-    "yOff": -230,
-    "aka": "EDM Trap · Festival Trap · Trap Rave",
-    "def": "Trap's drum language without the rapper: dance producers take the 808 sub, snares and hi-hat rolls, add brass stabs, pitched vocal chops and dubstep-style build-ups, and arrange it all around a festival drop.",
-    "traits": [
-      {
-        "k": "Rhythm / groove",
-        "v": "Half-time with rolling, stuttering hi-hats and 808 kicks that slide in pitch."
-      },
-      {
-        "k": "Texture / timbre",
-        "v": "Sub-bass, blaring synth horns, pitched-down vocal shouts, sirens and risers; some of it borrows hardstyle kicks and Dutch house leads."
-      },
-      {
-        "k": "Song structure",
-        "v": "Build and drop, as in brostep; the drop is often sparse, a beat and one hook."
-      },
-      {
-        "k": "Scene / context",
-        "v": "Emerged in 2012 around TNGHT (Hudson Mohawke and Lunice), Baauer and Flosstradamus, and the labels LuckyMe, Mad Decent and Fool's Gold. 'Harlem Shake' reached the US number one in 2013 on the back of a video meme."
-      }
-    ],
-    "why": "It gave festival crowds hip-hop's low end and swagger in the build-and-drop form they already knew.",
-    "artists": [
-      "TNGHT",
-      "Baauer",
-      "RL Grime",
-      "Flosstradamus",
-      "DJ Snake"
-    ],
-    "albums": [
-      {
-        "t": "TNGHT",
-        "a": "TNGHT"
-      },
-      {
-        "t": "Void",
-        "a": "RL Grime"
-      }
-    ],
-    "tracks": [
-      {
-        "t": "Higher Ground",
-        "a": "TNGHT",
-        "why": "July 2012: a looped vocal chop, hi-hat rolls and the horn riff that set the style's brass."
-      },
-      {
-        "t": "Harlem Shake",
-        "a": "Baauer",
-        "why": "Released in 2012; a US number one in early 2013 once the videos took off."
-      },
-      {
-        "t": "Turn Down for What",
-        "a": "DJ Snake & Lil Jon",
-        "why": "December 2013: one shouted hook and a squealing drop, and the style's biggest crossover."
-      }
-    ],
-    "tempo": "140–160 BPM",
-    "tempoNote": "Felt at half-time; some hits, such as 'Turn Down for What', sit near 100 BPM."
   }
 ]
