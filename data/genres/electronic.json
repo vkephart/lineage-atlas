@@ -532,7 +532,7 @@
       "Terry Francis",
       "Eats Everything",
       "Fisher",
-      "Chris Lake"
+      "John Summit"
     ],
     "albums": [],
     "tracks": [
@@ -2823,7 +2823,7 @@
     "id": "slaphouse",
     "name": "Slap House",
     "fam": "electronic",
-    "year": 2016,
+    "year": 2018,
     "role": "branch",
     "yOff": 450,
     "aka": "Brazilian Bass",
@@ -2843,7 +2843,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "It began as Brazilian bass, made in Brasília in the mid-2010s and carried abroad by Alok in 2016; Lithuanian producers took it up in 2017, Dynoro's 'In My Mind' gave it a European hit and its name in 2018, and by 2020 it was the default sound of dance radio (Imanbek's 'Roses' remix, Tiësto's 'The Business')."
+        "v": "Its source is Brazilian bass, made in Brasília in the mid-2010s and carried abroad by Alok in 2016; Lithuanian producers took it up in 2017, and Dynoro’s ‘In My Mind’ gave it a European hit and its name in 2018. By 2020 it was the default sound of dance radio (Imanbek’s ‘Roses’ remix, Tiësto’s ‘The Business’)."
       }
     ],
     "why": "With one bass sound doing the work of bassline, groove and hook, it survives small speakers and streaming playlists, which is where dance hits were made once the festivals shut in 2020.",
@@ -2862,11 +2862,6 @@
     ],
     "tracks": [
       {
-        "t": "Hear Me Now",
-        "a": "Alok, Bruno Martini & Zeeba",
-        "why": "2016: the song that took Brazilian bass abroad."
-      },
-      {
         "t": "In My Mind",
         "a": "Dynoro & Gigi D'Agostino",
         "why": "June 2018: a 2012 house vocal and a 1999 trance hook over the slap bass, and a number one in Germany."
@@ -2875,6 +2870,11 @@
         "t": "Roses (Imanbek Remix)",
         "a": "SAINt JHN",
         "why": "A 2019 bedroom remix that reached number one in Britain in 2020 and spent 23 weeks atop the US dance chart."
+      },
+      {
+        "t": "The Business",
+        "a": "Tiësto",
+        "why": "September 2020: a big room headliner’s turn to the sound, and a hit while the festivals were shut."
       }
     ],
     "tempo": "120–126 BPM"
