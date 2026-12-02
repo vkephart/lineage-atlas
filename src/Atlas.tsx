@@ -239,9 +239,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.JOURNEYS = D.journeys;
     this.byId = {}; this.outDeg = {}; this.inDeg = {};
     // Densest rows (rock, electronic) get extra height so the declutter pass can separate them without crossing dividers.
-    // The first row gets headroom: declutter may seat a genre up to SPILL above its row, and above the first row
-    // that has to stay inside the map (a disc above y=0 stands under the header on a desktop landing).
-    const extra: Record<string, number> = { soul: 130, rock: 90, metal: 90, electronic: 70, roots: 70 };
+    const extra: Record<string, number> = { rock: 90, metal: 90, electronic: 70, roots: 70 };
     let acc = 0;
     this.famOrder.forEach((k) => { acc += extra[k] || 0; this.FAM[k].y += acc; });
     this.WH = this.FAM[this.famOrder[this.famOrder.length - 1]].y + 440;
@@ -295,7 +293,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   // each takes the free spot nearest its authored position. Nearest is judged with the date first: a sideways step
   // is costed by the years it stands for (SIDE_PX a year: where the scale is tighter than that a pixel is dearer),
   // so a genre is moved up or down before it is moved off its year. For the same reason it may leave its family's
-  // row, by at most SPILL px and at a price (SPILL_COST), when the row is full around its year.
+  // row, by at most SPILL px and at a price (SPILL_COST), when the row is full around its year. Not upward from the
+  // first row (TOP_SPILL): above it is the top of the map, and the desktop landing (homeView) starts just over that
+  // row, so a genre seated higher stood under the header.
   declutter() {
     const fo = this.famOrder, F = this.FAM;
     const band: Record<string, { lo: number; hi: number }> = {};
@@ -311,7 +311,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const lo = Math.min(bd.lo + r + 8, g.y), hi = Math.max(bd.hi - r - 28, g.y);
       return { g, r, hw: Math.max(r + 8, lw / 2), top: r + 6, bot: r + 20 + lines * 15 + 14, x0: g.x, y0: g.y, b: { lo, hi }, x: g.x, y: g.y };
     });
-    const XR = 160, GX = 8, GY = 6, SIDE_PX = 60, SPILL = 160, SPILL_COST = 2000;
+    const XR = 160, GX = 8, GY = 6, SIDE_PX = 60, SPILL = 160, SPILL_COST = 2000, TOP_SPILL = 20;
     N.sort((a, b) => { const da = (this.outDeg[a.g.id] || 0) + (this.inDeg[a.g.id] || 0), db = (this.outDeg[b.g.id] || 0) + (this.inDeg[b.g.id] || 0); return (db - da) || (a.x0 - b.x0); });
     const placed: NP[] = [];
     const hits = (n: NP, x: number, y: number, list: NP[]) => {
@@ -327,7 +327,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const near = placed.filter((p) => Math.abs(p.x - n.x0) < XR + n.hw + p.hw + GX);
       const cands: { x: number; y: number; c: number }[] = [];
       const side = SIDE_PX / Math.max(1, this.xFromYear(n.g.year + 0.5) - this.xFromYear(n.g.year - 0.5));
-      for (let dy = -(n.y0 - n.b.lo) - SPILL; dy <= n.b.hi - n.y0 + SPILL + 0.01; dy += 10) {
+      const up = n.g.fam === fo[0] ? TOP_SPILL : SPILL;
+      for (let dy = -(n.y0 - n.b.lo) - up; dy <= n.b.hi - n.y0 + SPILL + 0.01; dy += 10) {
         const out = Math.max(0, n.b.lo - (n.y0 + dy), n.y0 + dy - n.b.hi), spill = out > 0 ? SPILL_COST + out * out : 0;
         for (let dx = -XR; dx <= XR; dx += 12) { const sx = dx * side; cands.push({ x: n.x0 + dx, y: n.y0 + dy, c: dy * dy + 2.2 * sx * sx + spill }); }
       }
@@ -760,7 +761,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // drawn up to a decade late, which is what set this zoom, and the landing should not change with where they sit.
     const x0 = this.xFromYear(1896) - 60; x1 = Math.max(x1, this.xFromYear(this.maxYear) + 100) + 110;
     const k = Math.max(0.42, Math.min(0.9, (r.width - 64) / (x1 - x0)));
-    // from the top of the first row, or from the highest genre where declutter has seated one above its row
+    // from the top of the first row (or from the highest genre, should one ever be authored above that)
     const topY = Math.min(this.FAM[this.famOrder[0]].y - 240, yMin - 50);
     const vx = (r.width - (x1 - x0) * k) / 2 - x0 * k;
     this.view = { x: vx, y: 128 - topY * k, k };

@@ -118,7 +118,8 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   stands beside the antecedents' names and the Jazz lane label has nowhere to go far out. The de-overlap pass (`declutter`) costs a
   sideways step by the years it stands for, so a genre is moved up or down before it is moved off its year, and lets
   it leave its family's row when the row is full around its date, by a capped distance past the row or past where it
-  was authored (`SPILL`; the first row has headroom above it for this). The owner chose this ("true
+  was authored (`SPILL`), but not upward from the first row: the desktop landing starts just above that row, and a
+  genre seated higher stood under the header and pushed the Rock lane label behind the legend. The owner chose this ("true
   year first, with a cap"): a disc a little outside its lane reads better than one drawn years late. Any change to
   the scale, the pass or a crowded row re-deals the neighbours: before calling it an improvement, measure every genre
   in years off its date against `main`, list the ones that got worse, and count the lane labels at each phone zoom
