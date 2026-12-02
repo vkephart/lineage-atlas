@@ -1346,7 +1346,7 @@
     "fam": "electronic",
     "year": 2003,
     "role": "branch",
-    "yOff": -210,
+    "yOff": 460,
     "def": "Dutch hard dance — a distorted, pitched reverse-bass kick at 150 BPM, euphoric trance melodies in the breakdown and a stadium-rave scale that now fills Defqon.1 and Tomorrowland.",
     "traits": [
       {
@@ -1492,7 +1492,7 @@
     "fam": "electronic",
     "year": 2015,
     "role": "branch",
-    "yOff": 60,
+    "yOff": 200,
     "aka": "Organic House / Downtempo · Ethnic House · Playa Tech",
     "def": "A slow, meditative strain of deep house that sets a soft four-on-the-floor kick under hand drums, plucked and blown acoustic instruments and field recordings, favouring hypnotic, unhurried journeys over peak-time drops.",
     "traits": [
@@ -1622,7 +1622,7 @@
     "fam": "electronic",
     "year": 1990,
     "role": "branch",
-    "yOff": -300,
+    "yOff": -280,
     "aka": "Hardcore · Rave · Oldskool",
     "def": "The UK rave sound of 1990–92: sped-up hip-hop breakbeats looped under house pianos, 'hoover' and stab synths, pitched-up vocal samples and sub-bass, running faster with every month.",
     "traits": [
@@ -2308,5 +2308,321 @@
       }
     ],
     "tempo": "110–140 BPM"
+  },
+  {
+    "id": "bigbeat",
+    "name": "Big Beat",
+    "fam": "electronic",
+    "fam2": "rock",
+    "year": 1994,
+    "role": "hybrid",
+    "yOff": 340,
+    "def": "Dance music with a rock band's attack: loud, compressed hip-hop breakbeats, distorted acid basslines, guitar riffs and shouted sample hooks, arranged as singles with verses and choruses rather than as DJ tools.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Sampled funk and rock breakbeats at 100–140 BPM, heavily compressed and looped; slower than jungle, with a hip-hop swagger."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Overdriven TB-303 lines, sirens, fuzz guitar and bass samples, everything pushed into distortion."
+      },
+      {
+        "k": "Song structure",
+        "v": "Built like rock singles: an intro, a riff, drops and a rap or punk vocal sample for a chorus."
+      },
+      {
+        "k": "Scene / context",
+        "v": "London's Heavenly Sunday Social (1994), where the Chemical Brothers were residents, and Brighton's Big Beat Boutique (1995), which named it. It peaked between 1995 and 1999 and was sold in the US as 'electronica'."
+      }
+    ],
+    "why": "It made club music work on rock's terms (riffs, hooks, albums, live shows), which is how dance acts first reached American arenas.",
+    "artists": [
+      "The Chemical Brothers",
+      "Fatboy Slim",
+      "The Prodigy",
+      "The Crystal Method",
+      "Propellerheads"
+    ],
+    "albums": [
+      {
+        "t": "Exit Planet Dust",
+        "a": "The Chemical Brothers"
+      },
+      {
+        "t": "You've Come a Long Way, Baby",
+        "a": "Fatboy Slim"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Chemical Beats",
+        "a": "The Chemical Brothers",
+        "why": "First issued in January 1994, when the duo were still the Dust Brothers: a squealing 303 over a pounding break, and the blueprint."
+      },
+      {
+        "t": "Firestarter",
+        "a": "The Prodigy",
+        "why": "1996: breakbeats, guitar and a punk vocal on one single."
+      },
+      {
+        "t": "The Rockafeller Skank",
+        "a": "Fatboy Slim",
+        "why": "1998: a surf-guitar riff and one looped vocal line, stretched and sped up until it breaks."
+      }
+    ],
+    "tempo": "100–140 BPM"
+  },
+  {
+    "id": "electrohouse",
+    "name": "Electro House",
+    "fam": "electronic",
+    "year": 2002,
+    "role": "branch",
+    "yOff": -420,
+    "aka": "Dutch House · Complextro · Fidget House",
+    "def": "House hardened around a distorted, buzzing sawtooth bassline that ducks under a heavy four-on-the-floor kick, with short breakdowns and blunt, riff-like hooks in place of soulful chords.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor at 125–135 BPM with a hard, compressed kick; the bass is side-chained to it, so the whole track pumps."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Gritty saw-wave bass and leads, filtered, distorted and bit-crushed. Dutch house adds piercing, high-pitched lead squeals; complextro cuts between many bass sounds within a bar."
+      },
+      {
+        "k": "Song structure",
+        "v": "Club-length tracks built on one riff: a breakdown, a rising build and a drop back to the bassline."
+      },
+      {
+        "k": "Scene / context",
+        "v": "European clubs in the early 2000s, then the Dutch house of Chuckie and Afrojack and, from about 2008, North America through deadmau5, Wolfgang Gartner and Steve Aoki's Dim Mak label."
+      }
+    ],
+    "why": "It puts the bassline, not the chords or the singer, at the centre of house, and makes it loud enough for a festival field.",
+    "artists": [
+      "Benny Benassi",
+      "deadmau5",
+      "Wolfgang Gartner",
+      "Afrojack",
+      "Steve Aoki"
+    ],
+    "albums": [
+      {
+        "t": "Hypnotica",
+        "a": "Benny Benassi presents The Biz"
+      },
+      {
+        "t": "For Lack of a Better Name",
+        "a": "deadmau5"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Satisfaction",
+        "a": "Benny Benassi presents The Biz",
+        "why": "The 2002 single usually named as the style's forerunner: a sawing, pumping bass riff and a speech-synth vocal."
+      },
+      {
+        "t": "Ghosts 'n' Stuff",
+        "a": "deadmau5 feat. Rob Swire",
+        "why": "2009: the organ-stab anthem that carried the sound onto North American festival stages."
+      },
+      {
+        "t": "Take Over Control",
+        "a": "Afrojack feat. Eva Simons",
+        "why": "2010: Dutch house as pop, a squealing lead over a sparse, bouncing drum track."
+      }
+    ],
+    "tempo": "125–135 BPM"
+  },
+  {
+    "id": "bigroom",
+    "name": "Big Room House (EDM)",
+    "fam": "electronic",
+    "year": 2011,
+    "role": "branch",
+    "yOff": 340,
+    "aka": "EDM · Festival EDM · Mainstage House",
+    "def": "The mainstage sound of the 2010s EDM boom: a trance-sized breakdown and snare-roll build that drops into a booming, reverberant kick and a bare synth lead of a few notes, mixed to carry across a festival field.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor at 126–132 BPM; in the drop the kick is long, tuned and soaked in reverb, and often serves as the bassline too."
+      },
+      {
+        "k": "Melody",
+        "v": "Minimal by design: a short, percussive lead in the drop, with the big chords and vocal hooks kept for the breakdown."
+      },
+      {
+        "k": "Song structure",
+        "v": "Breakdown, snare-roll build over rising noise, drop, and the same again; the drop stands where a chorus would."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Dutch and Swedish producers on the main stages of Tomorrowland, Ultra and Electric Daisy Carnival from 2011, as the US industry rebranded rave as 'EDM'. That name properly covers all electronic dance music; in its 2010s sense it meant this sound and its festival neighbours (brostep, EDM trap, future bass). The boom ran until about 2016."
+      }
+    ],
+    "why": "Everything is scaled for crowds of tens of thousands: melodies simple enough to read from the back of a field, and a drop built on one enormous kick.",
+    "artists": [
+      "Swedish House Mafia",
+      "Avicii",
+      "Hardwell",
+      "Martin Garrix",
+      "Dimitri Vegas & Like Mike"
+    ],
+    "albums": [
+      {
+        "t": "Until Now",
+        "a": "Swedish House Mafia"
+      },
+      {
+        "t": "True",
+        "a": "Avicii"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Epic",
+        "a": "Sandro Silva & Quintino",
+        "why": "October 2011, and generally credited as the first big room track: a stark, hammering lead over one huge kick."
+      },
+      {
+        "t": "Levels",
+        "a": "Avicii",
+        "why": "The 2011 crossover anthem, a festival progressive-house riff around an Etta James sample."
+      },
+      {
+        "t": "Animals",
+        "a": "Martin Garrix",
+        "why": "2013: the drop reduced to a tuned kick and a pluck, by a 17-year-old."
+      }
+    ],
+    "tempo": "126–132 BPM"
+  },
+  {
+    "id": "futurebass",
+    "name": "Future Bass",
+    "fam": "electronic",
+    "year": 2011,
+    "role": "branch",
+    "yOff": -320,
+    "def": "Bass music turned bright and melodic: wide, detuned supersaw chords that swell and wobble in volume and filter, pitched vocal chops and glassy arpeggios over half-time drums borrowed from trap.",
+    "traits": [
+      {
+        "k": "Harmony",
+        "v": "Lush chords with sevenths and ninths, in major keys or bittersweet minor ones; the chords, not a bassline, fill the drop."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Stacked, detuned saw waves opened and closed in rhythm by an LFO or side-chain; chopped and pitch-shifted vocals, bells and video-game sparkle."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Half-time drums with 808 kicks, snaps and hi-hat rolls, often with a loose swing inherited from instrumental hip-hop."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Grew from Glasgow's LuckyMe and Numbers circle (Rustie, Hudson Mohawke) around 2010–11, spread through Australia's Future Classic label (Flume, Wave Racer) and SoundCloud, and by 2016 was a pop sound through Marshmello and The Chainsmokers."
+      }
+    ],
+    "why": "It keeps the build and drop of festival bass music but fills the drop with harmony instead of aggression, which made it easy to write songs over.",
+    "artists": [
+      "Rustie",
+      "Hudson Mohawke",
+      "Flume",
+      "San Holo",
+      "Marshmello"
+    ],
+    "albums": [
+      {
+        "t": "Glass Swords",
+        "a": "Rustie"
+      },
+      {
+        "t": "Skin",
+        "a": "Flume"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Ultra Thizz",
+        "a": "Rustie",
+        "why": "From Glass Swords (2011): rave chords, pitched voices and slap bass at full brightness."
+      },
+      {
+        "t": "You & Me (Flume Remix)",
+        "a": "Disclosure",
+        "why": "2013: the swelling chord drop that became the genre's template, and its first mainstream hit."
+      },
+      {
+        "t": "Never Be Like You",
+        "a": "Flume feat. Kai",
+        "why": "2016: the style as a pop single."
+      }
+    ],
+    "tempo": "130–160 BPM",
+    "tempoNote": "Felt at half-time, around 65–80 BPM."
+  },
+  {
+    "id": "tropicalhouse",
+    "name": "Tropical House",
+    "fam": "electronic",
+    "year": 2013,
+    "role": "branch",
+    "yOff": -440,
+    "aka": "Trop House",
+    "def": "Deep house slowed down and sweetened for daylight: a soft four-on-the-floor beat under marimba, steel-pan and pan-flute synth leads, saxophone or acoustic guitar, and wistful pop vocals.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A relaxed house beat at 100–115 BPM with light, shuffling percussion; later hits lean toward a dembow-like syncopation."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Plucked, mallet-like synths, pitched vocal chops, sax or guitar. The kick is soft and big room's heavy pumping is gone."
+      },
+      {
+        "k": "Melody",
+        "v": "Simple major-key leads on flute or marimba patches, played where a drop would be."
+      },
+      {
+        "k": "Scene / context",
+        "v": "A SoundCloud and festival-afternoon sound named, half as a joke, by the Australian DJ Thomas Jack in 2013. Kygo, Klingande, Robin Schulz and Felix Jaehn took it to radio in 2014–15, and by 2016 its palette was all over chart pop."
+      }
+    ],
+    "why": "It was the comedown from big room: the same festival audience, offered warmth and melody at a walking pace instead of impact.",
+    "artists": [
+      "Kygo",
+      "Thomas Jack",
+      "Klingande",
+      "Lost Frequencies",
+      "Felix Jaehn"
+    ],
+    "albums": [
+      {
+        "t": "Cloud Nine",
+        "a": "Kygo"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Jubel",
+        "a": "Klingande",
+        "why": "2013: piano house led by a saxophone, and a hit across Europe."
+      },
+      {
+        "t": "Firestone",
+        "a": "Kygo feat. Conrad Sewell",
+        "why": "December 2014: Kygo's breakthrough, with a plucked lead in place of a drop."
+      },
+      {
+        "t": "Are You with Me",
+        "a": "Lost Frequencies",
+        "why": "A country song remade at tropical-house tempo."
+      }
+    ],
+    "tempo": "100–115 BPM"
   }
 ]

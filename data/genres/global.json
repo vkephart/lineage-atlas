@@ -1808,5 +1808,66 @@
     ],
     "tempo": "110–155 BPM",
     "tempoNote": "Much of the repertoire is in waltz time, so the pulse reads faster than it feels."
+  },
+  {
+    "id": "moombahton",
+    "name": "Moombahton",
+    "fam": "global",
+    "fam2": "electronic",
+    "year": 2010,
+    "role": "hybrid",
+    "yOff": 200,
+    "aka": "Moombah",
+    "def": "Dutch house at reggaeton speed: the dembow rhythm at about 108 BPM under stretched, booming bass, slowed synth squeals and chopped vocal shouts.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "The dembow pattern, a kick on every beat with syncopated snares between, at 100–112 BPM, with house's fills and build-ups."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Thick, drawn-out bass and Dutch house lead synths that sound heavier for being slowed; percussion and vocal samples from reggaeton and cumbia."
+      },
+      {
+        "k": "Production",
+        "v": "It began as edits, house tracks pitched down and re-drummed; original productions followed within a year."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Dave Nada slowed Afrojack's remix of 'Moombah' from 128 to 108 BPM at a school-skipping party in Washington, DC in late 2009. It spread online through Munchi, Dillon Francis and Diplo's Mad Decent label and fed the dembow-based pop of the mid-2010s."
+      }
+    ],
+    "why": "Slowing a house record by twenty beats a minute lands it on reggaeton's tempo and thickens every sound in it; one DJ's trick became a genre.",
+    "artists": [
+      "Dave Nada",
+      "Munchi",
+      "Dillon Francis",
+      "Nadastrom",
+      "Major Lazer"
+    ],
+    "albums": [
+      {
+        "t": "Blow Your Head Vol. 2: Dave Nada Presents Moombahton",
+        "a": "Various Artists"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Que Que",
+        "a": "Dillon Francis & Diplo feat. Maluca",
+        "why": "The opening track of Mad Decent's 2011 moombahton compilation."
+      },
+      {
+        "t": "Sandungueo",
+        "a": "Munchi",
+        "why": "The Rotterdam producer who took up Nada's idea within months and gave it harder drums."
+      },
+      {
+        "t": "Lean On",
+        "a": "Major Lazer & DJ Snake feat. MØ",
+        "why": "2015: the rhythm as a worldwide pop hit."
+      }
+    ],
+    "tempo": "100–112 BPM"
   }
 ]

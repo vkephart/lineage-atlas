@@ -5829,5 +5829,264 @@
     "rel": "stylistic",
     "strength": 0.3,
     "note": "Later waves reach back to it: Hype Williams covered Sade’s ‘The Sweetest Taboo’ as ‘The Throning’, and Chanel Beads’ bios name the Blue Nile and Prefab Sprout as inspirations."
+  },
+  {
+    "from": "breakbeathardcore",
+    "to": "bigbeat",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Big beat kept rave's sampled breakbeats and its taste for noise but slowed them toward hip-hop tempo; the Prodigy made the move themselves between 1992 and 1996."
+  },
+  {
+    "from": "hiphop",
+    "to": "bigbeat",
+    "rel": "production",
+    "strength": 0.55,
+    "note": "Its drums are hip-hop's: looped funk breaks, scratches and rap vocal samples, played at hip-hop tempo or a little above."
+  },
+  {
+    "from": "acid",
+    "to": "bigbeat",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The squealing TB-303 of acid house, now overdriven, is the lead voice of 'Chemical Beats' and much that followed."
+  },
+  {
+    "from": "bigbeat",
+    "to": "electrohouse",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Distorted riffs, rock dynamics and albums aimed past the club: the Chemical Brothers and the Prodigy set the precedent that Justice and deadmau5 worked from."
+  },
+  {
+    "from": "bigbeat",
+    "to": "indiedance",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Big beat taught indie audiences to dance to breakbeats and guitars together, the ground that dance-punk built on a few years later."
+  },
+  {
+    "from": "house",
+    "to": "electrohouse",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "The four-on-the-floor frame and the DJ-led club format are house's; electro house swaps the soulful chords for a distorted bass riff."
+  },
+  {
+    "from": "electroclash",
+    "to": "electrohouse",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Electroclash's raw analogue synths and deadpan vocals were the 'electro' that early-2000s house producers folded in."
+  },
+  {
+    "from": "frenchtouch",
+    "to": "electrohouse",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Heavy filtering and side-chain compression came from Daft Punk; Justice and the Ed Banger label then pushed that sound into outright distortion."
+  },
+  {
+    "from": "electrohouse",
+    "to": "brostep",
+    "rel": "production",
+    "strength": 0.45,
+    "note": "North American brostep borrowed electro house's sound design: Skrillex's cut-up, bar-by-bar bass switching is complextro at dubstep tempo."
+  },
+  {
+    "from": "electrohouse",
+    "to": "electropop",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "From 2009 its producers supplied chart pop directly: David Guetta's beat for the Black Eyed Peas' 'I Gotta Feeling' put the sound on US radio."
+  },
+  {
+    "from": "electrohouse",
+    "to": "bigroom",
+    "rel": "origin",
+    "strength": 0.85,
+    "note": "Big room is electro house stripped down for the main stage: the same kick and side-chain pump, with the busy bassline replaced by one huge kick and a few notes."
+  },
+  {
+    "from": "electrohouse",
+    "to": "moombahton",
+    "rel": "bridge",
+    "strength": 0.8,
+    "note": "The first moombahton was a Dutch house record, Afrojack's remix of 'Moombah', slowed from 128 to 108 BPM."
+  },
+  {
+    "from": "reggaeton",
+    "to": "moombahton",
+    "rel": "origin",
+    "strength": 0.75,
+    "note": "The tempo, the dembow rhythm and half the name are reggaeton's; Dave Nada slowed the record to keep a reggaeton and bachata party dancing."
+  },
+  {
+    "from": "proghouse",
+    "to": "bigroom",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "The long melodic breakdown and the emotional chord climb come from progressive house, by way of Swedish House Mafia and Avicii."
+  },
+  {
+    "from": "trance",
+    "to": "bigroom",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Trance supplied the supersaw chords, the snare-roll build and several of the DJs: Tiësto and W&W moved from trance to big room."
+  },
+  {
+    "from": "hardstyle",
+    "to": "bigroom",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "The long, pitched, distorted kick of the big room drop is a Dutch hard-dance device; hardstyle's Showtek became big room producers in 2012."
+  },
+  {
+    "from": "brostep",
+    "to": "bigroom",
+    "rel": "production",
+    "strength": 0.4,
+    "note": "Brostep made the drop the centre of a track and showed how large it could be made to sound; big room applied that to a house beat."
+  },
+  {
+    "from": "bigroom",
+    "to": "y2kdance",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The revival's producers are the EDM era's (David Guetta, Tiësto), and they dress Eurodance hooks in big room's build and drop."
+  },
+  {
+    "from": "bigroom",
+    "to": "edmtrap",
+    "rel": "scene",
+    "strength": 0.45,
+    "note": "They shared main stages and audiences from 2012; festival trap took over big room's build-and-drop pacing and its risers."
+  },
+  {
+    "from": "bigroom",
+    "to": "tropicalhouse",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "Tropical house rose as the reaction to it on the same festival bills: slower, softer and without the drop."
+  },
+  {
+    "from": "hiphop",
+    "to": "trap",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Trap is Southern hip-hop's own development, carried by Atlanta rappers and producers from the late 1990s."
+  },
+  {
+    "from": "miamibass",
+    "to": "trap",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "The sustained, tuned 808 kick as bassline came up through Miami bass and the Southern club records that followed it."
+  },
+  {
+    "from": "screwed",
+    "to": "trap",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Houston's slowed tempos and dark, heavy atmosphere fed the Southern sound that trap grew from."
+  },
+  {
+    "from": "trap",
+    "to": "edmtrap",
+    "rel": "origin",
+    "strength": 0.85,
+    "note": "EDM trap lifts Lex Luger-era trap production whole (808s, hat rolls, brass) and drops the rapper."
+  },
+  {
+    "from": "trap",
+    "to": "futurebass",
+    "rel": "production",
+    "strength": 0.45,
+    "note": "Future bass sits its chords on trap's half-time drums: 808 kicks, snaps and rolling hi-hats."
+  },
+  {
+    "from": "trap",
+    "to": "phonk",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Phonk and trap share Memphis roots, and drift phonk runs on trap's 808s and hi-hat patterns."
+  },
+  {
+    "from": "trap",
+    "to": "corridostumbados",
+    "rel": "bridge",
+    "strength": 0.55,
+    "note": "Also known as trap corridos: trap's cadences, ad-libs and subject matter set over the acoustic sierreño band."
+  },
+  {
+    "from": "brostep",
+    "to": "edmtrap",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "The audience, the half-time pulse and the build-and-drop form carried over from brostep, whose festival slots trap producers began to share in 2012."
+  },
+  {
+    "from": "futurebass",
+    "to": "edmtrap",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Hudson Mohawke took the Glasgow sound's maximal synths and brass into TNGHT, whose 2012 EP set off festival trap."
+  },
+  {
+    "from": "moombahton",
+    "to": "edmtrap",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "Mad Decent and its block parties housed both, and the same DJs moved between them in 2011–12."
+  },
+  {
+    "from": "moombahton",
+    "to": "tropicalhouse",
+    "rel": "scene",
+    "strength": 0.35,
+    "note": "The two met in mid-2010s pop: mid-tempo dembow under bright, plucked leads, as on 'Lean On'."
+  },
+  {
+    "from": "postdubstep",
+    "to": "futurebass",
+    "rel": "origin",
+    "strength": 0.65,
+    "note": "Rustie and Hudson Mohawke came out of the UK bass scene after dubstep, where their bright, lurching 'wonky' beats were first filed."
+  },
+  {
+    "from": "insthiphop",
+    "to": "futurebass",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "The off-grid swing and beat-tape habits of J Dilla and the Los Angeles beat scene run through Hudson Mohawke and Flume."
+  },
+  {
+    "from": "brostep",
+    "to": "futurebass",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Future bass answered brostep on its own stages: the same build and drop, with the growl replaced by chords."
+  },
+  {
+    "from": "futurebass",
+    "to": "hyperpop",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Its detuned supersaws, pitched-up vocal chops and sugar-rush brightness are part of hyperpop's palette."
+  },
+  {
+    "from": "deephouse",
+    "to": "tropicalhouse",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Tropical house is the melodic deep house of the early 2010s slowed further and given acoustic leads."
+  },
+  {
+    "from": "dancehall",
+    "to": "tropicalhouse",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Its Caribbean colour is borrowed: steel-pan timbres and, in the pop hits it led to, dancehall's syncopation."
   }
 ]

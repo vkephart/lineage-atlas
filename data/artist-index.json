@@ -1232,6 +1232,7 @@
     "contempornb"
   ],
   "Travis Scott": [
+    "trap",
     "hiphop"
   ],
   "Tyler, the Creator": [
@@ -1292,18 +1293,22 @@
   ],
   "Justice": [
     "frenchtouch",
-    "electroclash"
+    "electroclash",
+    "electrohouse"
   ],
   "The Chemical Brothers": [
+    "bigbeat",
     "acid",
     "techno"
   ],
   "The Prodigy": [
+    "bigbeat",
     "breakbeathardcore",
     "acid",
     "techno"
   ],
   "Fatboy Slim": [
+    "bigbeat",
     "house",
     "acid"
   ],
@@ -1358,6 +1363,7 @@
     "ukgarage"
   ],
   "deadmau5": [
+    "electrohouse",
     "proghouse",
     "techno"
   ],
@@ -1370,7 +1376,8 @@
   ],
   "Tiësto": [
     "trance",
-    "proghouse"
+    "proghouse",
+    "bigroom"
   ],
   "Solomun": [
     "melodictechno",
@@ -2582,7 +2589,8 @@
     "brostep"
   ],
   "Knife Party": [
-    "brostep"
+    "brostep",
+    "electrohouse"
   ],
   "Bassnectar": [
     "brostep"
@@ -3222,6 +3230,7 @@
     "house"
   ],
   "The Chainsmokers": [
+    "futurebass",
     "electropop",
     "house"
   ],
@@ -3309,5 +3318,239 @@
   ],
   "bar italia": [
     "indie"
+  ],
+  "Skrillex": [
+    "brostep",
+    "electrohouse",
+    "dubstep"
+  ],
+  "Benny Benassi": [
+    "electrohouse",
+    "house"
+  ],
+  "Wolfgang Gartner": [
+    "electrohouse",
+    "house"
+  ],
+  "Afrojack": [
+    "electrohouse",
+    "bigroom",
+    "house"
+  ],
+  "Chuckie": [
+    "electrohouse",
+    "house"
+  ],
+  "Steve Aoki": [
+    "electrohouse",
+    "bigroom"
+  ],
+  "The Bloody Beetroots": [
+    "electrohouse"
+  ],
+  "Zedd": [
+    "electrohouse",
+    "bigroom",
+    "electropop"
+  ],
+  "Porter Robinson": [
+    "electrohouse",
+    "futurebass",
+    "electropop"
+  ],
+  "Madeon": [
+    "electrohouse",
+    "frenchtouch",
+    "electropop"
+  ],
+  "David Guetta": [
+    "electrohouse",
+    "bigroom",
+    "y2kdance",
+    "house"
+  ],
+  "Calvin Harris": [
+    "electrohouse",
+    "bigroom",
+    "electropop"
+  ],
+  "Swedish House Mafia": [
+    "bigroom",
+    "proghouse",
+    "house"
+  ],
+  "Avicii": [
+    "bigroom",
+    "proghouse",
+    "house"
+  ],
+  "Hardwell": [
+    "bigroom",
+    "electrohouse"
+  ],
+  "Martin Garrix": [
+    "bigroom",
+    "electrohouse"
+  ],
+  "Dimitri Vegas & Like Mike": [
+    "bigroom"
+  ],
+  "Sandro Silva": [
+    "bigroom"
+  ],
+  "Quintino": [
+    "bigroom"
+  ],
+  "W&W": [
+    "bigroom",
+    "trance"
+  ],
+  "Alesso": [
+    "bigroom",
+    "proghouse"
+  ],
+  "Showtek": [
+    "hardstyle",
+    "bigroom"
+  ],
+  "Kaskade": [
+    "proghouse",
+    "bigroom",
+    "house"
+  ],
+  "T.I.": [
+    "trap",
+    "hiphop"
+  ],
+  "Young Jeezy": [
+    "trap",
+    "hiphop"
+  ],
+  "Gucci Mane": [
+    "trap",
+    "hiphop"
+  ],
+  "Waka Flocka Flame": [
+    "trap",
+    "hiphop"
+  ],
+  "Future": [
+    "trap",
+    "hiphop"
+  ],
+  "Migos": [
+    "trap",
+    "hiphop"
+  ],
+  "Lex Luger": [
+    "trap"
+  ],
+  "Metro Boomin": [
+    "trap",
+    "hiphop"
+  ],
+  "TNGHT": [
+    "edmtrap",
+    "futurebass"
+  ],
+  "Baauer": [
+    "edmtrap"
+  ],
+  "RL Grime": [
+    "edmtrap",
+    "futurebass"
+  ],
+  "Flosstradamus": [
+    "edmtrap"
+  ],
+  "DJ Snake": [
+    "edmtrap",
+    "moombahton"
+  ],
+  "Yellow Claw": [
+    "edmtrap"
+  ],
+  "Diplo": [
+    "moombahton",
+    "edmtrap",
+    "electrohouse"
+  ],
+  "Major Lazer": [
+    "moombahton",
+    "dancehall",
+    "edmtrap"
+  ],
+  "Dave Nada": [
+    "moombahton"
+  ],
+  "Nadastrom": [
+    "moombahton"
+  ],
+  "Munchi": [
+    "moombahton"
+  ],
+  "Dillon Francis": [
+    "moombahton",
+    "electrohouse",
+    "edmtrap"
+  ],
+  "Rustie": [
+    "futurebass",
+    "postdubstep"
+  ],
+  "Hudson Mohawke": [
+    "futurebass",
+    "edmtrap",
+    "insthiphop"
+  ],
+  "Flume": [
+    "futurebass"
+  ],
+  "Wave Racer": [
+    "futurebass"
+  ],
+  "San Holo": [
+    "futurebass"
+  ],
+  "Marshmello": [
+    "futurebass",
+    "edmtrap"
+  ],
+  "ODESZA": [
+    "futurebass"
+  ],
+  "Illenium": [
+    "futurebass"
+  ],
+  "Kygo": [
+    "tropicalhouse",
+    "deephouse"
+  ],
+  "Thomas Jack": [
+    "tropicalhouse"
+  ],
+  "Klingande": [
+    "tropicalhouse",
+    "deephouse"
+  ],
+  "Lost Frequencies": [
+    "tropicalhouse",
+    "deephouse"
+  ],
+  "Felix Jaehn": [
+    "tropicalhouse"
+  ],
+  "Robin Schulz": [
+    "tropicalhouse",
+    "deephouse"
+  ],
+  "Matoma": [
+    "tropicalhouse"
+  ],
+  "The Crystal Method": [
+    "bigbeat"
+  ],
+  "Propellerheads": [
+    "bigbeat"
   ]
 }
