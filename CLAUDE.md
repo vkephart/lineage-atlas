@@ -158,11 +158,14 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
 - The owner runs the atlas from the iPhone home screen. There iOS lays the page out short of the screen by the
   height of the top inset (812pt of 874pt on their phone) and leaves the strip at the bottom empty. `syncAppHeight`
   makes the page as tall as the screen only where it measures exactly that, and undoes it if the engine does not
-  then count the bottom of the screen as part of the page. On the owner's phone the engine does not, and the page
-  stays short: its bottom edge is then well above the home indicator, so the room the phone rules keep for the
-  indicator is given back (`--sb`, which every bottom offset uses in place of `env(safe-area-inset-bottom)`). No
-  emulator or desktop WebKit has this mode: a change to it, or to how the root is sized, can only be confirmed on
-  the phone.
+  then count the bottom of the screen as part of the page. On the owner's phone this now takes hold: their
+  screenshot of 2026-12-02 shows the page 874pt tall, the year slider ending 48pt above the bottom of the screen
+  (the bottom inset and the slider's margin). Through 2026-12-01 it did not, and the page stayed 812pt; the one
+  change in between that touches it is that `syncAppHeight` also runs at mount, before the first paint, but the
+  cause is not established. Where the page does stay short, its bottom edge is well above the home indicator, so
+  the room the phone rules keep for the indicator is given back (`--sb`, which every bottom offset uses in place of
+  `env(safe-area-inset-bottom)`). No emulator or desktop WebKit has this mode: a change to it, or to how the root
+  is sized, can only be confirmed on the phone.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
   genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
   simple pattern, and render it with a short and a long genre name before adding it.
