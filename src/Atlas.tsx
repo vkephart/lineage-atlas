@@ -784,9 +784,10 @@ export class Atlas extends React.Component<Record<string, never>, State> {
    *  the screen by exactly the height of the top inset and the strip below stays empty (the owner's phone: an 812pt
    *  page on an 874pt screen with a 62pt inset), which leaves the map no room. Only where exactly that is measured
    *  is the page made as tall as the screen, and it is kept that way only if the engine then counts the bottom of
-   *  the screen as part of the page. On the owner's phone it is not: the page stays short. Its bottom edge is then
-   *  the top inset's height above the screen's, well clear of the home indicator, so the room the phone rules keep
-   *  for the indicator (--sb, the bottom inset) is given back to the map and the controls stand lower. Everywhere
+   *  the screen as part of the page (it does on the owner's phone, as of 2026-12-02). Where it does not, the page
+   *  stays short: its bottom edge is then the top inset's height above the screen's, well clear of the home
+   *  indicator, so the room the phone rules keep for the indicator (--sb, the bottom inset) is given back to the
+   *  map and the controls stand lower. Everywhere
    *  else (Safari, Android, desktop, an iOS that lays it out right) this does nothing. It cannot be reproduced off
    *  the phone: a change here needs the owner to try it. */
   private syncAppHeight() {
