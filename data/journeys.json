@@ -524,5 +524,36 @@
         "text": "The 2020s close the loop: slap-house bass and festival production under choruses lifted from 1990s Eurodance, made by the same producers who once headlined on big room."
       }
     ]
+  },
+  {
+    "id": "cadence",
+    "title": "The Andalusian Cadence",
+    "subtitle": "Four falling notes, from the lament to the laptop",
+    "steps": [
+      {
+        "id": "opera",
+        "text": "In the 1630s Italian composers find that four notes falling in the bass, A–G–F–E, are enough to carry a lament. The opera house hears them as a minor key sinking to its dominant, a question that still wants an answer."
+      },
+      {
+        "id": "flamenco",
+        "text": "In Andalusia the same descent is no question at all: the guitar plays A minor, G, F and comes to rest on E major, and the singer treats that last chord as home. By 1881 Seville has cafés built for the music and its first printed collection of verses."
+      },
+      {
+        "id": "modal",
+        "text": "Miles Davis, already trading chord changes for scales, hears flamenco and goes out to buy the records. \"Flamenco Sketches\" and then Sketches of Spain let a soloist stay inside the Phrygian mode for as long as there is something to say."
+      },
+      {
+        "id": "fusion",
+        "text": "Modal vamps go electric. In the 1970s jazz guitarists reach for the same Spanish colour at volume, and John McLaughlin and Al Di Meola seek out the player who owns it."
+      },
+      {
+        "id": "nuevoflamenco",
+        "text": "They find Paco de Lucía, who takes fusion home with him: a sextet with flute, fretless bass and a Peruvian box drum. With Camarón, Lole y Manuel and Pata Negra, flamenco becomes a band music without leaving its mode."
+      },
+      {
+        "id": "flamencourbano",
+        "text": "By 2018 the band is a laptop. Rosalía sets handclap patterns and the old melismas over sub-bass, and the cadence that once closed a lament closes a pop chorus."
+      }
+    ]
   }
 ]

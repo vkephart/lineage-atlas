@@ -3710,5 +3710,89 @@
   "Eats Everything": [
     "techhouse",
     "house"
+  ],
+  "Paco de Lucía": [
+    "flamenco",
+    "nuevoflamenco",
+    "fusion"
+  ],
+  "Antonio Chacón": [
+    "flamenco"
+  ],
+  "Carmen Amaya": [
+    "flamenco"
+  ],
+  "Ramón Montoya": [
+    "flamenco"
+  ],
+  "Paco Peña": [
+    "flamenco"
+  ],
+  "Manuel de Falla": [
+    "modernclassical",
+    "flamenco"
+  ],
+  "Camarón de la Isla": [
+    "flamenco",
+    "nuevoflamenco"
+  ],
+  "Enrique Morente": [
+    "nuevoflamenco",
+    "flamenco"
+  ],
+  "Tomatito": [
+    "nuevoflamenco",
+    "flamenco"
+  ],
+  "Vicente Amigo": [
+    "nuevoflamenco",
+    "flamenco"
+  ],
+  "Diego el Cigala": [
+    "nuevoflamenco",
+    "flamenco"
+  ],
+  "Estrella Morente": [
+    "flamenco",
+    "nuevoflamenco"
+  ],
+  "Gipsy Kings": [
+    "nuevoflamenco",
+    "flamenco"
+  ],
+  "Kiko Veneno": [
+    "nuevoflamenco"
+  ],
+  "Triana": [
+    "nuevoflamenco",
+    "progrock"
+  ],
+  "Ojos de Brujo": [
+    "nuevoflamenco",
+    "hiphop"
+  ],
+  "Ottmar Liebert": [
+    "nuevoflamenco",
+    "newage"
+  ],
+  "John McLaughlin": [
+    "fusion"
+  ],
+  "Al Di Meola": [
+    "fusion",
+    "nuevoflamenco"
+  ],
+  "Rosalía": [
+    "flamencourbano",
+    "reggaeton",
+    "altpop"
+  ],
+  "C. Tangana": [
+    "flamencourbano",
+    "hiphop"
+  ],
+  "Niño de Elche": [
+    "flamenco",
+    "flamencourbano"
   ]
 }

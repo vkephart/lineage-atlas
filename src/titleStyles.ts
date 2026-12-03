@@ -33,7 +33,7 @@ export const FAMILY_STYLE: Record<FamilyId, TitleStyle> = {
 
 /** Genre ids (space separated) that depart from their family's default. */
 export const BY_STYLE: Partial<Record<TitleStyle, string>> = {
-  handbill: 'spirituals blues gospel delta boogie rnb chicago doowop rocknroll rockabilly psychobilly tradpop ragtime noladixie stride swing',
+  handbill: 'flamenco spirituals blues gospel delta boogie rnb chicago doowop rocknroll rockabilly psychobilly tradpop ragtime noladixie stride swing',
   groove: 'funkrock jazzfunk afrofunk glamrock bubblegum sunshinepop softrock yachtrock nuyacht frenchtouch protohouse contempornb altrnb',
   psych: 'psych acidrock heavypsych spacerock canterbury psychsoul psychfunk neopsych krautrock stonerrock desertrock latinpsych japanesepsych anatolian zamrock afrorock',
   punk: 'garage protopunk punk ozpubpunk nowave hardcore emocore posthardcore skatepunk skapunk poppunk screamo desertpunk grunge noiserock mathcore twotone',

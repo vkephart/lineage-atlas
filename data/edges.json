@@ -6249,5 +6249,75 @@
     "rel": "stylistic",
     "strength": 0.45,
     "note": "Future house and its rougher twin, bass house, had already put a bassline hook on a house groove for festival crowds; festival tech house dries the same idea out."
+  },
+  {
+    "from": "opera",
+    "to": "flamenco",
+    "rel": "scene",
+    "strength": 0.3,
+    "note": "Monteverdi's lament bass and flamenco's home cadence are the same four descending notes, A–G–F–E: the opera house heard them as a minor key falling to its dominant, Andalusia made the last chord home."
+  },
+  {
+    "from": "flamenco",
+    "to": "modernclassical",
+    "rel": "bridge",
+    "strength": 0.45,
+    "note": "Albéniz's Iberia and Falla's El amor brujo, written in 1915 for the Gitana singer and dancer Pastora Imperio, set flamenco's mode and guitar figures for piano and orchestra; Debussy and Ravel drew their Spain from the same sound."
+  },
+  {
+    "from": "flamenco",
+    "to": "modal",
+    "rel": "bridge",
+    "strength": 0.5,
+    "note": "Miles Davis went from 'Flamenco Sketches' (1959) to Sketches of Spain and its closing 'Solea', and Coltrane answered with Olé (1961): the Phrygian mode as a place to stay rather than a chord to leave."
+  },
+  {
+    "from": "flamenco",
+    "to": "nuevoflamenco",
+    "rel": "origin",
+    "strength": 0.9,
+    "note": "Every record keeps a palo's compás and mode underneath; Camarón and Paco de Lucía were the tradition's leading singer and guitarist before they opened it up."
+  },
+  {
+    "from": "fusion",
+    "to": "nuevoflamenco",
+    "rel": "bridge",
+    "strength": 0.55,
+    "note": "Paco de Lucía played with John McLaughlin and Al Di Meola (Friday Night in San Francisco, 1981) and built his sextet on fusion's plan: flute and saxophone, fretless bass, percussion, long solos."
+  },
+  {
+    "from": "progrock",
+    "to": "nuevoflamenco",
+    "rel": "bridge",
+    "strength": 0.4,
+    "note": "Seville's rock andaluz bands, Smash and then Triana, played tangos and bulerías on organs and electric guitars; Gualberto of Smash is the sitar on La leyenda del tiempo."
+  },
+  {
+    "from": "salsa",
+    "to": "nuevoflamenco",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Rumba had come to flamenco from Cuba a century earlier; Ketama's flamenco-salsa and the bongos and congas of Paco de Lucía's bands renewed the traffic."
+  },
+  {
+    "from": "nuevoflamenco",
+    "to": "flamencourbano",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Camarón, Morente and Ketama had already put cante over other people's rhythm sections; Rosalía's generation swapped the rhythm section for a laptop."
+  },
+  {
+    "from": "trap",
+    "to": "flamencourbano",
+    "rel": "bridge",
+    "strength": 0.5,
+    "note": "The sub-bass, the skittering hats, the Auto-Tune and the bedroom-studio method are trap's, even where the artists refuse the name."
+  },
+  {
+    "from": "reggaeton",
+    "to": "flamencourbano",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Rosalía's 'Con Altura' with J Balvin (2019) put flamenco phrasing over dembow and tied the scene to Latin urbano's audience."
   }
 ]
