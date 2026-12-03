@@ -135,7 +135,9 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   460pt between the ruler and the bottom controls, and the map became too tall for that at the old smallest scale
   (0.105): the owner's screenshot of 2026-12-03 shows the whole Global row behind the controls. A phone's fit may now
   go down to 0.085 (`fitCalc`), so there the fit is set by the map's height, about 0.09, with a margin left and
-  right; every 200px of row height takes about 2% off it and off the size of the names. To see it off the phone,
+  right; every 200px of row height takes about 4% off it and off the size of the names, and about 290px more
+  map height brings that phone to the 0.085 floor, past which the last row goes behind the controls again. To see
+  it off the phone,
   simulate it in Chromium: a 402x812 viewport with `Emulation.setSafeAreaInsetsOverride` at 62pt top and 0 bottom
   (the short page), and 402x874 with 62 and 34 (the page when `syncAppHeight` takes hold). Run that on `main` and
   the branch for any change to a row's height, the fit or the phone's header and bottom controls.

@@ -865,7 +865,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // Never below 0.105 on a wide screen: under that, names and lane labels drop below 10px. A phone may go to 0.085,
     // because showing the whole map matters more there than the last point of type size: at 0.105 the owner's phone
     // had the whole last row behind the bottom controls (2026-12-03), and at 0.09 names are about 8.3px and lane
-    // labels 9.6px. On a screen too short even for that the map runs past the bottom controls rather than under the
+    // labels 9px (9.7px and 10.5px at 0.105). On a screen too short even for that the map runs past the bottom
+    // controls rather than under the
     // header, and the rest is a pan away.
     const k = Math.max(mob ? 0.085 : 0.105, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
     // whole: short at most by the blank margin under the lowest disc
