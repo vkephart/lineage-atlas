@@ -461,7 +461,7 @@
     "fam": "electronic",
     "year": 2018,
     "role": "rising",
-    "yOff": 800,
+    "yOff": -230,
     "def": "A raw, stripped revival of early-90s trance — hypnotic acid lines and hard kicks over euphoric melody, born in underground hard-dance scenes.",
     "traits": [
       {
@@ -522,6 +522,10 @@
         "v": "Stripped, dry, functional sound design."
       },
       {
+        "k": "Song structure",
+        "v": "Long DJ tools built to be mixed: parts enter and leave a few at a time, with a short breakdown and no festival build and drop."
+      },
+      {
         "k": "Scene / context",
         "v": "London parties of the early 1990s (Wiggle, Mr. C's The Drop), where it was a way of DJing before there were records; a DJ's working tool for twenty years, and through Ibiza and Jamie Jones's Hot Creations label the default club sound of the 2010s. Its festival-sized offspring is Festival Tech House."
       }
@@ -539,16 +543,17 @@
       {
         "t": "And On",
         "a": "Animus Amor",
-        "why": "Autumn 1993 on Plink Plonk, with Mr. C among its makers: Beatport's history of the genre names it the first tech house record."
+        "why": "Mr. C and Jeremy Jones on Plink Plonk, autumn 1993 by Beatport's account: one of the earliest records made as tech house."
       },
       {
         "t": "Heater",
         "a": "Samim",
-        "why": "Its cuíca-driven minimal groove epitomised tech house’s playful functionality."
+        "why": "2007: a Colombian cumbia accordion sample over a dry minimal groove, the genre's unlikeliest crossover hit."
       },
       {
-        "t": "Space Golf",
-        "a": "Eats Everything"
+        "t": "Tribesmen",
+        "a": "Solardo",
+        "why": "2016 on Jamie Jones's Hot Creations: the Manchester duo's breakthrough, a year before the festival wave."
       }
     ],
     "tempo": "120–128 BPM"
@@ -2981,10 +2986,6 @@
       {
         "t": "Chemistry",
         "a": "Chris Lake"
-      },
-      {
-        "t": "Comfort in Chaos",
-        "a": "John Summit"
       }
     ],
     "tracks": [
