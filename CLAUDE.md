@@ -124,13 +124,17 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   the scale, the pass or a crowded row re-deals the neighbours: before calling it an improvement, measure every genre
   in years off its date against `main`, list the ones that got worse, and count the lane labels at each phone zoom
   tier.
-- Rows are not equally full, so they are not equally tall. The rock row (72 genres) and the electronic row (52) run
+- Rows are not equally full, so they are not equally tall. The rock row (72 genres) and the electronic row (53) run
   further down than the others (`GROW` in `src/Atlas.tsx`; each row's lane is in `LANE`): a full row is what pushed
   genres off their years and into the rows next door, and no choice of seats fixes that. A row grows downward only,
   so its top, the line its `yOff` values are measured from, the rows above and the desktop landing stay where they
   were; in those two rows `yOff` runs to about +700 (rock) and +680 (electronic) below that line. When a row fills
   up again, compare its lane height per genre with the other rows before trying seats, links or the time scale. On a
-  phone the whole-map fit is set by the map's width, and there is height to spare.
+  phone emulator without a notch the whole-map fit is set by the map's width and there is height to spare. That is
+  not the owner's phone: with its insets simulated in Chromium (`Emulation.setSafeAreaInsetsOverride`, 402x874, 62pt
+  top, 34pt bottom) the map on `main` of 2026-12-03 was at the smallest scale and still about 24px too tall for the
+  room between the ruler and the bottom controls, so the last row stood partly behind them. Run that check on `main`
+  and the branch before growing a row again; only the phone itself can confirm it.
 - Lane labels (a family's name at the head of its row, the heading over the antecedents stem) follow the same
   tiers: one word far out ("Soul"), spelled out close in ("Soul Lineage"), placed by `computeLod` clear of discs
   and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size

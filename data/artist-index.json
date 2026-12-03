@@ -3228,6 +3228,7 @@
     "electropop"
   ],
   "John Summit": [
+    "festivaltechhouse",
     "techhouse",
     "proghouse",
     "house"
@@ -3626,14 +3627,17 @@
     "techno"
   ],
   "Fisher": [
+    "festivaltechhouse",
     "techhouse",
     "house"
   ],
   "Chris Lake": [
+    "festivaltechhouse",
     "techhouse",
     "house"
   ],
   "Dom Dolla": [
+    "festivaltechhouse",
     "techhouse",
     "house"
   ],
@@ -3645,5 +3649,66 @@
   ],
   "Charlotte de Witte": [
     "techno"
+  ],
+  "ACRAZE": [
+    "festivaltechhouse",
+    "techhouse",
+    "house"
+  ],
+  "Martin Ikin": [
+    "festivaltechhouse",
+    "techhouse"
+  ],
+  "Eli Brown": [
+    "festivaltechhouse",
+    "techhouse"
+  ],
+  "James Hype": [
+    "festivaltechhouse",
+    "techhouse",
+    "house"
+  ],
+  "Mau P": [
+    "festivaltechhouse",
+    "techhouse",
+    "house"
+  ],
+  "Solardo": [
+    "techhouse",
+    "festivaltechhouse"
+  ],
+  "CamelPhat": [
+    "techhouse",
+    "house"
+  ],
+  "Claude VonStroke": [
+    "techhouse",
+    "house"
+  ],
+  "Mr. C": [
+    "techhouse",
+    "house"
+  ],
+  "Terry Francis": [
+    "techhouse"
+  ],
+  "Eddie Richards": [
+    "techhouse",
+    "house"
+  ],
+  "Jamie Jones": [
+    "techhouse",
+    "house"
+  ],
+  "Hot Since 82": [
+    "techhouse",
+    "house"
+  ],
+  "Patrick Topping": [
+    "techhouse"
+  ],
+  "Eats Everything": [
+    "techhouse",
+    "house"
   ]
 }
