@@ -244,7 +244,7 @@
     "fam": "rock",
     "year": 1963,
     "role": "branch",
-    "yOff": 50,
+    "yOff": 90,
     "def": "Raw, amateur, primal rock made by teenage bands in suburban garages — distortion, attitude and three chords over polish.",
     "traits": [
       {
@@ -4176,5 +4176,69 @@
       }
     ],
     "tempo": "80–110 BPM"
+  },
+  {
+    "id": "surfrock",
+    "name": "Surf Rock",
+    "fam": "rock",
+    "year": 1961,
+    "role": "branch",
+    "yOff": -200,
+    "aka": "Surf Music · Instrumental Surf",
+    "def": "Southern California's guitar instrumental: a staccato-picked lead soaked in spring reverb over a driving combo of rhythm guitar, bass and drums, in minor keys and borrowed 'exotic' scales. Its vocal wing set stacked group harmonies about beach life on the same backbeat.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Fast straight eighths, tom-tom rolls and a hard backbeat; the lead guitar's rapid alternate picking works as percussion."
+      },
+      {
+        "k": "Melody",
+        "v": "Single-note tunes low on the neck, in minor keys and in scales borrowed from Middle Eastern and Mexican music; the Ventures' 'Walk, Don't Run' falls through A minor–G–F–E."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Fender guitars through a spring reverb unit and a loud, clean Showman amplifier; whammy-bar dips and slides down the low string, and six-string basses and baritones (the Danelectro of 1956, Fender's Bass VI of 1961) twanging the tune an octave below."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Orange County and the South Bay of Los Angeles. Dick Dale's dances at the Rendezvous Ballroom in Balboa in 1961 started the craze, and 'Let's Go Trippin'' (September 1961) is usually counted its first record. The instrumental boom peaked in 1963 and faded with the British Invasion, while the Beach Boys carried the name into pop."
+      }
+    ],
+    "why": "Dick Dale wanted the guitar to hit the way a wave does and worked with Leo Fender on amplifiers loud enough to do it; the reverb unit built for his singing ended up on the guitar.",
+    "artists": [
+      "Dick Dale",
+      "The Ventures",
+      "The Chantays",
+      "The Surfaris",
+      "The Beach Boys"
+    ],
+    "albums": [
+      {
+        "t": "Surfers' Choice",
+        "a": "Dick Dale & His Del-Tones"
+      },
+      {
+        "t": "Surfin' U.S.A.",
+        "a": "The Beach Boys"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Misirlou",
+        "a": "Dick Dale & His Del-Tones",
+        "why": "An old Eastern Mediterranean tune picked at full speed in 1962; Pulp Fiction brought it back in 1994."
+      },
+      {
+        "t": "Pipeline",
+        "a": "The Chantays",
+        "why": "Recorded in July 1962: the slide down the low string that every surf band learned."
+      },
+      {
+        "t": "Wipe Out",
+        "a": "The Surfaris",
+        "why": "A B-side built around a drum break that reached number two in the US in 1963."
+      }
+    ],
+    "tempo": "140–180 BPM"
   }
 ]

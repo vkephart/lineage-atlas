@@ -170,6 +170,7 @@
     "blues"
   ],
   "The Beach Boys": [
+    "surfrock",
     "baroquepop",
     "rocknroll",
     "lofi"
@@ -3794,5 +3795,36 @@
   "Niño de Elche": [
     "flamenco",
     "flamencourbano"
+  ],
+  "Link Wray": [
+    "rocknroll",
+    "surfrock"
+  ],
+  "Duane Eddy": [
+    "rocknroll",
+    "surfrock"
+  ],
+  "The Shadows": [
+    "rocknroll",
+    "surfrock"
+  ],
+  "Jan & Dean": [
+    "surfrock"
+  ],
+  "The Trashmen": [
+    "surfrock",
+    "garage"
+  ],
+  "The Bel-Airs": [
+    "surfrock"
+  ],
+  "The Lively Ones": [
+    "surfrock"
+  ],
+  "Los Straitjackets": [
+    "surfrock"
+  ],
+  "Man or Astro-man?": [
+    "surfrock"
   ]
 }
