@@ -6319,5 +6319,47 @@
     "rel": "stylistic",
     "strength": 0.45,
     "note": "Rosalía's 'Con Altura' with J Balvin (2019) put flamenco phrasing over dembow and tied the scene to Latin urbano's audience."
+  },
+  {
+    "from": "rocknroll",
+    "to": "surfrock",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Surf is the guitar instrumental of Link Wray, Duane Eddy and the Ventures taken to the beach and turned up, with Chuck Berry's riffs under its vocal hits."
+  },
+  {
+    "from": "doowop",
+    "to": "surfrock",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "The vocal wing, the Beach Boys and Jan & Dean, stacked doo-wop and vocal-group harmonies over the surf band's backbeat."
+  },
+  {
+    "from": "flamenco",
+    "to": "surfrock",
+    "rel": "scene",
+    "strength": 0.3,
+    "note": "The Ventures' 'Walk, Don't Run' and much of the surf repertoire ride the Andalusian cadence, A minor–G–F–E; it reached them through a jazz tune and 'Spanish' standards rather than from Seville."
+  },
+  {
+    "from": "surfrock",
+    "to": "garage",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "The teenage instrumental combo was the first garage band; the Trashmen's 'Surfin' Bird' (1963) is where one becomes the other."
+  },
+  {
+    "from": "surfrock",
+    "to": "sunshinepop",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "The Beach Boys' stacked harmonies and the Los Angeles studio craft behind them are sunshine pop's starting kit."
+  },
+  {
+    "from": "surfrock",
+    "to": "punk",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Speed, volume and three chords: the Ramones covered 'Surfin' Bird' and wrote 'Rockaway Beach', and East Bay Ray played surf leads through the Dead Kennedys."
   }
 ]
