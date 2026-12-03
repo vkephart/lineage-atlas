@@ -855,14 +855,19 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
     this.GENRES.forEach((g) => { x0 = Math.min(x0, g.x); y0 = Math.min(y0, g.y); x1 = Math.max(x1, g.x); y1 = Math.max(y1, g.y); });
     // The whole map, centred in the room between the ruler and whatever stands at the bottom. A phone is narrower
-    // than the map at the usual smallest zoom, so there the fit goes edge to edge and sets the smallest zoom itself.
+    // than the map at the usual smallest zoom, so there the fit sets the smallest zoom itself: edge to edge where the
+    // width is what binds (a phone without a notch), smaller than that where the height is (a notch and the
+    // home-screen app leave the owner's phone about 460pt between the ruler and the controls).
     const mob = this.state.isMobile, c = this.clearances(r, mob), top = c.top + (mob ? 6 : 14), bottom = c.bottom + 12;
     // on a phone the left edge is where the antecedents' names end at the farthest tier (they are wider than the stem)
     x0 = this.LBX - (mob ? 60 : 24); x1 = mob ? this.WW - 8 : x1 + 150; y0 -= 150; y1 += 130;
     const cw = x1 - x0, ch = y1 - y0, ah = Math.max(120, r.height - top - bottom);
-    // Never below 0.105: under that, names and lane labels drop below 10px. On a short screen the map then runs
-    // past the bottom controls rather than under the header, and the rest is a pan away.
-    const k = Math.max(0.105, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
+    // Never below 0.105 on a wide screen: under that, names and lane labels drop below 10px. A phone may go to 0.085,
+    // because showing the whole map matters more there than the last point of type size: at 0.105 the owner's phone
+    // had the whole last row behind the bottom controls (2026-12-03), and at 0.09 names are about 8.3px and lane
+    // labels 9.6px. On a screen too short even for that the map runs past the bottom controls rather than under the
+    // header, and the rest is a pan away.
+    const k = Math.max(mob ? 0.085 : 0.105, Math.min(0.7, (r.width - (mob ? 12 : 60)) / cw, ah / ch));
     // whole: short at most by the blank margin under the lowest disc
     return { x: (r.width - cw * k) / 2 - x0 * k, y: top + Math.max(0, (ah - ch * k) / 2) - y0 * k, k, whole: ch * k - ah <= 130 * k + 1 };
   }

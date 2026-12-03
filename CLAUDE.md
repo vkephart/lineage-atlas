@@ -113,7 +113,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   the map never shows through it.
 - Where a genre is drawn puts its date first. The time scale (`CP` in `src/Atlas.tsx`) is not linear: a stretch of
   years gets width for the genres in it, so 1897–1945 is narrow and 2000–2026 wide. The map cannot get wider to make
-  room (on a phone the whole-map fit is already at the smallest scale that keeps names readable, `fitCalc`), so width
+  room (a phone without a notch fits the whole map edge to edge at a scale where names are about 10px, `fitCalc`), so width
   for one stretch comes from another, and 1865–1897 keeps nearly all it had (0.08 of the width): with less, Ragtime
   stands beside the antecedents' names and the Jazz lane label has nowhere to go far out. The de-overlap pass (`declutter`) costs a
   sideways step by the years it stands for, so a genre is moved up or down before it is moved off its year, and lets
@@ -131,10 +131,14 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   were; in those two rows `yOff` runs to about +700 (rock) and +680 (electronic) below that line. When a row fills
   up again, compare its lane height per genre with the other rows before trying seats, links or the time scale. On a
   phone emulator without a notch the whole-map fit is set by the map's width and there is height to spare. That is
-  not the owner's phone: with its insets simulated in Chromium (`Emulation.setSafeAreaInsetsOverride`, 402x874, 62pt
-  top, 34pt bottom) the map on `main` of 2026-12-03 was at the smallest scale and still about 24px too tall for the
-  room between the ruler and the bottom controls, so the last row stood partly behind them. Run that check on `main`
-  and the branch before growing a row again; only the phone itself can confirm it.
+  not the owner's phone: with its notch, and the home-screen app laying the page out 812pt tall, there are about
+  460pt between the ruler and the bottom controls, and the map became too tall for that at the old smallest scale
+  (0.105): the owner's screenshot of 2026-12-03 shows the whole Global row behind the controls. A phone's fit may now
+  go down to 0.085 (`fitCalc`), so there the fit is set by the map's height, about 0.09, with a margin left and
+  right; every 200px of row height takes about 2% off it and off the size of the names. To see it off the phone,
+  simulate it in Chromium: a 402x812 viewport with `Emulation.setSafeAreaInsetsOverride` at 62pt top and 0 bottom
+  (the short page), and 402x874 with 62 and 34 (the page when `syncAppHeight` takes hold). Run that on `main` and
+  the branch for any change to a row's height, the fit or the phone's header and bottom controls.
 - Lane labels (a family's name at the head of its row, the heading over the antecedents stem) follow the same
   tiers: one word far out ("Soul"), spelled out close in ("Soul Lineage"), placed by `computeLod` clear of discs
   and names, and positioned per tier by generated CSS (`bandCss`). Nothing written on the map may be left at a size
@@ -150,7 +154,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   are dropped and the pulse is paused, as they always were, and that is all: names stay at their tier's size
   (tiers switch live during the pinch) and discs keep their glass. Flattening the discs or letting names ride the
   zoom and snap back on release was tried and read as jank.
-- A phone lands on the whole map, edge to edge, between the ruler and the bottom controls (`fitView`, which also
+- A phone lands on the whole map, between the ruler and the bottom controls (`fitView`, which also
   sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
   ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
   offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does. At the top the inset is not
