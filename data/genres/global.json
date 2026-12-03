@@ -1869,5 +1869,70 @@
       }
     ],
     "tempo": "100–112 BPM"
+  },
+  {
+    "id": "flamenco",
+    "name": "Flamenco",
+    "fam": "global",
+    "year": 1881,
+    "role": "foundational",
+    "yOff": 0,
+    "aka": "Cante Flamenco · Cante Jondo",
+    "def": "Andalusia's art of song, guitar and dance, shaped largely by its Gitano families: a raw, heavily ornamented solo voice over a guitar, with handclaps and footwork holding a strict rhythmic cycle. Each form, or palo, is defined by its cycle, its mode and its verse.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Compás. Soleá, alegrías and bulerías count twelve beats with the accents on 3, 6, 8, 10 and 12; tangos and rumbas run in four; tonás and free fandangos are sung with no pulse at all. Palmas and heels keep it."
+      },
+      {
+        "k": "Harmony",
+        "v": "The Andalusian mode: Phrygian with a major chord on its tonic, so the descent A minor–G–F–E comes to rest on E instead of leading back to A. Guitarists play it from E (por arriba) or from A (por medio), open strings ringing against the chords."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Cante: full-throated and rough-grained, long melismas inside a narrow range, the guitar answering between lines. The gravest palos (siguiriyas, soleares, tonás) are the cante jondo, deep song."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Lower Andalusia: Seville's Triana, Jerez, Cádiz. The word names the music in print from 1847. In 1881 Demófilo published the first collection of its verses and the singer Silverio Franconetti opened his café cantante in Seville, where the palos were fixed and the cantaor became a professional; its singers were on wax cylinders by about 1900."
+      }
+    ],
+    "why": "A modal song tradition took on the guitar's chords without giving up its mode, so every cadence comes to rest on what the rest of Europe hears as an unresolved dominant.",
+    "artists": [
+      "La Niña de los Peines",
+      "Manolo Caracol",
+      "Antonio Mairena",
+      "Sabicas",
+      "Camarón de la Isla"
+    ],
+    "albums": [
+      {
+        "t": "Antología del cante flamenco",
+        "a": "Various Artists"
+      },
+      {
+        "t": "Fuente y caudal",
+        "a": "Paco de Lucía"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Quisiera yo renegar (Peteneras)",
+        "a": "La Niña de los Peines",
+        "why": "The voice the tradition measures itself against; Andalusia declared her recordings protected heritage in 1999."
+      },
+      {
+        "t": "Fuente y caudal",
+        "a": "Paco de Lucía",
+        "why": "Solo guitar in the taranta of the mining towns: free metre, and the mode with nothing to hide behind."
+      },
+      {
+        "t": "Como el agua",
+        "a": "Camarón de la Isla",
+        "why": "Tangos from 1981, with Paco de Lucía and Tomatito on guitars."
+      }
+    ],
+    "tempo": "60–240 BPM",
+    "tempoNote": "A slow soleá and a fast bulería share one twelve-beat cycle at three times the speed; tonás and free fandangos have no fixed pulse."
   }
 ]

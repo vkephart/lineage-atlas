@@ -3710,5 +3710,24 @@
   "Eats Everything": [
     "techhouse",
     "house"
+  ],
+  "Paco de Lucía": [
+    "flamenco"
+  ],
+  "Antonio Chacón": [
+    "flamenco"
+  ],
+  "Carmen Amaya": [
+    "flamenco"
+  ],
+  "Ramón Montoya": [
+    "flamenco"
+  ],
+  "Paco Peña": [
+    "flamenco"
+  ],
+  "Manuel de Falla": [
+    "modernclassical",
+    "flamenco"
   ]
 }
