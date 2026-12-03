@@ -1934,5 +1934,136 @@
     ],
     "tempo": "60–240 BPM",
     "tempoNote": "A slow soleá and a fast bulería share one twelve-beat cycle at three times the speed; tonás and free fandangos have no fixed pulse."
+  },
+  {
+    "id": "nuevoflamenco",
+    "name": "Nuevo Flamenco",
+    "fam": "global",
+    "fam2": "jazz",
+    "year": 1975,
+    "role": "hybrid",
+    "yOff": -170,
+    "aka": "New Flamenco · Flamenco Fusion",
+    "def": "Flamenco opened up to the band. Its singers and guitarists keep the compás and the mode and add electric bass, flute, hand drums and drum kit, taking harmony from jazz and bossa nova and songcraft from rock, blues and salsa.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Rumbas, tangos and bulerías, the palos with the strongest dance pulse, carry most of it. The Afro-Peruvian cajón, which Paco de Lucía brought back from Lima in the late 1970s and Rubem Dantas adapted, became flamenco's standard percussion."
+      },
+      {
+        "k": "Harmony",
+        "v": "The Andalusian cadence stays home, with jazz extensions, substitutions and modulations moving around it; the guitarist's falsetas stretch into composed themes and improvised solos."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Flamenco guitar and palmas with fretless or electric bass, flute and saxophone; on some records sitar, synthesiser, blues guitar or kora."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Seville and Madrid as the Franco years ended. Paco de Lucía's rumba 'Entre dos aguas' (1973) pointed the way; Lole y Manuel's Nuevo día (1975) is the first album in the new manner, and Camarón's La leyenda del tiempo (1979), a flop that scandalised purists, is its landmark. The Madrid label Nuevos Medios gave the name currency in the 1980s with Pata Negra and Ketama."
+      }
+    ],
+    "why": "Its players grew up inside the tradition and on records from everywhere else, and Spain's opening after 1975 let them stop keeping the two apart.",
+    "artists": [
+      "Paco de Lucía",
+      "Camarón de la Isla",
+      "Lole y Manuel",
+      "Pata Negra",
+      "Ketama"
+    ],
+    "albums": [
+      {
+        "t": "La leyenda del tiempo",
+        "a": "Camarón de la Isla"
+      },
+      {
+        "t": "Blues de la Frontera",
+        "a": "Pata Negra"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Entre dos aguas",
+        "a": "Paco de Lucía",
+        "why": "A rumba added late to fill out Fuente y caudal, with bass and bongos under the guitar; it became the hit that took flamenco guitar to a pop audience."
+      },
+      {
+        "t": "Volando voy",
+        "a": "Camarón de la Isla",
+        "why": "Kiko Veneno's rumba, the song that outlived La leyenda del tiempo's poor sales."
+      },
+      {
+        "t": "Blues de la frontera",
+        "a": "Pata Negra",
+        "why": "The Amador brothers' 'blueslería': bulerías played as a blues."
+      }
+    ],
+    "tempo": "95–130 BPM",
+    "tempoNote": "For the rumbas and tangos that carry most of the repertoire; its bulerías run far faster."
+  },
+  {
+    "id": "flamencourbano",
+    "name": "Flamenco Urbano",
+    "fam": "global",
+    "fam2": "hiphop",
+    "year": 2018,
+    "role": "rising",
+    "yOff": 30,
+    "aka": "Flamenco Pop · Urban Flamenco · Flamenco Trap",
+    "def": "Flamenco's melisma, handclap patterns and Phrygian cadences set inside the sparse, bass-heavy production of trap, R&B and reggaeton, by a generation of Spanish singers working on laptops.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Palmas and finger-snaps programmed where the hi-hats would go: the claps of tangos and bulerías looped over sub-bass, or laid across a dembow."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Cante's ornament and its cry, close-miked, stacked in harmonies and bent with Auto-Tune."
+      },
+      {
+        "k": "Production",
+        "v": "Spare and digital. Rosalía's El Mal Querer was recorded almost entirely in El Guincho's Barcelona flat with a computer, a microphone and an audio interface."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Barcelona, Madrid and Andalusia. Rosalía's 'Malamente' (May 2018) and El Mal Querer, which began as her graduation project at the Catalonia College of Music, set the template; C. Tangana's El Madrileño was Spain's best-selling album of 2021. Flamenco purists and Gitano critics dispute the label and who gets to use it."
+      }
+    ],
+    "why": "Singers schooled in cante and raised on trap and reggaeton heard that palmas and an 808 could keep the same compás.",
+    "artists": [
+      "Rosalía",
+      "C. Tangana",
+      "María José Llergo",
+      "Dellafuente",
+      "Califato ¾"
+    ],
+    "albums": [
+      {
+        "t": "El Mal Querer",
+        "a": "Rosalía"
+      },
+      {
+        "t": "El Madrileño",
+        "a": "C. Tangana"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Malamente",
+        "a": "Rosalía",
+        "why": "Palmas, piano and sub-bass. She and El Guincho refused the trap label and called it a copla for this century."
+      },
+      {
+        "t": "Di mi nombre",
+        "a": "Rosalía",
+        "why": "The album's tangos, and the track the Spanish press called urban flamenco outright."
+      },
+      {
+        "t": "Tú Me Dejaste De Querer",
+        "a": "C. Tangana, Niño de Elche & La Húngara",
+        "why": "A rapper's break-up song handed to two flamenco voices."
+      }
+    ],
+    "tempo": "85–125 BPM"
   }
 ]

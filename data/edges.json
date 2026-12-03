@@ -6270,5 +6270,54 @@
     "rel": "bridge",
     "strength": 0.5,
     "note": "Miles Davis went from 'Flamenco Sketches' (1959) to Sketches of Spain and its closing 'Solea', and Coltrane answered with Olé (1961): the Phrygian mode as a place to stay rather than a chord to leave."
+  },
+  {
+    "from": "flamenco",
+    "to": "nuevoflamenco",
+    "rel": "origin",
+    "strength": 0.9,
+    "note": "Every record keeps a palo's compás and mode underneath; Camarón and Paco de Lucía were the tradition's leading singer and guitarist before they opened it up."
+  },
+  {
+    "from": "fusion",
+    "to": "nuevoflamenco",
+    "rel": "bridge",
+    "strength": 0.55,
+    "note": "Paco de Lucía played with John McLaughlin and Al Di Meola (Friday Night in San Francisco, 1981) and built his sextet on fusion's plan: flute and saxophone, fretless bass, percussion, long solos."
+  },
+  {
+    "from": "progrock",
+    "to": "nuevoflamenco",
+    "rel": "bridge",
+    "strength": 0.4,
+    "note": "Seville's rock andaluz bands, Smash and then Triana, played tangos and bulerías on organs and electric guitars; Gualberto of Smash is the sitar on La leyenda del tiempo."
+  },
+  {
+    "from": "salsa",
+    "to": "nuevoflamenco",
+    "rel": "bridge",
+    "strength": 0.35,
+    "note": "Rumba had come to flamenco from Cuba a century earlier; Ketama's flamenco-salsa and the bongos and congas of Paco de Lucía's bands renewed the traffic."
+  },
+  {
+    "from": "nuevoflamenco",
+    "to": "flamencourbano",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Camarón, Morente and Ketama had already put cante over other people's rhythm sections; Rosalía's generation swapped the rhythm section for a laptop."
+  },
+  {
+    "from": "trap",
+    "to": "flamencourbano",
+    "rel": "bridge",
+    "strength": 0.5,
+    "note": "The sub-bass, the skittering hats, the Auto-Tune and the bedroom-studio method are trap's, even where the artists refuse the name."
+  },
+  {
+    "from": "reggaeton",
+    "to": "flamencourbano",
+    "rel": "bridge",
+    "strength": 0.45,
+    "note": "Rosalía's 'Con Altura' with J Balvin (2019) put flamenco phrasing over dembow and tied the scene to Latin urbano's audience."
   }
 ]
