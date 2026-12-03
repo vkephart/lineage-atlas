@@ -6295,7 +6295,7 @@
   {
     "from": "salsa",
     "to": "nuevoflamenco",
-    "rel": "bridge",
+    "rel": "stylistic",
     "strength": 0.35,
     "note": "Rumba had come to flamenco from Cuba a century earlier; Ketama's flamenco-salsa and the bongos and congas of Paco de Lucía's bands renewed the traffic."
   },
@@ -6316,7 +6316,7 @@
   {
     "from": "reggaeton",
     "to": "flamencourbano",
-    "rel": "bridge",
+    "rel": "stylistic",
     "strength": 0.45,
     "note": "Rosalía's 'Con Altura' with J Balvin (2019) put flamenco phrasing over dembow and tied the scene to Latin urbano's audience."
   }

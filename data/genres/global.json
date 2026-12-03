@@ -1894,7 +1894,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "Lower Andalusia: Seville's Triana, Jerez, Cádiz. The word names the music in print from 1847. In 1881 Demófilo published the first collection of its verses and the singer Silverio Franconetti opened his café cantante in Seville, where the palos were fixed and the cantaor became a professional; its singers were on wax cylinders by about 1900."
+        "v": "Lower Andalusia: Seville's Triana, Jerez, Cádiz. The word names the music in print from 1847. In 1881 Demófilo published the first collection of its verses, the repertoire of the singer Silverio Franconetti among them; in Seville's cafés cantantes of those years, Silverio's above all, the palos were fixed and the cantaor became a professional. Its singers were on wax cylinders by about 1900."
       }
     ],
     "why": "A modal song tradition took on the guitar's chords without giving up its mode, so every cadence comes to rest on what the rest of Europe hears as an unresolved dominant.",
@@ -1919,7 +1919,7 @@
       {
         "t": "Quisiera yo renegar (Peteneras)",
         "a": "La Niña de los Peines",
-        "why": "The voice the tradition measures itself against; Andalusia declared her recordings protected heritage in 1999."
+        "why": "The voice the tradition measures itself against; Andalusia has declared her recordings protected heritage."
       },
       {
         "t": "Fuente y caudal",
@@ -1933,7 +1933,7 @@
       }
     ],
     "tempo": "60–240 BPM",
-    "tempoNote": "A slow soleá and a fast bulería share one twelve-beat cycle at three times the speed; tonás and free fandangos have no fixed pulse."
+    "tempoNote": "A slow soleá and a fast bulería share one twelve-beat cycle at several times the speed; tonás and free fandangos have no fixed pulse."
   },
   {
     "id": "nuevoflamenco",
@@ -1960,7 +1960,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "Seville and Madrid as the Franco years ended. Paco de Lucía's rumba 'Entre dos aguas' (1973) pointed the way; Lole y Manuel's Nuevo día (1975) is the first album in the new manner, and Camarón's La leyenda del tiempo (1979), a flop that scandalised purists, is its landmark. The Madrid label Nuevos Medios gave the name currency in the 1980s with Pata Negra and Ketama."
+        "v": "Seville and Madrid as the Franco years ended. Paco de Lucía's rumba 'Entre dos aguas' (1973) pointed the way; Lole y Manuel's Nuevo día (1975) is the new manner's first landmark album, and Camarón's La leyenda del tiempo (1979), a flop that scandalised purists, is its landmark. The Madrid label Nuevos Medios gave the name currency in the 1980s with Pata Negra and Ketama."
       }
     ],
     "why": "Its players grew up inside the tradition and on records from everywhere else, and Spain's opening after 1975 let them stop keeping the two apart.",
@@ -2009,7 +2009,7 @@
     "year": 2018,
     "role": "rising",
     "yOff": 30,
-    "aka": "Flamenco Pop · Urban Flamenco · Flamenco Trap",
+    "aka": "Urban Flamenco · Flamenco Trap",
     "def": "Flamenco's melisma, handclap patterns and Phrygian cadences set inside the sparse, bass-heavy production of trap, R&B and reggaeton, by a generation of Spanish singers working on laptops.",
     "traits": [
       {
