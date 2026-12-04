@@ -6367,12 +6367,12 @@
     "to": "plunderphonics",
     "rel": "origin",
     "strength": 0.7,
-    "note": "The same tape-studio operations, splicing, speed change and reordering, applied to a recognisable record instead of anonymous sound; James Tenney’s Collage No. 1 (‘Blue Suede’), made from Elvis Presley’s record in 1961, is the first clear case."
+    "note": "The same tape-studio operations, splicing, speed change and reordering, applied to a recognisable record instead of anonymous sound; James Tenney’s Collage No. 1 (‘Blue Suede’), made from Elvis Presley’s record in 1961, is an early landmark."
   },
   {
     "from": "hiphop",
     "to": "plunderphonics",
-    "rel": "bridge",
+    "rel": "production",
     "strength": 0.5,
     "note": "Hip-hop DJs made cutting between other people’s records a public art, and Double Dee & Steinski’s ‘Lessons’ (from 1983) turned it into all-sample collage."
   },
