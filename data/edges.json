@@ -6361,5 +6361,33 @@
     "rel": "stylistic",
     "strength": 0.4,
     "note": "Speed, volume and three chords: the Ramones put a cover of 'Surfin' Bird' and their own 'Rockaway Beach' on Rocket to Russia (1977)."
+  },
+  {
+    "from": "concrete",
+    "to": "plunderphonics",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "The same tape-studio operations, splicing, speed change and reordering, applied to a recognisable record instead of anonymous sound; James Tenney’s Collage No. 1 (‘Blue Suede’), made from Elvis Presley’s record in 1961, is the first clear case."
+  },
+  {
+    "from": "hiphop",
+    "to": "plunderphonics",
+    "rel": "bridge",
+    "strength": 0.5,
+    "note": "Hip-hop DJs made cutting between other people’s records a public art, and Double Dee & Steinski’s ‘Lessons’ (from 1983) turned it into all-sample collage."
+  },
+  {
+    "from": "plunderphonics",
+    "to": "insthiphop",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "DJ Shadow’s Endtroducing..... (1996) was assembled on a sampler almost entirely from other records, the collage premise carried into the beat album."
+  },
+  {
+    "from": "plunderphonics",
+    "to": "vaporwave",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "Eccojams and Floral Shoppe are made of recognisable pop recordings, looped and slowed and otherwise left as found: the plunderphonic premise taken online."
   }
 ]

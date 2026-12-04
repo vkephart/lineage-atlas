@@ -2783,7 +2783,8 @@
   ],
   "DJ Shadow": [
     "insthiphop",
-    "triphop"
+    "triphop",
+    "plunderphonics"
   ],
   "DJ Krush": [
     "insthiphop",
@@ -3826,5 +3827,25 @@
   ],
   "Man or Astro-man?": [
     "surfrock"
+  ],
+  "John Oswald": [
+    "plunderphonics",
+    "experimental"
+  ],
+  "Negativland": [
+    "plunderphonics",
+    "experimental"
+  ],
+  "Double Dee & Steinski": [
+    "plunderphonics",
+    "hiphop"
+  ],
+  "Steinski": [
+    "plunderphonics",
+    "hiphop"
+  ],
+  "The Avalanches": [
+    "plunderphonics",
+    "insthiphop"
   ]
 }
