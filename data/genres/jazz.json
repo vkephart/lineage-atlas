@@ -1651,5 +1651,68 @@
         "why": "Sine tones and clicks at the edge of hearing, from '+/-' (1996)."
       }
     ]
+  },
+  {
+    "id": "plunderphonics",
+    "name": "Plunderphonics",
+    "fam": "jazz",
+    "fam2": "hiphop",
+    "year": 1988,
+    "role": "hybrid",
+    "yOff": 40,
+    "aka": "Sound Collage · Sample Collage",
+    "def": "Music built wholly or mostly from other people’s recordings, left recognisable on purpose: records, broadcasts and adverts cut up, slowed, layered and reordered so that the borrowing is itself the subject. John Oswald named it in a 1985 essay and issued the Plunderphonics EP in 1988.",
+    "traits": [
+      {
+        "k": "Production",
+        "v": "Tape splicing, turntables and then digital samplers and editors; pitch and speed change, micro-edits and dense layering, with little or no newly played sound."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "The grain of the sources: pop hits, trained announcers’ voices, educational films, sermons and easy-listening records, each still audible as what it was."
+      },
+      {
+        "k": "Song structure",
+        "v": "Collage form. A single record taken apart and rebuilt, or hundreds of fragments run together as a suite, with spoken samples standing in for a lyric."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Uncleared samples and the disputes that followed: Oswald’s 1989 CD was withdrawn and its undistributed copies destroyed, and Negativland’s ‘U2’ single (1991) was sued off the shelves. Much of it has circulated free, as promos or as bootlegs."
+      }
+    ],
+    "why": "It takes musique concrète’s method, composing with recorded sound, and turns it on the most familiar recordings there are, so the listener hears the source and what was done to it at once.",
+    "artists": [
+      "John Oswald",
+      "Negativland",
+      "Double Dee & Steinski",
+      "The Avalanches"
+    ],
+    "albums": [
+      {
+        "t": "Plunderphonics 69/96",
+        "a": "John Oswald"
+      },
+      {
+        "t": "Since I Left You",
+        "a": "The Avalanches"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Dab",
+        "a": "John Oswald",
+        "why": "Michael Jackson’s ‘Bad’ cut into tiny pieces and reassembled, from the 1989 CD that the Canadian record industry had withdrawn."
+      },
+      {
+        "t": "Lesson 1 – The Payoff Mix",
+        "a": "Double Dee & Steinski",
+        "why": "A 1983 remix-contest entry made of other records and broadcast speech; a promo and bootleg for 25 years, and the precedent from inside hip-hop."
+      },
+      {
+        "t": "Frontier Psychiatrist",
+        "a": "The Avalanches",
+        "why": "A Wayne and Shuster comedy routine, film dialogue and orchestral stabs cut into a pop single (2000)."
+      }
+    ]
   }
 ]
