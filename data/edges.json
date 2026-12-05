@@ -6452,5 +6452,82 @@
     "rel": "production",
     "strength": 0.5,
     "note": "The lead is a short, stereo-widened synth loop in the manner of future bass, pasted over trap drums."
+  },
+  {
+    "from": "trap",
+    "to": "plugg",
+    "rel": "origin",
+    "strength": 0.75,
+    "note": "The Beatpluggz producers took Zaytoven's bright, keyboard-led Atlanta trap and thinned it out: fewer hi-hats, softer 808s, more air."
+  },
+  {
+    "from": "plugg",
+    "to": "rage",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Playboi Carti came up on MexikoDro's plugg beats; rage keeps plugg's short, bright loops and turns them up until they distort."
+  },
+  {
+    "from": "plugg",
+    "to": "jerk",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Jerk keeps plugg's airy pads and bells and sets them over fidgety, staggered drums."
+  },
+  {
+    "from": "cloudrap",
+    "to": "jerk",
+    "rel": "origin",
+    "strength": 0.6,
+    "note": "Jerk carries cloud rap's haze and its half-mumbled, online-first delivery onto faster, twitchier drums."
+  },
+  {
+    "from": "hyperpop",
+    "to": "jerk",
+    "rel": "scene",
+    "strength": 0.35,
+    "note": "Jerk drew on digicore, hyperpop's rap-leaning online underground, and kept its pitched and mangled vocals."
+  },
+  {
+    "from": "drill",
+    "to": "sexydrill",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Sexy drill keeps New York drill's sliding 808s and skipping hats and swaps the threats for flirtation."
+  },
+  {
+    "from": "contempornb",
+    "to": "sexydrill",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Its loops are samples of 1990s and 2000s R&B slow jams, and its subject is theirs too."
+  },
+  {
+    "from": "jerseyclub",
+    "to": "sexydrill",
+    "rel": "production",
+    "strength": 0.4,
+    "note": "Cash Cobain's sampling brings a Jersey club bounce into drill's drums."
+  },
+  {
+    "from": "corridostumbados",
+    "to": "electrocorridos",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "The same singers, guitars and first-person corridos, moved from the tololoche's waltz to a club beat."
+  },
+  {
+    "from": "house",
+    "to": "electrocorridos",
+    "rel": "bridge",
+    "strength": 0.5,
+    "note": "Electro corridos are a hybrid of corridos and house: requinto and brass over a four-on-the-floor kick."
+  },
+  {
+    "from": "jerseyclub",
+    "to": "electrocorridos",
+    "rel": "production",
+    "strength": 0.45,
+    "note": "Fuerza Regida's 'Jersey corridos' put Jersey club's kick pattern under the band's guitars."
   }
 ]

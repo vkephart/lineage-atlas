@@ -587,7 +587,7 @@
     "fam2": "electronic",
     "year": 2016,
     "role": "branch",
-    "yOff": -105,
+    "yOff": 25,
     "def": "South Africa's dominant dance sound — deep-house chords and kwaito swing over airy log-drum basslines, jazzy pads and shuffling percussion.",
     "traits": [
       {
@@ -1693,7 +1693,7 @@
     "fam2": "electronic",
     "year": 2022,
     "role": "rising",
-    "yOff": 45,
+    "yOff": -100,
     "aka": "3 Step · Three-Step · 3Step",
     "def": "A South African hybrid of Afro house and amapiano built on a broken kick — three drum hits to the bar instead of four — under Afro-tech synths and amapiano's log-drum bass.",
     "traits": [
@@ -1751,7 +1751,7 @@
     "fam2": "hiphop",
     "year": 2019,
     "role": "branch",
-    "yOff": 210,
+    "yOff": 260,
     "aka": "Trap Corridos · Corridos Bélicos · Corridos Urbanos",
     "def": "The Mexican corrido retold by a generation raised on trap — sierreño's requinto guitars, tololoche and brass kept acoustic, with hip-hop's slurred flows and first-person swagger in place of the third-person ballad.",
     "traits": [
@@ -2008,7 +2008,7 @@
     "fam2": "hiphop",
     "year": 2018,
     "role": "branch",
-    "yOff": 30,
+    "yOff": 142,
     "aka": "Urban Flamenco · Flamenco Trap",
     "def": "Flamenco's melisma, handclap patterns and Phrygian cadences set inside the sparse, bass-heavy production of trap, R&B and reggaeton, by a generation of Spanish singers working on laptops.",
     "traits": [
@@ -2065,5 +2065,65 @@
       }
     ],
     "tempo": "85–125 BPM"
+  },
+  {
+    "id": "electrocorridos",
+    "name": "Electro Corridos",
+    "fam": "global",
+    "year": 2022,
+    "role": "rising",
+    "yOff": 25,
+    "aka": "Corridos Electrónicos · House Bélico · Jersey Corridos",
+    "def": "Corridos tumbados moved onto the dance floor: the requinto runs, twelve-string strum and raspy first-person vocal are kept, and a house kick or a Jersey club pattern with EDM synths stands where the tololoche's waltz was.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor house, or Jersey club's bounce in the 'Jersey corridos' strain, in place of the acoustic waltz and polka pulse."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Sierreño guitars and brass riffs over synth bass, risers and club drums."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "The corrido tumbado voice unchanged: raspy, behind the beat, in the first person."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Natanael Cano's 2022 tracks with Steve Aoki were early tries; Fuerza Regida and Marshmello's 'Harley Quinn' (2023) was the hit, and Fuerza Regida's album Pero No Te Enamores (2024) coined 'Jersey corridos'. DJs' mixes carry it through Mexico City's clubs."
+      }
+    ],
+    "why": "A generation that made its grandparents' instruments sound like rap wanted to hear them in the club as well, and festival DJs wanted Mexican music's biggest voices on their records.",
+    "artists": [
+      "Fuerza Regida",
+      "Natanael Cano",
+      "Kevin AMF",
+      "Los Esquivel",
+      "Deorro"
+    ],
+    "albums": [
+      {
+        "t": "Pero No Te Enamores",
+        "a": "Fuerza Regida"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Harley Quinn",
+        "a": "Fuerza Regida & Marshmello",
+        "why": "2023: a corrido bélico over house, and a number one in Mexico."
+      },
+      {
+        "t": "NEL",
+        "a": "Fuerza Regida",
+        "why": "2024: the song that started the Jersey corridos wave."
+      },
+      {
+        "t": "Nataaoki",
+        "a": "Natanael Cano & Steve Aoki",
+        "why": "2022: an early meeting of the tumbado voice and an EDM producer."
+      }
+    ],
+    "tempo": "120–140 BPM"
   }
 ]
