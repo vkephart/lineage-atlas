@@ -597,7 +597,7 @@
     "fam": "gaze",
     "fam2": "rock",
     "year": 2017,
-    "role": "rising",
+    "role": "revival",
     "yOff": -120,
     "def": "The post-punk revival that began in Bristol, South London and Dublin around 2017 — IDLES, Shame and Fontaines D.C. pairing punk abrasion, spoken-sung vocals and literate, political lyrics with a return to post-punk's bass-led tension.",
     "traits": [
@@ -710,7 +710,7 @@
     "name": "Sprechgesang",
     "fam": "gaze",
     "year": 2020,
-    "role": "rising",
+    "role": "branch",
     "yOff": 75,
     "def": "Deadpan spoken-sung delivery over wiry post-punk — Schoenberg’s speech-song reborn as the defining voice of 2020s art rock.",
     "traits": [
@@ -1039,7 +1039,7 @@
     "fam": "gaze",
     "fam2": "rock",
     "year": 2019,
-    "role": "rising",
+    "role": "branch",
     "yOff": 150,
     "def": "The South London scene centred on the Windmill pub in Brixton and producer Dan Carey — black midi, Squid, Black Country, New Road and Dry Cleaning — fusing post-punk with math rock, no wave, krautrock and chamber instrumentation into through-composed, often improvised art-rock.",
     "traits": [
