@@ -309,37 +309,49 @@
     ]
   },
   {
-    "id": "frontier2026",
-    "title": "The 2026 Frontier",
-    "subtitle": "Where the lineages are heading now",
+    "id": "frontier2027",
+    "title": "The 2027 Frontier",
+    "subtitle": "Six genres still taking shape",
     "steps": [
       {
-        "id": "deephouse",
-        "text": "Deep house's warm jazz chords travel south, to the townships of South Africa."
-      },
-      {
-        "id": "amapiano",
-        "text": "There they become amapiano — those chords floating over a springy log-drum bassline, the dominant global dance pulse of the 2020s."
+        "id": "afrohouse",
+        "text": "Afro house, a steady four-on-the-floor under layered hand drums and long, soulful vocals, has been the ground of South African club music since the 2000s."
       },
       {
         "id": "threestep",
-        "text": "By 2022 Thakzin and others take one kick out of the bar, and 3-Step — Afro house weight under amapiano's log drum — becomes the next South African export."
+        "text": "Around 2020 Thakzin takes one kick out of the bar, and 3-Step sets Afro house’s weight on amapiano’s log drum. Its authorship is still disputed."
       },
       {
-        "id": "spiritual",
-        "text": "Meanwhile spiritual jazz's modal, devotional vamps are picked up half a world away."
+        "id": "trance",
+        "text": "Meanwhile in Europe, early-90s trance, with its arpeggiated synth lines and long euphoric builds, is pulled back out of the archive."
       },
       {
-        "id": "ukjazz",
-        "text": "London's club-jazz scene reforges them as a new spiritual jazz, charged with Afro-diasporic rhythm and broken beat."
+        "id": "hardtrance",
+        "text": "Hard-dance DJs strip it raw: acid lines and hard kicks at techno speed, the euphoria kept and the polish gone. Hypnotic trance is still a club sound without a canon of albums."
       },
       {
-        "id": "postpunk",
-        "text": "And post-punk's angular, bass-led tension proves it never really left."
+        "id": "electroclash",
+        "text": "Electroclash’s formula of cheap analogue synths, a drum machine and a bored, spoken voice, made between Berlin and New York around 2001, waits twenty years for a second audience."
       },
       {
-        "id": "newpostpunk",
-        "text": "It returns in the 2020s guitar-band revival — wry, literary and motorik, the lineage still evolving into 2026."
+        "id": "electroclashrevival",
+        "text": "After lockdown it gets one: The Dare’s ‘Girls’ (2022) restarts the party, and Charli xcx’s ‘Brat’ carries the sound into pop."
+      },
+      {
+        "id": "shoegaze",
+        "text": "And shoegaze’s wall of layered, effects-saturated guitar, more than thirty years old, reaches a new generation through TikTok."
+      },
+      {
+        "id": "zoomergaze",
+        "text": "Gen-Z producers rebuild that wall in a DAW and break songs online before they have played a show: the fourth shoegaze wave, and the one still forming."
+      },
+      {
+        "id": "grungegaze",
+        "text": "Beside it runs a heavier strain that began in the 2010s: grunge’s detuned riffs dissolved into the same wash, still gathering bands across the rock underground in 2026."
+      },
+      {
+        "id": "countrygaze",
+        "text": "Within that American wave, Asheville’s Wednesday and MJ Lenderman bend lap steel and small-town storytelling into the noise, and countrygaze becomes a lane of its own."
       }
     ]
   },
