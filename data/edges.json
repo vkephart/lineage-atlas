@@ -6389,5 +6389,68 @@
     "rel": "production",
     "strength": 0.5,
     "note": "Eccojams and Floral Shoppe are made of recognisable pop recordings, looped and slowed and otherwise left as found: the plunderphonic premise taken online."
+  },
+  {
+    "from": "hiphop",
+    "to": "cloudrap",
+    "rel": "origin",
+    "strength": 0.55,
+    "note": "Cloud rap is Southern and Bay Area rap's drum programming and loose 'based' freestyling, turned down and set in an ambient wash."
+  },
+  {
+    "from": "ambient",
+    "to": "cloudrap",
+    "rel": "bridge",
+    "strength": 0.4,
+    "note": "Clams Casino's beats are wordless vocal samples and pads drowned in reverb: ambient's wash used as the bed of a rap song."
+  },
+  {
+    "from": "screwed",
+    "to": "cloudrap",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Houston's slowed tempos and drift are the model for cloud rap's pace, and A$AP Rocky's early records borrow the chopped hooks outright."
+  },
+  {
+    "from": "cloudrap",
+    "to": "phonk",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "SpaceGhostPurrp's Raider Klan and the early A$AP circle shared the same 2011 online underground and, for a time, the same producers."
+  },
+  {
+    "from": "trap",
+    "to": "drill",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Young Chop and Chicago's producers took Atlanta trap's 808s and hi-hat rolls, by way of Shawty Redd, Drumma Boy and Zaytoven, and slowed and emptied them."
+  },
+  {
+    "from": "grime",
+    "to": "drill",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "UK drill, which took shape in Brixton from 2012, set Chicago's template to the cadences and sound-system bass of grime and road rap."
+  },
+  {
+    "from": "trap",
+    "to": "rage",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Rage keeps trap's 808s and hi-hats and puts a loud synth lead where the dark strings and bells were."
+  },
+  {
+    "from": "cloudrap",
+    "to": "rage",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "F1lthy and the producers behind Whole Lotta Red came up making beats for cloud rap's second generation."
+  },
+  {
+    "from": "futurebass",
+    "to": "rage",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "The lead is a short, stereo-widened synth loop in the manner of future bass, pasted over trap drums."
   }
 ]
