@@ -640,5 +640,200 @@
     ],
     "tempo": "130–170 BPM",
     "tempoNote": "Felt at half-time, around 65–85 BPM."
+  },
+  {
+    "id": "cloudrap",
+    "name": "Cloud Rap",
+    "fam": "hiphop",
+    "year": 2009,
+    "role": "branch",
+    "yOff": 145,
+    "aka": "Based Music · Trillwave",
+    "def": "Rap over slow, hazy beats built from reverb-soaked vocal samples and ambient pads: Southern rap's drum patterns turned down and wrapped in fog, with loose, half-murmured, often free-associative verses on top. Made by bedroom producers and given away online.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Wordless vocal samples pitched and smeared with reverb, soft synth pads and tape haze; the whole beat sits behind a veil."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Slow, half-time Southern patterns of 808 kick and sparse snare, mixed quietly so the wash leads."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Relaxed, off-the-cuff and stream-of-consciousness, after Lil B's 'based' freestyles; Auto-Tuned and melancholy in the later Swedish strain."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Clams Casino made the beat for Lil B's 'I'm God' in 2009 after the two met on MySpace. The name stuck in 2010 around the Bay Area duo Main Attrakionz; A$AP Rocky's free mixtape Live. Love. A$AP (2011) took the sound to a mass audience, and Yung Lean's Stockholm circle took it abroad from 2013."
+      }
+    ],
+    "why": "An ambient wash stands where the hard edges of a rap beat used to be, so the rapper becomes one more texture and mood counts for more than punchlines.",
+    "artists": [
+      "Lil B",
+      "Clams Casino",
+      "Main Attrakionz",
+      "A$AP Rocky",
+      "Yung Lean"
+    ],
+    "albums": [
+      {
+        "t": "Live. Love. A$AP",
+        "a": "A$AP Rocky"
+      },
+      {
+        "t": "808s & Dark Grapes II",
+        "a": "Main Attrakionz"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "I'm God",
+        "a": "Lil B",
+        "why": "Clams Casino's 2009 beat, a slowed Imogen Heap vocal over soft 808s: the template."
+      },
+      {
+        "t": "Wassup",
+        "a": "A$AP Rocky",
+        "why": "2011: Clams Casino's haze under a Harlem rapper with a Houston drawl."
+      },
+      {
+        "t": "Ginseng Strip 2002",
+        "a": "Yung Lean",
+        "why": "2013: the Swedish strain, deadpan and Auto-Tuned."
+      }
+    ],
+    "tempo": "120–150 BPM",
+    "tempoNote": "Felt at half-time, around 60–75 BPM."
+  },
+  {
+    "id": "drill",
+    "name": "Drill",
+    "fam": "hiphop",
+    "year": 2011,
+    "role": "branch",
+    "yOff": 270,
+    "aka": "Chicago Drill · UK Drill · Brooklyn Drill",
+    "def": "Chicago's colder, sparser answer to Atlanta trap: half-time drums with the snare on the third beat, ominous minor-key piano and bell loops over heavy 808s, and flat, unhurried voices reporting block-level violence. London rebuilt it around sliding 808 bass and skipping hi-hats, and Brooklyn took that version back across the Atlantic.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Half-time at about 130–145 BPM. Chicago keeps trap's hi-hat rolls and puts the snare on the three; UK drill breaks the hats into triplet skips and pushes the snares off the beat."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Dark piano, bell and string loops over long 808s; in the UK style the 808 glides between notes and becomes the lead line."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Deadpan, slurred or half-sung and often Auto-Tuned in Chicago; clipped, percussive and thick with ad-libs in London and Brooklyn."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Chicago's South Side: the word from Pac Man's 'It's a Drill' (2010), King Louie's 2011 tracks, then Chief Keef's 'I Don't Like' (2012), produced by Young Chop and remixed by Kanye West. Taken up in Brixton from 2012, where 67 became its leading group, then in Brooklyn, where Pop Smoke rapped over the London producer 808Melo's beats in 2019."
+      }
+    ],
+    "why": "Slowing trap down and emptying it out leaves the voice nowhere to hide, so the menace comes from restraint, not volume.",
+    "artists": [
+      "Chief Keef",
+      "King Louie",
+      "Lil Durk",
+      "Headie One",
+      "Pop Smoke"
+    ],
+    "albums": [
+      {
+        "t": "Finally Rich",
+        "a": "Chief Keef"
+      },
+      {
+        "t": "Meet the Woo",
+        "a": "Pop Smoke"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "I Don't Like",
+        "a": "Chief Keef feat. Lil Reese",
+        "why": "2012: Young Chop's beat, and the record that took drill out of Chicago."
+      },
+      {
+        "t": "Let's Lurk",
+        "a": "67 feat. Giggs",
+        "why": "London, 2016: UK drill's leading group over a funereal beat, with a road-rap elder as guest."
+      },
+      {
+        "t": "Welcome to the Party",
+        "a": "Pop Smoke",
+        "why": "2019: a Brooklyn voice on a London beat by 808Melo."
+      }
+    ],
+    "tempo": "130–145 BPM",
+    "tempoNote": "Felt at half-time, around 65–72 BPM."
+  },
+  {
+    "id": "rage",
+    "name": "Rage",
+    "fam": "hiphop",
+    "fam2": "electronic",
+    "year": 2020,
+    "role": "hybrid",
+    "yOff": -95,
+    "aka": "Rage Rap · Rage Beats",
+    "def": "Trap pushed toward the mosh pit: short, looping, stereo-widened synth leads in the manner of EDM and future bass over distorted 808s and fast hi-hats, with yelped, heavily processed, ad-lib-driven vocals mixed as one more layer of noise.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Bright, buzzing synth loops, clipped and widened across the stereo field, over blown-out 808 bass."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Trap drums at a faster clip with busy hi-hats and few changes; the loop barely moves for the length of the track."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Short yelped, whispered or growled phrases and ad-libs, pitched and distorted: closer to a chant than a verse."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Playboi Carti's Whole Lotta Red (December 2020) and Trippie Redd and Carti's 'Miss the Rage' (2021), which gave the style its name. Its producers, F1lthy and Pi'erre Bourne among them, came through cloud rap and Atlanta's plugg sound; Yeat, Ken Carson and Destroy Lonely made it a school."
+      }
+    ],
+    "why": "The synth lead does the work a guitar riff does in punk: one loud, simple figure repeated until the crowd moves.",
+    "artists": [
+      "Playboi Carti",
+      "Trippie Redd",
+      "Yeat",
+      "Ken Carson",
+      "Destroy Lonely"
+    ],
+    "albums": [
+      {
+        "t": "Whole Lotta Red",
+        "a": "Playboi Carti"
+      },
+      {
+        "t": "2 Alivë",
+        "a": "Yeat"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Miss the Rage",
+        "a": "Trippie Redd & Playboi Carti",
+        "why": "2021: Loesoe's beat fixed the formula and named the genre."
+      },
+      {
+        "t": "Stop Breathing",
+        "a": "Playboi Carti",
+        "why": "From Whole Lotta Red (2020): F1lthy's distortion under a shredded voice."
+      },
+      {
+        "t": "Monëy So Big",
+        "a": "Yeat",
+        "why": "2021: the bell-and-synth version that TikTok carried."
+      }
+    ],
+    "tempo": "140–170 BPM"
   }
 ]
