@@ -843,7 +843,7 @@
     "year": 2014,
     "role": "branch",
     "yOff": 270,
-    "aka": "Plug Music · Pluggnb",
+    "aka": "Plugg Music",
     "def": "Atlanta trap thinned out and sweetened: sparkling keyboard and bell melodies over deep, soft 808s and sparse, stumbling drums with few hi-hats, under relaxed, half-sung verses. Made by the Beatpluggz producers and spread through SoundCloud.",
     "traits": [
       {
@@ -869,7 +869,7 @@
       "StoopidXool",
       "Playboi Carti",
       "Rich the Kid",
-      "Summrs"
+      "Nebu Kiniza"
     ],
     "albums": [
       {
@@ -955,7 +955,7 @@
       {
         "t": "Calling For You",
         "a": "Drake feat. 21 Savage",
-        "why": "Cobain's beat on a Drake album."
+        "why": "Cobain among its producers: the sound on a Drake album."
       }
     ],
     "tempo": "140–155 BPM",
@@ -968,7 +968,8 @@
     "year": 2022,
     "role": "rising",
     "yOff": 25,
-    "def": "An online-born New York rap style named after, more than modelled on, Los Angeles's jerkin' craze of 2009: fidgety, staggered snares and claps in the manner of Milwaukee's lowend, the airy pads and bells of plugg and cloud rap, and mumbled, mangled vocals.",
+    "aka": "Hoodtrap",
+    "def": "An online-born New York rap style that takes its name from Los Angeles's jerkin' craze of 2009 and reimagines its bounce at a faster tempo: fidgety, staggered snares and claps in the manner of Milwaukee's lowend, the airy pads and bells of plugg and cloud rap, and mumbled, mangled vocals.",
     "traits": [
       {
         "k": "Rhythm / groove",
@@ -984,7 +985,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "Xaviersobased and his collective 1c34, formed in 2021, with the Californian producer kashpaint; made and shared on SoundCloud. Nettspend, Phreshboyswag and YhapoJJ followed, and from 2024 fakemink and YT led a British wing."
+        "v": "Xaviersobased and his collective 1c34, formed in 2021, with the Californian producer kashpaint; made and shared on SoundCloud. Nettspend and YhapoJJ were among its first voices, and from 2024 fakemink and YT led a British wing."
       }
     ],
     "why": "Rappers who grew up inside several internet micro-scenes at once took the drums from one and the pads from another without sharing a city with either.",
@@ -1009,13 +1010,11 @@
       },
       {
         "t": "Inspire",
-        "a": "Phreshboyswag",
-        "why": "2023."
+        "a": "Phreshboyswag"
       },
       {
         "t": "Shine N Peace",
-        "a": "Nettspend",
-        "why": "2023."
+        "a": "Nettspend"
       }
     ]
   }
