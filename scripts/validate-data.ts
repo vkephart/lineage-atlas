@@ -25,7 +25,7 @@ const warn = (m: string) => warnings.push(m);
 const ROLES: Role[] = ['foundational', 'branch', 'classic', 'hybrid', 'revival', 'rising'];
 const RELS: Rel[] = ['origin', 'stylistic', 'production', 'scene', 'revival', 'bridge'];
 const MIN_YEAR = -380;
-const MAX_YEAR = 2026;
+const MAX_YEAR = 2027;
 
 // ── families ──────────────────────────────────────────────────────────────
 const famIds = new Set<string>();

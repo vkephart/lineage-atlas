@@ -112,7 +112,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   the viewport and follows the map (`syncRuler`); the header band behind the title, toolbar and ruler is solid, so
   the map never shows through it.
 - Where a genre is drawn puts its date first. The time scale (`CP` in `src/Atlas.tsx`) is not linear: a stretch of
-  years gets width for the genres in it, so 1897–1945 is narrow and 2000–2026 wide. The map cannot get wider to make
+  years gets width for the genres in it, so 1897–1945 is narrow and 2000–2027 wide. The map cannot get wider to make
   room (a phone without a notch fits the whole map edge to edge at a scale where names are about 10px, `fitCalc`), so width
   for one stretch comes from another, and 1865–1897 keeps nearly all it had (0.08 of the width): with less, Ragtime
   stands beside the antecedents' names and the Jazz lane label has nowhere to go far out. The de-overlap pass (`declutter`) costs a
@@ -123,7 +123,10 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   year first, with a cap"): a disc a little outside its lane reads better than one drawn years late. Any change to
   the scale, the pass or a crowded row re-deals the neighbours: before calling it an improvement, measure every genre
   in years off its date against `main`, list the ones that got worse, and count the lane labels at each phone zoom
-  tier.
+  tier. Moving the last year on (2027 since December 2026) is not such a change: it is one more `CP`
+  point past 1 at the pace of 2010–2026, drawn into the blank margin right of the newest genres (170px at 2026, about
+  19.5px a year), with `maxYear` and `MAX_YEAR` in `scripts/validate-data.ts`; no genre moves, the phone fit is the
+  same and the desktop landing keeps the frame it had at 2026.
 - Rows are not equally full, so they are not equally tall. The rock row (72 genres) and the electronic row (53) run
   further down than the others (`GROW` in `src/Atlas.tsx`; each row's lane is in `LANE`): a full row is what pushed
   genres off their years and into the rows next door, and no choice of seats fixes that. A row grows downward only,
