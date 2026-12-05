@@ -730,7 +730,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "Chicago's South Side: the word from Pac Man's 'It's a Drill' (2010), King Louie's 2011 tracks, then Chief Keef's 'I Don't Like' (2012), produced by Young Chop and remixed by Kanye West. Taken up in Brixton from 2012, where 67 became its leading group, then in Brooklyn, where Pop Smoke rapped over the London producer 808Melo's beats in 2019."
+        "v": "Chicago's South Side: the word from Pac Man's 'It's a Drill' (2010), King Louie's 2011 tracks, then Chief Keef's 'I Don't Like' (2012), produced by Young Chop and remixed by Kanye West. Taken up from 2012 in Brixton, where 67 led the UK scene, then in Brooklyn, where Pop Smoke rapped over the London producer 808Melo's beats in 2019."
       }
     ],
     "why": "Slowing trap down and emptying it out leaves the voice nowhere to hide, so the menace comes from restraint, not volume.",
@@ -835,5 +835,187 @@
       }
     ],
     "tempo": "140–170 BPM"
+  },
+  {
+    "id": "plugg",
+    "name": "Plugg",
+    "fam": "hiphop",
+    "year": 2015,
+    "role": "branch",
+    "yOff": 270,
+    "aka": "Plugg Music",
+    "def": "Atlanta trap thinned out and sweetened: sparkling keyboard and bell melodies over deep, soft 808s and sparse, stumbling drums with few hi-hats, under relaxed, half-sung verses. Made by the Beatpluggz producers and spread through SoundCloud.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Sparse, laid-back drum programming with few hi-hats: beat skips, crash cymbals and accent snares landing on the half-beats."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Sparkling synth bells and keyboards over deep 808 bass; dreamy, airy and minimal."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Unhurried and melodic, half-sung more than rapped, with ad-libs filling the gaps the drums leave."
+      },
+      {
+        "k": "Scene / context",
+        "v": "MexikoDro and StoopidXool of Atlanta's Beatpluggz collective, building on Zaytoven; their 'Plug!' producer tag, in use from 2013, named the style. Playboi Carti, Rich the Kid and Kodak Black were on their beats by 2015, and pluggnb later sweetened it further with R&B chords."
+      }
+    ],
+    "why": "Take the hi-hat rolls and the menace out of trap and what is left is the keyboard melody and the bass, so the beat floats where trap pushes.",
+    "artists": [
+      "MexikoDro",
+      "StoopidXool",
+      "Playboi Carti",
+      "Rich the Kid",
+      "Nebu Kiniza"
+    ],
+    "albums": [
+      {
+        "t": "Plug Lingo",
+        "a": "MexikoDro & Diego Money"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Broke Boi",
+        "a": "Playboi Carti",
+        "why": "2015: a MexikoDro beat, uploaded to SoundCloud, that introduced Carti."
+      },
+      {
+        "t": "Plug",
+        "a": "Rich the Kid feat. Kodak Black & Playboi Carti",
+        "why": "2015: MexikoDro's tag and three of the style's rappers on one record."
+      },
+      {
+        "t": "Gassed Up",
+        "a": "Nebu Kiniza",
+        "why": "The plugg record that went platinum."
+      }
+    ],
+    "tempo": "140–160 BPM",
+    "tempoNote": "Felt at half-time."
+  },
+  {
+    "id": "sexydrill",
+    "name": "Sexy Drill",
+    "fam": "hiphop",
+    "year": 2021,
+    "role": "rising",
+    "yOff": -215,
+    "def": "New York drill turned from threats to flirtation: the sliding 808s and skipping hi-hats stay, but the loops are R&B slow jams and the verses are murmured come-ons. The sound of the Bronx producer and rapper Cash Cobain, with a Jersey club bounce in the drums.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Drill's syncopated kicks and skipping hi-hats, loosened with stomps and a Jersey club bounce."
+      },
+      {
+        "k": "Harmony",
+        "v": "Taken whole from the sample: the lush chords of 1990s and 2000s R&B (Keith Sweat, Trey Songz, Aaron Hall), often sped up a little."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Low, conversational and half-sung, explicit and playful: closer to pillow talk than to drill's bark."
+      },
+      {
+        "k": "Scene / context",
+        "v": "'Nobody' (2021), by Cash Cobain with Chow Lee and Lonny Love, started it, and Cobain and Lee's mixtape 2 Slizzy 2 Sexy (2022) set the style. Drake, Ice Spice and A Boogie wit da Hoodie have since rapped on Cobain's beats."
+      }
+    ],
+    "why": "Swap drill's minor-key piano for a slow jam and the same half-time lurch stops stalking and starts to sway.",
+    "artists": [
+      "Cash Cobain",
+      "Chow Lee",
+      "Bay Swag",
+      "Lonny Love",
+      "Vontee the Singer"
+    ],
+    "albums": [
+      {
+        "t": "2 Slizzy 2 Sexy",
+        "a": "Cash Cobain & Chow Lee"
+      },
+      {
+        "t": "Play Cash Cobain",
+        "a": "Cash Cobain"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "JHOLIDAY",
+        "a": "Cash Cobain & Chow Lee",
+        "why": "From 2 Slizzy 2 Sexy (2022): an early template."
+      },
+      {
+        "t": "Fisherrr",
+        "a": "Cash Cobain & Bay Swag",
+        "why": "2024: the single that took the sound beyond New York."
+      },
+      {
+        "t": "Calling For You",
+        "a": "Drake feat. 21 Savage",
+        "why": "Cobain among its producers: the sound on a Drake album."
+      }
+    ],
+    "tempo": "140–155 BPM",
+    "tempoNote": "Felt at half-time."
+  },
+  {
+    "id": "jerk",
+    "name": "Jerk",
+    "fam": "hiphop",
+    "year": 2022,
+    "role": "rising",
+    "yOff": 25,
+    "aka": "Hoodtrap",
+    "def": "An online-born New York rap style that takes its name from Los Angeles's jerkin' craze of 2009 and reimagines its bounce at a faster tempo: fidgety, staggered snares and claps in the manner of Milwaukee's lowend, the airy pads and bells of plugg and cloud rap, and mumbled, mangled vocals.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Fidgety rhythms and staggered snares, with percussion borrowed from Milwaukee's lowend scene; the drums bounce more than they hit."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Airy pads and glassy bells out of plugg and cloud rap, in rough, blown-out mixes."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Mumbled, pitched and mangled until the voice is one more texture; the lines are offhand and often funny."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Xaviersobased and his collective 1c34, formed in 2021, with the Californian producer kashpaint; made and shared on SoundCloud. Nettspend and YhapoJJ were among its first voices, and from 2024 fakemink and YT led a British wing."
+      }
+    ],
+    "why": "Rappers who grew up inside several internet micro-scenes at once took the drums from one and the pads from another without sharing a city with either.",
+    "artists": [
+      "xaviersobased",
+      "Nettspend",
+      "Phreshboyswag",
+      "YhapoJJ",
+      "fakemink"
+    ],
+    "albums": [
+      {
+        "t": "Keep It Goin Xav",
+        "a": "xaviersobased"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Patchmade",
+        "a": "xaviersobased",
+        "why": "2022: the first of the style's anthems."
+      },
+      {
+        "t": "Inspire",
+        "a": "Phreshboyswag"
+      },
+      {
+        "t": "Shine N Peace",
+        "a": "Nettspend"
+      }
+    ]
   }
 ]

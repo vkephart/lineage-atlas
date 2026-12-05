@@ -2998,7 +2998,8 @@
     "norteno"
   ],
   "Natanael Cano": [
-    "corridostumbados"
+    "corridostumbados",
+    "electrocorridos"
   ],
   "Peso Pluma": [
     "corridostumbados"
@@ -3007,7 +3008,8 @@
     "corridostumbados"
   ],
   "Fuerza Regida": [
-    "corridostumbados"
+    "corridostumbados",
+    "electrocorridos"
   ],
   "Gabito Ballesteros": [
     "corridostumbados"
@@ -3916,6 +3918,7 @@
   ],
   "Playboi Carti": [
     "rage",
+    "plugg",
     "trap",
     "hiphop"
   ],
@@ -3941,6 +3944,95 @@
   ],
   "Lil Uzi Vert": [
     "rage",
+    "trap",
+    "hiphop"
+  ],
+  "MexikoDro": [
+    "plugg",
+    "trap",
+    "hiphop"
+  ],
+  "StoopidXool": [
+    "plugg",
+    "trap",
+    "hiphop"
+  ],
+  "Rich the Kid": [
+    "plugg",
+    "trap",
+    "hiphop"
+  ],
+  "Nebu Kiniza": [
+    "plugg",
+    "trap",
+    "hiphop"
+  ],
+  "Summrs": [
+    "plugg",
+    "hiphop"
+  ],
+  "Cash Cobain": [
+    "sexydrill",
+    "drill",
+    "hiphop"
+  ],
+  "Chow Lee": [
+    "sexydrill",
+    "drill",
+    "hiphop"
+  ],
+  "Bay Swag": [
+    "sexydrill",
+    "drill",
+    "hiphop"
+  ],
+  "Lonny Love": [
+    "sexydrill",
+    "drill",
+    "hiphop"
+  ],
+  "Vontee the Singer": [
+    "sexydrill",
+    "contempornb"
+  ],
+  "xaviersobased": [
+    "jerk",
+    "cloudrap",
+    "hiphop"
+  ],
+  "Nettspend": [
+    "jerk",
+    "hiphop"
+  ],
+  "Phreshboyswag": [
+    "jerk",
+    "hiphop"
+  ],
+  "YhapoJJ": [
+    "jerk",
+    "hiphop"
+  ],
+  "fakemink": [
+    "jerk",
+    "hiphop"
+  ],
+  "kashpaint": [
+    "jerk",
+    "hiphop"
+  ],
+  "Kevin AMF": [
+    "electrocorridos",
+    "corridostumbados"
+  ],
+  "Los Esquivel": [
+    "electrocorridos",
+    "corridostumbados"
+  ],
+  "Deorro": [
+    "electrocorridos",
+    "electrohouse"
+  ],
+  "Kodak Black": [
     "trap",
     "hiphop"
   ]
