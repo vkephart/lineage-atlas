@@ -149,13 +149,16 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   view = { x: 0, y: 0, k: 0.5 };
   dragging = false;
   WW = 3600; WH = 3760; PX0 = 160; PX1 = 560; MX0 = 760; RX = 360; LBX = 156; KMAX = 2.0;
-  minYear = 1865; maxYear = 2026;
+  minYear = 1865; maxYear = 2027;
   // The time scale: [year, fraction of the map's width]. It is not linear: a stretch gets width for the genres in it.
   // The map itself cannot get wider (WW): on a phone the whole-map fit is already at the smallest scale that keeps
   // names readable (see fitCalc), so width for one stretch comes from another. 1897–1945 is narrow (15 genres) and
   // 2000–2026 wide (over 60). 1865–1897 keeps 0.08: with less, Ragtime stands beside the antecedents' names and the
   // Jazz lane label has nowhere to go at the far zoom tiers. 1945–1992 have the widths the rock row was laid out with.
-  CP: [number, number][] = [[1865, 0], [1897, 0.08], [1915, 0.13], [1935, 0.195], [1945, 0.24], [1955, 0.32], [1965, 0.40], [1972, 0.48], [1978, 0.55], [1985, 0.63], [1992, 0.71], [2000, 0.788], [2010, 0.883], [2026, 1]];
+  // The fractions are of the width 1865–2026 was given, and stay that: a new last year is added past 1, at the pace of
+  // 2010–2026 (0.117 / 16 a year), into the blank margin right of the newest genres, so no genre moves when the
+  // year turns. That margin is 170px at 2026 and takes about 19.5px a year; a genre's name must end 8px inside it.
+  CP: [number, number][] = [[1865, 0], [1897, 0.08], [1915, 0.13], [1935, 0.195], [1945, 0.24], [1955, 0.32], [1965, 0.40], [1972, 0.48], [1978, 0.55], [1985, 0.63], [1992, 0.71], [2000, 0.788], [2010, 0.883], [2026, 1], [2027, 1 + 0.117 / 16]];
 
   FAM: Record<string, Fam> = {};
   famOrder: FamilyId[] = [];
@@ -222,7 +225,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const mob = typeof window !== 'undefined' && window.innerWidth <= 720;
     let svc = 'spotify';
     try { svc = localStorage.getItem('la-svc') || 'spotify'; } catch { /* private mode */ }
-    this.state = { year: 2026, selectedNodeId: null, selectedEdgeId: null, hoverNodeId: null, mode: 'explore', activeJourney: null, journeyStep: 0, breadcrumb: [], showPaths: false, showListen: false, playing: false, bridgeMode: false, focusFam: null, openTrait: null, legendOpen: !mob, legendKey: false, isMobile: mob, query: '', svc, isFs: false, immersive: false, sheetFull: false };
+    this.state = { year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, hoverNodeId: null, mode: 'explore', activeJourney: null, journeyStep: 0, breadcrumb: [], showPaths: false, showListen: false, playing: false, bridgeMode: false, focusFam: null, openTrait: null, legendOpen: !mob, legendKey: false, isMobile: mob, query: '', svc, isFs: false, immersive: false, sheetFull: false };
   }
 
   // ── data + layout ────────────────────────────────────────────────────────
@@ -473,10 +476,10 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (f < 0) { const f0 = this.CP[0][1]; return this.PX0 + ((f - f0) / (0 - f0)) * (this.PX1 - this.PX0); }
     return this.MX0 + f * (this.WW - this.MX0 - 170);
   }
-  posFromYear(y: number) { const f0 = this.CP[0][1]; return (this.fFromYear(y) - f0) / (1 - f0); }
+  posFromYear(y: number) { const cp = this.CP, f0 = cp[0][1]; return (this.fFromYear(y) - f0) / (cp[cp.length - 1][1] - f0); }
   yearFromPos(p: number) {
     const cp = this.CP, f0 = cp[0][1];
-    const f = f0 + Math.max(0, Math.min(1, p)) * (1 - f0);
+    const f = f0 + Math.max(0, Math.min(1, p)) * (cp[cp.length - 1][1] - f0);
     if (f <= cp[0][1]) return cp[0][0];
     if (f >= cp[cp.length - 1][1]) return cp[cp.length - 1][0];
     for (let i = 0; i < cp.length - 1; i++) { if (f >= cp[i][1] && f <= cp[i + 1][1]) { const t = (f - cp[i][1]) / (cp[i + 1][1] - cp[i][1]); return Math.round(cp[i][0] + t * (cp[i + 1][0] - cp[i][0])); } }
@@ -765,7 +768,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     let x1 = -Infinity, yMin = Infinity; this.GENRES.forEach((g) => { if (!g._root) { x1 = Math.max(x1, g.x); yMin = Math.min(yMin, g.y); } });
     // The frame runs to the newest genre or a little past the present, whichever is further: genres used to be
     // drawn up to a decade late, which is what set this zoom, and the landing should not change with where they sit.
-    const x0 = this.xFromYear(1896) - 60; x1 = Math.max(x1, this.xFromYear(this.maxYear) + 100) + 110;
+    // Nor with the year turning: the frame ends where it did when the map ended at 2026.
+    const x0 = this.xFromYear(1896) - 60; x1 = Math.max(x1, this.xFromYear(2026) + 100) + 110;
     const k = Math.max(0.42, Math.min(0.9, (r.width - 64) / (x1 - x0)));
     // from the top of the first row (or from the highest genre, should one ever be authored above that)
     const topY = Math.min(this.FAM[this.famOrder[0]].y - 240, yMin - 50);
