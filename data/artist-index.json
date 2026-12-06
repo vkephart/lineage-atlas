@@ -4117,6 +4117,7 @@
     "neopsych"
   ],
   "Vashti Bunyan": [
+    "psychfolk",
     "folk",
     "freakfolk"
   ],
@@ -4174,5 +4175,29 @@
   "Lucy Dacus": [
     "indie",
     "indiefolk"
+  ],
+  "Donovan": [
+    "psychfolk",
+    "folk"
+  ],
+  "The Incredible String Band": [
+    "psychfolk",
+    "folk"
+  ],
+  "Pearls Before Swine": [
+    "psychfolk"
+  ],
+  "Tyrannosaurus Rex": [
+    "psychfolk"
+  ],
+  "Comus": [
+    "psychfolk"
+  ],
+  "Linda Perhacs": [
+    "psychfolk"
+  ],
+  "The Holy Modal Rounders": [
+    "psychfolk",
+    "folk"
   ]
 }

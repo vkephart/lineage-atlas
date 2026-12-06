@@ -6580,20 +6580,6 @@
     "note": "Two revivals of the same years that share stages: Earthless and Kadavar have played Austin Psych Fest, the festival The Black Angels started in 2008."
   },
   {
-    "from": "folk",
-    "to": "freakfolk",
-    "rel": "revival",
-    "strength": 0.75,
-    "note": "It revives the pastoral, psychedelic end of the 1960s folk revival; Vashti Bunyan’s Just Another Diamond Day (1970), reissued in 2000, reached Devendra Banhart and Joanna Newsom."
-  },
-  {
-    "from": "psych",
-    "to": "freakfolk",
-    "rel": "stylistic",
-    "strength": 0.5,
-    "note": "Psychedelia’s surreal imagery and drift, played on acoustic instruments."
-  },
-  {
     "from": "lofi",
     "to": "freakfolk",
     "rel": "production",
@@ -6647,7 +6633,7 @@
     "to": "indiefolk",
     "rel": "stylistic",
     "strength": 0.4,
-    "note": "Sufjan Stevens’s Illinois (2005) dresses folk songs in brass, strings and choirs."
+    "note": "Sufjan Stevens’s Illinois (2005) dresses folk songs in brass, strings and choirs; NPR heard 1960s baroque pop in Fleet Foxes’ debut."
   },
   {
     "from": "indiefolk",
@@ -6678,17 +6664,31 @@
     "note": "Critics heard Mumford & Sons in the vein of The Avett Brothers and Old Crow Medicine Show, American string bands several years ahead of them."
   },
   {
-    "from": "emo",
-    "to": "indiefolk",
-    "rel": "stylistic",
-    "strength": 0.35,
-    "note": "Phoebe Bridgers, raised on Bright Eyes, brought emo’s confessional writing to indie folk’s quiet arrangements; reviewers call the result emo-folk."
-  },
-  {
     "from": "indiefolk",
     "to": "americana",
     "rel": "scene",
     "strength": 0.4,
     "note": "Will Oldham’s Palace records are filed as alternative country as often as indie folk."
+  },
+  {
+    "from": "folk",
+    "to": "psychfolk",
+    "rel": "origin",
+    "strength": 0.75,
+    "note": "Its players came out of the folk revival and kept its acoustic guitars and song forms."
+  },
+  {
+    "from": "psych",
+    "to": "psychfolk",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Psychedelia’s drones, Asian instruments, long forms and dream imagery, taken up without the amplifiers."
+  },
+  {
+    "from": "psychfolk",
+    "to": "freakfolk",
+    "rel": "revival",
+    "strength": 0.8,
+    "note": "Freak folk revives it: Vashti Bunyan’s Just Another Diamond Day (1970), reissued in 2000, reached Devendra Banhart and Joanna Newsom."
   }
 ]
