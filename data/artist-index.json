@@ -4147,11 +4147,31 @@
     "indie"
   ],
   "Mumford & Sons": [
+    "stompholler",
+    "indiefolk"
+  ],
+  "The Lumineers": [
+    "stompholler",
+    "indiefolk"
+  ],
+  "The Avett Brothers": [
+    "americana",
+    "stompholler"
+  ],
+  "Old Crow Medicine Show": [
+    "bluegrass",
+    "americana"
+  ],
+  "Laura Marling": [
     "indiefolk",
     "folk"
   ],
-  "The Lumineers": [
-    "indiefolk",
-    "folk"
+  "Julien Baker": [
+    "indie",
+    "indiefolk"
+  ],
+  "Lucy Dacus": [
+    "indie",
+    "indiefolk"
   ]
 }
