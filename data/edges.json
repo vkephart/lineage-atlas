@@ -5432,7 +5432,7 @@
     "note": "The one-person laptop method; before the name arrived these records were filed as indietronica."
   },
   {
-    "from": "neopsych",
+    "from": "psychrevival",
     "to": "chillwave",
     "rel": "stylistic",
     "strength": 0.5,
@@ -6550,5 +6550,33 @@
     "rel": "stylistic",
     "strength": 0.5,
     "note": "Its songs are built on early-1970s hard rock; Earthless’s long improvisations follow Cream and Hendrix."
+  },
+  {
+    "from": "desertrock",
+    "to": "heavypsychrevival",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Queens of the Stone Age put the desert riff on rock radio with Rated R (2000) and Songs for the Deaf (2002), a few years before the retro bands’ first records."
+  },
+  {
+    "from": "neopsych",
+    "to": "psychrevival",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "The neo-psychedelic underground of the 1980s and 90s widens into a wave; the Flaming Lips’ producer Dave Fridmann made MGMT’s debut."
+  },
+  {
+    "from": "psych",
+    "to": "psychrevival",
+    "rel": "revival",
+    "strength": 0.75,
+    "note": "Dungen, The Black Angels and Tame Impala go back to the 1960s records themselves: fuzz, phasing, tape echo and stacked harmonies."
+  },
+  {
+    "from": "heavypsychrevival",
+    "to": "psychrevival",
+    "rel": "scene",
+    "strength": 0.35,
+    "note": "Two revivals of the same years that share stages: Earthless and Kadavar have played Austin Psych Fest, the festival The Black Angels started in 2008."
   }
 ]
