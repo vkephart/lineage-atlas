@@ -673,5 +673,71 @@
     ],
     "tempo": "80–140 BPM",
     "tempoNote": "Often felt as a stomp at half the strumming speed."
+  },
+  {
+    "id": "psychfolk",
+    "name": "Psychedelic Folk",
+    "fam": "roots",
+    "fam2": "rock",
+    "year": 1966,
+    "role": "hybrid",
+    "yOff": -60,
+    "aka": "Acid Folk",
+    "def": "Folk’s acoustic instruments and song forms opened up by psychedelia: modal tunes over drones, instruments borrowed from India, North Africa and early music, and lyrics of myth, dream and childhood. Donovan and The Incredible String Band set the pattern in 1966–68; by the mid-1970s it had faded, and its records waited for the freak-folk generation to find them.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Acoustic guitar at the centre, joined by sitar, hand drums, flute, harpsichord or whatever was to hand; mostly unamplified, sometimes with tape effects."
+      },
+      {
+        "k": "Melody",
+        "v": "Modal and drone-based, with chanting and turns taken from early music and from non-European folk traditions."
+      },
+      {
+        "k": "Song structure",
+        "v": "Loose and episodic: short songs sit beside suites such as The Incredible String Band’s thirteen-minute “A Very Cellular Song”."
+      },
+      {
+        "k": "Scene / context",
+        "v": "American and British at once: Pearls Before Swine on ESP-Disk in New York, The Incredible String Band on Elektra out of Scotland. Lillian Roxon coined “acid folk” for Pearls Before Swine in 1969."
+      }
+    ],
+    "why": "Folk players took psychedelia’s widening of what a song could hold, new instruments, long forms, dream imagery, without taking up its amplifiers, so the music stays small and acoustic while its shapes come loose.",
+    "artists": [
+      "Donovan",
+      "The Incredible String Band",
+      "Pearls Before Swine",
+      "Tyrannosaurus Rex",
+      "Vashti Bunyan"
+    ],
+    "albums": [
+      {
+        "t": "Sunshine Superman",
+        "a": "Donovan"
+      },
+      {
+        "t": "The Hangman’s Beautiful Daughter",
+        "a": "The Incredible String Band"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Season of the Witch",
+        "a": "Donovan",
+        "why": "From Sunshine Superman (1966), the first album widely filed as psychedelic folk."
+      },
+      {
+        "t": "A Very Cellular Song",
+        "a": "The Incredible String Band",
+        "why": "Thirteen minutes of stitched-together songs, from The Hangman’s Beautiful Daughter (1968)."
+      },
+      {
+        "t": "Another Time",
+        "a": "Pearls Before Swine",
+        "why": "Opens One Nation Underground (1967), the record “acid folk” was coined for."
+      }
+    ],
+    "tempo": "70–120 BPM",
+    "tempoNote": "Loosely timed; long pieces drift between sections."
   }
 ]
