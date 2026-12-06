@@ -97,6 +97,10 @@ const ROOT_NAME_W = 96, ROOT_GAP = 320;
  *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so a
  *  crowd of discs does not turn into a wall of colour. (The disc sits on the ground colour: lines stop at its rim.) */
 const DISC_GLASS = [[0.96, 0.6, 0.9], [0.93, 0.5, 0.86], [0.88, 0.4, 0.82], [0.82, 0.3, 0.76], [0.76, 0.22, 0.7], [0.7, 0.16, 0.66], [0.66, 0.13, 0.62], [0.62, 0.11, 0.6]];
+// Search compares folded text: a phone types curly quotes and long dashes and makes accents awkward, while the data
+// holds whichever form the name is printed in ("Bonnie 'Prince' Billy", "Björk", "Norteño"). Both sides are folded,
+// so either spelling finds the other. NFD splits an accented letter into the letter and its mark; the dotless i has none.
+const fold = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\u0131/g, 'i').replace(/[\u2018\u2019\u201b\u02bc\u2032\u00b4`]/g, "'").replace(/[\u201c\u201d\u201f\u2033]/g, '"').replace(/[\u2010-\u2015\u2212]/g, '-');
 const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
 const LOD_CSS = LOD_K.map((_, t) => {
   const hidden = LOD_K.map((__, u) => u).filter((u) => u > t).map((u) => '[data-lod="' + t + '"] [data-lt="' + u + '"]').join(',');
@@ -296,7 +300,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.computeLod();
     // Artist search index: curated index (primary genre first, parents as roll-up) merged with each genre's representative artists
     this.artistMap = {};
-    const addArtist = (name: string, gid: string) => { if (!this.byId[gid]) return; const k = name.toLowerCase(); const rec = this.artistMap[k] || (this.artistMap[k] = { name, ids: [] }); if (rec.ids.indexOf(gid) < 0) rec.ids.push(gid); };
+    const addArtist = (name: string, gid: string) => { if (!this.byId[gid]) return; const k = fold(name); const rec = this.artistMap[k] || (this.artistMap[k] = { name, ids: [] }); if (rec.ids.indexOf(gid) < 0) rec.ids.push(gid); };
     Object.keys(D.artistIndex).forEach((name) => { D.artistIndex[name].forEach((gid) => addArtist(name, gid)); });
     this.GENRES.forEach((g) => { (g.artists || []).forEach((a) => addArtist(a, g.id)); });
     this._ready = true;
@@ -1365,7 +1369,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const iconsOnly = s.isMobile || headTight > 0;
     const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-sheet' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-side' : '') + ((s.isMobile && s.mode === 'journey' && s.activeJourney) ? ' gx-jour' : '') + (headTight ? ' gx-hc gx-hc' + headTight : '');
     const subtitle = s.bridgeMode ? 'Cross-family bridges' : (s.focusFam ? this.FAM[s.focusFam].label : 'How genres descend from one another · 1865 to now');
-    const q = s.query.trim().toLowerCase();
+    const q = fold(s.query.trim());
     const rs = this.rootSpan;
     const mobileSheet = s.isMobile && (!!s.selectedNodeId || !!s.selectedEdgeId);
     const sheetHint = s.sheetFull ? 'Collapse — see the map' : 'Tap for full details';
@@ -1376,7 +1380,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       const scored: { g: GNode; sc: number; via: string }[] = []; const seen: Record<string, { g: GNode; sc: number; via: string }> = {};
       const push = (g: GNode, sc: number, via?: string) => { const cur = seen[g.id]; if (cur) { if (sc < cur.sc) { cur.sc = sc; cur.via = via || ''; } return; } const it = { g, sc, via: via || '' }; seen[g.id] = it; scored.push(it); };
       this.GENRES.forEach((g) => {
-        const n = g.name.toLowerCase(), aka = (g.aka || '').toLowerCase();
+        const n = fold(g.name), aka = fold(g.aka || '');
         // Closest name first: an exact match, then a prefix that ends on a word boundary ("minimal" → Minimal Techno
         // before Minimalism), then any other prefix. All three stay ahead of the aka tier (0.2).
         if (n === q) push(g, -1);
@@ -1384,7 +1388,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         else if (aka && aka.indexOf(q) === 0) push(g, 0.2, g.aka);
         else if (n.indexOf(q) >= 0) push(g, 1);
         else if (aka && aka.indexOf(q) >= 0) push(g, 1.2, g.aka);
-        else if (this.FAM[g.fam].label.toLowerCase().indexOf(q) >= 0) push(g, 4);
+        else if (fold(this.FAM[g.fam].label).indexOf(q) >= 0) push(g, 4);
       });
       if (q.length >= 2) {
         Object.keys(this.artistMap).forEach((an) => {
