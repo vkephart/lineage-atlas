@@ -1163,7 +1163,7 @@
     "role": "revival",
     "yOff": 86,
     "aka": "Nu-Psych · Psych-Pop",
-    "def": "Psychedelia’s return to indie rock in the 2000s: reverb-soaked harmonies, phased guitars and synths, and 1960s studio tricks rebuilt with samplers and home recording. It runs from the sixties fidelity of Dungen and The Black Angels to the psych-pop of Animal Collective, MGMT and Tame Impala.",
+    "def": "Psychedelia’s return to indie rock in the 2000s: reverb-soaked harmonies, phased guitars and synths, and 1960s studio tricks rebuilt with samplers and software. It runs from the sixties fidelity of Dungen and The Black Angels to the psych-pop of Animal Collective, MGMT and Tame Impala.",
     "traits": [
       {
         "k": "Texture / timbre",
@@ -1175,14 +1175,14 @@
       },
       {
         "k": "Production",
-        "v": "Home studios and laptops in place of the big tape studio: loops and samples (Animal Collective, Panda Bear), one-person multitracking (Tame Impala), Dave Fridmann’s saturated mixes (MGMT, Tame Impala)."
+        "v": "Samplers, loops and software alongside the studio: Animal Collective and Panda Bear build songs from samples, Kevin Parker multitracks Tame Impala largely alone, and Dave Fridmann’s saturated mixes (MGMT, Tame Impala) tie the wave to the Flaming Lips."
       },
       {
         "k": "Scene / context",
-        "v": "Scattered acts rather than one city: Stockholm, Baltimore, New York, Austin, Perth. Music blogs carried it, and Austin Psych Fest, started by The Black Angels in 2008, gave it a meeting place."
+        "v": "Scattered acts rather than one city: Stockholm, Baltimore, Austin, Perth. Music blogs carried it, and Austin Psych Fest, started by The Black Angels in 2008, gave it a meeting place."
       }
     ],
-    "why": "Cheap home recording let one or two people build the layered studio psychedelia that once took a major-label studio, so the 1960s sound came back as pop craft rather than band jams.",
+    "why": "Samplers and digital multitracking let one or two writers stack the layered studio psychedelia of the late 1960s part by part, so the sound came back as pop craft rather than band jams.",
     "artists": [
       "Animal Collective",
       "MGMT",
@@ -1217,6 +1217,6 @@
         "why": "From Lonerism (2012), written and produced by Kevin Parker."
       }
     ],
-    "tempo": "80–130 BPM"
+    "tempo": "75–130 BPM"
   }
 ]
