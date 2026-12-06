@@ -21,6 +21,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + edits) to `data/`. |
 | `scripts/check-layout.cjs` | Layout regression check in Chromium (see *Verifying a pull request*). |
 | `scripts/webkit-check.cjs` | Runs the atlas in WebKit, iPhone Safari's engine family, and exercises zooming. |
+| `scripts/check-journeys.cjs` | Walks every journey step at phone and wide sizes and fails where the step's genre is hidden. |
 | `design-handoff/` | The original Claude Design export (prototype HTML, dataset, 50 chat transcripts). Reference only; never edited. |
 
 ## Commands
@@ -173,6 +174,13 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   keyed on it must be tried after a sheet or journey card has been shown, with the legend open (`clearances`
   skips an overlay that reaches into the top 35% of the screen, so that fit is a different one), and on desktop
   after the fit button.
+- A journey step frames the steps so far, and the genre it has reached is always in view (`fitJourney`). Names keep
+  their size on screen, so the frame is fitted around them at the size they are drawn at (`nodeExt`), not around a
+  margin in map units, and the current genre is kept clear of the header, the card and the zoom buttons whatever
+  else has to give. On a phone the card grows with the step's text and the zoom buttons ride on it (`writePeek`
+  puts them there before the room is measured): a longer text leaves the map less room, but it no longer hides the
+  genre. `node scripts/check-journeys.cjs` walks every step on three phone layouts (`wide` for desktop and an iPad
+  both ways up, `all` for both); run it after a change to a journey, the card or the framing.
 - The legend on a phone is a popover: a tap outside it puts it away and does nothing else, so a family picked in
   it stays focused, and it takes the next tap away to let the focus go (the owner's expectation; it used to drop
   the focus and leave the legend open). While the view is still the one the focus made, putting the legend away
@@ -248,7 +256,8 @@ them on the PR branch and reports back (as a PR comment) before merge:
 4. **In the browser** at both widths (the dev server is fine; use `npm run build && npx vite preview` for anything
    that might differ in production): search for each new or changed genre, select it, and check that
    its panel, predecessors and lit edges render. For UI changes, also exercise the touched interaction (pan,
-   pinch, journeys).
+   pinch, journeys). For a new or edited journey, or a change to the journey card or its framing,
+   `node scripts/check-journeys.cjs all` must exit 0.
 5. **Data review**: each new genre follows *Adding or changing a genre* and *Editorial tone*. Check the
    date is the first canonical record, there are exactly 3 tracks, the edges are plausible with no duplicate
    `from`/`to`, and the artist-index entries are correct. Spot-check facts by search, and flag anything doubtful

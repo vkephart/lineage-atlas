@@ -174,6 +174,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   /** Label priority order (0 = most prominent) and the coarsest zoom tier at which each genre's name is shown. */
   rank: Record<string, number> = {};
   labelTier: Record<string, number> = {};
+  /** Each name's natural width and height in px, as computeLod reckons them (used again to frame a journey step). */
+  nameBox: Record<string, { w: number; h: number }> = {};
   artistMap: Record<string, { name: string; ids: string[] }> = {};
   rootSpan = { y0: 0, y1: 0 };
 
@@ -358,7 +360,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const deg = (g: GNode) => (this.outDeg[g.id] || 0) + (this.inDeg[g.id] || 0);
     const pri = (g: GNode) => deg(g) + (g.role === 'foundational' ? 8 : 0);
     const order = this.GENRES.slice().sort((a, b) => (pri(b) - pri(a)) || (a.year - b.year));
-    this.rank = {}; this.labelTier = {};
+    this.rank = {}; this.labelTier = {}; this.nameBox = {};
     const geo = order.map((g, i) => {
       this.rank[g.id] = i;
       const r = this.nodeR(g);
@@ -368,6 +370,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         g.name.split(' ').forEach((wd) => { const l = wd.length * 6; if (cur && cur + 6 + l > ROOT_NAME_W - 8) { best = Math.max(best, cur); cur = l; lines++; } else cur = cur ? cur + 6 + l : l; });
         est = maxW = Math.max(best, cur) + 2;
       }
+      this.nameBox[g.id] = { w: Math.min(est, maxW), h: lines * 14 };
       const top = g.y - (2 * r + 8 + lines * 14 + 15) / 2; // the node container (disc, 8px gap, name + year) is centred on (g.x, g.y)
       const cy = top + r, c = r * 0.5;
       return { g, w: Math.min(est, maxW), nameH: lines * 14, ly: top + 2 * r + 8, disc: [g.x - r, top, g.x + r, top + 2 * r] as B, core: [g.x - c, cy - c, g.x + c, cy + c] as B };
@@ -884,15 +887,19 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
 
   // Fit a set of nodes into the viewport area not covered by overlays (header, legend, panel, slider).
-  fitNodes(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[] } = {}) {
+  fitNodes(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[]; cur?: string } = {}) {
     const f = this.frameOf(list, opts); if (!f) return false;
     this.view = { x: f.x, y: f.y, k: f.k }; this.applyTransform(true);
     return true;
   }
   /** The view fitNodes would move to, without moving. `box` is a rectangle of the map ([x0, y0, x1, y1]) that has
    *  to be in the frame as well, taken as it is (the nodes get room for their names added). `room` is the part of
-   *  the viewport the frame was fitted into ([left, top, right, bottom]): what the header and the overlays leave. */
-  private frameOf(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[] } = {}) {
+   *  the viewport the frame was fitted into ([left, top, right, bottom]): what the header and the overlays leave.
+   *  `cur` is the genre a journey has reached. The frame is then fitted around the names at the size they are drawn
+   *  at (see nodeExt; the fixed room below is in map units, a third of a name's width at a phone's zoom, which left
+   *  names off the side of the screen and under the zoom buttons), and that genre is kept in the room whatever else
+   *  has to give: three steps rows apart can be more than the smallest zoom holds above a journey card. */
+  private frameOf(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[]; cur?: string } = {}) {
     const vp = this.viewportRef.current; if (!vp || !list || !list.length) return null;
     const r = vp.getBoundingClientRect(); const mob = this.state.isMobile;
     let top = Math.max(mob ? 112 : 116, this.clearances(r).top + 10), bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
@@ -920,21 +927,48 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     list.forEach((g) => { const rr = 'id' in g && g.id ? this.nodeR(this.byId[g.id]) : 30; x0 = Math.min(x0, g.x - rr - 60); x1 = Math.max(x1, g.x + rr + 60); y0 = Math.min(y0, g.y - rr - 20); y1 = Math.max(y1, g.y + rr + 56); });
     if (opts.box) { x0 = Math.min(x0, opts.box[0]); y0 = Math.min(y0, opts.box[1]); x1 = Math.max(x1, opts.box[2]); y1 = Math.max(y1, opts.box[3]); }
     const aw = Math.max(80, r.width - left - right), ah = Math.max(80, r.height - top - bottom);
+    if (opts.cur) {
+      const span = (q: number) => { // the screen box of the discs and names at zoom q, before the pan
+        let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
+        list.forEach((g) => { const e = this.nodeExt(this.byId[g.id!], q); a = Math.min(a, (g.x - e[0]) * q); b = Math.min(b, (g.y - e[1]) * q); c = Math.max(c, (g.x + e[2]) * q); d = Math.max(d, (g.y + e[3]) * q); });
+        return [a, b, c, d];
+      };
+      // The largest zoom that holds them. Stepped down, not solved: a name's share of the frame jumps at every tier.
+      const lo = Math.max(this.kMin, opts.minK || 0);
+      let q = Math.max(lo, Math.min(this.KMAX, opts.maxK || 1.1)), e = span(q);
+      while ((e[2] - e[0] > aw || e[3] - e[1] > ah) && q > lo) { q = Math.max(lo, q * 0.97); e = span(q); }
+      if (opts.minK && (e[2] - e[0] > aw || e[3] - e[1] > ah)) return null;
+      let x = left + aw / 2 - (e[0] + e[2]) / 2, y = top + ah / 2 - (e[1] + e[3]) / 2;
+      const g = this.byId[opts.cur], c = this.nodeExt(g, q);
+      x -= Math.max(0, x + (g.x + c[2]) * q - (r.width - right)); x += Math.max(0, left - x - (g.x - c[0]) * q);
+      y -= Math.max(0, y + (g.y + c[3]) * q - (r.height - bottom)); y += Math.max(0, top - y - (g.y - c[1]) * q); // the disc before the name
+      return { x, y, k: q, room: [left, top, r.width - right, r.height - bottom] };
+    }
     let k = Math.min(aw / (x1 - x0), ah / (y1 - y0));
     if (opts.minK && k < opts.minK) return null;
     k = Math.max(this.kMin, Math.min(this.KMAX, opts.maxK || 1.1, k));
     const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
     return { x: left + aw / 2 - cx * k, y: top + ah / 2 - cy * k, k, room: [left, top, r.width - right, r.height - bottom] };
   }
+  /** How far a genre's disc and name reach from its centre at zoom k, in map units: [left, up, right, down]. A name
+   *  keeps its size on screen (LOD_S), so in map units it grows as the map shrinks. The geometry is computeLod's. */
+  private nodeExt(g: GNode, k: number) {
+    const r = this.nodeR(g), n = this.nameBox[g.id], s = LOD_S[lodFor(k)];
+    const hw = Math.max(r, (n.w / 2 + 4) * s), up = (2 * r + 8 + n.h + 15) / 2;
+    return [hw, up, hw, 2 * r + 8 - up + (n.h + (s <= LOD_YEAR_MAX_S ? 15 : 0) + 3) * s];
+  }
   fitJourney() {
     const j = this.state.activeJourney; if (!j) return;
-    const ids = j.steps.map((x) => x.id), i = this.state.journeyStep;
+    const ids = j.steps.map((x) => x.id), i = this.state.journeyStep, cur = ids[i];
     const all = ids.map((id) => this.byId[id]);
     const minK = this.state.isMobile ? 0.32 : 0.4;
-    if (i === 0 && this.fitNodes(all, { minK })) return;
+    // On a phone the zoom buttons ride on the card, and the observer that moves them when a step's text makes the
+    // card taller or shorter runs after this: put them where they will stand before the room is measured.
+    this.writePeek();
+    if (i === 0 && this.fitNodes(all, { minK, cur })) return;
     const win = all.slice(0, Math.min(all.length, i + 2));
-    if (this.fitNodes(win, { minK })) return;
-    this.fitNodes(all.slice(Math.max(0, i - 1), Math.min(all.length, i + 2)));
+    if (this.fitNodes(win, { minK, cur })) return;
+    this.fitNodes(all.slice(Math.max(0, i - 1), Math.min(all.length, i + 2)), { cur });
   }
   centerOnNode(node: { x: number; y: number }, k: number, panelOpen: boolean) {
     const vp = this.viewportRef.current; if (!vp) return;
@@ -1247,6 +1281,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
    *  and so is a journey's card, so the height is measured and published as --peek-h for the controls above it. */
   private _peekEl: HTMLElement | null = null;
   private _peekRO: ResizeObserver | null = null;
+  private writePeek = () => { const r = this.rootRef.current, e = this._peekEl; if (r && e) r.style.setProperty('--peek-h', e.offsetHeight + 'px'); };
   private syncPeek() {
     const root = this.rootRef.current; if (!root) return;
     const el = root.classList.contains('gx-peek') ? root.querySelector<HTMLElement>('.gx-panel') : root.classList.contains('gx-jour') ? root.querySelector<HTMLElement>('.gx-journey') : null;
@@ -1254,9 +1289,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (this._peekRO) this._peekRO.disconnect();
     this._peekEl = el;
     if (!el) { root.style.removeProperty('--peek-h'); return; }
-    const write = () => { const r = this.rootRef.current, e = this._peekEl; if (r && e) r.style.setProperty('--peek-h', e.offsetHeight + 'px'); };
-    write();
-    if (typeof ResizeObserver !== 'undefined') { if (!this._peekRO) this._peekRO = new ResizeObserver(write); this._peekRO.observe(el); }
+    this.writePeek();
+    if (typeof ResizeObserver !== 'undefined') { if (!this._peekRO) this._peekRO = new ResizeObserver(this.writePeek); this._peekRO.observe(el); }
   }
 
   componentDidUpdate(_p: unknown, prev: State) {
