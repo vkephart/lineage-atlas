@@ -2686,8 +2686,8 @@
     "indie"
   ],
   "Elliott Smith": [
-    "indie",
     "indiefolk",
+    "indie",
     "singersongwriter",
     "lofi"
   ],
@@ -4127,13 +4127,16 @@
     "freakfolk"
   ],
   "Will Oldham": [
-    "indiefolk"
+    "indiefolk",
+    "americana"
   ],
   "Palace Brothers": [
-    "indiefolk"
+    "indiefolk",
+    "americana"
   ],
-  "Bonnie ‘Prince’ Billy": [
-    "indiefolk"
+  "Bonnie 'Prince' Billy": [
+    "indiefolk",
+    "americana"
   ],
   "Bright Eyes": [
     "indiefolk",
@@ -4144,9 +4147,11 @@
     "indie"
   ],
   "Mumford & Sons": [
-    "indiefolk"
+    "indiefolk",
+    "folk"
   ],
   "The Lumineers": [
-    "indiefolk"
+    "indiefolk",
+    "folk"
   ]
 }
