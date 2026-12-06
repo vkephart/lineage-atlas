@@ -396,26 +396,26 @@
     "artists": [
       "The Jesus and Mary Chain",
       "Spacemen 3",
-      "Tame Impala"
+      "The Flaming Lips"
     ],
     "albums": [
       {
-        "t": "Lonerism",
-        "a": "Tame Impala"
+        "t": "The Perfect Prescription",
+        "a": "Spacemen 3"
       }
     ],
     "tracks": [
       {
-        "t": "Feels Like We Only Go Backwards",
-        "a": "Tame Impala"
+        "t": "Walkin’ with Jesus",
+        "a": "Spacemen 3"
       },
       {
         "t": "Taste of Cindy",
         "a": "The Jesus and Mary Chain"
       },
       {
-        "t": "Walkin' with Jesus",
-        "a": "Spacemen 3"
+        "t": "She Don’t Use Jelly",
+        "a": "The Flaming Lips"
       }
     ],
     "tempo": "90–130 BPM"
@@ -1150,6 +1150,71 @@
       {
         "t": "Rudolph",
         "a": "MJ Lenderman"
+      }
+    ],
+    "tempo": "80–130 BPM"
+  },
+  {
+    "id": "psychrevival",
+    "name": "2000s Psych Revival",
+    "fam": "gaze",
+    "fam2": "rock",
+    "year": 2004,
+    "role": "revival",
+    "yOff": 86,
+    "aka": "Nu-Psych · Psych-Pop",
+    "def": "Psychedelia’s return to indie rock in the 2000s: reverb-soaked harmonies, phased guitars and synths, and 1960s studio tricks rebuilt with samplers and home recording. It runs from the sixties fidelity of Dungen and The Black Angels to the psych-pop of Animal Collective, MGMT and Tame Impala.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Phasers and heavy reverb on guitars, synths and stacked voices, over drums compressed until they pump."
+      },
+      {
+        "k": "Melody",
+        "v": "Bright pop hooks and Beach Boys-style harmonies under the haze."
+      },
+      {
+        "k": "Production",
+        "v": "Home studios and laptops in place of the big tape studio: loops and samples (Animal Collective, Panda Bear), one-person multitracking (Tame Impala), Dave Fridmann’s saturated mixes (MGMT, Tame Impala)."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Scattered acts rather than one city: Stockholm, Baltimore, New York, Austin, Perth. Music blogs carried it, and Austin Psych Fest, started by The Black Angels in 2008, gave it a meeting place."
+      }
+    ],
+    "why": "Cheap home recording let one or two people build the layered studio psychedelia that once took a major-label studio, so the 1960s sound came back as pop craft rather than band jams.",
+    "artists": [
+      "Animal Collective",
+      "MGMT",
+      "Tame Impala",
+      "Dungen",
+      "The Black Angels"
+    ],
+    "albums": [
+      {
+        "t": "Merriweather Post Pavilion",
+        "a": "Animal Collective"
+      },
+      {
+        "t": "Lonerism",
+        "a": "Tame Impala"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "My Girls",
+        "a": "Animal Collective",
+        "why": "From Merriweather Post Pavilion (2009): Beach Boys-style harmonies over a looping synth arpeggio."
+      },
+      {
+        "t": "Time to Pretend",
+        "a": "MGMT",
+        "why": "First recorded for a 2005 EP, then re-cut with the Flaming Lips’ producer Dave Fridmann for the 2007 album."
+      },
+      {
+        "t": "Feels Like We Only Go Backwards",
+        "a": "Tame Impala",
+        "why": "From Lonerism (2012), written and produced by Kevin Parker."
       }
     ],
     "tempo": "80–130 BPM"

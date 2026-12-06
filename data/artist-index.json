@@ -768,18 +768,22 @@
     "emorevival"
   ],
   "Tame Impala": [
+    "psychrevival",
     "neopsych",
     "psych"
   ],
   "King Gizzard & the Lizard Wizard": [
+    "psychrevival",
     "neopsych",
     "garage"
   ],
   "MGMT": [
+    "psychrevival",
     "neopsych",
     "synthpop"
   ],
   "Animal Collective": [
+    "psychrevival",
     "neopsych",
     "experimental"
   ],
@@ -2765,6 +2769,7 @@
     "ambient"
   ],
   "Panda Bear": [
+    "psychrevival",
     "neopsych",
     "chillwave"
   ],
@@ -4082,5 +4087,23 @@
   "Mario Lalli": [
     "desertpunk",
     "desertrock"
+  ],
+  "Dungen": [
+    "psychrevival",
+    "psych"
+  ],
+  "The Black Angels": [
+    "psychrevival",
+    "neopsych"
+  ],
+  "The Flaming Lips": [
+    "neopsych",
+    "psychrevival"
+  ],
+  "Pond": [
+    "psychrevival"
+  ],
+  "Kevin Parker": [
+    "psychrevival"
   ]
 }
