@@ -6613,5 +6613,47 @@
     "rel": "stylistic",
     "strength": 0.45,
     "note": "Animal Collective’s Sung Tongs (2004) was filed as freak folk; the band carried its layered harmonies into psychedelic pop."
+  },
+  {
+    "from": "folk",
+    "to": "indiefolk",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Folk’s acoustic song forms, taken up a generation later by musicians from indie rock."
+  },
+  {
+    "from": "indie",
+    "to": "indiefolk",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Its players and its labels are indie rock’s: Drag City, Sub Pop, Saddle Creek."
+  },
+  {
+    "from": "singersongwriter",
+    "to": "indiefolk",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Bob Dylan, Nick Drake and Joni Mitchell are the models named for it."
+  },
+  {
+    "from": "lofi",
+    "to": "indiefolk",
+    "rel": "production",
+    "strength": 0.45,
+    "note": "Home recording as intimacy: Iron & Wine’s The Creek Drank the Cradle (2002) was made in Sam Beam’s home studio."
+  },
+  {
+    "from": "baroquepop",
+    "to": "indiefolk",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Sufjan Stevens’s Illinois (2005) dresses folk songs in brass, strings and choirs."
+  },
+  {
+    "from": "indiefolk",
+    "to": "freakfolk",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "Neighbours in the mid-2000s: Iron & Wine appears on Devendra Banhart’s compilation Golden Apples of the Sun."
   }
 ]
