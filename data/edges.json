@@ -6655,5 +6655,40 @@
     "rel": "scene",
     "strength": 0.4,
     "note": "Neighbours in the mid-2000s: Iron & Wine appears on Devendra Banhart’s compilation Golden Apples of the Sun."
+  },
+  {
+    "from": "indiefolk",
+    "to": "stompholler",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Indie folk’s acoustic line-up, turned up for radio: the stomp, the handclaps and the shouted chorus."
+  },
+  {
+    "from": "bluegrass",
+    "to": "stompholler",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Banjo and mandolin by way of string-band revivalists; Marcus Mumford credits Old Crow Medicine Show with turning him to folk and bluegrass."
+  },
+  {
+    "from": "americana",
+    "to": "stompholler",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Critics heard Mumford & Sons in the vein of The Avett Brothers and Old Crow Medicine Show, American string bands several years ahead of them."
+  },
+  {
+    "from": "emo",
+    "to": "indiefolk",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Phoebe Bridgers, raised on Bright Eyes, brought emo’s confessional writing to indie folk’s quiet arrangements; reviewers call the result emo-folk."
+  },
+  {
+    "from": "indiefolk",
+    "to": "americana",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "Will Oldham’s Palace records are filed as alternative country as often as indie folk."
   }
 ]

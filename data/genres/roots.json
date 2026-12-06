@@ -567,7 +567,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "Indie labels rather than the folk circuit: Drag City and Kill Rock Stars in the 1990s, then Sub Pop, Saddle Creek, Asthmatic Kitty and Jagjaguwar."
+        "v": "Indie labels rather than the folk circuit: Drag City and Kill Rock Stars in the 1990s, then Sub Pop, Saddle Creek, Asthmatic Kitty and Jagjaguwar. A later generation (Phoebe Bridgers, Big Thief, boygenius) crosses it with emo and indie rock."
       }
     ],
     "why": "Its players came up through indie rock and brought its do-it-yourself habits to folk forms, so the songs keep folk’s acoustic frame while the arranging and recording are an indie band’s.",
@@ -607,5 +607,71 @@
     ],
     "tempo": "70–140 BPM",
     "tempoNote": "Wide: hushed ballads to brisk, strummed anthems."
+  },
+  {
+    "id": "stompholler",
+    "name": "Stomp and Holler",
+    "fam": "roots",
+    "fam2": "rock",
+    "year": 2009,
+    "role": "branch",
+    "yOff": 80,
+    "aka": "Stomp Clap Hey · Folk-Stomp · Hey Ho Folk",
+    "def": "Indie folk scaled up for radio and arenas around 2009–2013: acoustic guitar, banjo and mandolin strummed hard over a stomping beat and handclaps, with choruses of shouted “hey”s and wordless group vocals written for a crowd to join. The names came afterwards, and not always kindly.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A heavy, steady stomp, foot or kick drum on the beat with handclaps on top; songs build from a quiet verse to a full-band gallop."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "An earnest lead answered by the whole band shouting “hey”, “ho” or “oh”; hooks made for an audience to sing back."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Acoustic guitar, banjo, mandolin, upright bass and piano, played with a rock band’s force; electric guitar is rare."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Mumford & Sons came out of the West London folk scene around Laura Marling, The Lumineers out of Denver. “Stomp and holler” began as a Spotify genre tag years later; critics called it “folk-stomp” and “stomp clap hey”."
+      }
+    ],
+    "why": "It keeps indie folk’s acoustic instruments but takes its dynamics from arena rock: each song is arranged to end with a crowd stomping and shouting along.",
+    "artists": [
+      "Mumford & Sons",
+      "The Lumineers",
+      "Of Monsters and Men",
+      "Edward Sharpe and the Magnetic Zeros",
+      "The Head and the Heart"
+    ],
+    "albums": [
+      {
+        "t": "Sigh No More",
+        "a": "Mumford & Sons"
+      },
+      {
+        "t": "The Lumineers",
+        "a": "The Lumineers"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Little Lion Man",
+        "a": "Mumford & Sons",
+        "why": "The first single, August 2009, ahead of Sigh No More."
+      },
+      {
+        "t": "Home",
+        "a": "Edward Sharpe and the Magnetic Zeros",
+        "why": "From Up from Below (2009): a whistled, shouted sing-along."
+      },
+      {
+        "t": "Ho Hey",
+        "a": "The Lumineers",
+        "why": "The 2012 single whose shouted “ho!” and “hey!” gave the style its nickname; No. 3 on the Hot 100."
+      }
+    ],
+    "tempo": "80–140 BPM",
+    "tempoNote": "Often felt as a stomp at half the strumming speed."
   }
 ]
