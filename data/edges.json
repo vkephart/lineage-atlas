@@ -3411,9 +3411,9 @@
   {
     "from": "doom",
     "to": "desertrock",
-    "rel": "origin",
-    "strength": 0.55,
-    "note": "It inherits doom's slow, massive riff worship — played for groove."
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Doom’s slow riff, played for groove; Scott Reeder joined Kyuss from The Obsessed."
   },
   {
     "from": "psych",
@@ -3425,16 +3425,16 @@
   {
     "from": "hardcore",
     "to": "desertrock",
-    "rel": "scene",
-    "strength": 0.35,
-    "note": "Kyuss came up through the desert's DIY punk-show circuit."
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Kyuss point to the slow, sludgy side of Black Flag’s My War sooner than to any metal record."
   },
   {
     "from": "desertrock",
     "to": "stonerrock",
     "rel": "origin",
     "strength": 0.8,
-    "note": "Stoner rock spreads the Palm Desert recipe worldwide."
+    "note": "Kyuss’s Blues for the Red Sun (1992) is one of stoner rock’s founding records."
   },
   {
     "from": "doom",
@@ -3472,25 +3472,25 @@
     "note": "The two shared labels, splits and the 90s riff underground."
   },
   {
-    "from": "desertrock",
-    "to": "desertpunk",
-    "rel": "origin",
-    "strength": 0.7,
-    "note": "Desert punk runs the generator-party fuzz at punk speed."
-  },
-  {
     "from": "hardcore",
     "to": "desertpunk",
-    "rel": "stylistic",
-    "strength": 0.5,
-    "note": "Its velocity and skate-DIY ethos come from hardcore."
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "The desert took hardcore straight from Los Angeles: Black Flag played Palm Springs in 1981, the year Dead Issue formed."
   },
   {
-    "from": "garage",
+    "from": "punk",
     "to": "desertpunk",
-    "rel": "stylistic",
-    "strength": 0.4,
-    "note": "Blown-out garage scuzz colours its production."
+    "rel": "origin",
+    "strength": 0.5,
+    "note": "Target 13 brought first-wave Los Angeles punk to Palm Springs in the late 1970s."
+  },
+  {
+    "from": "desertpunk",
+    "to": "desertrock",
+    "rel": "origin",
+    "strength": 0.75,
+    "note": "Kyuss grew up at the generator parties, then tuned the desert’s punk down and slowed it."
   },
   {
     "from": "blues",

@@ -264,7 +264,7 @@
   {
     "id": "garage2desert",
     "title": "Garage to Psych to the Desert",
-    "subtitle": "Sixties fuzz to nu-psych and the modern frontier",
+    "subtitle": "Sixties fuzz to stoner rock and nu-psych",
     "steps": [
       {
         "id": "garage",
@@ -292,19 +292,46 @@
       },
       {
         "id": "desertrock",
-        "text": "In Palm Desert, punk kids raised on those doom riffs detune them at generator parties — desert rock: fuzzy, groove-heavy, sun-baked."
+        "text": "In Palm Desert, punk kids raised on those riffs detune them at generator parties. Desert rock: fuzzy, groove-heavy, sun-baked."
       },
       {
         "id": "stonerrock",
-        "text": "Sleep and company take the desert sound worldwide as stoner rock: monolithic Sabbath riffs at a heavy-lidded crawl."
+        "text": "Sleep and Monster Magnet reach the same place from San Jose and New Jersey, and it gets a name: stoner rock, monolithic Sabbath riffs at a heavy-lidded crawl."
       },
       {
         "id": "neopsych",
         "text": "In parallel, neo-psychedelia reworks the 60s haze through indie sensibilities — Tame Impala's generation of nu-psych."
+      }
+    ]
+  },
+  {
+    "id": "punk2desert",
+    "title": "Punk in the Desert",
+    "subtitle": "Los Angeles hardcore to the generator parties and Kyuss",
+    "steps": [
+      {
+        "id": "protopunk",
+        "text": "The Stooges and the MC5 strip rock to volume and nerve, a decade before anyone calls it punk."
+      },
+      {
+        "id": "punk",
+        "text": "Punk arrives in 1976. By 1978 Los Angeles has its own scene, and a Palm Springs band, Target 13, is playing it two hours east."
+      },
+      {
+        "id": "hardcore",
+        "text": "Southern California speeds punk up into hardcore. Black Flag bring it to Palm Springs in 1981, and desert teenagers start bands that year."
       },
       {
         "id": "desertpunk",
-        "text": "The 2020s frontier strips it back to velocity: desert punk, generator-party fuzz played at hardcore speed."
+        "text": "Dead Issue, Mutual Hatred and then Across the River have no clubs to play, so they haul generators into the open desert. Out there the songs get slower, heavier and longer."
+      },
+      {
+        "id": "desertrock",
+        "text": "The kids who watched those parties form Kyuss in 1987, tune down and play through bass amps. From 1990 the desert sound is on record; Queens of the Stone Age pick it up in 1996."
+      },
+      {
+        "id": "stonerrock",
+        "text": "Kyuss turn out to have company. With Sleep and Monster Magnet they become the founders of stoner rock, the fuzzed riff as an end in itself."
       }
     ]
   },
