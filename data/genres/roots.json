@@ -541,5 +541,71 @@
     ],
     "tempo": "90–120 BPM",
     "tempoNote": "Loosely timed; solo performances push and pull with the phrase."
+  },
+  {
+    "id": "indiefolk",
+    "name": "Indie Folk",
+    "fam": "roots",
+    "fam2": "rock",
+    "year": 1993,
+    "role": "hybrid",
+    "yOff": -110,
+    "aka": "Alternative Folk",
+    "def": "Folk songwriting and acoustic instruments taken up by indie rock musicians: hushed, close voices over fingerpicked guitar on the early records, widening in the 2000s to banjo, brass, strings and stacked harmonies. Will Oldham and Elliott Smith laid the ground in the 1990s; Sufjan Stevens, Iron & Wine, Bon Iver and Fleet Foxes made it one of indie’s main currents.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Acoustic guitar or banjo at the centre, with piano, brass, strings or choirs added in layers and little or no distortion."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Quiet and close to the microphone, sung in falsetto (Bon Iver) or stacked into group harmony (Fleet Foxes)."
+      },
+      {
+        "k": "Production",
+        "v": "Home recording as a mark of intimacy: Iron & Wine’s debut was made in Sam Beam’s home studio, Bon Iver’s largely in a Wisconsin cabin."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Indie labels rather than the folk circuit: Drag City and Kill Rock Stars in the 1990s, then Sub Pop, Saddle Creek, Asthmatic Kitty and Jagjaguwar."
+      }
+    ],
+    "why": "Its players came up through indie rock and brought its do-it-yourself habits to folk forms, so the songs keep folk’s acoustic frame while the arranging and recording are an indie band’s.",
+    "artists": [
+      "Sufjan Stevens",
+      "Bon Iver",
+      "Fleet Foxes",
+      "Iron & Wine",
+      "Elliott Smith"
+    ],
+    "albums": [
+      {
+        "t": "Illinois",
+        "a": "Sufjan Stevens"
+      },
+      {
+        "t": "For Emma, Forever Ago",
+        "a": "Bon Iver"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Chicago",
+        "a": "Sufjan Stevens",
+        "why": "From Illinois (2005), the orchestral end of the style."
+      },
+      {
+        "t": "Skinny Love",
+        "a": "Bon Iver",
+        "why": "From For Emma, Forever Ago (2007), recorded largely alone in a Wisconsin cabin."
+      },
+      {
+        "t": "White Winter Hymnal",
+        "a": "Fleet Foxes",
+        "why": "From the 2008 debut: layered vocal harmonies over tom-toms."
+      }
+    ],
+    "tempo": "70–140 BPM",
+    "tempoNote": "Wide: hushed ballads to brisk, strummed anthems."
   }
 ]

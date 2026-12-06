@@ -875,28 +875,34 @@
     "emo"
   ],
   "Sufjan Stevens": [
+    "indiefolk",
     "folk",
     "indie",
     "baroquepop"
   ],
   "Bon Iver": [
+    "indiefolk",
     "folk",
     "indie"
   ],
   "Fleet Foxes": [
+    "indiefolk",
     "folk",
     "baroquepop"
   ],
   "Big Thief": [
     "indie",
+    "indiefolk",
     "folk"
   ],
   "Phoebe Bridgers": [
     "indie",
+    "indiefolk",
     "folk"
   ],
   "boygenius": [
     "indie",
+    "indiefolk",
     "folk"
   ],
   "Wilco": [
@@ -2680,6 +2686,7 @@
     "indie"
   ],
   "Elliott Smith": [
+    "indiefolk",
     "indie",
     "singersongwriter",
     "lofi"
@@ -4118,5 +4125,33 @@
   ],
   "Six Organs of Admittance": [
     "freakfolk"
+  ],
+  "Will Oldham": [
+    "indiefolk",
+    "americana"
+  ],
+  "Palace Brothers": [
+    "indiefolk",
+    "americana"
+  ],
+  "Bonnie 'Prince' Billy": [
+    "indiefolk",
+    "americana"
+  ],
+  "Bright Eyes": [
+    "indiefolk",
+    "indie"
+  ],
+  "The Decemberists": [
+    "indiefolk",
+    "indie"
+  ],
+  "Mumford & Sons": [
+    "indiefolk",
+    "folk"
+  ],
+  "The Lumineers": [
+    "indiefolk",
+    "folk"
   ]
 }
