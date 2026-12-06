@@ -475,5 +475,69 @@
     ],
     "tempo": "60–110 BPM",
     "tempoNote": "Ballad to easy mid-tempo; rubato and conversational phrasing are common."
+  },
+  {
+    "id": "freakfolk",
+    "name": "Freak Folk",
+    "fam": "roots",
+    "fam2": "rock",
+    "year": 2002,
+    "role": "revival",
+    "yOff": 60,
+    "aka": "New Weird America · Psych Folk",
+    "def": "A 2000s revival of late-1960s psychedelic folk: fingerpicked acoustic guitar or harp under quavering, idiosyncratic voices and surreal, childlike lyrics, at first recorded on four-track tape. Devendra Banhart and Joanna Newsom are its best-known names; Animal Collective took it toward psychedelic pop.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Acoustic guitar, harp, banjo and hand percussion, close and dry, with tape hiss left in on the early records."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Quavering, idiosyncratic voices left unpolished, from Banhart’s deliberate tremble to Animal Collective’s layered two-voice harmonies, hoots and hollers."
+      },
+      {
+        "k": "Production",
+        "v": "Four-track tape, hiss and all, on the earliest records (Banhart’s Oh Me Oh My, 2002); a plain, live-in-the-room studio sound after that."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Named after the fact: The Wire’s ‘New Weird America’ feature (August 2003) gave the wider free-folk underground a name, and Banhart’s compilation Golden Apples of the Sun (2004) gathered its songwriters into one movement, with Vashti Bunyan, rediscovered through a 2000 reissue, as its elder."
+      }
+    ],
+    "why": "Its players took their cue from late-1960s folk records that had just come back into print, Vashti Bunyan’s Just Another Diamond Day above all, and kept those records’ smallness: one voice, one instrument, a room.",
+    "artists": [
+      "Devendra Banhart",
+      "Joanna Newsom",
+      "Animal Collective",
+      "CocoRosie",
+      "Vetiver"
+    ],
+    "albums": [
+      {
+        "t": "Rejoicing in the Hands",
+        "a": "Devendra Banhart"
+      },
+      {
+        "t": "The Milk-Eyed Mender",
+        "a": "Joanna Newsom"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "This Is the Way",
+        "a": "Devendra Banhart",
+        "why": "Opens Rejoicing in the Hands (2004): fingerpicked guitar and a trembling voice."
+      },
+      {
+        "t": "Sprout and the Bean",
+        "a": "Joanna Newsom",
+        "why": "Harp and voice, from The Milk-Eyed Mender (2004)."
+      },
+      {
+        "t": "Who Could Win a Rabbit",
+        "a": "Animal Collective",
+        "why": "The single from Sung Tongs (2004), where freak folk turns toward psych-pop."
+      }
+    ]
   }
 ]

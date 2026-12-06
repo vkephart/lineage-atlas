@@ -784,6 +784,7 @@
   ],
   "Animal Collective": [
     "psychrevival",
+    "freakfolk",
     "neopsych",
     "experimental"
   ],
@@ -4107,5 +4108,15 @@
   "Kevin Parker": [
     "psychrevival",
     "neopsych"
+  ],
+  "Vashti Bunyan": [
+    "folk",
+    "freakfolk"
+  ],
+  "Espers": [
+    "freakfolk"
+  ],
+  "Six Organs of Admittance": [
+    "freakfolk"
   ]
 }
