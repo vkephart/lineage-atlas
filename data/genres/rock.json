@@ -2439,53 +2439,64 @@
     "id": "desertpunk",
     "name": "Desert Punk",
     "fam": "rock",
-    "fam2": "metal",
-    "year": 2012,
-    "role": "hybrid",
-    "yOff": -30,
-    "def": "Desert rock's fuzz stripped back to punk velocity — scuzzy, skate-culture DIY bands playing generator-party riffs at hardcore speed.",
+    "year": 1981,
+    "role": "branch",
+    "yOff": 330,
+    "aka": "Low Desert Punk",
+    "def": "Punk and hardcore as the Coachella Valley played them from the late 1970s: the Los Angeles sound taken up by isolated desert kids with nowhere to play, who by the mid-1980s were slowing it down and stretching it out at generator parties.",
     "traits": [
       {
         "k": "Rhythm / groove",
-        "v": "Fast, driving punk tempos under heavy fuzz."
+        "v": "Hardcore speed at first; by Across the River (1985) a heavier, mid-tempo swing."
       },
       {
         "k": "Texture / timbre",
-        "v": "Blown-out, sun-bleached garage distortion."
+        "v": "Raw guitar, bass and drums at full volume, heard mostly on demo tapes."
+      },
+      {
+        "k": "Song structure",
+        "v": "Short punk songs that loosen into long riff jams as the decade goes on."
       },
       {
         "k": "Scene / context",
-        "v": "Skate videos, DIY shows and desert campouts."
+        "v": "Palm Springs, Indio and La Quinta. Target 13 from the late 1970s, Black Flag’s Palm Springs show in 1981, then garages, box canyons and the generator parties Mario Lalli and Dave Travis ran in the open desert. Sean Wheeler, who fronted Mutual Hatred as a teenager and Throw Rag from 1993, is still based in Palm Springs and still performing."
       }
     ],
-    "why": "It runs the desert's fuzzed riff language at punk speed — Kyuss groove with a hardcore engine.",
+    "why": "With no clubs and Los Angeles two hours away, the desert’s punks played outdoors, for each other and for as long as they liked, which let 1970s hard rock and psychedelia back into hardcore.",
     "artists": [
-      "The Shrine",
-      "Nebula",
-      "Radio Moscow"
+      "Target 13",
+      "Dead Issue",
+      "Mutual Hatred",
+      "Across the River",
+      "Unsound"
     ],
     "albums": [
       {
-        "t": "Primitive Blast",
-        "a": "The Shrine"
+        "t": "Rodney on the ROQ: Volume 2",
+        "a": "Various Artists"
+      },
+      {
+        "t": "1985 Demo Tape",
+        "a": "Across the River"
       }
     ],
     "tracks": [
       {
-        "t": "Destroyers",
-        "a": "The Shrine",
-        "why": "Skate-punk velocity through a desert fuzz stack — the fusion in one blast."
+        "t": "Rodney on the ROQ",
+        "a": "Target 13",
+        "why": "A Palm Springs punk band on a Los Angeles record: side one, track one of Posh Boy’s 1981 compilation."
       },
       {
-        "t": "To the Center",
-        "a": "Nebula"
+        "t": "N.O.",
+        "a": "Across the River",
+        "why": "From the 1985 demo tape: punk drive under a Sabbath-weight riff. Kyuss covered it on Welcome to Sky Valley."
       },
       {
-        "t": "Frustrating Sound",
-        "a": "Radio Moscow"
+        "t": "Bag of Glue",
+        "a": "Throw Rag",
+        "why": "Sean Wheeler, Mutual Hatred’s singer in the early 1980s, still fronting a desert punk band a generation later."
       }
-    ],
-    "tempo": "120–160 BPM"
+    ]
   },
   {
     "id": "folkrock",
@@ -2841,7 +2852,7 @@
     "fam": "rock",
     "year": 1970,
     "role": "branch",
-    "yOff": -215,
+    "yOff": -324,
     "def": "Acid rock pushed to physical extremes — overdriven amp stacks, slow riffs and rhythm sections that traded finesse for sheer weight; the missing link to metal and stoner rock.",
     "traits": [
       {
@@ -4240,5 +4251,68 @@
       }
     ],
     "tempo": "140–180 BPM"
+  },
+  {
+    "id": "heavypsychrevival",
+    "name": "Heavy Psych Revival",
+    "fam": "rock",
+    "fam2": "metal",
+    "year": 2004,
+    "role": "revival",
+    "yOff": 420,
+    "aka": "Retro Rock · Proto-Metal Revival",
+    "def": "Twenty-first-century bands playing the heavy psych and proto-metal of 1968–72 as a living style: fuzz, wah and blues swing on vintage gear and tape, from Witchcraft’s and Graveyard’s compact songs to Earthless’s side-long instrumental jams.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Vintage amps, fuzz and wah, recorded to analog tape for the dry, roomy sound of a 1970 session."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Loose, swinging, blues-rooted drumming in place of metal’s precision."
+      },
+      {
+        "k": "Song structure",
+        "v": "Either compact proto-metal songs or improvised pieces that run a whole album side."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Rise Above and Tee Pee Records, the Roadburn and Desertfest festivals; its best-known bands come from Sweden, Germany and Southern California."
+      }
+    ],
+    "why": "It grew inside stoner rock but swapped the down-tuned wall for what came before it: lighter guitars, older gear and room for the drums to swing.",
+    "artists": [
+      "Witchcraft",
+      "Earthless",
+      "Graveyard",
+      "Kadavar",
+      "Radio Moscow"
+    ],
+    "albums": [
+      {
+        "t": "Rhythms from a Cosmic Sky",
+        "a": "Earthless"
+      },
+      {
+        "t": "Hisingen Blues",
+        "a": "Graveyard"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Godspeed",
+        "a": "Earthless",
+        "why": "Twenty minutes of instrumental power-trio improvisation, cut to tape in 2007."
+      },
+      {
+        "t": "Hisingen Blues",
+        "a": "Graveyard",
+        "why": "A 2011 single that could pass for 1971: dry drums, twin guitars and a shouted blues."
+      },
+      {
+        "t": "Frustrating Sound",
+        "a": "Radio Moscow"
+      }
+    ]
   }
 ]

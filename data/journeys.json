@@ -264,7 +264,7 @@
   {
     "id": "garage2desert",
     "title": "Garage to Psych to the Desert",
-    "subtitle": "Sixties fuzz to nu-psych and the modern frontier",
+    "subtitle": "Sixties fuzz to stoner rock, the heavy psych revival and nu-psych",
     "steps": [
       {
         "id": "garage",
@@ -292,19 +292,50 @@
       },
       {
         "id": "desertrock",
-        "text": "In Palm Desert, punk kids raised on those doom riffs detune them at generator parties — desert rock: fuzzy, groove-heavy, sun-baked."
+        "text": "In Palm Desert, punk kids raised on those riffs detune them at generator parties. Desert rock: fuzzy, groove-heavy, sun-baked."
       },
       {
         "id": "stonerrock",
-        "text": "Sleep and company take the desert sound worldwide as stoner rock: monolithic Sabbath riffs at a heavy-lidded crawl."
+        "text": "Sleep and Monster Magnet reach the same place from San Jose and New Jersey, and it gets a name: stoner rock, monolithic Sabbath riffs at a heavy-lidded crawl."
+      },
+      {
+        "id": "heavypsychrevival",
+        "text": "From the mid-2000s Witchcraft, Earthless and Graveyard go back past stoner rock to its source: the fuzz, tape and swing of 1970, played as a living style."
       },
       {
         "id": "neopsych",
         "text": "In parallel, neo-psychedelia reworks the 60s haze through indie sensibilities — Tame Impala's generation of nu-psych."
+      }
+    ]
+  },
+  {
+    "id": "punk2desert",
+    "title": "Punk in the Desert",
+    "subtitle": "Los Angeles hardcore to the generator parties and Kyuss",
+    "steps": [
+      {
+        "id": "protopunk",
+        "text": "The Stooges and the MC5 strip rock to volume and nerve, a decade before anyone calls it punk."
+      },
+      {
+        "id": "punk",
+        "text": "Punk arrives in 1976 and Los Angeles soon has a scene of its own. Two hours east a Palm Springs band, Target 13, takes it up and lands on a 1981 Los Angeles compilation."
+      },
+      {
+        "id": "hardcore",
+        "text": "Southern California speeds punk up into hardcore. Black Flag bring it to Palm Springs in 1981, and desert teenagers such as Mario Lalli start bands of their own."
       },
       {
         "id": "desertpunk",
-        "text": "The 2020s frontier strips it back to velocity: desert punk, generator-party fuzz played at hardcore speed."
+        "text": "Mario Lalli’s Dead Issue, Sean Wheeler’s Mutual Hatred and then Across the River have almost nowhere to play. By the mid-1980s Lalli and friends are hauling generators into the open desert, and out there the songs get slower, heavier and longer."
+      },
+      {
+        "id": "desertrock",
+        "text": "The kids who watched those parties form Kyuss in 1987, tune down and play through bass amps. From 1990 the desert sound is on record; Queens of the Stone Age pick it up in 1996."
+      },
+      {
+        "id": "stonerrock",
+        "text": "Kyuss turn out to have company. With Sleep and Monster Magnet they become the founders of stoner rock, the fuzzed riff as an end in itself."
       }
     ]
   },

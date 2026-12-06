@@ -3411,9 +3411,9 @@
   {
     "from": "doom",
     "to": "desertrock",
-    "rel": "origin",
-    "strength": 0.55,
-    "note": "It inherits doom's slow, massive riff worship — played for groove."
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Doom’s slow riff, played for groove; Scott Reeder joined Kyuss from The Obsessed."
   },
   {
     "from": "psych",
@@ -3425,16 +3425,16 @@
   {
     "from": "hardcore",
     "to": "desertrock",
-    "rel": "scene",
-    "strength": 0.35,
-    "note": "Kyuss came up through the desert's DIY punk-show circuit."
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Homme and Garcia cite hardcore, above all the sludgy Black Flag of My War, ahead of heavy metal."
   },
   {
     "from": "desertrock",
     "to": "stonerrock",
     "rel": "origin",
-    "strength": 0.8,
-    "note": "Stoner rock spreads the Palm Desert recipe worldwide."
+    "strength": 0.7,
+    "note": "Kyuss’s Blues for the Red Sun (1992) is one of stoner rock’s founding records."
   },
   {
     "from": "doom",
@@ -3472,25 +3472,25 @@
     "note": "The two shared labels, splits and the 90s riff underground."
   },
   {
-    "from": "desertrock",
-    "to": "desertpunk",
-    "rel": "origin",
-    "strength": 0.7,
-    "note": "Desert punk runs the generator-party fuzz at punk speed."
-  },
-  {
     "from": "hardcore",
     "to": "desertpunk",
-    "rel": "stylistic",
-    "strength": 0.5,
-    "note": "Its velocity and skate-DIY ethos come from hardcore."
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "The desert took hardcore straight from Los Angeles: Black Flag played Palm Springs in 1981, the year Dead Issue formed."
   },
   {
-    "from": "garage",
+    "from": "punk",
     "to": "desertpunk",
-    "rel": "stylistic",
-    "strength": 0.4,
-    "note": "Blown-out garage scuzz colours its production."
+    "rel": "origin",
+    "strength": 0.5,
+    "note": "Target 13 were playing Los Angeles-style punk in Palm Springs, and by 1981 were on a Posh Boy compilation."
+  },
+  {
+    "from": "desertpunk",
+    "to": "desertrock",
+    "rel": "origin",
+    "strength": 0.75,
+    "note": "Kyuss grew up at the generator parties, then tuned the desert’s punk down and slowed it."
   },
   {
     "from": "blues",
@@ -6529,5 +6529,26 @@
     "rel": "production",
     "strength": 0.45,
     "note": "Fuerza Regida's 'Jersey corridos' put Jersey club's kick pattern under the band's guitars."
+  },
+  {
+    "from": "heavypsych",
+    "to": "heavypsychrevival",
+    "rel": "revival",
+    "strength": 0.8,
+    "note": "It plays heavy psych’s amp-stack blues again, on vintage gear and on tape."
+  },
+  {
+    "from": "stonerrock",
+    "to": "heavypsychrevival",
+    "rel": "origin",
+    "strength": 0.6,
+    "note": "It grew inside stoner rock’s labels and festivals, trading down-tuned weight for 1970 swing."
+  },
+  {
+    "from": "hardrock",
+    "to": "heavypsychrevival",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Its songs are built on early-1970s hard rock; Earthless’s long improvisations follow Cream and Hendrix."
   }
 ]

@@ -216,10 +216,10 @@
     "name": "Desert Rock",
     "fam": "metal",
     "fam2": "rock",
-    "year": 1992,
+    "year": 1990,
     "role": "hybrid",
     "yOff": 145,
-    "def": "The Palm Desert sound — Sabbath riffs detuned and jammed at generator parties in the California desert: fuzzy, groove-heavy and sun-baked psychedelic.",
+    "def": "The Palm Desert sound: desert punk kids tuning down and slowing Sabbath-weight riffs into long, rolling grooves. Worked out at generator parties in the late 1980s, put on record by Kyuss from 1990 and carried on by Queens of the Stone Age from 1996.",
     "traits": [
       {
         "k": "Texture / timbre",
@@ -235,16 +235,21 @@
       },
       {
         "k": "Scene / context",
-        "v": "Generator parties in the Coachella Valley."
+        "v": "Generator parties in the Coachella Valley, where Yawning Man’s instrumental jams (from 1986) schooled the teenagers who formed Kyuss; later Rancho de la Luna and the Desert Sessions (from 1997)."
       }
     ],
     "why": "It loosens metal's riff into a hypnotic, psychedelic groove — heaviness played for trance rather than aggression.",
     "artists": [
       "Kyuss",
-      "Queens of the Stone Age",
-      "Fu Manchu"
+      "Yawning Man",
+      "Fatso Jetson",
+      "Queens of the Stone Age"
     ],
     "albums": [
+      {
+        "t": "Blues for the Red Sun",
+        "a": "Kyuss"
+      },
       {
         "t": "Welcome to Sky Valley",
         "a": "Kyuss"
@@ -257,15 +262,18 @@
         "why": "Downtuned fuzz rolling in an endless groove — the desert sound defined."
       },
       {
-        "t": "No One Knows",
-        "a": "Queens of the Stone Age"
+        "t": "Catamaran",
+        "a": "Yawning Man",
+        "why": "From Yawning Man’s 1980s demos, the generator-party years; Kyuss covered it in 1995."
       },
       {
-        "t": "Evil Eye",
-        "a": "Fu Manchu"
+        "t": "No One Knows",
+        "a": "Queens of the Stone Age",
+        "why": "Josh Homme’s band after Kyuss takes the desert riff to the charts in 2002."
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "aka": "Palm Desert Sound"
   },
   {
     "id": "sludge",
@@ -327,10 +335,10 @@
     "name": "Stoner Rock / Metal",
     "fam": "metal",
     "fam2": "rock",
-    "year": 1999,
+    "year": 1991,
     "role": "branch",
     "yOff": 145,
-    "def": "The desert sound gone worldwide — huge, fuzzy, Sabbath-derived riffs slowed to a heavy-lidded groove, from Sleep's monolithic drones to Monster Magnet's space rock.",
+    "def": "Huge, fuzzy, Sabbath-derived riffs slowed to a heavy-lidded groove. It surfaced in several places at once around 1991–92 (Monster Magnet in New Jersey, Sleep in San Jose, Kyuss in the desert) and was only named later in the decade.",
     "traits": [
       {
         "k": "Texture / timbre",
@@ -349,13 +357,18 @@
         "v": "Man’s Ruin, Rise Above and the 90s riff underground."
       }
     ],
-    "why": "It universalises desert rock's recipe — the giant fuzzed riff, repeated until hypnotic, as an end in itself.",
+    "why": "It makes the giant fuzzed riff, repeated until hypnotic, an end in itself.",
     "artists": [
       "Sleep",
-      "Electric Wizard",
-      "Monster Magnet"
+      "Monster Magnet",
+      "Fu Manchu",
+      "Electric Wizard"
     ],
     "albums": [
+      {
+        "t": "Sleep’s Holy Mountain",
+        "a": "Sleep"
+      },
       {
         "t": "Dopesmoker",
         "a": "Sleep"
