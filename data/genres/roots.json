@@ -484,7 +484,7 @@
     "year": 2002,
     "role": "revival",
     "yOff": 60,
-    "aka": "New Weird America · Psych Folk",
+    "aka": "New Weird America",
     "def": "A 2000s revival of late-1960s psychedelic folk: fingerpicked acoustic guitar or harp under quavering, idiosyncratic voices and surreal, childlike lyrics, at first recorded on four-track tape. Devendra Banhart and Joanna Newsom are its best-known names; Animal Collective took it toward psychedelic pop.",
     "traits": [
       {
@@ -682,12 +682,12 @@
     "year": 1966,
     "role": "hybrid",
     "yOff": -60,
-    "aka": "Acid Folk",
-    "def": "Folk’s acoustic instruments and song forms opened up by psychedelia: modal tunes over drones, instruments borrowed from India, North Africa and early music, and lyrics of myth, dream and childhood. Donovan and The Incredible String Band set the pattern in 1966–68; by the mid-1970s it had faded, and its records waited for the freak-folk generation to find them.",
+    "aka": "Acid Folk · Psych Folk",
+    "def": "Folk’s acoustic instruments and song forms opened up by psychedelia: modal tunes over drones, chanting, borrowings from Asian, other non-European and early music, and lyrics of myth, dream and childhood. Donovan and The Incredible String Band set the pattern in 1966–68; by the mid-1970s it had faded, and its records waited for the freak-folk generation to find them.",
     "traits": [
       {
         "k": "Texture / timbre",
-        "v": "Acoustic guitar at the centre, joined by sitar, hand drums, flute, harpsichord or whatever was to hand; mostly unamplified, sometimes with tape effects."
+        "v": "Acoustic guitar at the centre, with instruments from outside folk added, the sitar on Donovan’s Sunshine Superman among them; mostly unamplified, sometimes with tape effects."
       },
       {
         "k": "Melody",
@@ -722,9 +722,9 @@
     ],
     "tracks": [
       {
-        "t": "Season of the Witch",
+        "t": "Guinevere",
         "a": "Donovan",
-        "why": "From Sunshine Superman (1966), the first album widely filed as psychedelic folk."
+        "why": "From the acoustic side of Sunshine Superman (1966), the first album widely filed as psychedelic folk."
       },
       {
         "t": "A Very Cellular Song",
