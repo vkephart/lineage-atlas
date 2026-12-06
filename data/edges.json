@@ -3427,13 +3427,13 @@
     "to": "desertrock",
     "rel": "stylistic",
     "strength": 0.4,
-    "note": "Kyuss point to the slow, sludgy side of Black Flag’s My War sooner than to any metal record."
+    "note": "Homme and Garcia cite hardcore, above all the sludgy Black Flag of My War, ahead of heavy metal."
   },
   {
     "from": "desertrock",
     "to": "stonerrock",
     "rel": "origin",
-    "strength": 0.8,
+    "strength": 0.7,
     "note": "Kyuss’s Blues for the Red Sun (1992) is one of stoner rock’s founding records."
   },
   {
@@ -3483,7 +3483,7 @@
     "to": "desertpunk",
     "rel": "origin",
     "strength": 0.5,
-    "note": "Target 13 brought first-wave Los Angeles punk to Palm Springs in the late 1970s."
+    "note": "Target 13 were playing Los Angeles-style punk in Palm Springs, and by 1981 were on a Posh Boy compilation."
   },
   {
     "from": "desertpunk",
