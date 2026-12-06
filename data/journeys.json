@@ -264,7 +264,7 @@
   {
     "id": "garage2desert",
     "title": "Garage to Psych to the Desert",
-    "subtitle": "Sixties fuzz to stoner rock and nu-psych",
+    "subtitle": "Sixties fuzz to stoner rock, the heavy psych revival and nu-psych",
     "steps": [
       {
         "id": "garage",
@@ -297,6 +297,10 @@
       {
         "id": "stonerrock",
         "text": "Sleep and Monster Magnet reach the same place from San Jose and New Jersey, and it gets a name: stoner rock, monolithic Sabbath riffs at a heavy-lidded crawl."
+      },
+      {
+        "id": "heavypsychrevival",
+        "text": "From the mid-2000s Witchcraft, Earthless and Graveyard go back past stoner rock to its source: the fuzz, tape and swing of 1970, played as a living style."
       },
       {
         "id": "neopsych",

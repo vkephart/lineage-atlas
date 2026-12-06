@@ -4051,10 +4051,24 @@
     "stonerrock"
   ],
   "The Shrine": [
+    "heavypsychrevival",
     "stonerrock"
   ],
   "Radio Moscow": [
-    "stonerrock",
-    "heavypsych"
+    "heavypsychrevival"
+  ],
+  "Dead Meadow": [
+    "heavypsychrevival"
+  ],
+  "Uncle Acid & the Deadbeats": [
+    "heavypsychrevival",
+    "doom"
+  ],
+  "Blues Pills": [
+    "heavypsychrevival"
+  ],
+  "Wolfmother": [
+    "heavypsychrevival",
+    "stonerrock"
   ]
 }

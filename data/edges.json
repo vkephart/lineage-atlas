@@ -6529,5 +6529,26 @@
     "rel": "production",
     "strength": 0.45,
     "note": "Fuerza Regida's 'Jersey corridos' put Jersey club's kick pattern under the band's guitars."
+  },
+  {
+    "from": "heavypsych",
+    "to": "heavypsychrevival",
+    "rel": "revival",
+    "strength": 0.8,
+    "note": "It plays heavy psych’s amp-stack blues again, on the original gear and on tape."
+  },
+  {
+    "from": "stonerrock",
+    "to": "heavypsychrevival",
+    "rel": "origin",
+    "strength": 0.6,
+    "note": "It grew inside stoner rock’s labels and festivals, trading down-tuned weight for 1970 swing."
+  },
+  {
+    "from": "hardrock",
+    "to": "heavypsychrevival",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Its songs are built on early-1970s hard rock; Earthless’s long improvisations follow Cream and Hendrix."
   }
 ]

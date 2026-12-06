@@ -2851,7 +2851,7 @@
     "fam": "rock",
     "year": 1970,
     "role": "branch",
-    "yOff": -215,
+    "yOff": -324,
     "def": "Acid rock pushed to physical extremes — overdriven amp stacks, slow riffs and rhythm sections that traded finesse for sheer weight; the missing link to metal and stoner rock.",
     "traits": [
       {
@@ -4250,5 +4250,68 @@
       }
     ],
     "tempo": "140–180 BPM"
+  },
+  {
+    "id": "heavypsychrevival",
+    "name": "Heavy Psych Revival",
+    "fam": "rock",
+    "fam2": "metal",
+    "year": 2004,
+    "role": "revival",
+    "yOff": 420,
+    "aka": "Retro Rock · Proto-Metal Revival",
+    "def": "Twenty-first-century bands playing the heavy psych and proto-metal of 1968–72 as a living style: fuzz, wah and blues swing on vintage gear and tape, from Witchcraft’s and Graveyard’s compact songs to Earthless’s side-long instrumental jams.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Vintage amps, fuzz and wah, recorded to analog tape for the dry, roomy sound of a 1970 session."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Loose, swinging, blues-rooted drumming in place of metal’s precision."
+      },
+      {
+        "k": "Song structure",
+        "v": "Either compact proto-metal songs or improvised pieces that run a whole album side."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Rise Above and Tee Pee Records, the Roadburn and Desertfest festivals; strongest in Sweden, Germany and Southern California."
+      }
+    ],
+    "why": "It grew inside stoner rock but swapped the down-tuned wall for what came before it: lighter guitars, older gear and room for the drums to swing.",
+    "artists": [
+      "Witchcraft",
+      "Earthless",
+      "Graveyard",
+      "Kadavar",
+      "Radio Moscow"
+    ],
+    "albums": [
+      {
+        "t": "Rhythms from a Cosmic Sky",
+        "a": "Earthless"
+      },
+      {
+        "t": "Hisingen Blues",
+        "a": "Graveyard"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Godspeed",
+        "a": "Earthless",
+        "why": "Twenty minutes of instrumental power-trio improvisation, cut to tape in 2007."
+      },
+      {
+        "t": "Hisingen Blues",
+        "a": "Graveyard",
+        "why": "A 2011 single that could pass for 1971: dry drums, twin guitars and a shouted blues."
+      },
+      {
+        "t": "Frustrating Sound",
+        "a": "Radio Moscow"
+      }
+    ]
   }
 ]
