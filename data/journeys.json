@@ -264,7 +264,7 @@
   {
     "id": "garage2desert",
     "title": "Garage to Psych to the Desert",
-    "subtitle": "Sixties fuzz to stoner rock, the heavy psych revival and nu-psych",
+    "subtitle": "The riffs behind desert rock: sixties fuzz to Sabbath, stoner rock and after",
     "steps": [
       {
         "id": "garage",
@@ -292,7 +292,7 @@
       },
       {
         "id": "desertrock",
-        "text": "In Palm Desert, punk kids raised on those riffs detune them at generator parties. Desert rock: fuzzy, groove-heavy, sun-baked."
+        "text": "In Palm Desert, punk kids raised on those riffs detune them at generator parties. Desert rock: fuzzy, groove-heavy, sun-baked. Who those kids were is its own path, Punk in the Desert."
       },
       {
         "id": "stonerrock",
@@ -311,7 +311,7 @@
   {
     "id": "punk2desert",
     "title": "Punk in the Desert",
-    "subtitle": "Los Angeles hardcore to the generator parties and Kyuss",
+    "subtitle": "The people behind desert rock: Los Angeles punk to the generator parties and Kyuss",
     "steps": [
       {
         "id": "protopunk",
@@ -331,11 +331,7 @@
       },
       {
         "id": "desertrock",
-        "text": "The kids who watched those parties form Kyuss in 1987, tune down and play through bass amps. From 1990 the desert sound is on record; Queens of the Stone Age pick it up in 1996."
-      },
-      {
-        "id": "stonerrock",
-        "text": "Kyuss turn out to have company. With Sleep and Monster Magnet they become the founders of stoner rock, the fuzzed riff as an end in itself."
+        "text": "The kids who watched those parties form Kyuss in 1987, tune down and play through bass amps. From 1990 the desert sound is on record; Queens of the Stone Age pick it up in 1996. Where the riffs came from is the other path, Garage to Psych to the Desert."
       }
     ]
   },
