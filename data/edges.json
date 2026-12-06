@@ -6578,5 +6578,40 @@
     "rel": "scene",
     "strength": 0.35,
     "note": "Two revivals of the same years that share stages: Earthless and Kadavar have played Austin Psych Fest, the festival The Black Angels started in 2008."
+  },
+  {
+    "from": "folk",
+    "to": "freakfolk",
+    "rel": "revival",
+    "strength": 0.75,
+    "note": "It revives the pastoral, psychedelic end of the 1960s folk revival; Vashti Bunyan’s Just Another Diamond Day (1970), reissued in 2000, reached Devendra Banhart and Joanna Newsom."
+  },
+  {
+    "from": "psych",
+    "to": "freakfolk",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Psychedelia’s surreal imagery and drift, played on acoustic instruments."
+  },
+  {
+    "from": "lofi",
+    "to": "freakfolk",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "Banhart’s Oh Me Oh My (2002) is a set of private four-track recordings, filed as lo-fi as much as folk."
+  },
+  {
+    "from": "singersongwriter",
+    "to": "freakfolk",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "One voice and a fingerpicked guitar; reviewers heard Nick Drake in Banhart’s playing."
+  },
+  {
+    "from": "freakfolk",
+    "to": "psychrevival",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Animal Collective’s Sung Tongs (2004) was filed as freak folk; the band carried its chanted harmonies into psychedelic pop."
   }
 ]
