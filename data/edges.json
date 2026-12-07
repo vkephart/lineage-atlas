@@ -6690,5 +6690,229 @@
     "rel": "revival",
     "strength": 0.8,
     "note": "Freak folk revives it: Vashti Bunyan’s Just Another Diamond Day (1970), reissued in 2000, reached Devendra Banhart and Joanna Newsom."
+  },
+  {
+    "from": "industrial",
+    "to": "ebm",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Front 242 placed themselves between Throbbing Gristle and Kraftwerk: industrial's sounds, put on a sequencer grid."
+  },
+  {
+    "from": "postpunk",
+    "to": "ebm",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "DAF and Die Krupps came out of Düsseldorf's punk scene and swapped guitars for sequencers; The Normal's 'Warm Leatherette' (1978) had shown how."
+  },
+  {
+    "from": "krautrock",
+    "to": "ebm",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Kraftwerk's sequenced pulse is the model, Ralf Hütter used the phrase 'electronic body music' in 1977, and Conny Plank produced DAF."
+  },
+  {
+    "from": "disco",
+    "to": "ebm",
+    "rel": "production",
+    "strength": 0.4,
+    "note": "The sequenced bassline of Moroder's 'I Feel Love' is the EBM bassline in outline; Front 242 named him as a source."
+  },
+  {
+    "from": "ebm",
+    "to": "industrialrock",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Ministry's Twitch and the Wax Trax! roster were EBM before the guitars came in; the bass sequences stayed."
+  },
+  {
+    "from": "ebm",
+    "to": "newbeat",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "New beat began as EBM singles played at the wrong speed: A Split-Second's 'Flesh' at 33rpm with the pitch at +8."
+  },
+  {
+    "from": "acid",
+    "to": "newbeat",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Chicago acid arrived in Belgian clubs as new beat formed, and its 303 lines went straight into the records."
+  },
+  {
+    "from": "newbeat",
+    "to": "techno",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "New beat's producers and labels sped up into Belgian techno and hardcore around 1990."
+  },
+  {
+    "from": "newbeat",
+    "to": "eurodance",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Jo Bogaert went from new beat's first number one, Nux Nemo's 'Hiroshima', to Technotronic's 'Pump Up the Jam'."
+  },
+  {
+    "from": "ebm",
+    "to": "techno",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Final Cut, the Detroit group Jeff Mills formed with Anthony Srock, drew on Nitzer Ebb and Front 242, and Detroit and Chicago DJs played 'Join in the Chant'."
+  },
+  {
+    "from": "ebm",
+    "to": "futurepop",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Futurepop grew out of the 1990s EBM and electro-industrial scene and kept the sequenced bass and club kick."
+  },
+  {
+    "from": "synthpop",
+    "to": "futurepop",
+    "rel": "stylistic",
+    "strength": 0.65,
+    "note": "The songs are synth-pop: sung verse and chorus, where trance would have none."
+  },
+  {
+    "from": "trance",
+    "to": "futurepop",
+    "rel": "production",
+    "strength": 0.6,
+    "note": "Lead arpeggios, bright saw leads and the breakdown-and-build come from late-1990s trance."
+  },
+  {
+    "from": "ebm",
+    "to": "ebmrevival",
+    "rel": "revival",
+    "strength": 0.9,
+    "note": "The revival takes the 1981–88 form whole: bass sequence, drum pattern, shouted voice."
+  },
+  {
+    "from": "techno",
+    "to": "ebmrevival",
+    "rel": "production",
+    "strength": 0.55,
+    "note": "Terence Fixmer and The Hacker built EBM basslines into techno; the sound was tagged techno body music."
+  },
+  {
+    "from": "futurepop",
+    "to": "ebmrevival",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "A counter-movement in the same clubs: Spetsnaz formed as a stated reaction against futurepop."
+  },
+  {
+    "from": "electroclash",
+    "to": "ebmrevival",
+    "rel": "scene",
+    "strength": 0.45,
+    "note": "One label housed both: DJ Hell's Gigolo released The Hacker and David Carretta alongside Terence Fixmer's Muscle Machine."
+  },
+  {
+    "from": "industrial",
+    "to": "electroindustrial",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Skinny Puppy started from Throbbing Gristle and Cabaret Voltaire: the tape samples and the dread stayed, and a beat went under them."
+  },
+  {
+    "from": "ebm",
+    "to": "electroindustrial",
+    "rel": "stylistic",
+    "strength": 0.65,
+    "note": "The sequenced bass and drum-machine grid are EBM's; electro-industrial piles samples, effects and distortion on top."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "industrialrock",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Trent Reznor said the first version of Nine Inch Nails' 'Down in It' was his copy of Skinny Puppy's 'Dig It'."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "futurepop",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "VNV Nation, Covenant and Apoptygma Berzerk began as electro-industrial acts; futurepop is that music with the distortion taken out."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "aggrotech",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Aggrotech is 1990s dark electro made harder and faster: the distortion and horror samples, set to a club kick."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "industrialmetal",
+    "rel": "production",
+    "strength": 0.4,
+    "note": "Rhys Fulber of Front Line Assembly remixed Fear Factory and supplied the programming and keyboards on Demanufacture."
+  },
+  {
+    "from": "trance",
+    "to": "aggrotech",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "The lead sounds and arpeggios come from late-1990s trance, as futurepop's do."
+  },
+  {
+    "from": "aggrotech",
+    "to": "futurepop",
+    "rel": "scene",
+    "strength": 0.45,
+    "note": "Two halves of one club night around 2000: Dependent released both Suicide Commando's Mindstrip and VNV Nation's Empires."
+  },
+  {
+    "from": "industrial",
+    "to": "industrialmetal",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "In 1988 Ministry and Godflesh kept industrial's drum machines, samples and repetition and put metal guitars on top."
+  },
+  {
+    "from": "thrash",
+    "to": "industrialmetal",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "The fast, palm-muted riffing of Ministry's The Land of Rape and Honey is thrash played to a machine."
+  },
+  {
+    "from": "ebm",
+    "to": "industrialmetal",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Ministry came to metal from EBM, and Die Krupps added metal guitars to their sequencers on I (1992)."
+  },
+  {
+    "from": "postpunk",
+    "to": "industrialmetal",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Killing Joke's 1980 debut set heavy guitar over a rigid, repeating rhythm: the precursor usually cited for industrial metal."
+  },
+  {
+    "from": "industrialmetal",
+    "to": "ndh",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Neue Deutsche Härte is industrial metal simplified to a dance tempo and sung in German."
+  },
+  {
+    "from": "ebm",
+    "to": "ndh",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Oomph! were an EBM band on their 1992 debut, and the four-on-the-floor kick under the riffs is what Rammstein called Tanzmetall."
+  },
+  {
+    "from": "industrialmetal",
+    "to": "postmetal",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Godflesh's slow, repeating weight is a source Neurosis and Isis both named; Isis covered 'Streetcleaner'."
   }
 ]

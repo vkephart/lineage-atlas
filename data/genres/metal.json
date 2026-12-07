@@ -757,5 +757,130 @@
     ],
     "tempo": "100–160 BPM",
     "tempoNote": "Variable — genre-fluid songs shift tempo and feel section to section."
+  },
+  {
+    "id": "industrialmetal",
+    "name": "Industrial Metal",
+    "fam": "metal",
+    "fam2": "gaze",
+    "year": 1988,
+    "role": "hybrid",
+    "yOff": -371,
+    "def": "Metal riffing locked to machines: down-tuned, palm-muted guitar figures repeated like loops over drum machines or triggered drums, with samples and shouted or distorted vocals.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Mechanical and exact: a drum machine or triggered kick doubled by staccato guitar, at a crawl (Godflesh) or at thrash speed (Ministry)."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Heavily distorted guitar treated as one more sample, beside sequencers, metal hits and film dialogue."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Shouted or barked, often through distortion; Fear Factory alternated it with clean singing."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Chicago's Wax Trax! circle and Birmingham in 1988–89, then Earache, Roadrunner and the arena tours of the 1990s."
+      }
+    ],
+    "why": "It gives industrial's repetition and machine rhythm the weight of metal guitars, so that the riff works as a loop.",
+    "artists": [
+      "Ministry",
+      "Godflesh",
+      "Fear Factory",
+      "Pitchshifter"
+    ],
+    "albums": [
+      {
+        "t": "The Land of Rape and Honey",
+        "a": "Ministry"
+      },
+      {
+        "t": "Streetcleaner",
+        "a": "Godflesh"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Stigmata",
+        "a": "Ministry",
+        "why": "Opens The Land of Rape and Honey (1988): a looped riff, a drum machine and a distorted voice."
+      },
+      {
+        "t": "Like Rats",
+        "a": "Godflesh",
+        "why": "From Streetcleaner (1989): the slow form, a drum machine under guitar and bass tuned very low."
+      },
+      {
+        "t": "Replica",
+        "a": "Fear Factory"
+      }
+    ],
+    "tempo": "80–180 BPM",
+    "tempoNote": "Godflesh crawls; Ministry's fastest tracks run at thrash speed."
+  },
+  {
+    "id": "ndh",
+    "name": "Neue Deutsche Härte",
+    "fam": "metal",
+    "year": 1994,
+    "role": "branch",
+    "yOff": -365,
+    "aka": "NDH · Tanzmetall · New German Hardness",
+    "def": "German-language industrial metal built for the dancefloor: simple down-tuned riffs in step with a four-on-the-floor kick and sequenced keyboards, under a deep male voice.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "March-like and danceable: a straight kick and staccato riffs moving as one."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Deep, clean male voice in German, declaimed more than sung, with rolled Rs."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Groove-metal guitars doubled by keyboards and sequencers."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Named by the German music press after Rammstein's Herzeleid (1995); Oomph!'s Sperm (1994) had already set the form. Rammstein called their own music Tanzmetall."
+      }
+    ],
+    "why": "It takes industrial metal's machine grid and makes it simple enough to dance and chant to, in German.",
+    "artists": [
+      "Rammstein",
+      "Oomph!",
+      "Megaherz",
+      "Eisbrecher"
+    ],
+    "albums": [
+      {
+        "t": "Herzeleid",
+        "a": "Rammstein"
+      },
+      {
+        "t": "Sperm",
+        "a": "Oomph!"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Du hast",
+        "a": "Rammstein",
+        "why": "One riff, one kick pattern and a chanted play on a wedding vow: the form at its plainest."
+      },
+      {
+        "t": "Sex",
+        "a": "Oomph!",
+        "why": "A single from Sperm (1994), a year before Herzeleid."
+      },
+      {
+        "t": "Freiflug",
+        "a": "Megaherz"
+      }
+    ],
+    "tempo": "100–140 BPM"
   }
 ]

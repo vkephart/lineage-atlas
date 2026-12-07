@@ -555,8 +555,10 @@
     "industrialrock"
   ],
   "Ministry": [
-    "industrial",
-    "industrialrock"
+    "industrialmetal",
+    "industrialrock",
+    "ebm",
+    "industrial"
   ],
   "The Stone Roses": [
     "madchester",
@@ -2026,7 +2028,8 @@
     "newwave"
   ],
   "KMFDM": [
-    "industrialrock"
+    "industrialrock",
+    "industrialmetal"
   ],
   "The Postal Service": [
     "indietronica"
@@ -4199,5 +4202,311 @@
   "The Holy Modal Rounders": [
     "psychfolk",
     "folk"
+  ],
+  "DAF": [
+    "ebm",
+    "postpunk"
+  ],
+  "Deutsch Amerikanische Freundschaft": [
+    "ebm",
+    "postpunk"
+  ],
+  "Front 242": [
+    "ebm",
+    "industrial"
+  ],
+  "Nitzer Ebb": [
+    "ebm",
+    "industrial"
+  ],
+  "Die Krupps": [
+    "ebm",
+    "industrialmetal",
+    "industrialrock",
+    "industrial"
+  ],
+  "Liaisons Dangereuses": [
+    "ebm",
+    "postpunk"
+  ],
+  "Portion Control": [
+    "ebm",
+    "industrial"
+  ],
+  "The Neon Judgement": [
+    "ebm",
+    "coldwave"
+  ],
+  "The Klinik": [
+    "ebm",
+    "industrial"
+  ],
+  "And One": [
+    "ebm",
+    "synthpop"
+  ],
+  "Pouppée Fabrikk": [
+    "ebm"
+  ],
+  "Armageddon Dildos": [
+    "ebm"
+  ],
+  "Bigod 20": [
+    "ebm"
+  ],
+  "Cabaret Voltaire": [
+    "industrial",
+    "postpunk",
+    "ebm"
+  ],
+  "Revolting Cocks": [
+    "ebm",
+    "industrialrock"
+  ],
+  "A Split-Second": [
+    "ebm",
+    "newbeat"
+  ],
+  "Skinny Puppy": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Front Line Assembly": [
+    "electroindustrial",
+    "ebm",
+    "industrial"
+  ],
+  ":wumpscut:": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Wumpscut": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Leæther Strip": [
+    "electroindustrial",
+    "ebm",
+    "industrial"
+  ],
+  "Suicide Commando": [
+    "aggrotech",
+    "electroindustrial",
+    "industrial"
+  ],
+  "Hocico": [
+    "aggrotech",
+    "electroindustrial",
+    "industrial"
+  ],
+  "Combichrist": [
+    "aggrotech",
+    "electroindustrial",
+    "ebm"
+  ],
+  "Lords of Acid": [
+    "newbeat",
+    "acid"
+  ],
+  "Confetti's": [
+    "newbeat"
+  ],
+  "Nux Nemo": [
+    "newbeat"
+  ],
+  "Praga Khan": [
+    "newbeat",
+    "techno"
+  ],
+  "Technotronic": [
+    "eurodance",
+    "newbeat",
+    "house"
+  ],
+  "VNV Nation": [
+    "futurepop",
+    "ebm"
+  ],
+  "Apoptygma Berzerk": [
+    "futurepop",
+    "synthpop"
+  ],
+  "Covenant": [
+    "futurepop",
+    "ebm"
+  ],
+  "Assemblage 23": [
+    "futurepop"
+  ],
+  "Icon of Coil": [
+    "futurepop"
+  ],
+  "Neuroticfish": [
+    "futurepop"
+  ],
+  "Rotersand": [
+    "futurepop"
+  ],
+  "Seabound": [
+    "futurepop"
+  ],
+  "Spetsnaz": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Terence Fixmer": [
+    "ebmrevival",
+    "techno"
+  ],
+  "Fixmer/McCarthy": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Youth Code": [
+    "ebmrevival",
+    "electroindustrial",
+    "industrial"
+  ],
+  "Jäger 90": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Tyske Ludder": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Schwefelgelb": [
+    "ebmrevival",
+    "techno"
+  ],
+  "Phase Fatale": [
+    "ebmrevival",
+    "techno"
+  ],
+  "The Hacker": [
+    "electroclash",
+    "ebmrevival",
+    "techno"
+  ],
+  "David Carretta": [
+    "ebmrevival",
+    "electroclash"
+  ],
+  "yelworC": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Numb": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Haujobb": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Velvet Acid Christ": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Mentallo & the Fixer": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Download": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Agonoize": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Grendel": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Psyclon Nine": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Tactical Sekt": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "God Module": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Nachtmahr": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Amduscia": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Godflesh": [
+    "industrialmetal",
+    "industrial"
+  ],
+  "Fear Factory": [
+    "industrialmetal"
+  ],
+  "Pitchshifter": [
+    "industrialmetal"
+  ],
+  "Static-X": [
+    "industrialmetal"
+  ],
+  "White Zombie": [
+    "industrialmetal"
+  ],
+  "Rob Zombie": [
+    "industrialmetal"
+  ],
+  "Strapping Young Lad": [
+    "industrialmetal"
+  ],
+  "Nailbomb": [
+    "industrialmetal"
+  ],
+  "Marilyn Manson": [
+    "industrialrock",
+    "industrialmetal"
+  ],
+  "Killing Joke": [
+    "postpunk",
+    "industrialmetal"
+  ],
+  "Rammstein": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Oomph!": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Megaherz": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Eisbrecher": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Stahlmann": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Ostfront": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Heldmaschine": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Lindemann": [
+    "ndh",
+    "industrialmetal"
   ]
 }
