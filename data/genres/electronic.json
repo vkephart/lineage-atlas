@@ -3023,7 +3023,7 @@
     "traits": [
       {
         "k": "Rhythm / groove",
-        "v": "A slow, heavy four-on-the-floor, around 90–110 BPM and well under house tempo."
+        "v": "A slow, heavy four-on-the-floor, around 90–115 BPM and well under house tempo."
       },
       {
         "k": "Texture / timbre",
@@ -3040,10 +3040,10 @@
     ],
     "why": "Slowing an EBM record keeps its weight and takes away its urgency. New beat made a club style out of that, and its studios went on to make Belgian techno.",
     "artists": [
-      "A Split-Second",
       "Lords of Acid",
       "Confetti's",
-      "Nux Nemo"
+      "Nux Nemo",
+      "A Split-Second"
     ],
     "albums": [
       {
@@ -3066,6 +3066,6 @@
         "a": "Confetti's"
       }
     ],
-    "tempo": "90–110 BPM"
+    "tempo": "90–115 BPM"
   }
 ]
