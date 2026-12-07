@@ -1436,8 +1436,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
     let preds: React.ReactNode[] = [], descs: React.ReactNode[] = [], cross: React.ReactNode[] = [];
     if (sel) {
+      const pIn: GEdge[] = [], pOut: GEdge[] = [];
       this.EDGES.forEach((e) => {
-        if (e.rel === 'scene' || e.rel === 'bridge' || e.rel === 'revival') {
+        // Adjacency and cross-family links are listed apart; a revival is descent (as for the trunk), so the genre it
+        // revives stands under Predecessors and the revival under that genre's Descendants.
+        if (e.rel === 'scene' || e.rel === 'bridge') {
           const otherId = e.from === sel.id ? e.to : e.to === sel.id ? e.from : null;
           if (!otherId) return;
           const o = this.byId[otherId];
@@ -1452,10 +1455,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             </div>,
           );
         } else {
-          if (e.to === sel.id) preds.push(linkRow(e, e.from, e._i));
-          else if (e.from === sel.id) descs.push(linkRow(e, e.to, e._i));
+          if (e.to === sel.id) pIn.push(e);
+          else if (e.from === sel.id) pOut.push(e);
         }
       });
+      // Strongest link first, so a genre's main parent heads the list; equal strengths keep the order of the data.
+      const byStrength = (a: GEdge, b: GEdge) => b.strength - a.strength;
+      preds = pIn.sort(byStrength).map((e) => linkRow(e, e.from, e._i));
+      descs = pOut.sort(byStrength).map((e) => linkRow(e, e.to, e._i));
     }
 
     const plq = sel ? (s.svc === 'spotify' ? sel.name + ' essential' : s.svc === 'youtube' ? sel.name + ' music mix' : sel.name) : '';
