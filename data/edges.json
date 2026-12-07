@@ -6914,5 +6914,89 @@
     "rel": "stylistic",
     "strength": 0.45,
     "note": "Godflesh's slow, repeating weight is a source Neurosis and Isis both named; Isis covered 'Streetcleaner'."
+  },
+  {
+    "from": "trance",
+    "to": "goatrance",
+    "rel": "origin",
+    "strength": 0.65,
+    "note": "Goa trance is early-1990s trance remade for the Goa parties, with more layers, more acid and an Eastern cast to the melodies; Paul Oakenfold's Goa Mix of 1994 then carried it back into mainstream trance."
+  },
+  {
+    "from": "acid",
+    "to": "goatrance",
+    "rel": "production",
+    "strength": 0.55,
+    "note": "The squelch is acid house's: a sawtooth line through a resonant filter, from the TB-303 and its relatives."
+  },
+  {
+    "from": "newbeat",
+    "to": "goatrance",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "New beat was on the tapes Goa's DJs played in the late 1980s, before records were made for the parties."
+  },
+  {
+    "from": "ebm",
+    "to": "goatrance",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Goa's DJs of the 1980s built their sets from EBM and industrial dance records with the vocals edited out: hard sequenced music to dance to all night."
+  },
+  {
+    "from": "psych",
+    "to": "goatrance",
+    "rel": "bridge",
+    "strength": 0.4,
+    "note": "The parties began among the hippies who settled in Goa from the late 1960s, Goa Gil of San Francisco among them; the all-night trip, the fluorescent art and the taste for Indian colour came with them."
+  },
+  {
+    "from": "goatrance",
+    "to": "psytrance",
+    "rel": "origin",
+    "strength": 0.9,
+    "note": "Psytrance is Goa trance after about 1997: fewer melodies, a harder kick and bass, made on computers and played at festivals far from Goa."
+  },
+  {
+    "from": "techno",
+    "to": "psytrance",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Around 1998 producers such as X-Dream took techno's dry, minimal loops in place of Goa trance's stacked melodies."
+  },
+  {
+    "from": "goatrance",
+    "to": "psybient",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "It began as the slow closing track of Goa trance albums and as the music of the parties' chill-out areas, made by the same producers."
+  },
+  {
+    "from": "ambient",
+    "to": "psybient",
+    "rel": "bridge",
+    "strength": 0.55,
+    "note": "The long pads, the slow change and the absence of a dance beat come from ambient."
+  },
+  {
+    "from": "dub",
+    "to": "psybient",
+    "rel": "bridge",
+    "strength": 0.5,
+    "note": "Dub gives it the bass weight, the echo and the mixing desk played as an instrument; Ott's branch of it is called psydub."
+  },
+  {
+    "from": "ambienttechno",
+    "to": "psybient",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "The Orb's ambient house had already made a chill-out music from dance-music parts, samples and dub space."
+  },
+  {
+    "from": "psytrance",
+    "to": "psybient",
+    "rel": "scene",
+    "strength": 0.6,
+    "note": "Two halves of one scene: the same labels, often the same producers, the main floor and the chill-out area of the same festivals."
   }
 ]
