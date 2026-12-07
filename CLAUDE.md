@@ -58,7 +58,8 @@ npm run build        # validate + typecheck + production build into dist/
      the rock family, an ambient genre in the jazz family), add its id under that style in `src/titleStyles.ts`.
 3. **Wire it in** with edges in `data/edges.json`. Every genre needs at least one edge, and anything after 1900
    should have a predecessor. `rel` is one of `origin` (direct historical descent), `stylistic`, `production`,
-   `scene` (adjacency, not descent), `revival`, `bridge` (cross-family link). `strength` is 0.3–0.9.
+   `scene` (adjacency, not descent), `revival` (descent too: it runs from the revived genre to the one reviving it
+   and can be a genre's trunk), `bridge` (cross-family link). `strength` is 0.3–0.9.
    Never add a second edge with the same `from`/`to`; edit the existing one instead.
 4. **Index the artists** in `data/artist-index.json` (specific genre first, then parents/roll-ups), including
    well-known acts whose micro-genre is not a node.
@@ -100,6 +101,9 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   brightens and its glow swells. The role shows in the make: foundational adds a halo ring, a hybrid blends its two
   families, a revival is a dashed shell, a rising genre carries a pulsing ring. The legend key must match. The
   owner rejected both flat discs ("very basic") and opaque glossy balls ("janky"); keep the restraint.
+- A genre's panel lists its `origin`, `stylistic`, `production` and `revival` links under Predecessors and Descendants,
+  strongest first (equal strengths in the order of `data/edges.json`), each as a row whose label opens the link and its
+  note; `scene` and `bridge` links stand apart under Cross-scene connections as cards that print the note.
 - Each genre's strongest parent link (the trunk) is drawn at rest so the lineage reads without selecting anything;
   every other edge stays a faint trace until a selection, hover, journey or focus lights it. A resting trunk is a
   guide: it thins and fades as you zoom in (`restFade` in `drawEdges`), so close up the discs and names are not
