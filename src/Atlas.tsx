@@ -100,8 +100,8 @@ const DISC_GLASS = [[0.96, 0.6, 0.9], [0.93, 0.5, 0.86], [0.88, 0.4, 0.82], [0.8
 // Search compares folded text: a phone types curly quotes and long dashes, makes accents awkward and invites leaving
 // punctuation out, while the data holds whichever form the name is printed in ("Guns N' Roses", "Björk", "Hip-Hop",
 // "T. Rex", "Mumford & Sons"). Both sides are folded, so any of those spellings finds the others: accents go (NFD splits
-// an accented letter into the letter and its mark; the dotless i has none), quotes, apostrophes and full stops are
-// dropped, hyphens, slashes and brackets become a space, and "&" reads as "and". A name that is nothing but
+// an accented letter into the letter and its mark; the dotless i has none), quotes, apostrophes, full stops, commas,
+// "!" and "?" are dropped, hyphens, slashes, colons and brackets become a space, and "&" reads as "and". A name that is nothing but
 // punctuation ("!!!") keeps its plain lower-case form.
 const fold = (t: string) => {
   const a = t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\u0131/g, 'i').replace(/[\u2018\u2019\u201b\u02bc\u2032\u00b4`]/g, "'").replace(/[\u201c\u201d\u201f\u2033]/g, '"').replace(/[\u2010-\u2015\u2212]/g, '-');
@@ -1400,7 +1400,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         Object.keys(this.artistMap).forEach((an) => {
           const pos = an.indexOf(q); if (pos < 0) return;
           const rec = this.artistMap[an];
-          const base = pos === 0 ? 2 : (an.indexOf(' ' + q) >= 0 ? 2.3 : 2.6); // prefix > word start > substring
+          // A query that is an artist's whole name goes ahead of genres that merely contain it: folded, "T.I." is "ti"
+          // and "R.E.M." is "rem", and ten genre names hold those letters. Otherwise prefix > word start > substring.
+          const base = an === q ? 0.5 : pos === 0 ? 2 : (an.indexOf(' ' + q) >= 0 ? 2.3 : 2.6);
           rec.ids.forEach((gid, i) => { push(this.byId[gid], base + i * 0.01, rec.name); }); // i preserves specific-first order
         });
       }
