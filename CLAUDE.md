@@ -102,7 +102,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   brightens and its glow swells. The role shows in the make: foundational adds a halo ring, a hybrid blends its two
   families, a revival is a dashed shell, a rising genre carries a pulsing ring. The legend key must match. The
   owner rejected both flat discs ("very basic") and opaque glossy balls ("janky"); keep the restraint.
-- Each genre's strongest parent link (the trunk) is drawn at rest so the lineage reads without selecting anything;
+- Each genre's main parent link (the trunk) is drawn at rest so the lineage reads without selecting anything;
   every other edge stays a faint trace until a selection, hover, journey or focus lights it. A resting trunk is a
   guide: it thins and fades as you zoom in (`restFade` in `drawEdges`), so close up the discs and names are not
   sitting on a mat of cables. Loudness is the thing to watch in this design: when everything is bright and heavy at
