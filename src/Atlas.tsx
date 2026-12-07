@@ -1459,7 +1459,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           else if (e.from === sel.id) pOut.push(e);
         }
       });
-      // Strongest link first, so a genre's main parent heads the list; equal strengths keep the order of the data.
+      // Strongest link first; equal strengths keep the order of the data. The first row is not always the trunk,
+      // which prefers an origin link and the genre's own family before strength.
       const byStrength = (a: GEdge, b: GEdge) => b.strength - a.strength;
       preds = pIn.sort(byStrength).map((e) => linkRow(e, e.from, e._i));
       descs = pOut.sort(byStrength).map((e) => linkRow(e, e.to, e._i));
