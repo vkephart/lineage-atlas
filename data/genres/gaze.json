@@ -1218,5 +1218,194 @@
       }
     ],
     "tempo": "75–130 BPM"
+  },
+  {
+    "id": "ebm",
+    "name": "EBM",
+    "fam": "gaze",
+    "fam2": "electronic",
+    "year": 1981,
+    "role": "hybrid",
+    "yOff": 320,
+    "aka": "Electronic Body Music · Körpermusik · Industrial Dance",
+    "def": "Electronic body music: one repeating sequencer bassline over a hard disco kick or rock backbeat, with shouted, command-like vocals. Industrial's machines and punk's attack, cut down to what moves a dancefloor.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A 16th-note synth bass sequence locked to a four-on-the-floor kick or a plain backbeat, with very little syncopation."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Dry analogue synths (Korg MS-20, ARP Odyssey, Roland SH-101), later samplers: metal hits, machine noise, clipped speech."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Barked slogans and orders, mostly undistorted, with reverb or echo."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Düsseldorf's punk bands and Brussels around 1981, then Play It Again Sam, Mute and Wax Trax!. DAF called it Körpermusik; Front 242 put 'electronic body music' on No Comment in 1984."
+      }
+    ],
+    "why": "It keeps industrial's sounds and throws out the noise and tape collage, leaving a sequencer, a drum pattern and a voice to carry a song built for dancing.",
+    "artists": [
+      "DAF",
+      "Front 242",
+      "Nitzer Ebb",
+      "Die Krupps",
+      "Liaisons Dangereuses"
+    ],
+    "albums": [
+      {
+        "t": "Alles ist gut",
+        "a": "DAF"
+      },
+      {
+        "t": "Front by Front",
+        "a": "Front 242"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Der Mussolini",
+        "a": "DAF",
+        "why": "A single sequencer line, Robert Görl's drums and a shouted dance instruction: the template, in 1981."
+      },
+      {
+        "t": "Headhunter",
+        "a": "Front 242",
+        "why": "The sampler-era form: clipped vocal samples and a chanted hook over the bass sequence."
+      },
+      {
+        "t": "Join in the Chant",
+        "a": "Nitzer Ebb"
+      }
+    ],
+    "tempo": "110–135 BPM"
+  },
+  {
+    "id": "futurepop",
+    "name": "Futurepop",
+    "fam": "gaze",
+    "fam2": "electronic",
+    "year": 1999,
+    "role": "hybrid",
+    "yOff": 145,
+    "aka": "Future Pop",
+    "def": "EBM's sequenced bass and four-on-the-floor kick carrying synth-pop songs: clear, earnest sung vocals, verse and chorus, and the arpeggios, bright leads and breakdowns of late-1990s trance.",
+    "traits": [
+      {
+        "k": "Melody",
+        "v": "Sung, anthemic choruses and trance-style lead arpeggios, in minor keys that resolve."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "A straight club kick over an EBM bass sequence."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Clean, undistorted singing, a deliberate break from electro-industrial's processed growl."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Named by VNV Nation's Ronan Harris in conversation with Stephan Groth of Apoptygma Berzerk. Goth and industrial clubs and festivals; Dependent in Germany, Metropolis in the US."
+      }
+    ],
+    "why": "It keeps the scene's machines and takes out the distortion. The hook is a sung chorus over trance synths, which is what the old-school EBM revival set itself against.",
+    "artists": [
+      "VNV Nation",
+      "Apoptygma Berzerk",
+      "Covenant",
+      "Assemblage 23",
+      "Icon of Coil"
+    ],
+    "albums": [
+      {
+        "t": "Empires",
+        "a": "VNV Nation"
+      },
+      {
+        "t": "Welcome to Earth",
+        "a": "Apoptygma Berzerk"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Standing",
+        "a": "VNV Nation"
+      },
+      {
+        "t": "Kathy's Song (Come Lie Next to Me)",
+        "a": "Apoptygma Berzerk",
+        "why": "Its single came with a Ferry Corsten remix: the trance link made explicit."
+      },
+      {
+        "t": "Dead Stars",
+        "a": "Covenant"
+      }
+    ],
+    "tempo": "125–140 BPM"
+  },
+  {
+    "id": "ebmrevival",
+    "name": "EBM Revival",
+    "fam": "gaze",
+    "fam2": "electronic",
+    "year": 2001,
+    "role": "revival",
+    "yOff": 24,
+    "aka": "Old-School EBM · Anhalt EBM · Techno Body Music",
+    "def": "EBM played again as it stood in the 1980s: one analogue bass sequence, a hard drum pattern and shouted vocals. It came back two ways, as old-school bands in Sweden and eastern Germany and as techno producers building club tracks on EBM's bassline.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "The original 16th-note bass sequence and straight kick; the techno wing runs it longer and harder for DJ sets."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Few parts, analogue or modelled on analogue, and none of futurepop's trance leads."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Barked slogans after Nitzer Ebb and DAF; the techno side often does without a voice."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Spetsnaz formed in Örebro in 2001 as a reaction against futurepop; Terence Fixmer's Muscle Machine came out on DJ Hell's Gigolo label the same year. A second wave from about 2012 runs from Youth Code in Los Angeles to Berlin's Fleisch collective."
+      }
+    ],
+    "why": "It answers futurepop's melody and electro-industrial's density by going back to three elements: a bass sequence, a drum pattern and a voice.",
+    "artists": [
+      "Spetsnaz",
+      "Terence Fixmer",
+      "Fixmer/McCarthy",
+      "Youth Code"
+    ],
+    "albums": [
+      {
+        "t": "Muscle Machine",
+        "a": "Terence Fixmer"
+      },
+      {
+        "t": "Grand Design",
+        "a": "Spetsnaz"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Perfect Body",
+        "a": "Spetsnaz"
+      },
+      {
+        "t": "Freefall",
+        "a": "Fixmer/McCarthy",
+        "why": "Terence Fixmer's techno under Douglas McCarthy of Nitzer Ebb: the two halves of the revival on one record."
+      },
+      {
+        "t": "Carried Mask",
+        "a": "Youth Code"
+      }
+    ],
+    "tempo": "120–140 BPM"
   }
 ]

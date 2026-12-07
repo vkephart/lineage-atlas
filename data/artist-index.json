@@ -556,7 +556,8 @@
   ],
   "Ministry": [
     "industrial",
-    "industrialrock"
+    "industrialrock",
+    "ebm"
   ],
   "The Stone Roses": [
     "madchester",
@@ -4199,5 +4200,182 @@
   "The Holy Modal Rounders": [
     "psychfolk",
     "folk"
+  ],
+  "DAF": [
+    "ebm",
+    "postpunk"
+  ],
+  "Deutsch Amerikanische Freundschaft": [
+    "ebm",
+    "postpunk"
+  ],
+  "Front 242": [
+    "ebm",
+    "industrial"
+  ],
+  "Nitzer Ebb": [
+    "ebm",
+    "industrial"
+  ],
+  "Die Krupps": [
+    "ebm",
+    "industrialrock",
+    "industrial"
+  ],
+  "Liaisons Dangereuses": [
+    "ebm",
+    "postpunk"
+  ],
+  "Portion Control": [
+    "ebm",
+    "industrial"
+  ],
+  "The Neon Judgement": [
+    "ebm",
+    "coldwave"
+  ],
+  "The Klinik": [
+    "ebm",
+    "industrial"
+  ],
+  "And One": [
+    "ebm",
+    "synthpop"
+  ],
+  "Pouppée Fabrikk": [
+    "ebm"
+  ],
+  "Armageddon Dildos": [
+    "ebm"
+  ],
+  "Bigod 20": [
+    "ebm"
+  ],
+  "Cabaret Voltaire": [
+    "industrial",
+    "postpunk",
+    "ebm"
+  ],
+  "Revolting Cocks": [
+    "ebm",
+    "industrialrock"
+  ],
+  "A Split-Second": [
+    "ebm",
+    "newbeat"
+  ],
+  "Skinny Puppy": [
+    "industrial"
+  ],
+  "Front Line Assembly": [
+    "ebm",
+    "industrial"
+  ],
+  ":wumpscut:": [
+    "industrial"
+  ],
+  "Wumpscut": [
+    "industrial"
+  ],
+  "Leæther Strip": [
+    "ebm",
+    "industrial"
+  ],
+  "Suicide Commando": [
+    "industrial"
+  ],
+  "Hocico": [
+    "industrial"
+  ],
+  "Combichrist": [
+    "industrial",
+    "ebm"
+  ],
+  "Lords of Acid": [
+    "newbeat",
+    "acid"
+  ],
+  "Confetti's": [
+    "newbeat"
+  ],
+  "Nux Nemo": [
+    "newbeat"
+  ],
+  "Praga Khan": [
+    "newbeat",
+    "techno"
+  ],
+  "Technotronic": [
+    "eurodance",
+    "newbeat",
+    "house"
+  ],
+  "VNV Nation": [
+    "futurepop",
+    "ebm"
+  ],
+  "Apoptygma Berzerk": [
+    "futurepop",
+    "synthpop"
+  ],
+  "Covenant": [
+    "futurepop",
+    "ebm"
+  ],
+  "Assemblage 23": [
+    "futurepop"
+  ],
+  "Icon of Coil": [
+    "futurepop"
+  ],
+  "Neuroticfish": [
+    "futurepop"
+  ],
+  "Rotersand": [
+    "futurepop"
+  ],
+  "Seabound": [
+    "futurepop"
+  ],
+  "Spetsnaz": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Terence Fixmer": [
+    "ebmrevival",
+    "techno"
+  ],
+  "Fixmer/McCarthy": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Youth Code": [
+    "ebmrevival",
+    "industrial"
+  ],
+  "Jäger 90": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Tyske Ludder": [
+    "ebmrevival",
+    "ebm"
+  ],
+  "Schwefelgelb": [
+    "ebmrevival",
+    "techno"
+  ],
+  "Phase Fatale": [
+    "ebmrevival",
+    "techno"
+  ],
+  "The Hacker": [
+    "electroclash",
+    "ebmrevival",
+    "techno"
+  ],
+  "David Carretta": [
+    "ebmrevival",
+    "electroclash"
   ]
 }

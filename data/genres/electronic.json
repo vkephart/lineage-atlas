@@ -3011,5 +3011,61 @@
       }
     ],
     "tempo": "124–128 BPM"
+  },
+  {
+    "id": "newbeat",
+    "name": "New Beat",
+    "fam": "electronic",
+    "year": 1987,
+    "role": "branch",
+    "yOff": 200,
+    "def": "Belgian club music of 1987–89. It began as EBM and new wave singles played slowed down, then became tracks made at that pace: a thudding kick, a low sequenced bass riff, acid squelch and deadpan spoken or sampled hooks.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A slow, heavy four-on-the-floor, around 90–110 BPM and well under house tempo."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Low sequenced bass, orchestra-hit and voice samples, 303 lines taken from acid house."
+      },
+      {
+        "k": "Production",
+        "v": "Started as a DJ's trick: a 45rpm EBM single played at 33 with the pitch control at +8, A Split-Second's 'Flesh' above all."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Boccaccio in Destelbergen, near Ghent, and the Antwerp clubs; Antler-Subway's New Beat compilations. Over by 1990, when the same producers turned to techno and hardcore."
+      }
+    ],
+    "why": "Slowing an EBM record keeps its weight and takes away its urgency. New beat made a club style out of that, and its studios went on to make Belgian techno.",
+    "artists": [
+      "A Split-Second",
+      "Lords of Acid",
+      "Confetti's",
+      "Nux Nemo"
+    ],
+    "albums": [
+      {
+        "t": "New Beat – Take 1",
+        "a": "Various Artists"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Flesh",
+        "a": "A Split-Second",
+        "why": "A 1986 EBM single; slowed down, it became the record the style was modelled on."
+      },
+      {
+        "t": "I Sit on Acid",
+        "a": "Lords of Acid"
+      },
+      {
+        "t": "The Sound of C",
+        "a": "Confetti's"
+      }
+    ],
+    "tempo": "90–110 BPM"
   }
 ]
