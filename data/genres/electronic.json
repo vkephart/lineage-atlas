@@ -765,7 +765,7 @@
     "fam2": "jazz",
     "year": 1992,
     "role": "hybrid",
-    "yOff": 310,
+    "yOff": -610,
     "def": "Techno's pulse softened into atmosphere — beats present but gentle, wrapped in ambient pads and deep space.",
     "traits": [
       {
@@ -3067,5 +3067,199 @@
       }
     ],
     "tempo": "90–115 BPM"
+  },
+  {
+    "id": "goatrance",
+    "name": "Goa Trance",
+    "fam": "electronic",
+    "year": 1993,
+    "role": "branch",
+    "yOff": 588,
+    "aka": "Goa · 604",
+    "def": "Trance as it was made for the all-night beach parties of Goa, on record from 1993: long instrumental tracks in which layer on layer of acid-tinged, minor-key synth lines wind upward over a steady kick and a droning bass. Most of it was made in Britain, Israel and continental Europe for the DJs who played there.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor with a low, thick kick and a droning bassline. The percussion pattern keeps changing while the kick stays in."
+      },
+      {
+        "k": "Melody",
+        "v": "Several sequenced lines at once, twisting round each other in minor and Phrygian-type scales that the producers heard as Eastern, each swept through a resonant filter for the squelch."
+      },
+      {
+        "k": "Song structure",
+        "v": "Eight to twelve minutes. Layers are added one by one, the hardest passage comes in the second half, and the track winds down quickly."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Analogue synths (TB-303, SH-101, Juno-106) and samplers; spoken samples from science-fiction films about drugs, aliens and other dimensions."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Open-air parties at Anjuna, Vagator and Arambol, where through the 1980s DJs such as Laurent and Goa Gil played tapes of EBM, new beat and acid house with the vocals edited out. In 1993 the London club nights Megatripolis and Return to the Source took up the sound; Paul Oakenfold's Goa Mix (BBC Radio 1, December 1994) took it to a national audience."
+      }
+    ],
+    "why": "It was written for dancing outdoors from midnight until after sunrise, and for DJs who played from DAT tapes without beat-matching: a track has to build by slow accumulation and stand complete without a mix into the next.",
+    "artists": [
+      "Hallucinogen",
+      "Astral Projection",
+      "Juno Reactor",
+      "Man With No Name",
+      "The Infinity Project"
+    ],
+    "albums": [
+      {
+        "t": "Twisted",
+        "a": "Hallucinogen"
+      },
+      {
+        "t": "Transmissions",
+        "a": "Juno Reactor"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "LSD",
+        "a": "Hallucinogen",
+        "why": "The opener of Twisted (1995) and one of the most played records of the style."
+      },
+      {
+        "t": "Teleport",
+        "a": "Man With No Name",
+        "why": "A 1994 single on Dragonfly, the London label Youth started for this music."
+      },
+      {
+        "t": "Mahadeva",
+        "a": "Astral Projection"
+      }
+    ],
+    "tempo": "130–150 BPM",
+    "tempoNote": "Some tracks run as slow as 110 or as fast as 160."
+  },
+  {
+    "id": "psytrance",
+    "name": "Psytrance",
+    "fam": "electronic",
+    "year": 1998,
+    "role": "branch",
+    "yOff": 540,
+    "aka": "Psychedelic Trance · Psy-Trance",
+    "def": "What Goa trance became in the late 1990s, away from Goa: the stacked melodies are cut back and the weight moves to a short, hard kick and a bassline that fills the three sixteenth notes after it, with synthetic effects that never stop mutating on top. It has since divided into full-on, progressive, dark and forest styles.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A kick on every beat and a rolling bass in the gaps, often on one note for minutes at a time."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Squelches, zaps and stretched voices that change from bar to bar. There are fewer melodic layers than in Goa trance; full-on keeps a lead melody for the breakdown and the climax."
+      },
+      {
+        "k": "Production",
+        "v": "Made on computers where Goa trance was made on analogue hardware. From about 1998 it took on techno's drier, more minimal sound (X-Dream's Radio), and the kick and bass are tuned and shaped to fit one another."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Outdoor festivals more than clubs: Boom in Portugal, first held in 1997, is the best known. Israel has the largest home scene (Infected Mushroom, Astrix, Vini Vici)."
+      }
+    ],
+    "why": "With the melodies stripped back, the kick and bass carry the track, so producers made that pair as tight and as loud as they could and treated everything above it as sound design.",
+    "artists": [
+      "Infected Mushroom",
+      "Astrix",
+      "X-Dream",
+      "GMS",
+      "Vini Vici"
+    ],
+    "albums": [
+      {
+        "t": "Radio",
+        "a": "X-Dream"
+      },
+      {
+        "t": "Classical Mushroom",
+        "a": "Infected Mushroom"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Bust a Move",
+        "a": "Infected Mushroom"
+      },
+      {
+        "t": "Eye to Eye",
+        "a": "Astrix"
+      },
+      {
+        "t": "Free Tibet (Vini Vici Remix)",
+        "a": "Hilight Tribe",
+        "why": "The 2016 remix that carried psytrance into mainstream trance and festival sets."
+      }
+    ],
+    "tempo": "138–150 BPM",
+    "tempoNote": "Progressive psytrance sits lower, around 130–140; dark and forest styles start at about 150."
+  },
+  {
+    "id": "psybient",
+    "name": "Psybient",
+    "fam": "electronic",
+    "fam2": "jazz",
+    "year": 1998,
+    "role": "hybrid",
+    "yOff": 656,
+    "aka": "Psychill · Psydub · Psychedelic Ambient",
+    "def": "The slow side of the Goa and psytrance world: little or no dance beat, dub bass and long evolving pads, with the same squelching synths and sampled voices as the dance tracks and instruments borrowed from many traditions. It began as the chill-out track that closed a Goa trance album.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Anything from no beat at all to a slow dub or breakbeat pulse."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Layered pads, deep delay and reverb, resonant filter sweeps; flute, hand drums and voices treated until they smear."
+      },
+      {
+        "k": "Song structure",
+        "v": "Long tracks that run into one another, so that an album plays as a single trip."
+      },
+      {
+        "k": "Scene / context",
+        "v": "The chill-out area of psytrance festivals. Early albums came out on Twisted, the label of Hallucinogen's Simon Posford (Shpongle, Ott's Blumenkraft), and on Ultimae (Carbon Based Lifeforms' Hydroponic Garden)."
+      }
+    ],
+    "why": "Dancers at an all-night party need somewhere to come down, and the producers of the dance tracks made music for it with the same machines and the same taste for strange sound.",
+    "artists": [
+      "Shpongle",
+      "Ott",
+      "Carbon Based Lifeforms",
+      "Entheogenic",
+      "Bluetech"
+    ],
+    "albums": [
+      {
+        "t": "Are You Shpongled?",
+        "a": "Shpongle"
+      },
+      {
+        "t": "Blumenkraft",
+        "a": "Ott"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Divine Moments of Truth",
+        "a": "Shpongle"
+      },
+      {
+        "t": "The Queen of All Everything",
+        "a": "Ott"
+      },
+      {
+        "t": "Photosynthesis",
+        "a": "Carbon Based Lifeforms"
+      }
+    ],
+    "tempo": "70–110 BPM",
+    "tempoNote": "Often beatless for long stretches."
   }
 ]
