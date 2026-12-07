@@ -6809,5 +6809,110 @@
     "rel": "scene",
     "strength": 0.45,
     "note": "One label housed both: DJ Hell's Gigolo released The Hacker and David Carretta alongside Terence Fixmer's Muscle Machine."
+  },
+  {
+    "from": "industrial",
+    "to": "electroindustrial",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Skinny Puppy started from Throbbing Gristle and Cabaret Voltaire: the tape samples and the dread stayed, and a beat went under them."
+  },
+  {
+    "from": "ebm",
+    "to": "electroindustrial",
+    "rel": "stylistic",
+    "strength": 0.65,
+    "note": "The sequenced bass and drum-machine grid are EBM's; electro-industrial piles samples, effects and distortion on top."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "industrialrock",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Trent Reznor said the first version of Nine Inch Nails' 'Down in It' was his copy of Skinny Puppy's 'Dig It'."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "futurepop",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "VNV Nation, Covenant and Apoptygma Berzerk began as electro-industrial acts; futurepop is that music with the distortion taken out."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "aggrotech",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Aggrotech is 1990s dark electro made harder and faster: the distortion and horror samples, set to a club kick."
+  },
+  {
+    "from": "electroindustrial",
+    "to": "industrialmetal",
+    "rel": "production",
+    "strength": 0.4,
+    "note": "Rhys Fulber of Front Line Assembly remixed Fear Factory and supplied the programming and keyboards on Demanufacture."
+  },
+  {
+    "from": "trance",
+    "to": "aggrotech",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "The lead sounds and arpeggios come from late-1990s trance, as futurepop's do."
+  },
+  {
+    "from": "aggrotech",
+    "to": "futurepop",
+    "rel": "scene",
+    "strength": 0.45,
+    "note": "Two halves of one club night around 2000: Dependent released both Suicide Commando's Mindstrip and VNV Nation's Empires."
+  },
+  {
+    "from": "industrial",
+    "to": "industrialmetal",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "In 1988 Ministry and Godflesh kept industrial's drum machines, samples and repetition and put metal guitars on top."
+  },
+  {
+    "from": "thrash",
+    "to": "industrialmetal",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "The fast, palm-muted riffing of Ministry's The Land of Rape and Honey is thrash played to a machine."
+  },
+  {
+    "from": "ebm",
+    "to": "industrialmetal",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Ministry came to metal from EBM, and Die Krupps added metal guitars to their sequencers on I (1992)."
+  },
+  {
+    "from": "postpunk",
+    "to": "industrialmetal",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Killing Joke's 1980 debut set heavy guitar over a rigid, repeating rhythm: the precursor usually cited for industrial metal."
+  },
+  {
+    "from": "industrialmetal",
+    "to": "ndh",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Neue Deutsche Härte is industrial metal simplified to a dance tempo and sung in German."
+  },
+  {
+    "from": "ebm",
+    "to": "ndh",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Oomph! were an EBM band on their 1992 debut, and the four-on-the-floor kick under the riffs is what Rammstein called Tanzmetall."
+  },
+  {
+    "from": "industrialmetal",
+    "to": "postmetal",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Godflesh's slow, repeating weight is a source Neurosis and Isis both named; Isis covered 'Streetcleaner' in 2000."
   }
 ]

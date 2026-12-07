@@ -543,7 +543,7 @@
     "fam": "gaze",
     "year": 1980,
     "role": "branch",
-    "yOff": 10,
+    "yOff": 76,
     "def": "The French cousin of post-punk — cheap synths, drum machines and detached, minor-key vocals delivering an icy, minimal chill.",
     "traits": [
       {
@@ -1226,7 +1226,7 @@
     "fam2": "electronic",
     "year": 1981,
     "role": "hybrid",
-    "yOff": 320,
+    "yOff": 344,
     "aka": "Electronic Body Music · Körpermusik · Industrial Dance",
     "def": "Electronic body music: one repeating sequencer bassline over a hard disco kick or rock backbeat, with shouted, command-like vocals. Industrial's machines and punk's attack, cut down to what moves a dancefloor.",
     "traits": [
@@ -1407,5 +1407,133 @@
       }
     ],
     "tempo": "120–140 BPM"
+  },
+  {
+    "id": "electroindustrial",
+    "name": "Electro-Industrial",
+    "fam": "gaze",
+    "fam2": "electronic",
+    "year": 1984,
+    "role": "branch",
+    "yOff": 212,
+    "aka": "Dark Electro",
+    "def": "Industrial dance music made dense and dark: stacked sequencers, film and news samples and distorted or processed vocals over drum-machine beats. Where EBM is spare and clean, this is layered and murky.",
+    "traits": [
+      {
+        "k": "Texture / timbre",
+        "v": "Layered synths and samplers: horror-film dialogue, news tape and metallic percussion under heavy reverb and delay."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Growled, whispered or run through distortion and pitch effects, used as texture as much as lead."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Drum machines from a mid-tempo lurch to club pace, less tied to a single bass sequence than EBM."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Vancouver and Nettwerk (Skinny Puppy, Front Line Assembly), then the German dark electro of yelworC and :wumpscut: in the early 1990s."
+      }
+    ],
+    "why": "It turns EBM's sequencers and drum machines back toward industrial's unease, trading the clean line for density, distortion and sampling.",
+    "artists": [
+      "Skinny Puppy",
+      "Front Line Assembly",
+      ":wumpscut:",
+      "Leæther Strip",
+      "yelworC"
+    ],
+    "albums": [
+      {
+        "t": "Bites",
+        "a": "Skinny Puppy"
+      },
+      {
+        "t": "Tactical Neural Implant",
+        "a": "Front Line Assembly"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Assimilate",
+        "a": "Skinny Puppy",
+        "why": "From Bites (1985), the group's first club hit: a sequenced beat under Nivek Ogre's processed growl."
+      },
+      {
+        "t": "Mindphaser",
+        "a": "Front Line Assembly",
+        "why": "The 1992 single from Tactical Neural Implant: the layered, cinematic form."
+      },
+      {
+        "t": "Soylent Green",
+        "a": ":wumpscut:"
+      }
+    ],
+    "tempo": "90–140 BPM",
+    "tempoNote": "From Skinny Puppy's mid-tempo lurch to club tracks at techno pace."
+  },
+  {
+    "id": "aggrotech",
+    "name": "Aggrotech",
+    "fam": "gaze",
+    "fam2": "electronic",
+    "year": 1997,
+    "role": "branch",
+    "yOff": 22,
+    "aka": "Hellektro · Harsh EBM",
+    "def": "Electro-industrial pushed to club extremes: a hard four-on-the-floor kick, trance-style synth leads and screamed vocals distorted until they are close to noise.",
+    "traits": [
+      {
+        "k": "Vocal approach",
+        "v": "Shrieked or growled through heavy distortion and pitch-shifting."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "A straight, pounding club kick over a rolling sequenced bass."
+      },
+      {
+        "k": "Melody",
+        "v": "Minor-key leads and arpeggios in the manner of trance, set against the distortion."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Belgium, Mexico and Germany from the late 1990s; Out of Line, Dependent and Metropolis; the harsh half of a 2000s goth-club night, with futurepop as the other."
+      }
+    ],
+    "why": "It keeps electro-industrial's distortion and horror imagery and swaps the layered murk for a straight kick and trance leads.",
+    "artists": [
+      "Suicide Commando",
+      "Hocico",
+      "Combichrist",
+      "Agonoize",
+      "Grendel"
+    ],
+    "albums": [
+      {
+        "t": "Mindstrip",
+        "a": "Suicide Commando"
+      },
+      {
+        "t": "Everybody Hates You",
+        "a": "Combichrist"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Hellraiser",
+        "a": "Suicide Commando",
+        "why": "The single from Mindstrip (2000), the album usually named as the genre's model."
+      },
+      {
+        "t": "Forgotten Tears",
+        "a": "Hocico"
+      },
+      {
+        "t": "This Shit Will Fcuk You Up",
+        "a": "Combichrist"
+      }
+    ],
+    "tempo": "125–150 BPM"
   }
 ]

@@ -555,9 +555,10 @@
     "industrialrock"
   ],
   "Ministry": [
-    "industrial",
+    "industrialmetal",
     "industrialrock",
-    "ebm"
+    "ebm",
+    "industrial"
   ],
   "The Stone Roses": [
     "madchester",
@@ -2027,7 +2028,8 @@
     "newwave"
   ],
   "KMFDM": [
-    "industrialrock"
+    "industrialrock",
+    "industrialmetal"
   ],
   "The Postal Service": [
     "indietronica"
@@ -4219,6 +4221,7 @@
   ],
   "Die Krupps": [
     "ebm",
+    "industrialmetal",
     "industrialrock",
     "industrial"
   ],
@@ -4265,30 +4268,40 @@
     "newbeat"
   ],
   "Skinny Puppy": [
+    "electroindustrial",
     "industrial"
   ],
   "Front Line Assembly": [
+    "electroindustrial",
     "ebm",
     "industrial"
   ],
   ":wumpscut:": [
+    "electroindustrial",
     "industrial"
   ],
   "Wumpscut": [
+    "electroindustrial",
     "industrial"
   ],
   "Leæther Strip": [
+    "electroindustrial",
     "ebm",
     "industrial"
   ],
   "Suicide Commando": [
+    "aggrotech",
+    "electroindustrial",
     "industrial"
   ],
   "Hocico": [
+    "aggrotech",
+    "electroindustrial",
     "industrial"
   ],
   "Combichrist": [
-    "industrial",
+    "aggrotech",
+    "electroindustrial",
     "ebm"
   ],
   "Lords of Acid": [
@@ -4351,6 +4364,7 @@
   ],
   "Youth Code": [
     "ebmrevival",
+    "electroindustrial",
     "industrial"
   ],
   "Jäger 90": [
@@ -4377,5 +4391,122 @@
   "David Carretta": [
     "ebmrevival",
     "electroclash"
+  ],
+  "yelworC": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Numb": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Haujobb": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Velvet Acid Christ": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Mentallo & the Fixer": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Download": [
+    "electroindustrial",
+    "industrial"
+  ],
+  "Agonoize": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Grendel": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Psyclon Nine": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Tactical Sekt": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "God Module": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Nachtmahr": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Amduscia": [
+    "aggrotech",
+    "electroindustrial"
+  ],
+  "Godflesh": [
+    "industrialmetal",
+    "industrial"
+  ],
+  "Fear Factory": [
+    "industrialmetal"
+  ],
+  "Pitchshifter": [
+    "industrialmetal"
+  ],
+  "Static-X": [
+    "industrialmetal"
+  ],
+  "White Zombie": [
+    "industrialmetal"
+  ],
+  "Rob Zombie": [
+    "industrialmetal"
+  ],
+  "Strapping Young Lad": [
+    "industrialmetal"
+  ],
+  "Nailbomb": [
+    "industrialmetal"
+  ],
+  "Marilyn Manson": [
+    "industrialrock",
+    "industrialmetal"
+  ],
+  "Killing Joke": [
+    "postpunk",
+    "industrialmetal"
+  ],
+  "Rammstein": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Oomph!": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Megaherz": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Eisbrecher": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Stahlmann": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Ostfront": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Heldmaschine": [
+    "ndh",
+    "industrialmetal"
+  ],
+  "Lindemann": [
+    "ndh",
+    "industrialmetal"
   ]
 }
