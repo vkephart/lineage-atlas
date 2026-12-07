@@ -59,7 +59,8 @@ npm run build        # validate + typecheck + production build into dist/
 3. **Wire it in** with edges in `data/edges.json`. Every genre needs at least one edge, and anything after 1900
    should have a predecessor. `rel` is one of `origin` (direct historical descent), `stylistic`, `production`,
    `scene` (adjacency, not descent), `revival` (descent too: it runs from the revived genre to the one reviving it
-   and can be a genre's trunk), `bridge` (cross-family link). `strength` is 0.3–0.9.
+   and can be a genre's trunk), `bridge` (cross-family link). `strength` is normally 0.3–0.9
+   (a handful in the data sit at 0.25 or 0.95; the validator accepts anything above 0 up to 1).
    Never add a second edge with the same `from`/`to`; edit the existing one instead.
 4. **Index the artists** in `data/artist-index.json` (specific genre first, then parents/roll-ups), including
    well-known acts whose micro-genre is not a node.
@@ -101,9 +102,6 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   brightens and its glow swells. The role shows in the make: foundational adds a halo ring, a hybrid blends its two
   families, a revival is a dashed shell, a rising genre carries a pulsing ring. The legend key must match. The
   owner rejected both flat discs ("very basic") and opaque glossy balls ("janky"); keep the restraint.
-- A genre's panel lists its `origin`, `stylistic`, `production` and `revival` links under Predecessors and Descendants,
-  strongest first (equal strengths in the order of `data/edges.json`), each as a row whose label opens the link and its
-  note; `scene` and `bridge` links stand apart under Cross-scene connections as cards that print the note.
 - Each genre's strongest parent link (the trunk) is drawn at rest so the lineage reads without selecting anything;
   every other edge stays a faint trace until a selection, hover, journey or focus lights it. A resting trunk is a
   guide: it thins and fades as you zoom in (`restFade` in `drawEdges`), so close up the discs and names are not
@@ -211,6 +209,11 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   the room the phone rules keep for the indicator is given back (`--sb`, which every bottom offset uses in place of
   `env(safe-area-inset-bottom)`). No emulator or desktop WebKit has this mode: a change to it, or to how the root
   is sized, can only be confirmed on the phone.
+- A genre's panel lists its `origin`, `stylistic`, `production` and `revival` links under Predecessors and Descendants,
+  strongest first (equal strengths in the order of `data/edges.json`), each as a row whose label opens the link and its
+  note; `scene` and `bridge` links stand apart under Cross-scene connections as cards that print the note. The first
+  Predecessors row is the strongest link, which is not always the trunk: the trunk prefers an `origin` link, then one
+  from the genre's own family (Synthwave lists Synth Pop, 85%, first; its trunk comes from Italo Disco).
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
   genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
   simple pattern, and render it with a short and a long genre name before adding it.
