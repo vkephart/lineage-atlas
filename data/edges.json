@@ -7012,5 +7012,19 @@
     "rel": "stylistic",
     "strength": 0.3,
     "note": "Tego Calderón's 'El Abayarde' (2002) set bomba interludes among its dembow tracks and rapped for Loíza; later bands such as La Tribu de Abrante play the two together."
+  },
+  {
+    "from": "plena",
+    "to": "bomba",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "Two musics, one phrase: 'bomba y plena' are played by the same families and groups, and Cortijo's combo recorded both. Bomba is the older by centuries and was one of plena's sources; plena reached records first."
+  },
+  {
+    "from": "plena",
+    "to": "salsa",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Mon Rivera's plena band of the early 1960s was fronted by trombones, a sound Willie Colón took for his own; the two made 'There Goes the Neighborhood' in 1975, and Cortijo's plenas stayed in the salsa songbook."
   }
 ]

@@ -2981,7 +2981,8 @@
   "Bad Bunny": [
     "reggaeton",
     "hiphop",
-    "salsa"
+    "salsa",
+    "plena"
   ],
   "J Balvin": [
     "reggaeton"
@@ -4641,18 +4642,22 @@
   ],
   "Cortijo y su Combo": [
     "bomba",
+    "plena",
     "salsa"
   ],
   "Rafael Cortijo": [
     "bomba",
+    "plena",
     "salsa"
   ],
   "Ismael Rivera": [
     "salsa",
-    "bomba"
+    "bomba",
+    "plena"
   ],
   "Rafael Cepeda": [
-    "bomba"
+    "bomba",
+    "plena"
   ],
   "Hermanos Ayala": [
     "bomba"
@@ -4661,7 +4666,8 @@
     "bomba"
   ],
   "Los Pleneros de la 21": [
-    "bomba"
+    "bomba",
+    "plena"
   ],
   "La Tribu de Abrante": [
     "bomba",
@@ -4670,5 +4676,18 @@
   "El Gran Combo de Puerto Rico": [
     "salsa",
     "bomba"
+  ],
+  "Canario y su Grupo": [
+    "plena"
+  ],
+  "Mon Rivera": [
+    "plena",
+    "salsa"
+  ],
+  "Plena Libre": [
+    "plena"
+  ],
+  "Los Pleneros de la Cresta": [
+    "plena"
   ]
 }

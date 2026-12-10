@@ -2188,5 +2188,68 @@
         "why": "A reggaeton track, not a bomba: on 'El Abayarde' (2002) a bomba interlude leads into it, and it is named for the town most identified with the drums."
       }
     ]
+  },
+  {
+    "id": "plena",
+    "name": "Plena",
+    "fam": "global",
+    "year": 1929,
+    "role": "foundational",
+    "yOff": -200,
+    "aka": "Plena Puertorriqueña · El Periódico Cantado",
+    "def": "Puerto Rico's sung newspaper: topical verses and a refrain anyone can join, over hand-held frame drums and a scraped güiro. It came out of the working-class barrios of Ponce around 1900 and moves easily between the street corner and the dance band.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Three panderos of different sizes, held in one hand and struck with the other, interlock: the seguidor keeps the low pulse, the punteador answers in the middle and the smallest, the requinto, improvises on top. A güiro scrapes steady time under them."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "A lead singer gives the verse and everyone present sings the refrain, which is short enough to learn at first hearing."
+      },
+      {
+        "k": "Song structure",
+        "v": "Verse and refrain in alternation, about something that happened: a hurricane, a strike, a crime, a neighbour's scandal. That is the 'periódico cantado', the sung newspaper."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Ponce around 1900, in the barrios of San Antón and La Joya del Castillo, among workers who included migrants from the English-speaking islands; bomba was one of its sources. Puerto Ricans in New York put it on record: accounts place the first sides in 1926–27, and Canario y su Grupo's Victor sessions of 1929 are the first firmly dated. Cortijo's combo and Mon Rivera's trombones took it to the dance floor, and Bad Bunny's 'CAFé CON RON' with Los Pleneros de la Cresta (2025) to pop."
+      }
+    ],
+    "why": "Drums you can carry in one hand and a tune simple enough to hold any words made a music for telling a neighbourhood its own news.",
+    "artists": [
+      "Canario y su Grupo",
+      "Cortijo y su Combo",
+      "Mon Rivera",
+      "Plena Libre",
+      "Los Pleneros de la Cresta"
+    ],
+    "albums": [
+      {
+        "t": "Que gente averiguá",
+        "a": "Mon Rivera"
+      },
+      {
+        "t": "There Goes the Neighborhood",
+        "a": "Willie Colón & Mon Rivera"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Cortaron a Elena",
+        "a": "Canario y su Grupo",
+        "why": "A stabbing reported in a refrain: they cut Elena and took her to hospital."
+      },
+      {
+        "t": "El Bombón de Elena",
+        "a": "Cortijo y su Combo",
+        "why": "Rafael Cepeda's plena, the combo's first single for Seeco in 1955, with Ismael Rivera singing."
+      },
+      {
+        "t": "CAFé CON RON",
+        "a": "Bad Bunny & Los Pleneros de la Cresta",
+        "why": "Panderos and a street chorus on 'DeBÍ TiRAR MáS FOToS' (2025)."
+      }
+    ]
   }
 ]
