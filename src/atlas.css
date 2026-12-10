@@ -46,6 +46,9 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 .gx-side .gx-slider:not(.gx-slider-min){width:clamp(360px, calc(100vw - 770px), 640px) !important;}
 /* --tlh is the height of the year slider: open (107px), or shut to its one-line bar (44px, set inline), which is how
    it starts. What stands on it or above its row (on a phone the legend and the zoom buttons) is placed from --tlh. */
+/* Shut, the bar is centred, but never nearer the standing legend (it ends at 256px) than 12px: on a tablet held
+   upright the centred bar touched it. With the side panel open the rule above places it, as it does the slider. */
+@media (min-width:721px){ .gx-slider-min{left:max(50%, 428px) !important;} }
 .gx-root{--tlh:107px;}
 .gx-root.gx-tl-min{--tlh:44px;}
 
