@@ -2125,5 +2125,131 @@
       }
     ],
     "tempo": "120–140 BPM"
+  },
+  {
+    "id": "bomba",
+    "name": "Bomba",
+    "fam": "global",
+    "year": 1955,
+    "role": "foundational",
+    "yOff": 130,
+    "aka": "Bomba Puertorriqueña · Baile de Bomba",
+    "def": "Puerto Rico's oldest Afro-Caribbean music: barrel drums, one maraca and a pair of sticks under a lead singer answered by a chorus, played for a dancer who steps into the circle alone. The dancer's moves are the score, and the lead drummer has to mark each one as it happens.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A family of named rhythms rather than one beat: sicá and holandés in duple time, yubá in 6/8, Loíza's fast seis corrido. One or more low barrels (buleadores) hold the pattern, the cuá sticks tick it out on a drum's side, and the high barrel (primo or subidor) improvises against it."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Call and response with no chord instrument: a lead voice improvises short verses and the chorus returns one fixed line. In the south of the island the singers are women."
+      },
+      {
+        "k": "Song structure",
+        "v": "Open-ended. A dancer salutes the primo and throws piquetes, improvised steps and skirt or shoulder accents, and the drummer answers each with a stroke; the drummer follows the dancer, not the dancer the drum. The song lasts as long as dancers keep coming."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Made by enslaved Africans and their descendants on the coastal sugar plantations; a French visitor described it in 1797. Loíza, Santurce, Mayagüez, Ponce and Guayama keep distinct styles, handed down in families such as the Cepedas and the Ayalas. It is dated here to its first commercial records: from 1955 Cortijo y su Combo, with Ismael Rivera singing, scored its rhythms for a dance band on Seeco."
+      }
+    ],
+    "why": "The drum takes its cues from a body rather than from a written part, so the music is a duel in real time; set for horns and piano, its patterns gave Puerto Rican dance bands a beat that was not Cuban.",
+    "artists": [
+      "Cortijo y su Combo",
+      "Rafael Cepeda",
+      "Hermanos Ayala",
+      "Paracumbé",
+      "Los Pleneros de la 21"
+    ],
+    "albums": [
+      {
+        "t": "¡Saoco! The Bomba and Plena Explosion in Puerto Rico 1954–1966",
+        "a": "Various Artists"
+      },
+      {
+        "t": "Para Todos Ustedes",
+        "a": "Los Pleneros de la 21"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Maquinolandera",
+        "a": "Cortijo y su Combo",
+        "why": "Written by Margarita Rivera, Ismael Rivera's mother, and sung by him: the barrel drums' patterns moved onto congas, timbales and horns."
+      },
+      {
+        "t": "Semillero",
+        "a": "Los Pleneros de la 21",
+        "why": "Seven minutes of yubá, the 6/8 rhythm, on barrels, cuá, maraca and voices alone."
+      },
+      {
+        "t": "Loíza",
+        "a": "Tego Calderón",
+        "why": "A reggaeton track, not a bomba: on 'El Abayarde' (2002) a bomba interlude leads into it, and it is named for the town most identified with the drums."
+      }
+    ]
+  },
+  {
+    "id": "plena",
+    "name": "Plena",
+    "fam": "global",
+    "year": 1929,
+    "role": "foundational",
+    "yOff": -200,
+    "aka": "Plena Puertorriqueña · El Periódico Cantado",
+    "def": "Puerto Rico's sung newspaper: topical verses and a refrain anyone can join, over hand-held frame drums and a scraped güiro. It came out of the working-class barrios of Ponce around 1900 and moves easily between the street corner and the dance band.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Three panderos of different sizes, held in one hand and struck with the other, interlock: the seguidor keeps the low pulse, the punteador answers in the middle and the smallest, the requinto, improvises on top. A güiro scrapes steady time under them."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "A lead singer gives the verse and everyone present sings the refrain, which is short enough to learn at first hearing."
+      },
+      {
+        "k": "Song structure",
+        "v": "Verse and refrain in alternation, about something that happened: a hurricane, a strike, a crime, a neighbour's scandal. That is the 'periódico cantado', the sung newspaper."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Ponce around 1900, in the barrios of San Antón and La Joya del Castillo, among workers who included migrants from the English-speaking islands; bomba was one of its sources. Puerto Ricans in New York put it on record: accounts place the first sides in 1926–27, and Canario y su Grupo's Victor sessions of 1929 are the first firmly dated. Cortijo's combo and Mon Rivera's trombones took it to the dance floor, and Bad Bunny's 'CAFé CON RON' with Los Pleneros de la Cresta (2025) to pop."
+      }
+    ],
+    "why": "Drums you can carry in one hand and a tune simple enough to hold any words made a music for telling a neighbourhood its own news.",
+    "artists": [
+      "Canario y su Grupo",
+      "Cortijo y su Combo",
+      "Mon Rivera",
+      "Plena Libre",
+      "Los Pleneros de la Cresta"
+    ],
+    "albums": [
+      {
+        "t": "Que gente averiguá",
+        "a": "Mon Rivera"
+      },
+      {
+        "t": "There Goes the Neighborhood",
+        "a": "Willie Colón & Mon Rivera"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Temporal",
+        "a": "Canario y su Grupo",
+        "why": "Cut for Victor in New York on 22 April 1929, among the first firmly dated plena records."
+      },
+      {
+        "t": "El Bombón de Elena",
+        "a": "Cortijo y su Combo",
+        "why": "Rafael Cepeda's plena, the combo's first single for Seeco in 1955, with Ismael Rivera singing."
+      },
+      {
+        "t": "CAFé CON RON",
+        "a": "Bad Bunny & Los Pleneros de la Cresta",
+        "why": "Panderos and a street chorus on 'DeBÍ TiRAR MáS FOToS' (2025)."
+      }
+    ]
   }
 ]
