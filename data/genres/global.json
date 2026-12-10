@@ -2187,7 +2187,9 @@
         "a": "Tego Calderón",
         "why": "A reggaeton track, not a bomba: on 'El Abayarde' (2002) a bomba interlude leads into it, and it is named for the town most identified with the drums."
       }
-    ]
+    ],
+    "tempo": "90–160 BPM",
+    "tempoNote": "The two-beat rhythms: sicá about 90–110, holandés and seis corrido about 115–140, and Hermanos Ayala's Loíza recordings reach about 160. Yubá is in 6/8: its six-stroke cycle comes round about 50–85 times a minute."
   },
   {
     "id": "plena",
@@ -2250,6 +2252,8 @@
         "a": "Bad Bunny & Los Pleneros de la Cresta",
         "why": "Panderos and a street chorus on 'DeBÍ TiRAR MáS FOToS' (2025)."
       }
-    ]
+    ],
+    "tempo": "105–140 BPM",
+    "tempoNote": "Most recordings sit around 105–135; some by Los Pleneros de la Cresta are slower, in the 90s."
   }
 ]
