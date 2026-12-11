@@ -163,8 +163,8 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   (tiers switch live during the pinch) and discs keep their glass. Flattening the discs or letting names ride the
   zoom and snap back on release was tried and read as jank.
 - A phone lands on the whole map, between the ruler and the bottom controls (`fitView`, which also
-  sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row on the year slider and
-  ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
+  sets the smallest zoom, `kMin`). The legend button and the zoom buttons stand in one row at the bottom (on the year
+  slider while that is open) and ride above a sheet or journey card (`syncPeek` publishes its height as `--peek-h`). Overlays are opaque. Phone
   offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does. At the top the inset is not
   enough: in the home-screen app iOS blurs and dims whatever the page draws in a band reaching about 32pt below it
   (the title's first line and the toolbar's top edge were smeared on the owner's phone), so everything placed from
@@ -176,15 +176,21 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   keyed on it must be tried after a sheet or journey card has been shown, with the legend open (`clearances`
   skips an overlay that reaches into the top 35% of the screen, so that fit is a different one), and on desktop
   after the fit button.
-- The year slider starts shut, as a one-line bar (the play button, the year, the genre count) whose right-hand part
-  opens the full slider; the chevron in the open slider shuts it again (`timeline` in the state, `toggleTimeline`).
-  The owner asked for this on 2026-12-10: open, it covered the map on a phone held sideways, there was no way to put
-  it away, and it "is only really useful once". Play works shut, and a year that has been set stays set and is shown
-  in the bar. Its height is `--tlh` (`src/atlas.css`: 107px open, 44px shut); on a phone the legend and the zoom
-  buttons stand on it and are placed from that, so opening or shutting it changes the room for the map: a map
-  resting at the whole-map fit is fitted again, one the user has moved is left alone. The phone figures in this
-  guide from before that date (460pt between the ruler and the controls, a fit of about 0.09) were measured with
-  the slider open; shut, the owner's phone has 63pt more and its fit is about 0.102 (812pt page) to 0.108 (874pt).
+- The year slider starts shut, and shut it is not on screen: all there is of it is the last of the zoom buttons (a
+  clock), which opens and shuts it; the ✕ in the open slider shuts it too (`timeline` in the state,
+  `toggleTimeline`). The owner asked for this on 2026-12-10: open, it covered the map on a phone held sideways, there
+  was no way to put it away, and it "is only really useful once"; a one-line bar in its place (PR #57) was "still in
+  the way for exploring especially on phone screens". A year that has been set stays set when the slider is shut, and
+  history goes on playing: the button then shows the year in place of the clock, so a map with genres missing says
+  why. The button is not there in a journey or under a phone's sheet, where the slider is not either. On a phone the
+  legend and the five buttons are one row at the bottom of the screen (`--tlb` in `src/atlas.css`), on the slider
+  while it is open: the shut legend is as wide as the buttons leave, and the open legend, which needs 182px for the
+  family names, stands above the row. Opening or shutting the slider changes the room for the map, so a map resting
+  at the whole-map fit is fitted again and one the user has moved is left alone. On a phone held sideways (a wide
+  layout under 520px tall) the buttons stand at the bottom right: from 120px up, five of them reach the header.
+  The phone figures in this guide from before that date (460pt between the ruler and the controls, a fit of about
+  0.09) were measured with the slider open; shut, the owner's phone has 119pt more and the fit is set by the map's
+  width again (about 0.112), with about 45pt to spare under the last row on the 874pt page and 30pt on the 812pt one.
 - A journey step frames the steps so far, and the genre it has reached is always in view (`fitJourney`). Names keep
   their size on screen, so the frame is fitted around them at the size they are drawn at (`nodeExt`), not around a
   margin in map units, and the current genre is kept clear of the header, the card and the zoom buttons whatever

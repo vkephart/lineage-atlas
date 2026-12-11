@@ -40,7 +40,7 @@ interface State {
   svc: string;
   isFs: boolean;
   immersive: boolean;
-  /** the year slider is open; shut, it is a one-line bar (the play button and the year) */
+  /** the year slider is open; shut, it is one button among the zoom buttons */
   timeline: boolean;
   sheetFull: boolean;
 }
@@ -1134,8 +1134,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     });
   }
   resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }, () => { requestAnimationFrame(() => { this.homeView(true); }); }); } // fit once the sheet or journey card is gone: the fit measures what stands at the bottom
-  /** Open the year slider, or shut it to its one-line bar. On a phone the legend and the zoom buttons stand on it, so
-   *  the room for the map changes: a map that was resting at the whole-map fit is fitted again for the new room (the
+  /** Open the year slider, or shut it (it is then only its button among the zoom buttons). On a phone the legend and
+   *  the zoom buttons stand on the open slider, so the room for the map changes: a map that was resting at the whole-map fit is fitted again for the new room (the
    *  settle alone would not do it when the slider opens, since the view is then larger than the new fit). */
   toggleTimeline() {
     const f = this.state.isMobile && !this.overlayUp(this.state) && !this.state.focusFam ? this.fitCalc() : null;
@@ -1631,7 +1631,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         )}
 
         {/* legend */}
-        <div data-ui="" className="gxscroll gx-legend" style={css('position:absolute;left:28px;bottom:28px;z-index:18;max-height:72vh;overflow-y:auto;background:#12110f;border:1px solid rgba(255,255,255,.08);border-radius:13px;width:228px;')}>
+        <div data-ui="" className={'gxscroll gx-legend' + (s.legendOpen ? ' gx-legend-open' : '')} style={css('position:absolute;left:28px;bottom:28px;z-index:18;max-height:72vh;overflow-y:auto;background:#12110f;border:1px solid rgba(255,255,255,.08);border-radius:13px;width:228px;')}>
           <button onClick={() => this.setState((p) => ({ legendOpen: !p.legendOpen } as State))} style={css("display:flex;align-items:center;justify-content:space-between;width:100%;background:none;border:none;color:#e5e2dc;cursor:pointer;padding:13px 15px;font-family:var(--f);")}>
             <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#9a958b;")}>Legend<span className="gx-lf"> &amp; Filter</span></span>
             <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.legendOpen ? 'rotate(0deg)' : 'rotate(180deg)', color: '#9a958b', fontSize: '12px' }}>⌃</span>
@@ -1677,34 +1677,31 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           <button onClick={() => this.zoom(1.25)} className="hv-bg10" aria-label="Zoom in" style={ctrlBtn}>+</button>
           <button onClick={() => this.zoom(1 / 1.25)} className="hv-bg10" aria-label="Zoom out" style={ctrlBtn}>−</button>
           <button onClick={() => this.fitView(true)} className="hv-bg10" aria-label="Fit to screen" style={{ ...ctrlBtn, fontSize: '15px' }}>⤢</button>
+          {/* the year slider's button: shut, this is all there is of the slider. It shows the year while the map is
+              held at one (or history is playing), so a map with genres missing says why. Not in a journey or under a
+              phone's sheet, where the slider is not on screen either. */}
+          {!inJourney && !mobileSheet && (
+            <button onClick={() => this.toggleTimeline()} className="gx-tl-btn hv-bg10" aria-label="Year slider" title="Year slider · play history" aria-pressed={s.timeline} style={{ ...ctrlBtn, display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 0 }}>
+              {s.year < this.maxYear
+                ? <span style={css('font-stretch:75%;font-weight:800;font-size:12.5px;font-variant-numeric:tabular-nums;letter-spacing:0;')}>{this.fmtYear(s.year)}</span>
+                : <svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.2"></circle><path d="M10 5.9V10l2.9 1.9"></path></svg>}
+            </button>
+          )}
         </div>
 
-        {/* time slider: shut by default, a one-line bar that still plays and shows the year (the owner: the open
-            slider "is only really useful once" and there was no way to put it away) */}
-        {!inJourney && (() => {
-          const play = <button onClick={() => this.togglePlay()} className="hv-bg12" style={css("font-family:var(--f);font-size:12.5px;padding:7px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f3f1ee;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:7px;white-space:nowrap;flex:0 0 auto;")}>{s.playing ? '❚❚ Pause' : '▶ Play history'}</button>;
-          const yearTxt = s.year >= this.maxYear ? 'Present' : this.fmtYear(s.year);
-          const chev = <span style={{ display: 'inline-block', transition: 'transform .3s', transform: s.timeline ? 'rotate(0deg)' : 'rotate(180deg)', color: '#9a958b', fontSize: '12px' }}>⌃</span>;
-          if (!s.timeline) return (
-            <div data-ui="" className="gx-slider gx-slider-min" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;height:44px;z-index:18;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:13px;padding:0 4px 0 6px;display:flex;align-items:center;gap:4px;')}>
-              {play}
-              <button onClick={() => this.toggleTimeline()} aria-label="Show the year slider" aria-expanded={false} className="hv-white" style={css("flex:1 1 auto;align-self:stretch;display:flex;align-items:center;justify-content:flex-end;gap:10px;background:none;border:none;cursor:pointer;padding:0 11px 0 12px;font-family:var(--f);white-space:nowrap;")}>
-                <span style={css("font-variant-numeric:tabular-nums;font-size:14px;color:#f6f5f2;")}>{yearTxt}</span>
-                <span className="gx-tl-n" style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#7e786d;")}>{visCount} of {this.GENRES.length} genres</span>
-                {chev}
-              </button>
-            </div>
-          );
-          return (
+        {/* time slider: shut by default, and then not on screen at all: its button stands with the zoom buttons (the
+            owner: the open slider "is only really useful once", and a one-line bar in its place was "still in the
+            way for exploring") */}
+        {!inJourney && s.timeline && (
           <div data-ui="" className="gx-slider" style={css('position:absolute;left:50%;transform:translateX(-50%);bottom:28px;width:min(640px,62vw);z-index:18;background:#141311;border:1px solid rgba(255,255,255,.08);border-radius:15px;padding:14px 22px 16px;')}>
             <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;')}>
-              {play}
+              <button onClick={() => this.togglePlay()} className="hv-bg12" style={css("font-family:var(--f);font-size:12.5px;padding:7px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);color:#f3f1ee;border-radius:8px;cursor:pointer;display:flex;align-items:center;gap:7px;")}>{s.playing ? '❚❚ Pause' : '▶ Play history'}</button>
               <div style={css('display:flex;align-items:center;gap:6px;margin-right:-10px;')}>
                 <div style={css('text-align:right;')}>
-                  <div style={css("font-variant-numeric:tabular-nums;font-size:15px;color:#f6f5f2;")}>{yearTxt}</div>
+                  <div style={css("font-variant-numeric:tabular-nums;font-size:15px;color:#f6f5f2;")}>{s.year >= this.maxYear ? 'Present' : this.fmtYear(s.year)}</div>
                   <div style={css("font-variant-numeric:tabular-nums;font-size:11px;color:#7e786d;")}>{visCount} of {this.GENRES.length} genres</div>
                 </div>
-                <button onClick={() => this.toggleTimeline()} aria-label="Hide the year slider" aria-expanded={true} className="hv-bg06" style={css("width:30px;height:30px;display:flex;align-items:center;justify-content:center;background:none;border:none;border-radius:8px;cursor:pointer;padding:0;")}>{chev}</button>
+                <button onClick={() => this.toggleTimeline()} aria-label="Hide the year slider" className="hv-bg06" style={css("width:30px;height:30px;display:flex;align-items:center;justify-content:center;background:none;border:none;border-radius:8px;cursor:pointer;padding:0;color:#9a958b;font-size:12px;")}>✕</button>
               </div>
             </div>
             <input type="range" className="gxr" min={0} max={1000} value={Math.round(this.posFromYear(s.year) * 1000)} aria-label="Year" onChange={(e) => { clearInterval(this._t); this.setState({ year: this.yearFromPos(+e.target.value / 1000), playing: false }); }} />
@@ -1712,8 +1709,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               {[0, 0.2, 0.4, 0.6, 0.8, 1].map((pp) => <span key={pp}>{pp === 1 ? 'NOW' : this.fmtYear(this.yearFromPos(pp))}</span>)}
             </div>
           </div>
-          );
-        })()}
+        )}
 
         {/* journey card */}
         {inJourney && (() => {

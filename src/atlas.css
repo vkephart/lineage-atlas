@@ -17,7 +17,7 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
    controls, never narrower than 360px. Below ~1130px wide that gap is too small and the slider overlaps the legend,
    as it already did at those widths with no panel open. */
 @media (min-width:721px){ .gx-ctrl,.gx-slider{transition:right .25s cubic-bezier(.22,.61,.36,1),bottom .25s cubic-bezier(.22,.61,.36,1),left .25s cubic-bezier(.22,.61,.36,1),width .25s cubic-bezier(.22,.61,.36,1);} }
-.gx-side .gx-ctrl{right:434px !important;bottom:calc(var(--tlh) + 49px) !important;}
+.gx-side .gx-ctrl{right:434px !important;bottom:156px !important;}
 /* The focus chip and the breadcrumb stand under the ruler, centred on the map (their top is set inline from --rt and
    --rh). They used to stand in the header row at the centre of the screen, where on anything narrower than about
    1500px the toolbar lay over them (the owner's iPad). With the side panel open the map's centre is further left. */
@@ -42,15 +42,23 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 /* ...and there the search results take the map's width under the toolbar (as on a phone): hung from the right of
    a box that narrow they ran off the left edge of the screen */
 .gx-hc3 .gx-srch-dd{position:fixed !important;left:12px !important;right:420px !important;top:64px !important;width:auto !important;}
-.gx-side .gx-slider{left:calc(50vw - 109px) !important;}
-.gx-side .gx-slider:not(.gx-slider-min){width:clamp(360px, calc(100vw - 770px), 640px) !important;}
-/* --tlh is the height of the year slider: open (107px), or shut to its one-line bar (44px, set inline), which is how
-   it starts. What stands on it or above its row (on a phone the legend and the zoom buttons) is placed from --tlh. */
-/* Shut, the bar is centred, but never nearer the standing legend (it ends at 256px) than 12px: on a tablet held
-   upright the centred bar touched it. With the side panel open the rule above places it, as it does the slider. */
-@media (min-width:721px){ .gx-slider-min{left:max(50%, 428px) !important;} }
-.gx-root{--tlh:107px;}
-.gx-root.gx-tl-min{--tlh:44px;}
+.gx-side .gx-slider{left:calc(50vw - 109px) !important;width:clamp(360px, calc(100vw - 770px), 640px) !important;}
+/* The year slider starts shut, and shut it is only its button, the last of the zoom buttons (.gx-tl-min on the root).
+   --tlb is how far above the safe area a phone's row of legend and zoom buttons stands: on the open slider (107px
+   tall, 14px up, 12px between), or at the bottom of the screen when it is shut. */
+/* ...lit while the slider is open. A rule, not inline: taking an inline border-color away again left the button's
+   border in the text colour. */
+.gx-ctrl .gx-tl-btn[aria-pressed="true"]{background:#edebe8 !important;border-color:#edebe8 !important;color:#171614 !important;}
+.gx-root{--tlb:133px;}
+.gx-root.gx-tl-min{--tlb:14px;}
+/* A wide screen that is short (a phone held sideways): five buttons from 120px up reach the header, so the column
+   stands at the bottom, beside the slider. Where the side panel has moved both to the left the buttons stand over
+   the open slider, and there five in a column reach the toolbar (the fullscreen button lay under Reset), so they
+   are set three across. */
+@media (min-width:721px) and (max-height:520px){
+  .gx-root .gx-ctrl{bottom:28px !important;}
+  .gx-side:not(.gx-tl-min) .gx-ctrl{bottom:156px !important;display:grid !important;grid-template-columns:repeat(3, 40px);}
+}
 
 /* perf degrade while a pinch is live: node glows are what blow the iOS tile re-raster budget when the scale changes */
 .gx-perf [data-node] div{box-shadow:none !important;transition:none !important;animation-play-state:paused !important;}
@@ -154,11 +162,14 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-srch-dd{ position:fixed !important; left:12px !important; right:12px !important; top:calc(var(--st) + 50px) !important; width:auto !important; max-height:46vh !important; }
   .gx-paths{ top:calc(var(--st) + 50px) !important; left:12px !important; right:12px !important; width:auto !important; max-height:calc(100dvh - var(--st) - var(--sb) - 80px) !important; }
   .gx-panel{ top:auto !important; bottom:0 !important; left:0 !important; right:0 !important; width:auto !important; height:60vh !important; border-left:none !important; border-top:1px solid rgba(255,255,255,.12) !important; border-radius:20px 20px 0 0 !important; box-shadow:0 -24px 70px rgba(0,0,0,.55) !important; }
-  /* The year slider is --tlh tall (107px open, 44px shut) and sits 14px above the safe area. The legend and the zoom
-     buttons stand on it in one row, so neither covers the map's edge. With a sheet or a journey card up, the buttons ride above that
-     instead (--peek-h is its measured height, see syncPeek) and the legend steps aside. */
-  .gx-legend{ width:min(182px, calc(100vw - 216px)) !important; bottom:calc(var(--sb) + var(--tlh) + 26px) !important; left:12px !important; max-height:calc(100dvh - var(--st) - var(--sb) - var(--tlh) - 143px) !important; }
-  .gx-ctrl{ flex-direction:row !important; right:12px !important; bottom:calc(var(--sb) + var(--tlh) + 26px) !important; }
+  /* The legend and the zoom buttons stand in one row at the bottom of the screen (--tlb above the safe area: on the
+     year slider while that is open), so neither covers the map's edge. The row holds five buttons, so the shut
+     legend is only as wide as the rest (its label loses "& Filter" under 440px), and the open legend, which needs
+     its 182px for the family names, stands above the row instead of in it. With a sheet or a journey card up, the
+     buttons ride above that instead (--peek-h is its measured height, see syncPeek) and the legend steps aside. */
+  .gx-legend{ width:min(182px, calc(100vw - 262px)) !important; bottom:calc(var(--sb) + var(--tlb)) !important; left:12px !important; max-height:calc(100dvh - var(--st) - var(--sb) - var(--tlb) - 117px) !important; }
+  .gx-legend.gx-legend-open{ width:min(182px, calc(100vw - 24px)) !important; bottom:calc(var(--sb) + var(--tlb) + 48px) !important; max-height:calc(100dvh - var(--st) - var(--sb) - var(--tlb) - 165px) !important; }
+  .gx-ctrl{ flex-direction:row !important; right:12px !important; bottom:calc(var(--sb) + var(--tlb)) !important; }
   .gx-sheet .gx-legend, .gx-jour .gx-legend{ display:none !important; }
   .gx-jour .gx-ctrl{ bottom:calc(var(--sb) + var(--peek-h, 200px) + 26px) !important; }
   .gx-legend > button{ white-space:nowrap; }
@@ -180,12 +191,15 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-focus span:nth-child(2){ flex:1 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .gx-crumb{ max-width:calc(100vw - 24px) !important; top:calc(var(--st) + 88px) !important; left:12px !important; transform:none !important; overflow-x:auto; }
 }
+@media (max-width:440px){ .gx-lf{ display:none; } }
 @media (max-width:340px){
   .gx-title-main{ font-size:11px !important; }
   .gx-search input{ width:84px !important; }
   .gx-search input:placeholder-shown{ padding-right:8px !important; } /* room for the whole word; the clear button only comes with a query */
-  .gx-lf{ display:none; }
-  .gx-tl-n{ display:none; } /* the shut year slider: the play button, the year and the chevron are what 296px holds */
+  /* five buttons and the word "Legend" in 296px */
+  .gx-ctrl{ gap:5px !important; } .gx-ctrl button{ width:34px !important; height:34px !important; }
+  .gx-legend{ width:calc(100vw - 226px) !important; } .gx-legend > button{ padding:10px 10px !important; }
+  .gx-legend.gx-legend-open > button{ padding:13px 15px !important; }
 }
 .gx-immersive .gx-top, .gx-immersive .gx-title-wrap, .gx-immersive .gx-legend, .gx-immersive .gx-crumb{ display:none !important; }
 .gx-immersive.gx-root{ --rt:calc(var(--st) + 8px); }
