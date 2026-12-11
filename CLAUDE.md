@@ -176,6 +176,15 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   keyed on it must be tried after a sheet or journey card has been shown, with the legend open (`clearances`
   skips an overlay that reaches into the top 35% of the screen, so that fit is a different one), and on desktop
   after the fit button.
+- The year slider starts shut, as a one-line bar (the play button, the year, the genre count) whose right-hand part
+  opens the full slider; the chevron in the open slider shuts it again (`timeline` in the state, `toggleTimeline`).
+  The owner asked for this on 2026-12-10: open, it covered the map on a phone held sideways, there was no way to put
+  it away, and it "is only really useful once". Play works shut, and a year that has been set stays set and is shown
+  in the bar. Its height is `--tlh` (`src/atlas.css`: 107px open, 44px shut); on a phone the legend and the zoom
+  buttons stand on it and are placed from that, so opening or shutting it changes the room for the map: a map
+  resting at the whole-map fit is fitted again, one the user has moved is left alone. The phone figures in this
+  guide from before that date (460pt between the ruler and the controls, a fit of about 0.09) were measured with
+  the slider open; shut, the owner's phone has 63pt more and its fit is about 0.102 (812pt page) to 0.108 (874pt).
 - A journey step frames the steps so far, and the genre it has reached is always in view (`fitJourney`). Names keep
   their size on screen, so the frame is fitted around them at the size they are drawn at (`nodeExt`), not around a
   margin in map units, and the current genre is kept clear of the header, the card and the zoom buttons whatever
