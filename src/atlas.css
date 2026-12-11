@@ -52,10 +52,12 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 .gx-root{--tlb:133px;}
 .gx-root.gx-tl-min{--tlb:14px;}
 /* A wide screen that is short (a phone held sideways): five buttons from 120px up reach the header, so the column
-   stands at the bottom, beside the slider, and over it only where the side panel has moved both to the left. */
+   stands at the bottom, beside the slider. Where the side panel has moved both to the left the buttons stand over
+   the open slider, and there five in a column reach the toolbar (the fullscreen button lay under Reset), so they
+   are set three across. */
 @media (min-width:721px) and (max-height:520px){
   .gx-root .gx-ctrl{bottom:28px !important;}
-  .gx-side:not(.gx-tl-min) .gx-ctrl{bottom:156px !important;}
+  .gx-side:not(.gx-tl-min) .gx-ctrl{bottom:156px !important;display:grid !important;grid-template-columns:repeat(3, 40px);}
 }
 
 /* perf degrade while a pinch is live: node glows are what blow the iOS tile re-raster budget when the scale changes */
