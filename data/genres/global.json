@@ -2255,5 +2255,129 @@
     ],
     "tempo": "105–140 BPM",
     "tempoNote": "Most recordings sit around 105–135; some by Los Pleneros de la Cresta are slower, in the 90s."
+  },
+  {
+    "id": "chanson",
+    "name": "Chanson",
+    "fam": "global",
+    "year": 1935,
+    "role": "foundational",
+    "yOff": -60,
+    "aka": "Chanson Française · Chanson Réaliste · Chanson à Texte",
+    "def": "French-language song built around its text: the melody follows the rhythm of spoken French, and the singer plays the lyric as a scene. It runs from the realist singers of the Paris cabarets to the poet-songwriters of the 1950s and 60s.",
+    "traits": [
+      {
+        "k": "Vocal approach",
+        "v": "Close, spoken-sung and acted; consonants and phrasing carry as much as pitch."
+      },
+      {
+        "k": "Song structure",
+        "v": "Strophic verses that advance a story or portrait, often building in intensity to the last one."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Accordion and small orchestra in the realist years; solo guitar (Brassens), piano (Barbara) or full orchestra (Brel) after the war."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Montmartre cabarets and cafés-concerts from the 1880s, then music halls such as the Olympia and the small Left Bank clubs."
+      }
+    ],
+    "why": "Cabaret rooms put the singer within arm's reach of the audience, so the words had to land first and the music was written to carry them.",
+    "artists": [
+      "Édith Piaf",
+      "Charles Trenet",
+      "Georges Brassens",
+      "Jacques Brel",
+      "Barbara"
+    ],
+    "albums": [
+      {
+        "t": "Du chant à la une !...",
+        "a": "Serge Gainsbourg"
+      },
+      {
+        "t": "L'Aigle noir",
+        "a": "Barbara"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Ne me quitte pas",
+        "a": "Jacques Brel",
+        "why": "A plea delivered almost at speaking level, with the arrangement kept out of its way."
+      },
+      {
+        "t": "Les Copains d'abord",
+        "a": "Georges Brassens",
+        "why": "Voice, guitar and bass: dense wordplay over a light swing."
+      },
+      {
+        "t": "L'Aigle noir",
+        "a": "Barbara",
+        "why": "A piano ballad that grows verse by verse into full orchestra."
+      }
+    ],
+    "tempo": "60–180 BPM",
+    "tempoNote": "Wide range: rubato ballads to fast waltzes. Tempo follows the text."
+  },
+  {
+    "id": "yeye",
+    "name": "Yé-yé",
+    "fam": "global",
+    "fam2": "rock",
+    "year": 1962,
+    "role": "hybrid",
+    "yOff": 30,
+    "aka": "Yéyé · French 60s Pop",
+    "def": "French teen pop of the 1960s: rock and roll and beat-group rhythm under short, catchy French-language songs, most often fronted by young women.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Straight rock and roll, twist and beat backbeats, light on swing."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Light, unforced and conversational, with little vibrato."
+      },
+      {
+        "k": "Production",
+        "v": "Electric guitar and organ with brass or strings, cut quickly for four-song EPs."
+      },
+      {
+        "k": "Scene / context",
+        "v": "The radio show Salut les copains (from 1959) and its magazine (from 1962). Serge Gainsbourg was among its writers."
+      }
+    ],
+    "why": "Anglo-American rhythm arrived through radio and records, and French songwriters fitted it with the diction and irony they had from chanson.",
+    "artists": [
+      "Françoise Hardy",
+      "France Gall",
+      "Sylvie Vartan",
+      "Jacques Dutronc"
+    ],
+    "albums": [
+      {
+        "t": "Tous les garçons et les filles",
+        "a": "Françoise Hardy"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Tous les garçons et les filles",
+        "a": "Françoise Hardy",
+        "why": "The 1962 hit, self-written and quieter than its peers."
+      },
+      {
+        "t": "Poupée de cire, poupée de son",
+        "a": "France Gall",
+        "why": "Gainsbourg's 1965 Eurovision winner: chanson wordplay at a gallop."
+      },
+      {
+        "t": "Et moi, et moi, et moi",
+        "a": "Jacques Dutronc"
+      }
+    ],
+    "tempo": "100–170 BPM"
   }
 ]
