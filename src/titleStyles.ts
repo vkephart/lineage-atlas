@@ -38,7 +38,7 @@ export const BY_STYLE: Partial<Record<TitleStyle, string>> = {
   psych: 'goatrance psytrance psybient psych acidrock heavypsych heavypsychrevival psychrevival freakfolk psychfolk spacerock canterbury psychsoul psychfunk neopsych krautrock stonerrock desertrock latinpsych japanesepsych anatolian zamrock afrorock',
   punk: 'plunderphonics garage protopunk punk ozpubpunk nowave hardcore emocore posthardcore skatepunk skapunk poppunk screamo desertpunk grunge noiserock mathcore twotone',
   haze: 'dreampop ethereal shoegaze nugaze zoomergaze countrygaze slowcore noisepop lofi chillwave hypnagogic bedroompop grungegaze postrock ambientpostrock lofihiphop triphop cloudrap',
-  stark: 'industrialrock hauntology',
+  stark: 'industrialrock hauntology nouvellechanson',
   classical: 'ancientgreek plainchant renpoly opera classical modernclassical filmscore baroquepop canzone',
   air: 'concrete electroacoustic experimental minimalism drone newage ambient darkambient ambientjazz glitch computermusic kosmische ambienttechno dubtechno minimaltechno microhouse hindustani',
   jazz: 'ethiojazz bossanova',
