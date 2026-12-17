@@ -82,6 +82,9 @@ const LOD_YEAR_MAX_S = 2;
 /** Far-out tiers name landmarks only: the first N genres in priority order may be named at each tier, so empty
  *  corners of the map are not filled with minor names while the map is small. */
 const LOD_CAP = [45, 60, 85, 125, 175];
+/** What `wellKnown` in a genre's record adds to its rank for a name, in links: link count says how connected a genre is
+ *  here, not how famous it is (Chanson arrived with seven links and took Flamenco's name off the farthest zoom). */
+const WELL_KNOWN = 4;
 /** Lane labels (a family's name at the head of its row, and the heading of the antecedents stem) are drawn at a
  *  readable size at every tier as well. Far out they shorten to one word ("Soul"); from BAND_FULL_MAX_S in they are
  *  spelled out ("Soul Lineage"). Where each sits at each tier is decided in computeLod(). */
@@ -363,14 +366,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
 
   /** Decide, for every zoom tier, which genre names can be drawn at that tier's label scale without colliding.
-   *  Names are placed in priority order (foundational and well-connected genres first). A name is rejected when it
+   *  Names are placed in priority order (foundational, well-connected and well-known genres first). A name is rejected when it
    *  would touch a name already placed or the disc of a more prominent genre (discs stack in the same priority
    *  order, so those are the discs that could cover it), or, at the closer tiers, when it would sit across the middle of any other disc. Tiers are nested: a name shown
    *  at one zoom stays shown at every closer zoom. */
   computeLod() {
     type B = [number, number, number, number];
     const deg = (g: GNode) => (this.outDeg[g.id] || 0) + (this.inDeg[g.id] || 0);
-    const pri = (g: GNode) => deg(g) + (g.role === 'foundational' ? 8 : 0);
+    const pri = (g: GNode) => deg(g) + (g.role === 'foundational' ? 8 : 0) + (g.wellKnown ? WELL_KNOWN : 0);
     const order = this.GENRES.slice().sort((a, b) => (pri(b) - pri(a)) || (a.year - b.year));
     this.rank = {}; this.labelTier = {}; this.nameBox = {};
     const geo = order.map((g, i) => {
