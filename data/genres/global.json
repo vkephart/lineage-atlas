@@ -2310,7 +2310,7 @@
       {
         "t": "Les Copains d'abord",
         "a": "Georges Brassens",
-        "why": "Voice, guitar and bass: dense wordplay over a light swing."
+        "why": "Voice, guitars and bass: dense wordplay over a light swing."
       },
       {
         "t": "L'Aigle noir",
@@ -2366,7 +2366,7 @@
       {
         "t": "Tous les garçons et les filles",
         "a": "Françoise Hardy",
-        "why": "The 1962 hit, self-written and quieter than its peers."
+        "why": "The 1962 hit, co-written by Hardy and quieter than its peers."
       },
       {
         "t": "Poupée de cire, poupée de son",
@@ -2378,6 +2378,7 @@
         "a": "Jacques Dutronc"
       }
     ],
-    "tempo": "100–170 BPM"
+    "tempo": "100–170 BPM",
+    "tempoNote": "Slow ballads in triplet time, such as 'Tous les garçons et les filles', sit nearer 70–80."
   }
 ]
