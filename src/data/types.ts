@@ -56,6 +56,8 @@ export interface Genre {
   role: Role;
   /** Vertical offset from the family row centre, in world px. The layout declutter pass may nudge it. */
   yOff?: number;
+  /** Famous beyond its link count: its name is placed ahead of similarly connected genres when the map is far out. */
+  wellKnown?: boolean;
   /** Alternate names, "·"-separated, searchable */
   aka?: string;
   def: string;

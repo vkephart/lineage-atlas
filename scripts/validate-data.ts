@@ -70,6 +70,7 @@ genres.forEach((g) => {
   if (!ROLES.includes(g.role)) err(`${where}: unknown role "${g.role}"`);
   if (typeof g.year !== 'number' || g.year < MIN_YEAR || g.year > MAX_YEAR) err(`${where}: year ${g.year} out of range ${MIN_YEAR}..${MAX_YEAR}`);
   if (g.yOff !== undefined && typeof g.yOff !== 'number') err(`${where}: yOff must be a number`);
+  if (g.wellKnown !== undefined && typeof g.wellKnown !== 'boolean') err(`${where}: wellKnown must be true or false`);
   if (!g.def || g.def.length < 40) err(`${where}: def missing or too short`);
   if (!g.why || g.why.length < 30) err(`${where}: why missing or too short`);
   if (!Array.isArray(g.traits) || g.traits.length < 2) err(`${where}: needs at least 2 traits`);

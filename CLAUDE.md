@@ -51,6 +51,9 @@ npm run build        # validate + typecheck + production build into dist/
    - `role`: `foundational` | `branch` | `hybrid` (needs `fam2`) | `revival` | `rising` (pulsing, for current frontiers).
    - `yOff` is the vertical offset in px from the family row centre. The layout has an automatic de-overlap pass,
      so a plausible value (0, ±60 … ±300) is enough; avoid the exact `yOff` of a same-year neighbour.
+   - `"wellKnown": true` (optional) is for a genre more famous than its link count here: it puts its name ahead of
+     similarly connected genres far out. After adding links or a foundational genre, check that no better-known name
+     left the farthest zoom (`data-lt` on `.gx-nl`, against `main`). Use this flag for that, never an invented link.
    - Trait keys in use: `Rhythm / groove`, `Harmony`, `Melody`, `Texture / timbre`, `Vocal approach`,
      `Song structure`, `Production`, `Scene / context`.
    - Omit `tempo` where BPM is meaningless (ambient, drone, free jazz, classical traditions).
@@ -108,7 +111,8 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   sitting on a mat of cables. Loudness is the thing to watch in this design: when everything is bright and heavy at
   once (solid discs, thick lines, bold names) it reads as crowded and cheap.
 - Genre names are drawn by zoom tier (`LOD_K` in `src/Atlas.tsx`): they keep a readable screen size at every zoom,
-  landmarks are named first, and `computeLod` guarantees no two shown names overlap. The five antecedents are
+  landmarks are named first (by link count, plus 8 for a foundational genre and `WELL_KNOWN` for one flagged
+  `wellKnown`), and `computeLod` guarantees no two shown names overlap. The five antecedents are
   the exception to landmarks-first: they are a set, so all five are named at every zoom (two anonymous dots beside
   three named ones read as a bug to the owner); long ones wrap to two lines (`ROOT_NAME_W`) and the stem's spacing
   (`ROOT_GAP`) is what that needs at the farthest tier. The time ruler is pinned to
