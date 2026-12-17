@@ -5761,13 +5761,6 @@
     "note": "Both are counted in the 2020s wave of heavy American shoegaze."
   },
   {
-    "from": "indie",
-    "to": "countrygaze",
-    "rel": "stylistic",
-    "strength": 0.45,
-    "note": "The slack, lo-fi looseness of 90s indie rock holds the country and the noise together."
-  },
-  {
     "from": "newwave",
     "to": "sophistipop",
     "rel": "origin",
@@ -7103,5 +7096,61 @@
     "rel": "stylistic",
     "strength": 0.35,
     "note": "Miossec's Boire (1995) rests on acoustic guitars and a plain voice, in the manner of early Leonard Cohen."
+  },
+  {
+    "from": "indie",
+    "to": "slackerrock",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "The same small labels and guitar-band songs, played looser and sung flatter."
+  },
+  {
+    "from": "postpunk",
+    "to": "slackerrock",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Early Pavement were often compared to The Fall, for the talk-song and the lurching repetition; Mark E. Smith called them a rip-off."
+  },
+  {
+    "from": "lofi",
+    "to": "slackerrock",
+    "rel": "production",
+    "strength": 0.55,
+    "note": "The style was called lo-fi before it was called slacker: Pavement's first records were made in their drummer Gary Young's home studio."
+  },
+  {
+    "from": "noiserock",
+    "to": "slackerrock",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Sonic Youth's odd tunings and feedback are kept, but slackened around a tune."
+  },
+  {
+    "from": "countryrock",
+    "to": "slackerrock",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Neil Young's ragged side with Crazy Horse reached it through Dinosaur Jr., whose idea J Mascis described as ‘ear-bleeding country’."
+  },
+  {
+    "from": "slackerrock",
+    "to": "bedroompop",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Mac DeMarco and Alex G carried the unbothered voice and wobbly guitar from slacker rock's 2010s revival into bedroom pop."
+  },
+  {
+    "from": "slackerrock",
+    "to": "countrygaze",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Slacker looseness holds the country and the noise together: reviewers hear Pavement and Silver Jews in MJ Lenderman's drawl and jokes."
+  },
+  {
+    "from": "slackerrock",
+    "to": "newpostpunk",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "A resemblance more than a descent: critics heard both The Fall and Pavement in Parquet Courts, though the band plays down Pavement's part."
   }
 ]

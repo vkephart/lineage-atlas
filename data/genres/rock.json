@@ -1400,28 +1400,28 @@
     ],
     "why": "It foregrounds songcraft and a deliberately modest, hand-made production over commercial sheen.",
     "artists": [
-      "Pavement",
-      "Guided by Voices",
-      "Yo La Tengo"
+      "Yo La Tengo",
+      "Superchunk",
+      "Guided by Voices"
     ],
     "albums": [
       {
-        "t": "Slanted and Enchanted",
-        "a": "Pavement"
+        "t": "I Can Hear the Heart Beating as One",
+        "a": "Yo La Tengo"
       }
     ],
     "tracks": [
       {
-        "t": "Cut Your Hair",
-        "a": "Pavement"
+        "t": "Sugarcube",
+        "a": "Yo La Tengo"
+      },
+      {
+        "t": "Driveway to Driveway",
+        "a": "Superchunk"
       },
       {
         "t": "I Am a Scientist",
         "a": "Guided by Voices"
-      },
-      {
-        "t": "Sugarcube",
-        "a": "Yo La Tengo"
       }
     ],
     "tempo": "100–140 BPM",
@@ -4004,7 +4004,7 @@
     "year": 1976,
     "role": "branch",
     "yOff": -380,
-    "aka": "Lofi · DIY · Slacker Rock · Low-Fi · Home Recording",
+    "aka": "Lofi · DIY · Low-Fi · Home Recording",
     "def": "Pop and rock recorded at home on consumer tape machines, with the hiss, distortion, wobbling pitch and room noise left in as part of the sound. The Beach Boys’ home-made Smiley Smile (1967) is the usual prototype.",
     "traits": [
       {
@@ -4314,5 +4314,70 @@
         "a": "Radio Moscow"
       }
     ]
+  },
+  {
+    "id": "slackerrock",
+    "name": "Slacker Rock",
+    "fam": "rock",
+    "year": 1992,
+    "role": "branch",
+    "yOff": 500,
+    "aka": "Slack Rock · Lo-Fi Indie",
+    "def": "Indie rock that hides its effort: loose, slightly out-of-true guitars and unhurried drums under a deadpan, half-spoken voice and sideways, joking lyrics. The tunes are stronger than the playing lets on.",
+    "traits": [
+      {
+        "k": "Vocal approach",
+        "v": "Flat, drawled or half-spoken, sliding off the note; wry wordplay delivered as if it hardly mattered."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Loose mid-tempo drumming that sits behind the beat and seems about to come apart."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Two ragged guitars in odd tunings, half clean and half fuzz, with hiss and wrong notes left in."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Pavement's home-studio singles from Stockton, California (1989 on) led to a first peak about 1992–97. Parquet Courts, Courtney Barnett and Mac DeMarco brought a second about 2012–18."
+      }
+    ],
+    "why": "It joins The Fall's talk-song and repetition to American indie tunefulness, then plays both as if nobody were trying, so the songwriting arrives unannounced.",
+    "artists": [
+      "Pavement",
+      "Silver Jews",
+      "Parquet Courts",
+      "Courtney Barnett",
+      "Kurt Vile"
+    ],
+    "albums": [
+      {
+        "t": "Slanted and Enchanted",
+        "a": "Pavement"
+      },
+      {
+        "t": "Light Up Gold",
+        "a": "Parquet Courts"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Summer Babe (Winter Version)",
+        "a": "Pavement",
+        "why": "Opens Slanted and Enchanted (1992): a fuzzed, dragging groove under a voice that barely raises itself."
+      },
+      {
+        "t": "Stoned and Starving",
+        "a": "Parquet Courts",
+        "why": "A deadpan account of shopping for snacks in Queens over one steady, churning pulse (2012)."
+      },
+      {
+        "t": "Avant Gardener",
+        "a": "Courtney Barnett",
+        "why": "An asthma attack told in a conversational monotone; her 2013 breakthrough."
+      }
+    ],
+    "tempo": "80–125 BPM",
+    "tempoNote": "Mostly a loose mid-tempo; some singles, such as Sebadoh's ‘Rebound’, run to about 140."
   }
 ]
