@@ -7082,5 +7082,26 @@
     "rel": "stylistic",
     "strength": 0.3,
     "note": "Histoire de Melody Nelson is the link: murmured voice, upfront bass and strings, on a record Portishead and David Holmes hold in high regard."
+  },
+  {
+    "from": "chanson",
+    "to": "nouvellechanson",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Nouvelle chanson keeps the text-first writing of Brel, Brassens and Barbara, and swaps the acted delivery and orchestra for a quiet voice and a small pop backing."
+  },
+  {
+    "from": "indiepop",
+    "to": "nouvellechanson",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Dominique A's La Fossette (1992) set French lyrics to a home-recorded sound close to that of Britain's Sarah Records."
+  },
+  {
+    "from": "singersongwriter",
+    "to": "nouvellechanson",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Miossec's Boire (1995) rests on acoustic guitars and a plain voice, in the manner of early Leonard Cohen."
   }
 ]

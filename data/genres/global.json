@@ -2281,7 +2281,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "Montmartre cabarets and cafés-concerts from the 1880s, then music halls such as the Olympia and the small Left Bank clubs."
+        "v": "Looks back to the medieval troubadours and trouvères; its nearer roots are the singing clubs of post-Revolution Paris and the cafés-concerts and Montmartre cabarets that followed. It flourished between the wars in the music halls, and after 1945 in the small Left Bank clubs."
       }
     ],
     "why": "Cabaret rooms put the singer within arm's reach of the audience, so the words had to land first and the music was written to carry them.",
@@ -2381,5 +2381,71 @@
     ],
     "tempo": "100–170 BPM",
     "tempoNote": "Slow ballads in triplet time, such as 'Tous les garçons et les filles', sit nearer 70–80."
+  },
+  {
+    "id": "nouvellechanson",
+    "name": "Nouvelle Chanson",
+    "fam": "global",
+    "fam2": "rock",
+    "year": 1992,
+    "role": "hybrid",
+    "yOff": 230,
+    "aka": "Nouvelle Chanson Française · Nouvelle Scène Française",
+    "def": "French song of the 1990s and 2000s that keeps chanson's text-first writing but sets it to small-scale indie and soft pop: a few guitars, a piano or a cheap keyboard under a quiet voice.",
+    "traits": [
+      {
+        "k": "Vocal approach",
+        "v": "Low-key and close to speech, often half-murmured; plainer than the acted delivery of older chanson."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Sparse: guitar and electronic keyboard (Dominique A), two guitars (Miossec), piano (Vincent Delerm), or hushed vocals over strings (Benjamin Biolay)."
+      },
+      {
+        "k": "Production",
+        "v": "Home-made at first: La Fossette was recorded on a four-track cassette machine in a Nantes bedroom. Studio strings and electronics came in around 2000."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Nantes label Lithium and the French music press in the early 1990s. An earlier wave, in the 1970s, had also been called nouvelle chanson; Jacques Higelin and Brigitte Fontaine are forerunners."
+      }
+    ],
+    "why": "These songwriters grew up on chanson and on British and American indie records alike, so they kept the words in front and made everything else smaller.",
+    "artists": [
+      "Dominique A",
+      "Miossec",
+      "Benjamin Biolay",
+      "Vincent Delerm",
+      "Carla Bruni"
+    ],
+    "albums": [
+      {
+        "t": "La Fossette",
+        "a": "Dominique A"
+      },
+      {
+        "t": "Rose Kennedy",
+        "a": "Benjamin Biolay"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Le Courage des oiseaux",
+        "a": "Dominique A",
+        "why": "His first underground hit, from La Fossette, the 1992 album the style is usually dated from."
+      },
+      {
+        "t": "Fanny Ardant et moi",
+        "a": "Vincent Delerm",
+        "why": "From his 2002 debut: piano and a wry lyric about life with the film star Fanny Ardant."
+      },
+      {
+        "t": "Quelqu'un m'a dit",
+        "a": "Carla Bruni",
+        "why": "The acoustic, guitar-led side of the style at its most popular."
+      }
+    ],
+    "tempo": "65–140 BPM",
+    "tempoNote": "Many songs can be counted at half or double speed."
   }
 ]
