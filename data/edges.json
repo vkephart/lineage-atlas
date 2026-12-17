@@ -7026,5 +7026,61 @@
     "rel": "stylistic",
     "strength": 0.45,
     "note": "Mon Rivera's plena band of the early 1960s was fronted by trombones, a sound Willie Colón took for his own; the two made 'There Goes the Neighborhood' in 1975, and Cortijo's plenas stayed in the salsa songbook."
+  },
+  {
+    "from": "opera",
+    "to": "chanson",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "Operetta and the café-concert shared Paris stages, singers and audiences; chanson keeps the acted delivery and drops the trained voice."
+  },
+  {
+    "from": "swing",
+    "to": "chanson",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Charles Trenet brought swing rhythm and Gershwin-era harmony into Paris music-hall song."
+  },
+  {
+    "from": "chanson",
+    "to": "yeye",
+    "rel": "origin",
+    "strength": 0.5,
+    "note": "Yé-yé keeps chanson's French diction and wordplay; Gainsbourg moved from singing in Paris cabarets to writing for France Gall."
+  },
+  {
+    "from": "rocknroll",
+    "to": "yeye",
+    "rel": "origin",
+    "strength": 0.65,
+    "note": "Yé-yé took its beat, its guitars and many of its early songs from American and British rock and roll."
+  },
+  {
+    "from": "chanson",
+    "to": "canzone",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Italy's cantautori took the poet-songwriter model from Brassens, whose songs Fabrizio De André translated and recorded."
+  },
+  {
+    "from": "chanson",
+    "to": "baroquepop",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Scott Walker recorded nine Brel songs across Scott, Scott 2 and Scott 3 (1967–69), setting them in full orchestral arrangements."
+  },
+  {
+    "from": "chanson",
+    "to": "artpop",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Bowie sang Brel's 'Amsterdam' and 'My Death', and Jarvis Cocker admires Gainsbourg's Histoire de Melody Nelson (1971): art pop's singer-as-narrator comes partly from here."
+  },
+  {
+    "from": "chanson",
+    "to": "triphop",
+    "rel": "stylistic",
+    "strength": 0.3,
+    "note": "Histoire de Melody Nelson is the link: murmured voice, upfront bass and strings, on a record Portishead and David Holmes hold in high regard."
   }
 ]
