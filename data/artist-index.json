@@ -867,7 +867,8 @@
     "zoomergaze"
   ],
   "Built to Spill": [
-    "indie"
+    "indie",
+    "slackerrock"
   ],
   "Modest Mouse": [
     "indie"
@@ -913,6 +914,7 @@
   ],
   "Mac DeMarco": [
     "bedroompop",
+    "slackerrock",
     "indie"
   ],
   "Men I Trust": [
@@ -2663,6 +2665,7 @@
   ],
   "Sebadoh": [
     "lofi",
+    "slackerrock",
     "indie"
   ],
   "Lou Barlow": [
@@ -2674,6 +2677,7 @@
     "indie"
   ],
   "Pavement": [
+    "slackerrock",
     "indie",
     "lofi"
   ],
@@ -2700,15 +2704,18 @@
   ],
   "Beck": [
     "alternative",
-    "lofi"
+    "lofi",
+    "slackerrock"
   ],
   "Alex G": [
     "lofi",
     "bedroompop",
+    "slackerrock",
     "indie"
   ],
   "Car Seat Headrest": [
     "lofi",
+    "slackerrock",
     "indie"
   ],
   "Ariel Pink": [
@@ -2871,6 +2878,7 @@
     "lofi"
   ],
   "Silver Jews": [
+    "slackerrock",
     "indie",
     "lofi"
   ],
@@ -3138,6 +3146,7 @@
   ],
   "MJ Lenderman": [
     "countrygaze",
+    "slackerrock",
     "americana",
     "indie"
   ],
@@ -4793,5 +4802,35 @@
   "Brigitte Fontaine": [
     "chanson",
     "nouvellechanson"
+  ],
+  "Parquet Courts": [
+    "slackerrock",
+    "newpostpunk",
+    "indie"
+  ],
+  "Courtney Barnett": [
+    "slackerrock",
+    "indie"
+  ],
+  "Kurt Vile": [
+    "slackerrock",
+    "indie"
+  ],
+  "Stephen Malkmus": [
+    "slackerrock",
+    "indie"
+  ],
+  "The Fall": [
+    "postpunk"
+  ],
+  "Neil Young": [
+    "countryrock",
+    "folkrock",
+    "singersongwriter"
+  ],
+  "Dinosaur Jr.": [
+    "alternative",
+    "noiserock",
+    "slackerrock"
   ]
 }
