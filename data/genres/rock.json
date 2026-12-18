@@ -4323,7 +4323,7 @@
     "role": "branch",
     "yOff": 500,
     "aka": "Slack Rock · Lo-Fi Indie",
-    "def": "Indie rock that hides its effort: loose, slightly out-of-true guitars and unhurried drums under a deadpan, half-spoken voice and sideways, joking lyrics. The tunes are stronger than the playing lets on.",
+    "def": "Indie rock that hides its effort: loose, slightly out-of-tune guitars and unhurried drums under a deadpan, half-spoken voice and sideways, joking lyrics.",
     "traits": [
       {
         "k": "Vocal approach",
@@ -4335,11 +4335,11 @@
       },
       {
         "k": "Texture / timbre",
-        "v": "Two ragged guitars in odd tunings, half clean and half fuzz, with hiss and wrong notes left in."
+        "v": "Two ragged guitars, often in odd tunings, half clean and half fuzz, with hiss and wrong notes left in."
       },
       {
         "k": "Scene / context",
-        "v": "Pavement's home-studio singles from Stockton, California (1989 on) led to a first peak about 1992–97. Parquet Courts, Courtney Barnett and Mac DeMarco brought a second about 2012–18."
+        "v": "Pavement's home-studio EPs from Stockton, California (1989 on) led to a first peak about 1992–97. Parquet Courts, Courtney Barnett and Mac DeMarco brought a second about 2012–18."
       }
     ],
     "why": "It joins The Fall's talk-song and repetition to American indie tunefulness, then plays both as if nobody were trying, so the songwriting arrives unannounced.",
