@@ -73,7 +73,7 @@
   ],
   "Foals": [
     "mathpop",
-    "indiedance"
+    "dancepunkrevival"
   ],
   "Youthmovies": [
     "mathpop"
@@ -471,8 +471,8 @@
     "postpunk"
   ],
   "Gang of Four": [
-    "postpunk",
-    "indiedance"
+    "dancepunk",
+    "postpunk"
   ],
   "Public Image Ltd": [
     "postpunk",
@@ -482,7 +482,7 @@
     "punk"
   ],
   "ESG": [
-    "postpunk",
+    "dancepunk",
     "funk",
     "protohouse"
   ],
@@ -518,9 +518,9 @@
     "dreampop"
   ],
   "New Order": [
+    "altdance",
     "synthpop",
-    "postpunk",
-    "indiedance"
+    "postpunk"
   ],
   "Depeche Mode": [
     "synthpop",
@@ -566,12 +566,12 @@
   ],
   "Happy Mondays": [
     "madchester",
-    "indiedance"
+    "altdance"
   ],
   "Primal Scream": [
     "gospelrock",
     "madchester",
-    "indiedance",
+    "altdance",
     "psych"
   ],
   "The Band": [
@@ -730,15 +730,15 @@
     "indie"
   ],
   "LCD Soundsystem": [
-    "indiedance",
+    "dancepunkrevival",
     "electroclash",
     "postpunk",
     "postpunkrevival"
   ],
   "Hot Chip": [
-    "indiedance",
-    "synthpop",
-    "indietronica"
+    "indietronica",
+    "altdance",
+    "synthpop"
   ],
   "Fontaines D.C.": [
     "newpostpunk",
@@ -924,7 +924,7 @@
   "Toro y Moi": [
     "chillwave",
     "bedroompop",
-    "indiedance"
+    "altdance"
   ],
   "Mk.gee": [
     "nuyacht",
@@ -1355,7 +1355,7 @@
   "Caribou": [
     "idm",
     "house",
-    "indiedance",
+    "altdance",
     "indietronica"
   ],
   "Burial": [
@@ -2055,6 +2055,7 @@
   ],
   "The Contortions": [
     "nowave",
+    "dancepunk",
     "funk"
   ],
   "Teenage Jesus and the Jerks": [
@@ -2138,10 +2139,10 @@
   ],
   "Franz Ferdinand": [
     "postpunkrevival",
-    "indiedance"
+    "dancepunkrevival"
   ],
   "The Rapture": [
-    "indiedance",
+    "dancepunkrevival",
     "postpunkrevival"
   ],
   "Bloc Party": [
@@ -3126,7 +3127,7 @@
   ],
   "The Dare": [
     "electroclashrevival",
-    "indiedance"
+    "dancepunkrevival"
   ],
   "Snow Strippers": [
     "electroclashrevival"
@@ -4832,5 +4833,130 @@
     "alternative",
     "noiserock",
     "slackerrock"
+  ],
+  "Liquid Liquid": [
+    "dancepunk"
+  ],
+  "A Certain Ratio": [
+    "dancepunk",
+    "postpunk"
+  ],
+  "Bush Tetras": [
+    "dancepunk",
+    "nowave",
+    "postpunk"
+  ],
+  "Delta 5": [
+    "dancepunk",
+    "postpunk"
+  ],
+  "Au Pairs": [
+    "dancepunk",
+    "postpunk"
+  ],
+  "The Pop Group": [
+    "dancepunk",
+    "postpunk",
+    "dub"
+  ],
+  "James Chance": [
+    "nowave",
+    "dancepunk"
+  ],
+  "Defunkt": [
+    "dancepunk",
+    "funk"
+  ],
+  "Pigbag": [
+    "dancepunk",
+    "postpunk"
+  ],
+  "Konk": [
+    "dancepunk"
+  ],
+  "Medium Medium": [
+    "dancepunk",
+    "postpunk"
+  ],
+  "Big Audio Dynamite": [
+    "altdance"
+  ],
+  "Saint Etienne": [
+    "altdance",
+    "house"
+  ],
+  "EMF": [
+    "altdance"
+  ],
+  "Jesus Jones": [
+    "altdance"
+  ],
+  "Electronic": [
+    "altdance",
+    "synthpop"
+  ],
+  "The Beloved": [
+    "altdance",
+    "house"
+  ],
+  "Pop Will Eat Itself": [
+    "altdance"
+  ],
+  "Klaxons": [
+    "newrave"
+  ],
+  "New Young Pony Club": [
+    "newrave",
+    "electroclash"
+  ],
+  "Late of the Pier": [
+    "newrave"
+  ],
+  "Hadouken!": [
+    "newrave",
+    "grime"
+  ],
+  "Shitdisco": [
+    "newrave",
+    "dancepunkrevival"
+  ],
+  "Trash Fashion": [
+    "newrave"
+  ],
+  "CSS": [
+    "newrave",
+    "electroclash",
+    "dancepunkrevival"
+  ],
+  "The Sunshine Underground": [
+    "newrave",
+    "dancepunkrevival"
+  ],
+  "Radio 4": [
+    "dancepunkrevival"
+  ],
+  "Out Hud": [
+    "dancepunkrevival"
+  ],
+  "Death from Above 1979": [
+    "dancepunkrevival",
+    "noiserock"
+  ],
+  "Hot Hot Heat": [
+    "dancepunkrevival",
+    "postpunkrevival"
+  ],
+  "The Faint": [
+    "dancepunkrevival",
+    "electroclash"
+  ],
+  "Friendly Fires": [
+    "dancepunkrevival",
+    "altdance"
+  ],
+  "Cut Copy": [
+    "altdance",
+    "synthpop",
+    "dancepunkrevival"
   ]
 }

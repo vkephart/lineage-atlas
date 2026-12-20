@@ -1535,5 +1535,71 @@
       }
     ],
     "tempo": "125–150 BPM"
+  },
+  {
+    "id": "dancepunk",
+    "name": "Dance-Punk",
+    "fam": "gaze",
+    "fam2": "soul",
+    "year": 1979,
+    "role": "hybrid",
+    "yOff": -245,
+    "aka": "Punk-Funk · Disco-Punk · Mutant Disco",
+    "def": "Post-punk rebuilt from the rhythm section up: funk bass lines and disco drumming under dry, scratching guitar and shouted or chanted vocals, with space left where rock would put a chord or a solo.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Syncopated funk bass locked to a steady disco or funk beat, often thickened with congas, cowbell or timbales; the groove repeats rather than builds."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Clean, brittle guitar used as percussion, with dub echo and silence around it. Several New York groups all but dropped the guitar: Liquid Liquid used marimba, ESG little more than bass, drums and congas."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Flat, barked or chanted lines, frequently traded between voices, closer to slogans than to melody."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Leeds (Gang of Four, Delta 5) and Manchester (A Certain Ratio) in Britain; in New York, 99 Records and ZE Records, whose 1981 compilation Mutant Disco named the style's club side."
+      }
+    ],
+    "why": "Punk had thrown out rock's blues licks and solos; funk and disco offered a replacement structure in which bass and drums carry the song and the guitar only marks time.",
+    "artists": [
+      "Gang of Four",
+      "ESG",
+      "Liquid Liquid",
+      "A Certain Ratio",
+      "Bush Tetras"
+    ],
+    "albums": [
+      {
+        "t": "Entertainment!",
+        "a": "Gang of Four"
+      },
+      {
+        "t": "Optimo",
+        "a": "Liquid Liquid"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Damaged Goods",
+        "a": "Gang of Four",
+        "why": "A 1978 single, re-recorded for Entertainment!: the bass has the tune and the guitar chops at the beat."
+      },
+      {
+        "t": "Moody",
+        "a": "ESG",
+        "why": "Bass, drums, congas and a voice, recorded with Martin Hannett and later a staple of early house DJs."
+      },
+      {
+        "t": "Cavern",
+        "a": "Liquid Liquid",
+        "why": "Its bass line became Grandmaster Melle Mel's 'White Lines'."
+      }
+    ],
+    "tempo": "115–145 BPM",
+    "tempoNote": "Measured from recordings of 1978–83; most sit between 120 and 140."
   }
 ]

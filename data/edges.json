@@ -952,13 +952,6 @@
     "note": "Sonic Youth and Swans formed in no wave's wake, carrying its atonal guitar into the 80s."
   },
   {
-    "from": "nowave",
-    "to": "indiedance",
-    "rel": "revival",
-    "strength": 0.35,
-    "note": "DFA-era dance-punk revives no wave's punk-funk and cowbell."
-  },
-  {
     "from": "punk",
     "to": "newwave",
     "rel": "origin",
@@ -1211,7 +1204,7 @@
     "note": "Math-pop keeps math rock's tapped counterpoint and odd meters."
   },
   {
-    "from": "indiedance",
+    "from": "dancepunkrevival",
     "to": "mathpop",
     "rel": "stylistic",
     "strength": 0.55,
@@ -4039,35 +4032,28 @@
     "note": "The same Windmill-circuit bands power both waves."
   },
   {
-    "from": "postpunk",
-    "to": "indiedance",
-    "rel": "origin",
-    "strength": 0.65,
-    "note": "Gang of Four’s scratchy funk is the rhythmic source code."
-  },
-  {
     "from": "disco",
-    "to": "indiedance",
+    "to": "dancepunkrevival",
     "rel": "production",
     "strength": 0.55,
     "note": "Disco’s four-and-hats grid returns, played by hand."
   },
   {
     "from": "house",
-    "to": "indiedance",
+    "to": "dancepunkrevival",
     "rel": "stylistic",
     "strength": 0.5,
     "note": "DJ-culture dynamics shape the arrangements and 12-inch mixes."
   },
   {
     "from": "electroclash",
-    "to": "indiedance",
+    "to": "dancepunkrevival",
     "rel": "scene",
     "strength": 0.55,
     "note": "Shared early-00s New York clubs, labels and after-parties."
   },
   {
-    "from": "indiedance",
+    "from": "dancepunkrevival",
     "to": "newpostpunk",
     "rel": "stylistic",
     "strength": 0.45,
@@ -4726,7 +4712,7 @@
   },
   {
     "from": "postpunkrevival",
-    "to": "indiedance",
+    "to": "dancepunkrevival",
     "rel": "scene",
     "strength": 0.6,
     "note": "The Rapture and DFA shared New York clubs and bills with Interpol and the Strokes."
@@ -5719,7 +5705,7 @@
     "note": "The revival reuses electroclash's distorted synth bass, drum-machine stomp and deadpan sleaze almost unchanged."
   },
   {
-    "from": "indiedance",
+    "from": "dancepunkrevival",
     "to": "electroclashrevival",
     "rel": "revival",
     "strength": 0.5,
@@ -5853,7 +5839,7 @@
   },
   {
     "from": "bigbeat",
-    "to": "indiedance",
+    "to": "dancepunkrevival",
     "rel": "stylistic",
     "strength": 0.4,
     "note": "Big beat taught indie audiences to dance to breakbeats and guitars together, the ground that dance-punk built on a few years later."
@@ -7152,5 +7138,138 @@
     "rel": "stylistic",
     "strength": 0.35,
     "note": "A resemblance more than a descent: critics heard both The Fall and Pavement in Parquet Courts, though the band plays down Pavement's part."
+  },
+  {
+    "from": "postpunk",
+    "to": "dancepunk",
+    "rel": "origin",
+    "strength": 0.8,
+    "note": "Gang of Four and A Certain Ratio kept post-punk's dry guitar and space and gave the lead to a funk rhythm section."
+  },
+  {
+    "from": "funk",
+    "to": "dancepunk",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "The interlocking, repeated bass-and-drum figures come from James Brown's bands; ESG took theirs from the J.B.'s and Motown's players."
+  },
+  {
+    "from": "disco",
+    "to": "dancepunk",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Disco's steady kick and open hi-hat gave punk bands a beat clubs would play."
+  },
+  {
+    "from": "nowave",
+    "to": "dancepunk",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The Contortions' abrasive James Brown vamps showed downtown New York that noise could be danced to."
+  },
+  {
+    "from": "dancepunk",
+    "to": "protohouse",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "ESG's 'Moody' was a staple for Larry Levan at the Paradise Garage and Ron Hardy at the Music Box."
+  },
+  {
+    "from": "dancepunk",
+    "to": "dancepunkrevival",
+    "rel": "revival",
+    "strength": 0.85,
+    "note": "The Rapture and LCD Soundsystem returned to Gang of Four's scratched guitar and Liquid Liquid's cowbell and bass."
+  },
+  {
+    "from": "dancepunk",
+    "to": "altdance",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "A Certain Ratio were New Order's Factory labelmates and had put funk under post-punk first."
+  },
+  {
+    "from": "postpunk",
+    "to": "altdance",
+    "rel": "origin",
+    "strength": 0.65,
+    "note": "New Order were Joy Division's surviving members, and the high bass melodies and reserved singing came with them."
+  },
+  {
+    "from": "synthpop",
+    "to": "altdance",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Kraftwerk-derived sequencers and drum machines were already carrying British pop songs."
+  },
+  {
+    "from": "electro",
+    "to": "altdance",
+    "rel": "production",
+    "strength": 0.5,
+    "note": "New Order heard electro in New York and made 'Confusion' (1983) with Arthur Baker, the producer of 'Planet Rock'."
+  },
+  {
+    "from": "italodisco",
+    "to": "altdance",
+    "rel": "production",
+    "strength": 0.45,
+    "note": "Bernard Sumner named Klein + M.B.O.'s 'Dirty Talk' as a source for 'Blue Monday'."
+  },
+  {
+    "from": "altdance",
+    "to": "madchester",
+    "rel": "stylistic",
+    "strength": 0.65,
+    "note": "New Order's Haçienda and their machine-driven singles set the terms on which Manchester's guitar bands met acid house."
+  },
+  {
+    "from": "altdance",
+    "to": "bigbeat",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Indie bands on looped breakbeats, and the DJs who remixed them, prepared the rock audience big beat played to."
+  },
+  {
+    "from": "altdance",
+    "to": "indietronica",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The plain indie voice over sequenced electronics is New Order's arrangement at bedroom scale."
+  },
+  {
+    "from": "altdance",
+    "to": "newrave",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "New rave repeated, more loudly, the 1990 meeting of indie bands and rave."
+  },
+  {
+    "from": "dancepunkrevival",
+    "to": "newrave",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "The live disco drumming, fuzz bass and yelped vocals come straight from the Rapture and their peers."
+  },
+  {
+    "from": "postpunkrevival",
+    "to": "newrave",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "The bands came up on the British indie circuit that Franz Ferdinand and Bloc Party had turned towards dancing."
+  },
+  {
+    "from": "breakbeathardcore",
+    "to": "newrave",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Klaxons' first single had a cover of Kicks Like a Mule's 1992 rave hit 'The Bouncer' on the other side."
+  },
+  {
+    "from": "electroclash",
+    "to": "newrave",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Cheap analogue synthesizers and deadpan, talk-sung vocals carried over, most plainly in New Young Pony Club."
   }
 ]

@@ -1157,7 +1157,8 @@
         "a": "The Clash"
       }
     ],
-    "tempo": "160–200 BPM"
+    "tempo": "160–200 BPM",
+    "wellKnown": true
   },
   {
     "id": "newwave",
@@ -3277,15 +3278,15 @@
     ]
   },
   {
-    "id": "indiedance",
-    "name": "Indie Dance",
+    "id": "dancepunkrevival",
+    "name": "Dance-Punk Revival",
     "fam": "rock",
     "fam2": "electronic",
     "year": 2002,
-    "role": "hybrid",
+    "role": "revival",
     "yOff": 250,
-    "aka": "Dance-Punk",
-    "def": "Post-punk’s scratchy guitars pointed at the dancefloor — live bands playing disco and house rhythms with punk attitude and cowbell.",
+    "aka": "DFA Sound · Disco-Punk",
+    "def": "Dance-punk's scratchy guitars and hand-played disco beats brought back around 2002 with a house producer's ear — live bands, cowbell and yelped vocals arranged like 12-inch club records.",
     "traits": [
       {
         "k": "Rhythm / groove",
@@ -3296,17 +3297,26 @@
         "v": "Scratchy funk guitar, analogue synth stabs, cowbell."
       },
       {
+        "k": "Vocal approach",
+        "v": "Yelped or talk-sung, close to the microphone and often self-mocking."
+      },
+      {
         "k": "Scene / context",
         "v": "DFA-era New York and the mid-00s indie disco."
       }
     ],
-    "why": "It re-fused the post-punk/disco split of 1979, letting guitar bands work dancefloor dynamics without machines.",
+    "why": "DJs and punk bands were sharing New York rooms again, and DFA's James Murphy and Tim Goldsworthy recorded guitar groups with the low end and the long builds of dance records.",
     "artists": [
       "LCD Soundsystem",
       "The Rapture",
-      "!!!"
+      "!!!",
+      "Radio 4"
     ],
     "albums": [
+      {
+        "t": "Echoes",
+        "a": "The Rapture"
+      },
       {
         "t": "LCD Soundsystem",
         "a": "LCD Soundsystem"
@@ -4379,5 +4389,71 @@
     ],
     "tempo": "80–125 BPM",
     "tempoNote": "Mostly a loose mid-tempo; some singles, such as Sebadoh's ‘Rebound’, run to about 140."
+  },
+  {
+    "id": "newrave",
+    "name": "New Rave",
+    "fam": "rock",
+    "fam2": "electronic",
+    "year": 2006,
+    "role": "hybrid",
+    "yOff": 100,
+    "aka": "Nu Rave · Nü-Rave",
+    "def": "British dance-punk with the sirens, piano stabs and day-glo of early-90s rave laid over it: fast live drums, distorted bass and falsetto or gang vocals, played by indie bands.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Live disco-punk drumming pushed fast, with abrupt switches from one section to the next."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Fuzzed bass guitar, cheap synthesizer leads and siren noises in place of a clean lead guitar."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Unison falsetto and shouted group hooks; talk-sung verses in New Young Pony Club, rapped ones in Hadouken!"
+      },
+      {
+        "k": "Scene / context",
+        "v": "London, 2006–08. The name comes from the promotion of Klaxons' first shows; the NME made it a movement in 2006 and declared it over in 2008, and Klaxons disowned it."
+      }
+    ],
+    "why": "Musicians who had been children during rave borrowed its signals, not its production: the hooks and noises are quoted by a guitar band rather than sequenced.",
+    "artists": [
+      "Klaxons",
+      "New Young Pony Club",
+      "Late of the Pier",
+      "Hadouken!",
+      "Shitdisco"
+    ],
+    "albums": [
+      {
+        "t": "Myths of the Near Future",
+        "a": "Klaxons"
+      },
+      {
+        "t": "Fantasy Black Channel",
+        "a": "Late of the Pier"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Gravity's Rainbow",
+        "a": "Klaxons",
+        "why": "The band's first single, 500 copies on Angular Records in March 2006."
+      },
+      {
+        "t": "Atlantis to Interzone",
+        "a": "Klaxons",
+        "why": "Sirens, a shouted hook and a distorted bass riff: the style at its most literal."
+      },
+      {
+        "t": "Ice Cream",
+        "a": "New Young Pony Club",
+        "why": "The cooler side of it: deadpan talk-singing over a disco bass line."
+      }
+    ],
+    "tempo": "120–160 BPM",
+    "tempoNote": "Measured from recordings of 2005–08: Klaxons and Late of the Pier sit at about 142–167, the disco-leaning New Young Pony Club at 122–137."
   }
 ]

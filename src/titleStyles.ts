@@ -36,15 +36,16 @@ export const BY_STYLE: Partial<Record<TitleStyle, string>> = {
   handbill: 'flamenco surfrock spirituals blues gospel delta boogie rnb chicago doowop rocknroll rockabilly psychobilly tradpop ragtime noladixie stride swing chanson',
   groove: 'funkrock jazzfunk afrofunk glamrock bubblegum sunshinepop softrock yachtrock nuyacht frenchtouch protohouse contempornb altrnb yeye',
   psych: 'goatrance psytrance psybient psych acidrock heavypsych heavypsychrevival psychrevival freakfolk psychfolk spacerock canterbury psychsoul psychfunk neopsych krautrock stonerrock desertrock latinpsych japanesepsych anatolian zamrock afrorock',
-  punk: 'plunderphonics garage protopunk punk ozpubpunk nowave hardcore emocore posthardcore skatepunk skapunk poppunk screamo desertpunk grunge noiserock mathcore twotone',
+  punk: 'plunderphonics dancepunk garage protopunk punk ozpubpunk nowave hardcore emocore posthardcore skatepunk skapunk poppunk screamo desertpunk grunge noiserock mathcore twotone',
   haze: 'dreampop ethereal shoegaze nugaze zoomergaze countrygaze slowcore noisepop lofi chillwave hypnagogic bedroompop grungegaze postrock ambientpostrock lofihiphop triphop cloudrap',
-  stark: 'industrialrock hauntology nouvellechanson',
+  stark: 'altdance industrialrock hauntology nouvellechanson',
   classical: 'ancientgreek plainchant renpoly opera classical modernclassical filmscore baroquepop canzone',
   air: 'concrete electroacoustic experimental minimalism drone newage ambient darkambient ambientjazz glitch computermusic kosmische ambienttechno dubtechno minimaltechno microhouse hindustani',
   jazz: 'ethiojazz bossanova',
   neon: 'synthpop newwave skinnytie indietronica altpop sophistipop futurefunk italodisco eurodance handsup electroclash electroclashrevival electropop synthwave vaporwave hyperpop y2kdance citypop kpop',
   western: 'southernrock heartland folkrock norteno corridostumbados',
   gig: 'glammetal',
+  rave: 'newrave',
 };
 
 const OVERRIDE: Record<string, TitleStyle> = {};
