@@ -7271,5 +7271,40 @@
     "rel": "stylistic",
     "strength": 0.4,
     "note": "Cheap analogue synthesizers and deadpan, talk-sung vocals carried over, most plainly in New Young Pony Club."
+  },
+  {
+    "from": "dancepunkrevival",
+    "to": "indiedance",
+    "rel": "origin",
+    "strength": 0.65,
+    "note": "Curses traces the genre to early DFA, Kitsuné and Relish records: the same post-punk and disco mixture, passed from bands to producers."
+  },
+  {
+    "from": "electroclash",
+    "to": "indiedance",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Electroclash's deadpan voice and raw synth bass return at a slower, heavier pace."
+  },
+  {
+    "from": "ebm",
+    "to": "indiedance",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The rolling sequenced bass is body music's; producers in the scene name early-80s EBM and new beat as key roots."
+  },
+  {
+    "from": "italodisco",
+    "to": "indiedance",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Italo's arpeggios and minor-key synth melodies, played darker and often slower."
+  },
+  {
+    "from": "altdance",
+    "to": "indiedance",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Andrew Weatherall, who remade Primal Scream as 'Loaded', ran A Love From Outer Space from 2010, a night that kept to 122 BPM or less."
   }
 ]
