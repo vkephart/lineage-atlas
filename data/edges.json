@@ -5712,13 +5712,6 @@
     "note": "The Dare's talk-sung dance-punk picks up directly from LCD Soundsystem and the DFA era."
   },
   {
-    "from": "frenchtouch",
-    "to": "electroclashrevival",
-    "rel": "stylistic",
-    "strength": 0.4,
-    "note": "Blog-house's clipped, overdriven French electro is the other half of the palette."
-  },
-  {
     "from": "hyperpop",
     "to": "electroclashrevival",
     "rel": "scene",
@@ -7306,5 +7299,61 @@
     "rel": "stylistic",
     "strength": 0.4,
     "note": "Andrew Weatherall, who remade Primal Scream as 'Loaded', ran A Love From Outer Space from 2010, a night that kept to 122 BPM or less."
+  },
+  {
+    "from": "frenchtouch",
+    "to": "bloghouse",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "Ed Banger was founded by Daft Punk's then manager, Pedro Winter; Justice kept French Touch's chopped disco and compression and drove them into distortion."
+  },
+  {
+    "from": "electroclash",
+    "to": "bloghouse",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Electroclash's raw synth bass, bored vocals and rock-club attitude, made louder and faster to the hook."
+  },
+  {
+    "from": "electrohouse",
+    "to": "bloghouse",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The buzzing sawtooth riff in place of chords was electro house's; bloghouse cut it up and overdrove it."
+  },
+  {
+    "from": "dancepunkrevival",
+    "to": "bloghouse",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Bands and club producers were already remixing each other: MSTRKRFT's Jesse Keeler came from the dance-punk duo Death from Above 1979."
+  },
+  {
+    "from": "bloghouse",
+    "to": "newrave",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "The same blogs, club nights and remix swaps carried Klaxons and Justice, and the two names were often used for one crowd."
+  },
+  {
+    "from": "bloghouse",
+    "to": "electroclashrevival",
+    "rel": "revival",
+    "strength": 0.6,
+    "note": "Bloghouse's clipped, overdriven French electro is the other half of the palette."
+  },
+  {
+    "from": "bloghouse",
+    "to": "hyperpop",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "Hyperpop's blown-out mixes and bratty, processed hooks take bloghouse's excess further."
+  },
+  {
+    "from": "bloghouse",
+    "to": "synthwave",
+    "rel": "stylistic",
+    "strength": 0.4,
+    "note": "David Grellier, who records as College, credits bloghouse as a forerunner; Kavinsky shared bills with Justice and SebastiAn."
   }
 ]
