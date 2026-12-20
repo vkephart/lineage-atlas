@@ -2330,7 +2330,7 @@
     "fam2": "rock",
     "year": 1994,
     "role": "hybrid",
-    "yOff": 150,
+    "yOff": 203,
     "def": "Dance music with a rock band's attack: loud, compressed hip-hop breakbeats, distorted acid basslines, guitar riffs and shouted sample hooks, arranged as singles with verses and choruses rather than as DJ tools.",
     "traits": [
       {
@@ -3261,5 +3261,70 @@
     ],
     "tempo": "70–110 BPM",
     "tempoNote": "Often beatless for long stretches."
+  },
+  {
+    "id": "altdance",
+    "name": "Alternative Dance",
+    "fam": "electronic",
+    "fam2": "rock",
+    "year": 1983,
+    "role": "hybrid",
+    "yOff": 520,
+    "aka": "Indie Dance · Underground Dance",
+    "def": "Songs by alternative rock bands built on club machinery: sequenced bass, drum machines and later sampled breakbeats and house pianos, with a guitar and an untrained, melancholy voice kept on top.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Programmed four-on-the-floor or electro patterns in the 1980s; looped, half-time funk breakbeats around 1990."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Sequenced synth bass and drum machine beside a melodic, high-register bass guitar and thin, chiming guitar."
+      },
+      {
+        "k": "Song structure",
+        "v": "The 12-inch single is the main form: long instrumental openings and breakdowns, with the verse arriving late."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Manchester's Haçienda, opened by Factory Records and New Order in 1982, then the British indie charts of 1989–92, when guitar bands had their singles remixed by club DJs."
+      }
+    ],
+    "why": "New Order came out of Joy Division, heard electro and disco in New York clubs, and handed the rhythm section to a sequencer while keeping their own bass, guitar and reserve.",
+    "artists": [
+      "New Order",
+      "Big Audio Dynamite",
+      "Primal Scream",
+      "Saint Etienne"
+    ],
+    "albums": [
+      {
+        "t": "Power, Corruption & Lies",
+        "a": "New Order"
+      },
+      {
+        "t": "Screamadelica",
+        "a": "Primal Scream"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Blue Monday",
+        "a": "New Order",
+        "why": "March 1983: a DMX kick pattern, a sequenced Moog bass and a long instrumental opening before the voice."
+      },
+      {
+        "t": "E=MC²",
+        "a": "Big Audio Dynamite",
+        "why": "Mick Jones after the Clash, with film dialogue sampled over a drum machine."
+      },
+      {
+        "t": "Loaded",
+        "a": "Primal Scream",
+        "why": "Andrew Weatherall takes a rock ballad apart and rebuilds it on a slow breakbeat."
+      }
+    ],
+    "tempo": "100–130 BPM",
+    "tempoNote": "Measured from recordings: the sequenced singles of the 1980s run about 118–131, the breakbeat ones around 1990 about 100–116, and 'Loaded' slower still."
   }
 ]
