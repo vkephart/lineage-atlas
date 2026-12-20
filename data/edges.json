@@ -7361,7 +7361,7 @@
     "to": "nudisco",
     "rel": "revival",
     "strength": 0.8,
-    "note": "Strings, played bass and the long 12-inch arrangement come back whole, written new rather than sampled."
+    "note": "Strings, played bass and the long 12-inch arrangement come back whole, more often played new than sampled."
   },
   {
     "from": "house",
@@ -7375,7 +7375,7 @@
     "to": "nudisco",
     "rel": "revival",
     "strength": 0.55,
-    "note": "Lindstrøm, Prins Thomas and Todd Terje took up cosmic disco's slow, spacey synth drift, the strain called space disco."
+    "note": "Lindstrøm, Prins Thomas and Todd Terje took up cosmic disco's long, spacey synth excursions."
   },
   {
     "from": "italodisco",
@@ -7396,6 +7396,6 @@
     "to": "indiedance",
     "rel": "scene",
     "strength": 0.5,
-    "note": "Beatport sold the two under one heading from 2008 to 2019, and DJs mixed them in the same slow sets."
+    "note": "Beatport sold the two under one heading from 2008 to 2019."
   }
 ]
