@@ -42,7 +42,7 @@ export const BY_STYLE: Partial<Record<TitleStyle, string>> = {
   classical: 'ancientgreek plainchant renpoly opera classical modernclassical filmscore baroquepop canzone',
   air: 'concrete electroacoustic experimental minimalism drone newage ambient darkambient ambientjazz glitch computermusic kosmische ambienttechno dubtechno minimaltechno microhouse hindustani',
   jazz: 'ethiojazz bossanova',
-  neon: 'synthpop newwave skinnytie indietronica altpop sophistipop futurefunk italodisco eurodance handsup electroclash electroclashrevival electropop synthwave vaporwave hyperpop y2kdance citypop kpop',
+  neon: 'synthpop newwave indiedance skinnytie indietronica altpop sophistipop futurefunk italodisco eurodance handsup electroclash electroclashrevival electropop synthwave vaporwave hyperpop y2kdance citypop kpop',
   western: 'southernrock heartland folkrock norteno corridostumbados',
   gig: 'glammetal',
   rave: 'newrave',

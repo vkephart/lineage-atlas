@@ -1601,5 +1601,71 @@
     ],
     "tempo": "115–160 BPM",
     "tempoNote": "Measured from recordings of 1978–83; most sit between 115 and 145, with Gang of Four's fastest, 'Damaged Goods' among them, near 160."
+  },
+  {
+    "id": "indiedance",
+    "name": "Indie Dance",
+    "fam": "gaze",
+    "fam2": "electronic",
+    "year": 2014,
+    "role": "hybrid",
+    "yOff": 15,
+    "aka": "Dark Disco",
+    "def": "Club music by DJ-producers raised on post-punk, new wave and EBM: slow, chugging house and disco beats under rolling synth bass, reverbed guitar and brooding, half-spoken vocals.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor at a moderate, unhurried pace, so that the bass line, often a rolling EBM or Italo sequence, does the driving."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Sequenced synth arpeggios with live or sampled guitar in heavy reverb; minor-key and Middle Eastern melodies are common."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Low, deadpan or half-spoken, set back in echo like a new-wave record; many tracks are instrumental."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Tel Aviv, Berlin, Paris and Mexico, on labels such as I'm a Cliché, Correspondant and Disco Halal. Beatport paired it with nu-disco in 2008 and gave it a category of its own in 2019."
+      }
+    ],
+    "why": "Producers who came from bands wanted rock's mood and songs in a DJ set, and slowing the beat left room for guitar, melody and voice that faster club music had squeezed out.",
+    "artists": [
+      "Red Axes",
+      "Moscoman",
+      "Curses",
+      "Local Suicide",
+      "Terr"
+    ],
+    "albums": [
+      {
+        "t": "Ballad of the Ice",
+        "a": "Red Axes"
+      },
+      {
+        "t": "Time Slips Away",
+        "a": "Moscoman"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Bela Lugosi's Dead",
+        "a": "Red Axes",
+        "why": "Bauhaus's gothic landmark recast as a slow club track, on their 2014 debut album."
+      },
+      {
+        "t": "Waiting for a Surprise",
+        "a": "Red Axes",
+        "why": "From 2015: Abrão's vocal shifts from a near-whisper to a robotic tone over the bass line."
+      },
+      {
+        "t": "What Do We Care",
+        "a": "Moscoman",
+        "why": "New-wave songwriting on a club beat, sung by Tom Sanders of the band Teleman."
+      }
+    ],
+    "tempo": "110–126 BPM",
+    "tempoNote": "Measured from recordings of 2014–23; most cluster just below 120, and a few run faster or slower."
   }
 ]
