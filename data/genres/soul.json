@@ -999,5 +999,71 @@
       }
     ],
     "tempo": "80–130 BPM"
+  },
+  {
+    "id": "nudisco",
+    "name": "Nu-Disco",
+    "fam": "soul",
+    "fam2": "electronic",
+    "year": 1996,
+    "role": "revival",
+    "yOff": 0,
+    "aka": "Nu Disco · Space Disco · New Disco",
+    "def": "Disco rebuilt by house producers: played bass, guitar, strings and percussion over a programmed four-on-the-floor, stretched into long, dub-spaced arrangements rather than looped from old records.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "A steady kick at an easy pace under open hi-hats, handclaps and congas, with a syncopated, melodic bass line in front."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Live strings, clean rhythm guitar and electric piano beside analogue synth arpeggios; echo and gaps borrowed from dub mixes."
+      },
+      {
+        "k": "Song structure",
+        "v": "Long, mostly instrumental builds that bring parts in one at a time, closer to a disco 12-inch than to a filter-house loop."
+      },
+      {
+        "k": "Scene / context",
+        "v": "London first, on Nuphonic (Faze Action, Idjut Boys), then Metro Area's Environ label in Brooklyn and, in the 2000s, Lindstrøm, Prins Thomas and Todd Terje in Norway."
+      }
+    ],
+    "why": "House had reduced disco to a drum machine and a sample; these producers went back for what was left out, the arrangements and the players, and kept house's patience and low end.",
+    "artists": [
+      "Metro Area",
+      "Faze Action",
+      "Lindstrøm",
+      "Todd Terje",
+      "Tensnake"
+    ],
+    "albums": [
+      {
+        "t": "Metro Area",
+        "a": "Metro Area"
+      },
+      {
+        "t": "It's Album Time",
+        "a": "Todd Terje"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "In the Trees",
+        "a": "Faze Action",
+        "why": "1996: a cello carries the tune over a disco rhythm section, where a sample would have been expected."
+      },
+      {
+        "t": "Miura",
+        "a": "Metro Area",
+        "why": "Early-80s New York boogie cut back to bass, claps and a few string stabs."
+      },
+      {
+        "t": "Inspector Norse",
+        "a": "Todd Terje",
+        "why": "From 2012, on an EP made entirely on the ARP 2600 synthesizer: the Norwegian strain at its most tuneful."
+      }
+    ],
+    "tempo": "110–125 BPM",
+    "tempoNote": "Measured from recordings of 1997–2017; most sit between 116 and 124, and Poolside's daytime disco drops to about 104."
   }
 ]
