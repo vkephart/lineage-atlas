@@ -7355,5 +7355,47 @@
     "rel": "stylistic",
     "strength": 0.4,
     "note": "David Grellier, who records as College, credits bloghouse as a formative influence; Kavinsky shared bills with Justice and SebastiAn."
+  },
+  {
+    "from": "disco",
+    "to": "nudisco",
+    "rel": "revival",
+    "strength": 0.8,
+    "note": "Strings, played bass and the long 12-inch arrangement come back whole, more often played new than sampled."
+  },
+  {
+    "from": "house",
+    "to": "nudisco",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Its makers were house producers and DJs, and the programmed kick, the sub-bass and the slow layering are theirs."
+  },
+  {
+    "from": "cosmicdisco",
+    "to": "nudisco",
+    "rel": "revival",
+    "strength": 0.55,
+    "note": "Lindstrøm, Prins Thomas and Todd Terje took up cosmic disco's long, spacey synth excursions."
+  },
+  {
+    "from": "italodisco",
+    "to": "nudisco",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Italo's sequenced bass and bright analogue leads supply the more electronic side."
+  },
+  {
+    "from": "nudisco",
+    "to": "frenchtouch",
+    "rel": "scene",
+    "strength": 0.4,
+    "note": "Two disco revivals of the same years: Paris filtered samples of old records while London and New York played new parts."
+  },
+  {
+    "from": "nudisco",
+    "to": "indiedance",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "Beatport sold the two under one heading from 2008 to 2019."
   }
 ]
