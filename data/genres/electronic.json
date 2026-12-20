@@ -3326,5 +3326,71 @@
     ],
     "tempo": "100–130 BPM",
     "tempoNote": "Measured from recordings: the sequenced singles of the 1980s run about 118–131, the breakbeat ones around 1990 about 100–116, and 'Loaded' slower still."
+  },
+  {
+    "id": "bloghouse",
+    "name": "Bloghouse",
+    "fam": "electronic",
+    "fam2": "rock",
+    "year": 2005,
+    "role": "hybrid",
+    "yOff": 640,
+    "aka": "Blog House · Blog Haus",
+    "def": "House and electro played like rock: clipped, overdriven synth bass, chopped-up disco samples and shouted or bratty vocal hooks, mixed as loud as a guitar record.",
+    "traits": [
+      {
+        "k": "Production",
+        "v": "Distortion and heavy compression on the whole mix; samples and synths cut into short, stuttering slices with hard gaps between them."
+      },
+      {
+        "k": "Rhythm / groove",
+        "v": "Four-on-the-floor with a dry, punchy kick and handclaps, the bass riff hitting with the drums."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "Gang chants, vocoder, a children's choir on Justice's 'D.A.N.C.E.' and offhand talk-rapping, usually one hook repeated."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Named for how it travelled: free MP3s and remixes on blogs, the Hype Machine and Myspace, about 2006–11. The label also took in new rave and electroclash acts; the shared sound was that of Ed Banger and Kitsuné in Paris, Digitalism in Hamburg, MSTRKRFT in Toronto and Boys Noize in Berlin."
+      }
+    ],
+    "why": "Producers who came to house from rock and hip-hop as much as from clubs pushed its compression into distortion, and a track that hit hard from laptop speakers was the one that got posted.",
+    "artists": [
+      "Justice",
+      "MSTRKRFT",
+      "Digitalism",
+      "Simian Mobile Disco",
+      "Uffie"
+    ],
+    "albums": [
+      {
+        "t": "†",
+        "a": "Justice"
+      },
+      {
+        "t": "Idealism",
+        "a": "Digitalism"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Waters of Nazareth",
+        "a": "Justice",
+        "why": "September 2005: an organ-like riff distorted until it splits, and the model for what followed."
+      },
+      {
+        "t": "We Are Your Friends",
+        "a": "Justice vs. Simian",
+        "why": "Made for a 2003 remix contest and a hit on its 2006 reissue: an indie band's song reduced to its chant and a bass line."
+      },
+      {
+        "t": "Pop the Glock",
+        "a": "Uffie",
+        "why": "Deadpan rapping over a bare electro beat, released by Ed Banger in 2006 and spread on Myspace."
+      }
+    ],
+    "tempo": "112–136 BPM",
+    "tempoNote": "Measured from recordings of 2005–09; most sit between 120 and 130."
   }
 ]

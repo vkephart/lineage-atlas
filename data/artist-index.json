@@ -1313,6 +1313,7 @@
     "disco"
   ],
   "Justice": [
+    "bloghouse",
     "frenchtouch",
     "electroclash",
     "electrohouse"
@@ -1507,7 +1508,8 @@
   ],
   "Crystal Castles": [
     "witchhouse",
-    "electroclash"
+    "electroclash",
+    "bloghouse"
   ],
   "oOoOO": [
     "witchhouse"
@@ -2046,6 +2048,7 @@
     "electropop"
   ],
   "Simian Mobile Disco": [
+    "bloghouse",
     "house",
     "electroclash"
   ],
@@ -3245,6 +3248,7 @@
     "contempornb"
   ],
   "Boys Noize": [
+    "bloghouse",
     "techno",
     "acid"
   ],
@@ -3387,7 +3391,8 @@
     "bigroom"
   ],
   "The Bloody Beetroots": [
-    "electrohouse"
+    "electrohouse",
+    "bloghouse"
   ],
   "Zedd": [
     "electrohouse",
@@ -5006,5 +5011,80 @@
     "altdance",
     "indiedance",
     "house"
+  ],
+  "MSTRKRFT": [
+    "bloghouse",
+    "electrohouse"
+  ],
+  "Digitalism": [
+    "bloghouse",
+    "electrohouse"
+  ],
+  "Uffie": [
+    "bloghouse"
+  ],
+  "SebastiAn": [
+    "bloghouse",
+    "frenchtouch"
+  ],
+  "Mr. Oizo": [
+    "bloghouse",
+    "frenchtouch"
+  ],
+  "Busy P": [
+    "bloghouse",
+    "frenchtouch"
+  ],
+  "DJ Mehdi": [
+    "bloghouse",
+    "frenchtouch",
+    "hiphop"
+  ],
+  "Breakbot": [
+    "frenchtouch",
+    "bloghouse"
+  ],
+  "Para One": [
+    "bloghouse"
+  ],
+  "Surkin": [
+    "bloghouse"
+  ],
+  "Fake Blood": [
+    "bloghouse",
+    "electrohouse"
+  ],
+  "Crookers": [
+    "electrohouse",
+    "bloghouse"
+  ],
+  "Kavinsky": [
+    "synthwave",
+    "bloghouse"
+  ],
+  "Soulwax": [
+    "dancepunkrevival",
+    "electroclash",
+    "bloghouse"
+  ],
+  "2ManyDJs": [
+    "electroclash",
+    "bloghouse"
+  ],
+  "Erol Alkan": [
+    "bloghouse",
+    "electroclash"
+  ],
+  "Chromeo": [
+    "electropop",
+    "bloghouse"
+  ],
+  "Yelle": [
+    "electropop",
+    "bloghouse"
+  ],
+  "A-Trak": [
+    "bloghouse",
+    "electrohouse"
   ]
 }
