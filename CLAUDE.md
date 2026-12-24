@@ -19,6 +19,8 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `src/data/types.ts` | TypeScript types for every data record. |
 | `scripts/validate-data.ts` | Data integrity check. `npm run validate`. Runs in CI and before every build. |
 | `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + edits) to `data/`. |
+| `scripts/suggest-links.mjs` | Suggests links that may be missing, with evidence; changes nothing. `node scripts/suggest-links.mjs [genre]`, usage in its header. |
+| `scripts/wikidata-genre-links.json` | Wikidata's links between the atlas's genres, for that script. Rewritten by its `--refresh-wikidata`. |
 | `scripts/check-layout.cjs` | Layout regression check in Chromium (see *Verifying a pull request*). |
 | `scripts/webkit-check.cjs` | Runs the atlas in WebKit, iPhone Safari's engine family, and exercises zooming. |
 | `scripts/check-journeys.cjs` | Walks every journey step at phone and wide sizes and fails where the step's genre is hidden. |
@@ -59,7 +61,9 @@ npm run build        # validate + typecheck + production build into dist/
    - Omit `tempo` where BPM is meaningless (ambient, drone, free jazz, classical traditions).
    - The panel's title card takes the family's default style. If another fits the genre better (a punk offshoot in
      the rock family, an ambient genre in the jazz family), add its id under that style in `src/titleStyles.ts`.
-3. **Wire it in** with edges in `data/edges.json`. Every genre needs at least one edge, and anything after 1900
+3. **Wire it in** with edges in `data/edges.json`. `node scripts/suggest-links.mjs <id>` lists
+   likely ones once the record is in; each is a lead to research, and many are rightly absent because a genre between
+   carries the descent. Every genre needs at least one edge, and anything after 1900
    should have a predecessor. `rel` is one of `origin` (direct historical descent), `stylistic`, `production`,
    `scene` (adjacency, not descent), `revival` (descent too: it runs from the revived genre to the one reviving it
    and can be a genre's trunk), `bridge` (cross-family link). `strength` is normally 0.3–0.9
