@@ -172,7 +172,9 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   offsets must include `env(safe-area-inset-*)`: the emulator has no notch, the phone does. At the top the inset is not
   enough: in the home-screen app iOS blurs and dims whatever the page draws in a band reaching about 32pt below it
   (the title's first line and the toolbar's top edge were smeared on the owner's phone), so everything placed from
-  the top of the screen is placed from `--st` (`src/atlas.css`), and a new element up there must be too. Zoomed all the way
+  the top of the screen is placed from `--st` (`src/atlas.css`), and a new element up there must be too. The iPad has
+  the same band (inset 32pt), so on a wide screen the header, the ruler, the paths list and the top of the side panel
+  are pushed down by `--hd`, which comes from `--st` and is 0 without a status bar. Zoomed all the way
   out on a phone is that same framed view: after a pinch, a drag, the minus button or closing a sheet the map
   settles back to the fit (`settleOut`). Not on desktop, not while a sheet, a journey card or the open legend is up, not while a family is focused, and not on a
   screen too short to hold the whole map, where the rest stays a pan away. `settleOut` works the fit out afresh
