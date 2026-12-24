@@ -5565,13 +5565,6 @@
     "note": "The mambo orchestras of Machito, Tito Puente and Tito Rodríguez were swing big bands over Cuban rhythm; salsa inherited their horn writing."
   },
   {
-    "from": "soul",
-    "to": "salsa",
-    "rel": "bridge",
-    "strength": 0.4,
-    "note": "Boogaloo, the mid-60s Nuyorican blend of son montuno with soul and R&B, was the bridge Fania's first bandleaders crossed."
-  },
-  {
     "from": "dancehall",
     "to": "reggaeton",
     "rel": "origin",
@@ -7397,5 +7390,26 @@
     "rel": "scene",
     "strength": 0.5,
     "note": "Beatport sold the two under one heading from 2008 to 2019."
+  },
+  {
+    "from": "son",
+    "to": "latinboogaloo",
+    "rel": "origin",
+    "strength": 0.7,
+    "note": "The piano vamp, the congas and the coro come from son montuno, by way of the mambo and cha-cha-chá New York's Latin bands were playing."
+  },
+  {
+    "from": "soul",
+    "to": "latinboogaloo",
+    "rel": "stylistic",
+    "strength": 0.65,
+    "note": "The backbeat, the handclaps and the English hooks are soul's; Joe Bataan's first hit was a cover of the Impressions' 'Gypsy Woman'."
+  },
+  {
+    "from": "latinboogaloo",
+    "to": "salsa",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Fania's young bandleaders came through boogaloo: Willie Colón's 'El Malo' (1967) has one, 'Willie Baby'. Salsa then dropped the English hooks and the backbeat and went back to the clave."
   }
 ]

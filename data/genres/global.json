@@ -2447,5 +2447,71 @@
     ],
     "tempo": "70–140 BPM",
     "tempoNote": "Many songs can be counted at half or double speed."
+  },
+  {
+    "id": "latinboogaloo",
+    "name": "Latin Boogaloo",
+    "fam": "global",
+    "fam2": "soul",
+    "year": 1966,
+    "role": "hybrid",
+    "yOff": 240,
+    "aka": "Boogaloo · Bugalú · Shing-a-Ling · Latin Soul",
+    "def": "Cuban dance rhythm with a soul backbeat, made mostly by New York's Puerto Rican bands: one short piano riff, handclaps, a shouted party chorus and hooks in English. It is not the 1965 R&B dance craze whose name it shares, nor the Oakland street dance.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Often described as a cha-cha with a backbeat: congas, timbales and güiro keep the Cuban pattern while claps or snare mark two and four."
+      },
+      {
+        "k": "Song structure",
+        "v": "Deliberately simple. A piano or bass riff repeats for most of the record, and the chant over it does the work of a montuno's chorus."
+      },
+      {
+        "k": "Vocal approach",
+        "v": "English or a mix of English and Spanish, with group chants, shouts and crowd noise in place of a sonero's improvising."
+      },
+      {
+        "k": "Scene / context",
+        "v": "East Harlem, the Bronx and Brooklyn from 1966, the year the Palladium Ballroom closed on the mambo era. It had faded by the end of 1969: some of its musicians say labels, promoters and radio shut them out, others that the fad had run its course."
+      }
+    ],
+    "why": "Its players grew up with mambo at home and doo-wop and soul on the radio, and put both on one record that a mixed dance floor could follow.",
+    "artists": [
+      "Joe Cuba Sextet",
+      "Pete Rodríguez",
+      "Joe Bataan",
+      "Johnny Colón",
+      "Ricardo Ray"
+    ],
+    "albums": [
+      {
+        "t": "Wanted Dead or Alive (Bang! Bang! Push, Push, Push)",
+        "a": "Joe Cuba Sextet"
+      },
+      {
+        "t": "Gypsy Woman",
+        "a": "Joe Bataan"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Bang! Bang!",
+        "a": "Joe Cuba Sextet",
+        "why": "A hammered piano riff, handclaps and a chant: No. 63 on the Hot 100 in 1966, and the record that set off the craze."
+      },
+      {
+        "t": "I Like It Like That",
+        "a": "Pete Rodríguez",
+        "why": "Its 1967 chorus came back in 2018 as Cardi B, Bad Bunny and J Balvin's 'I Like It', a US number one."
+      },
+      {
+        "t": "Gypsy Woman",
+        "a": "Joe Bataan",
+        "why": "The Impressions' 1961 soul hit remade as a Latin dance record."
+      }
+    ],
+    "tempo": "90–140 BPM",
+    "tempoNote": "The best-known records sit around 120–140; slower ones such as 'Lookie Lookie' and 'At the Party' are about 90–110."
   }
 ]

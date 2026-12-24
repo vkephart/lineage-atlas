@@ -2949,7 +2949,8 @@
     "son"
   ],
   "Willie Colón": [
-    "salsa"
+    "salsa",
+    "latinboogaloo"
   ],
   "Héctor Lavoe": [
     "salsa"
@@ -2968,11 +2969,13 @@
     "salsa"
   ],
   "Eddie Palmieri": [
-    "salsa"
+    "salsa",
+    "latinboogaloo"
   ],
   "Tito Puente": [
     "salsa",
-    "son"
+    "son",
+    "latinboogaloo"
   ],
   "Marc Anthony": [
     "salsa"
@@ -5179,5 +5182,50 @@
   ],
   "Harry Thumann": [
     "cosmicdisco"
+  ],
+  "Joe Cuba Sextet": [
+    "latinboogaloo"
+  ],
+  "Pete Rodríguez": [
+    "latinboogaloo"
+  ],
+  "Pete \"El Conde\" Rodríguez": [
+    "salsa"
+  ],
+  "Joe Bataan": [
+    "latinboogaloo",
+    "soul"
+  ],
+  "Johnny Colón": [
+    "latinboogaloo",
+    "salsa"
+  ],
+  "Ricardo Ray": [
+    "latinboogaloo",
+    "salsa"
+  ],
+  "Richie Ray & Bobby Cruz": [
+    "salsa",
+    "latinboogaloo"
+  ],
+  "Héctor Rivera": [
+    "latinboogaloo"
+  ],
+  "Ray Barretto": [
+    "salsa",
+    "latinboogaloo"
+  ],
+  "Monguito Santamaría": [
+    "latinboogaloo"
+  ],
+  "Cheo Feliciano": [
+    "salsa",
+    "latinboogaloo"
+  ],
+  "The Latinaires": [
+    "latinboogaloo"
+  ],
+  "Spanglish Fly": [
+    "latinboogaloo"
   ]
 }
