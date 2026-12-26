@@ -556,12 +556,17 @@
     "genres": [
       {
         "id": "gospel",
-        "note": "Black gospel musicians took up the B-3 in the 1950s because its tone reminded them of a human voice.",
+        "note": "Black gospel bands added the B-3 in the 1950s because its tone reminded them of a human voice; a Chicago church had bought one of the first Hammonds.",
         "sources": [
           {
             "t": "Wikipedia: Black gospel music",
             "u": "https://en.wikipedia.org/wiki/Black_gospel_music",
             "q": "decided to add this instrument to their band stands because, in their mind, the timbre resembled a human voice"
+          },
+          {
+            "t": "Wikipedia: Black gospel music",
+            "u": "https://en.wikipedia.org/wiki/Black_gospel_music",
+            "q": "Clarence Cobbs bought one of the earliest Hammond organs for his congregation"
           }
         ]
       },
@@ -718,7 +723,7 @@
   {
     "id": "wah",
     "name": "Wah-wah pedal",
-    "aka": "Cry Baby",
+    "aka": "Cry Baby · wah wah",
     "kind": "Effect",
     "when": "1966",
     "def": "A foot pedal that sweeps a filter up and down, so that a guitar seems to say its name.",
@@ -1118,7 +1123,7 @@
   {
     "id": "pedalsteel",
     "name": "Pedal steel guitar",
-    "aka": "steel guitar",
+    "aka": "steel guitar · pedal steel",
     "kind": "Instrument",
     "when": "1940s",
     "def": "A steel guitar on a frame, with pedals and knee levers that change the pitch of chosen strings while they ring.",
@@ -1395,7 +1400,7 @@
     "name": "Turntable",
     "aka": "Technics SL-1200 · scratching · turntablism",
     "kind": "Instrument",
-    "when": "played as an instrument from the 1930s",
+    "when": "from the 1930s",
     "def": "A record player used as an instrument: records are cued, scratched and mixed by hand. The Technics SL-1200, released in 1972, was the most influential.",
     "sources": [
       {
@@ -1547,8 +1552,13 @@
     "genres": [
       {
         "id": "techno",
-        "note": "It was one of the software studios that found favour with techno producers by the mid-2000s.",
+        "note": "MusicRadar likens its influence on electronic music to that of Roland's grooveboxes in the 1980s, and it had caught on in techno by the mid-2000s.",
         "sources": [
+          {
+            "t": "MusicRadar: Ableton Live at 20",
+            "u": "https://www.musicradar.com/news/story-of-ableton-live-at-20",
+            "q": "liken the influence Ableton Live has had on electronic music in the 21st century to that of Roland"
+          },
           {
             "t": "Wikipedia: Techno",
             "u": "https://en.wikipedia.org/wiki/Techno",
