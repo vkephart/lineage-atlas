@@ -9,7 +9,7 @@
  */
 import React from 'react';
 import { atlasData } from './data';
-import type { Edge, Family, FamilyId, Genre, Journey, Rel, Role } from './data';
+import type { Edge, Family, FamilyId, Genre, Journey, Rel, Role, Source } from './data';
 import { css } from './css';
 import { titleScale, titleStyle } from './titleStyles';
 
@@ -147,6 +147,15 @@ const btnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;bac
 const btnOnStyle = css("font-family:var(--f);font-size:12.5px;padding:9px 15px;background:#edebe8;border:1px solid #edebe8;color:#171614;border-radius:9px;cursor:pointer;font-weight:600;display:flex;align-items:center;gap:7px;");
 const ctrlBtn = css('width:40px;height:40px;border-radius:11px;background:#141311;border:1px solid rgba(255,255,255,.11);color:#e5e2dc;font-size:19px;cursor:pointer;line-height:1;');
 const sectionHead = css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#6a665d;text-transform:uppercase;margin:26px 0 12px;");
+/** The pages a fact was checked against, each once however many passages were taken from it. */
+const sourceLine = (list?: Source[]) => (list && list.length > 0 ? (
+  <div style={css('font-size:12px;line-height:1.7;color:#8d877b;margin-top:14px;')}>
+    {'Sources: '}
+    {list.filter((s, i) => list.findIndex((o) => o.u === s.u) === i).map((s, i) => (
+      <React.Fragment key={s.u}>{i > 0 ? ' · ' : ''}<a href={s.u} target="_blank" rel="noopener noreferrer" className="hv-white" style={css('color:#b3ada2;text-decoration:underline;text-underline-offset:2px;')}>{s.t}</a></React.Fragment>
+    ))}
+  </div>
+) : null);
 const legendRow = css('display:flex;align-items:center;gap:9px;margin-bottom:7px;');
 const legendTxt = css('font-size:11.5px;color:#d5d0c7;');
 const roleRow = css('display:flex;align-items:center;gap:7px;');
@@ -1838,6 +1847,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                 </div>
               ))}
               <div style={css('font-size:10.5px;color:#666158;line-height:1.5;margin-top:14px;')}>Listening links are discovery aids — representative, not a definition of lineage.</div>
+              {sourceLine(sel.sources)}
             </div>
           </div>
         )}
@@ -1867,6 +1877,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                 <div style={css('display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;')}><span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#8d877b;text-transform:uppercase;")}>STRENGTH OF INFLUENCE</span><span style={css("font-variant-numeric:tabular-nums;font-size:12px;color:#edebe8;")}>{Math.round(selEdge.strength * 100)}%</span></div>
                 <div style={css('height:5px;background:rgba(255,255,255,.07);border-radius:3px;overflow:hidden;margin-bottom:26px;')}><div style={{ width: Math.round(selEdge.strength * 100) + '%', height: '100%', background: 'linear-gradient(90deg,' + this.hex(ea.fam) + ',' + this.hex(eb.fam) + ')', borderRadius: '3px' }}></div></div>
                 <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#ceccc7', textWrap: 'pretty' } as React.CSSProperties}>{selEdge.note}</div>
+                {sourceLine(selEdge.sources)}
                 <div style={css('display:flex;gap:10px;margin-top:28px;')}>
                   <button onClick={() => this.selectNode(selEdge.from, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#d7d3cb;border-radius:10px;cursor:pointer;")}>View {ea.name}</button>
                   <button onClick={() => this.selectNode(selEdge.to, true)} className="hv-bg09" style={css("flex:1;font-family:var(--f);font-size:13px;padding:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#d7d3cb;border-radius:10px;cursor:pointer;")}>View {eb.name}</button>

@@ -45,6 +45,16 @@ export interface Album {
   a: string;
 }
 
+/** Where a fact comes from. `npm run validate` checks the shape, `scripts/check-sources.mjs` that the passage is on the page. */
+export interface Source {
+  /** Publication and page, as shown in the panel */
+  t: string;
+  /** Address, https */
+  u: string;
+  /** The passage that backs the fact, word for word (" ... " skips a stretch). Not shown. */
+  q: string;
+}
+
 export interface Genre {
   id: string;
   name: string;
@@ -68,6 +78,7 @@ export interface Genre {
   tracks: Track[];
   tempo?: string;
   tempoNote?: string;
+  sources?: Source[];
 }
 
 export interface Edge {
@@ -77,6 +88,7 @@ export interface Edge {
   /** 0–1 */
   strength: number;
   note: string;
+  sources?: Source[];
 }
 
 export interface JourneyStep {

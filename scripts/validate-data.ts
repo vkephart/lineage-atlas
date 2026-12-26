@@ -5,7 +5,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Edge, Family, Genre, Journey, ArtistIndex, Rel, Role } from '../src/data/types';
+import type { Edge, Family, Genre, Journey, ArtistIndex, Rel, Role, Source } from '../src/data/types';
 import { BY_STYLE } from '../src/titleStyles';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -26,6 +26,19 @@ const ROLES: Role[] = ['foundational', 'branch', 'classic', 'hybrid', 'revival',
 const RELS: Rel[] = ['origin', 'stylistic', 'production', 'scene', 'revival', 'bridge'];
 const MIN_YEAR = -380;
 const MAX_YEAR = 2027;
+/** Records from before sources were kept (December 2026). A new genre or link needs `sources`, so these only go down. */
+const UNSOURCED = { genres: 306, links: 1059 };
+
+const checkSources = (where: string, list: Source[] | undefined) => {
+  if (list === undefined) return;
+  if (!Array.isArray(list) || !list.length) { err(`${where}: sources must be a non-empty array (leave it out if there are none)`); return; }
+  list.forEach((s, i) => {
+    if (!s.t) err(`${where}: source ${i} needs a title (t)`);
+    if (!/^https:\/\/[^\s"<>]+$/.test(s.u ?? '')) err(`${where}: source ${i} needs an https address (u)`);
+    if (!s.q || s.q.length < 25) err(`${where}: source ${i} needs the passage that backs the fact (q), not just a name`);
+    else if (s.q.length > 300) err(`${where}: source ${i} quotes more than 300 characters`);
+  });
+};
 
 // ── families ──────────────────────────────────────────────────────────────
 const famIds = new Set<string>();
@@ -84,6 +97,7 @@ genres.forEach((g) => {
     g.tracks.forEach((t, i) => { if (!t.t || !t.a) err(`${where}: track ${i} needs t and a`); });
   }
   if (g.tempo !== undefined && !/BPM/.test(g.tempo)) warn(`${where}: tempo "${g.tempo}" does not mention BPM`);
+  checkSources(where, g.sources);
 });
 
 // ── edges ─────────────────────────────────────────────────────────────────
@@ -97,6 +111,7 @@ edges.forEach((e, i) => {
   if (!RELS.includes(e.rel)) err(`${where}: unknown rel "${e.rel}"`);
   if (typeof e.strength !== 'number' || e.strength <= 0 || e.strength > 1) err(`${where}: strength must be in (0,1]`);
   if (!e.note || e.note.length < 20) err(`${where}: note missing or too short`);
+  checkSources(where, e.sources);
   const key = `${e.from}>${e.to}`;
   if (edgeKeys.has(key)) err(`${where}: duplicate edge (same from/to appears twice)`);
   edgeKeys.add(key);
@@ -152,8 +167,15 @@ Object.entries(artistIndex).forEach(([name, ids]) => {
   });
 }
 
+// ── sources ───────────────────────────────────────────────────────────────
+const bare = { genres: genres.filter((g) => !g.sources).length, links: edges.filter((e) => !e.sources).length };
+(['genres', 'links'] as const).forEach((k) => {
+  if (bare[k] > UNSOURCED[k]) err(`${bare[k]} ${k} have no sources, ${bare[k] - UNSOURCED[k]} more than the ${UNSOURCED[k]} from before sources were kept: add \`sources\` to the new ones`);
+  else if (bare[k] < UNSOURCED[k]) warn(`${bare[k]} ${k} have no sources: lower UNSOURCED.${k} in scripts/validate-data.ts from ${UNSOURCED[k]} to ${bare[k]}`);
+});
+
 // ── report ────────────────────────────────────────────────────────────────
-const summary = `${families.length} families · ${genres.length} genres · ${edges.length} edges · ${journeys.length} journeys · ${Object.keys(artistIndex).length} indexed artists`;
+const summary = `${families.length} families · ${genres.length} genres · ${edges.length} edges · ${journeys.length} journeys · ${Object.keys(artistIndex).length} indexed artists · sources on ${genres.length - bare.genres} genres, ${edges.length - bare.links} links`;
 if (warnings.length && process.env.QUIET !== '1') {
   console.log(`\n${warnings.length} warning(s):`);
   warnings.forEach((w) => console.log('  ⚠ ' + w));
