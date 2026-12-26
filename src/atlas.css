@@ -41,7 +41,7 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
 .gx-hc3 .gx-search input{width:112px !important;}
 /* ...and there the search results take the map's width under the toolbar (as on a phone): hung from the right of
    a box that narrow they ran off the left edge of the screen */
-.gx-hc3 .gx-srch-dd{position:fixed !important;left:12px !important;right:420px !important;top:64px !important;width:auto !important;}
+.gx-hc3 .gx-srch-dd{position:fixed !important;left:12px !important;right:420px !important;top:calc(64px + var(--hd)) !important;width:auto !important;}
 .gx-side .gx-slider{left:calc(50vw - 109px) !important;width:clamp(360px, calc(100vw - 770px), 640px) !important;}
 /* The year slider starts shut, and shut it is only its button, the last of the zoom buttons (.gx-tl-min on the root).
    --tlb is how far above the safe area a phone's row of legend and zoom buttons stands: on the open slider (107px
@@ -103,9 +103,12 @@ body{font-family:var(--f);-webkit-font-smoothing:antialiased;text-rendering:opti
    of the toolbar were smeared. So wherever there is an inset at all, --st is 24px below it, and the phone rules add
    their own 9-10px. Anything placed from the top of the screen is placed from --st. No emulator draws that band:
    scripts can only check that nothing sits above inset + 32px.
+   --hd is how far that pushes a wide screen's header down (the title, toolbar, ruler and side panel are set for a
+   screen with no status bar, 20px from the top): nothing on a desktop, 44px on the owner's iPad (inset 32px), where
+   the title and toolbar stood in the band until 2026-12-24. The phone rules place their header from --st themselves.
    --sb is the room kept clear at the bottom for the home indicator: the bottom inset, except where syncAppHeight
    (Atlas.tsx) finds the page ending above the indicator anyway and sets it to nothing. */
-.gx-root{--rt:74px;--rh:34px;--st:calc(env(safe-area-inset-top, 0px) + min(env(safe-area-inset-top, 0px) * 100, 24px));--sb:env(safe-area-inset-bottom, 0px);}
+.gx-root{--rt:calc(74px + var(--hd));--rh:34px;--hd:max(0px, calc(var(--st) - 12px));--st:calc(env(safe-area-inset-top, 0px) + min(env(safe-area-inset-top, 0px) * 100, 24px));--sb:env(safe-area-inset-bottom, 0px);}
 .gx-scrim{position:absolute;left:0;right:0;top:0;height:calc(var(--rt) + var(--rh));z-index:11;pointer-events:none;background:#0e0d0c;}
 .gx-ruler{position:absolute;left:0;right:0;top:var(--rt);height:var(--rh);z-index:12;pointer-events:none;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.14);}
 .gx-tick{position:absolute;left:0;top:0;height:100%;width:0;will-change:transform;transition:opacity .3s;}
@@ -149,7 +152,7 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-title-main{ font-size:clamp(13px, calc((100vw - 272px) / 7.1), 18px) !important; }
   .gx-title-main span{ display:block; white-space:nowrap; }
   .gx-title-sub{ display:none !important; }
-  .gx-root{ --rt:calc(var(--st) + 50px); --rh:26px; }
+  .gx-root{ --hd:0px; --rt:calc(var(--st) + 50px); --rh:26px; }
   .gx-tick span{ font-size:14px; }
   .gx-title-wrap{ top:calc(var(--st) + 9px) !important; left:14px !important; }
   .gx-top{ top:calc(var(--st) + 10px) !important; right:12px !important; gap:6px !important; }
@@ -211,6 +214,7 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
    Fonts other than Archivo are only fetched when a card that uses them is first shown. */
 .gx-card{--ink:#0e0d0c;--paper:#f4f1ea;--tc:var(--fc);--tb:var(--ink);--tm:#9a958b;position:relative;margin:0 -26px 20px;padding:20px 26px 24px;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);color:var(--paper);overflow:hidden;}
 .gx-card-flush{margin-top:-26px;border-top:none;}
+.gx-card-flush .gx-card-top{margin-top:var(--hd);} /* the card's colour runs up under a status bar, its tags and close button do not */
 .gx-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:11px;}
 .gx-card-tags,.gx-card-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
 .gx-tag{font-stretch:80%;font-weight:700;letter-spacing:.07em;text-transform:uppercase;font-size:11px;line-height:1.2;padding:3px 8px;border-radius:3px;border:1px solid var(--tc);color:var(--tc);}

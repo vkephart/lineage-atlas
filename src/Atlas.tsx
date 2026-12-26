@@ -792,7 +792,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // from the top of the first row (or from the highest genre, should one ever be authored above that)
     const topY = Math.min(this.FAM[this.famOrder[0]].y - 240, yMin - 50);
     const vx = (r.width - (x1 - x0) * k) / 2 - x0 * k;
-    this.view = { x: vx, y: 128 - topY * k, k };
+    // 20px under the ruler's rule, which stands lower where a status bar pushes the header down (an iPad: --hd)
+    this.view = { x: vx, y: Math.max(128, this.clearances(r).top + 20) - topY * k, k };
     this.applyTransform(animated);
   }
 
@@ -1566,13 +1567,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         </div>
 
         {/* title */}
-        <div data-ui="" className="gx-title-wrap" style={css('position:absolute;top:22px;left:28px;z-index:20;pointer-events:none;')}>
+        <div data-ui="" className="gx-title-wrap" style={css('position:absolute;top:calc(22px + var(--hd));left:28px;z-index:20;pointer-events:none;')}>
           <div className="gx-title-main" style={{ ...DISPLAY, fontSize: '25px', lineHeight: 1, color: '#f6f5f2' }}><span>The Music Genre</span> <span>Lineage Atlas</span></div>
           <div className="gx-title-sub" style={css("font-size:12.5px;font-weight:500;color:#9a958b;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{subtitle}</div>
         </div>
 
         {/* top bar: search + mode buttons */}
-        <div data-ui="" className="gx-top" style={css('position:absolute;top:20px;right:26px;z-index:24;display:flex;gap:10px;')}>
+        <div data-ui="" className="gx-top" style={css('position:absolute;top:calc(20px + var(--hd));right:26px;z-index:24;display:flex;gap:10px;')}>
           <div className="gx-search" style={css('position:relative;')}>
             <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder={iconsOnly ? 'Search' : 'Search genres or artists…'} aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
             {q.length > 0 && (
@@ -1600,7 +1601,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
         {/* guided paths list */}
         {s.showPaths && (
-          <div data-ui="" className="gxscroll gx-paths" style={css('position:absolute;top:68px;right:26px;width:318px;max-height:74vh;overflow-y:auto;z-index:30;background:#191816;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.55);')}>
+          <div data-ui="" className="gxscroll gx-paths" style={css('position:absolute;top:calc(68px + var(--hd));right:26px;width:318px;max-height:74vh;overflow-y:auto;z-index:30;background:#191816;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;box-shadow:0 24px 70px rgba(0,0,0,.55);')}>
             <div style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#7e786d;text-transform:uppercase;margin-bottom:12px;")}>Curated Journeys</div>
             {this.JOURNEYS.map((j) => (
               <button key={j.id} onClick={() => this.startJourney(j.id)} className="hv-bg07" style={css('display:block;width:100%;text-align:left;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:11px;padding:13px 14px;margin-bottom:9px;cursor:pointer;')}>
@@ -1846,7 +1847,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           const ea = this.byId[selEdge.from], eb = this.byId[selEdge.to];
           return (
             <div data-ui="" className="gxscroll gx-panel" style={panelStyle}>
-              <div style={css('padding:26px;')}>
+              <div style={css('padding:calc(26px + var(--hd)) 26px 26px;')}>
                 {mobileSheet && (
                   <button onClick={() => this.setState((p) => ({ sheetFull: !p.sheetFull } as State))} style={sheetHandleBtn}>
                     <span style={css('width:44px;height:4px;border-radius:2px;background:rgba(255,255,255,.24);')}></span>
