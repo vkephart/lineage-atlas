@@ -44,8 +44,8 @@ npm run build        # validate + typecheck + production build into dist/
    new link carries `sources`, a list of `{"t": "Wikipedia: Grunge", "u": "https://…", "q": "the passage that backs it"}`.
    `q` is copied word for word from the page, 25 to 300 characters. Write the note from the pages themselves, not from a
    search summary: quote what carries its main claim, and claim nothing the cited pages do not say. For a genre, quote
-   what dates it. `node scripts/check-sources.mjs --since origin/main` confirms the passages (behind a proxy, as in a
-   cloud session, with `NODE_USE_ENV_PROXY=1` in front). The panels list the pages, not the passages. Genres and
+   what dates it. `node scripts/check-sources.mjs --since origin/main` confirms the passages and fails on a new record
+   without any (behind a proxy, as in a cloud session, put `NODE_USE_ENV_PROXY=1` in front). The panels list the pages, not the passages. Genres and
    links from before December 2026 have none; the validator holds their number and it only goes down, so add sources
    when you rework one.
 2. **Pick the family file** (`data/genres/<fam>.json`) and append a record:
