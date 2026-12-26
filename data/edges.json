@@ -7537,5 +7537,47 @@
     "rel": "stylistic",
     "strength": 0.5,
     "note": "The players overlapped: Jun Aoyama drummed for the fusion band The Square (later T-Square) and, from 1979, for Tatsuro Yamashita."
+  },
+  {
+    "from": "afrofunk",
+    "to": "afrorock",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "The scenes shared bands and players: The Funkees became one of London's leading Afro-rock acts, and their guitarist Jake Sollo later joined Osibisa."
+  },
+  {
+    "from": "acidrock",
+    "to": "hardrock",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Acid rock's volume and distortion carried over; Blue Cheer's Vincebus Eruptum (1968) is filed under both."
+  },
+  {
+    "from": "funk",
+    "to": "psychsoul",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Norman Whitfield modelled the Temptations' 'Cloud Nine' (1968) on Sly & the Family Stone: hard-hitting drums, and lead lines passed from voice to voice."
+  },
+  {
+    "from": "psychfunk",
+    "to": "funkrock",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "George Clinton of Funkadelic produced Red Hot Chili Peppers' Freaky Styley (1985), and the band opened for Funkadelic in Germany."
+  },
+  {
+    "from": "funk",
+    "to": "ethiojazz",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "James Brown's records reached Addis Ababa, and Mulatu Astatke's Yekatit Ethio Jazz (1974) mixes funk with jazz and Ethiopian music."
+  },
+  {
+    "from": "idm",
+    "to": "ambienttechno",
+    "rel": "scene",
+    "strength": 0.55,
+    "note": "Warp's Artificial Intelligence (1992) put both on one record of techno for home listening, with Autechre beside The Black Dog."
   }
 ]
