@@ -7452,14 +7452,14 @@
     "to": "slowcore",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Codeine's Frigid Stars (1990) keeps indie rock's small guitar band and its sudden loud passages, and slows both to a crawl."
+    "note": "Codeine's Frigid Stars (1990) slows an indie-rock guitar trio to a crawl, its starkness broken by loud guitars."
   },
   {
     "from": "indiepop",
     "to": "indie",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "K Records and Slumberland carried indie pop's DIY jangle across America; Beat Happening led its indie pop and slacker rock alike."
+    "note": "K Records and Slumberland spread indie pop's DIY jangle across America in the years indie rock was taking shape."
   },
   {
     "from": "indiepop",
@@ -7473,14 +7473,14 @@
     "to": "emorevival",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "The World Is a Beautiful Place & I Am No Longer Afraid to Die built their songs on post-rock's long instrumental swells."
+    "note": "The World Is a Beautiful Place & I Am No Longer Afraid to Die work post-rock's slow-building instrumentals into their songs."
   },
   {
     "from": "trap",
     "to": "cloudrap",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Trap's 808 drums carry over, but where trap leaves them dry, cloud rap soaks them in reverb."
+    "note": "Trap's 808 drums carry over; where trap usually keeps them dry, cloud rap often soaks them in reverb."
   },
   {
     "from": "funk",
@@ -7494,14 +7494,14 @@
     "to": "darkwave",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "The same synthesizers at slower tempos, lower pitches and in minor keys; Depeche Mode stand on both sides of the line."
+    "note": "Depeche Mode's darker synthesizer sound fed into it, and can be heard in the German darkwave duo Deine Lakaien."
   },
   {
     "from": "trance",
     "to": "hardstyle",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Hardstyle's reverse bass comes from hard trance, and its later euphoric strain leans on trance melody."
+    "note": "Hard trance gave hardstyle its reverse bass, and the two were often blended in hardstyle's early years."
   },
   {
     "from": "trance",
@@ -7536,6 +7536,6 @@
     "to": "citypop",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "The players overlapped: Jun Aoyama drummed for the fusion band T-Square and, from 1979, for Tatsuro Yamashita."
+    "note": "The players overlapped: Jun Aoyama drummed for the fusion band The Square (later T-Square) and, from 1979, for Tatsuro Yamashita."
   }
 ]
