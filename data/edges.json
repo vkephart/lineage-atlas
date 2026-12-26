@@ -7411,5 +7411,131 @@
     "rel": "stylistic",
     "strength": 0.5,
     "note": "Fania's young bandleaders came through boogaloo: Willie Colón's 'El Malo' (1967) has one, 'Willie Baby'. Salsa then dropped the English hooks and the backbeat and went back to the clave."
+  },
+  {
+    "from": "alternative",
+    "to": "grunge",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Nirvana took the quiet-verse, loud-chorus shape from the Pixies, and Sonic Youth championed the Seattle bands."
+  },
+  {
+    "from": "postpunk",
+    "to": "newwave",
+    "rel": "scene",
+    "strength": 0.55,
+    "note": "Until the early 1980s the two names were used for many of the same bands; they parted as each style narrowed."
+  },
+  {
+    "from": "industrialmetal",
+    "to": "industrialrock",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "Ministry helped found both: The Land of Rape and Honey (1988) was the first of their records with distorted guitar."
+  },
+  {
+    "from": "jazzrock",
+    "to": "canterbury",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Soft Machine turned from psychedelia towards jazz-rock on Volume Two (1969) and completed the move on Third (1970)."
+  },
+  {
+    "from": "house",
+    "to": "altdance",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "House reached the bands at the end of the 1980s: New Order began Technique in Ibiza, and Paul Oakenfold remixed Happy Mondays' 'Wrote for Luck'."
+  },
+  {
+    "from": "indie",
+    "to": "slowcore",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Codeine's Frigid Stars (1990) slows an indie-rock guitar trio to a crawl, its starkness broken by loud guitars."
+  },
+  {
+    "from": "indiepop",
+    "to": "indie",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "K Records and Slumberland spread indie pop's DIY jangle across America in the years indie rock was taking shape."
+  },
+  {
+    "from": "indiepop",
+    "to": "indietronica",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "The Postal Service's Give Up (2003) sets Ben Gibbard's indie-pop songs to Jimmy Tamborello's programmed beats."
+  },
+  {
+    "from": "postrock",
+    "to": "emorevival",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The World Is a Beautiful Place & I Am No Longer Afraid to Die work post-rock's slow-building instrumentals into their songs."
+  },
+  {
+    "from": "trap",
+    "to": "cloudrap",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Trap's 808 drums carry over; where trap usually keeps them dry, cloud rap often soaks them in reverb."
+  },
+  {
+    "from": "funk",
+    "to": "fusion",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Miles Davis drew on James Brown and Sly Stone for On the Corner (1972); Herbie Hancock did the same on Head Hunters (1973)."
+  },
+  {
+    "from": "synthpop",
+    "to": "darkwave",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Depeche Mode's darker synthesizer sound fed into it, and can be heard in the German darkwave duo Deine Lakaien."
+  },
+  {
+    "from": "trance",
+    "to": "hardstyle",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Hard trance gave hardstyle its reverse bass, and the two were often blended in hardstyle's early years."
+  },
+  {
+    "from": "trance",
+    "to": "proghouse",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "For much of the 1990s the line between them was thin: Sasha and John Digweed's sets and mix albums ran across both."
+  },
+  {
+    "from": "bluegrass",
+    "to": "country",
+    "rel": "scene",
+    "strength": 0.6,
+    "note": "Two branches of old-time music on one stage: Bill Monroe joined the Grand Ole Opry in 1939."
+  },
+  {
+    "from": "industrial",
+    "to": "postpunk",
+    "rel": "scene",
+    "strength": 0.5,
+    "note": "Cabaret Voltaire belonged to both, with records on Rough Trade and Factory and a tape on Throbbing Gristle's Industrial Records."
+  },
+  {
+    "from": "postpunk",
+    "to": "nowave",
+    "rel": "scene",
+    "strength": 0.45,
+    "note": "Pat Place left the Contortions, one of the four bands on No New York (1978), and formed the post-punk Bush Tetras in 1979."
+  },
+  {
+    "from": "fusion",
+    "to": "citypop",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The players overlapped: Jun Aoyama drummed for the fusion band The Square (later T-Square) and, from 1979, for Tatsuro Yamashita."
   }
 ]
