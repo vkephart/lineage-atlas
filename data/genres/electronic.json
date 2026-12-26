@@ -659,7 +659,7 @@
     "fam": "electronic",
     "year": 1997,
     "role": "branch",
-    "yOff": 60,
+    "yOff": -39,
     "def": "UK garage's broken-beat mutation — a skipping, syncopated kick pattern that drops four-on-the-floor for a stuttering shuffle.",
     "traits": [
       {
@@ -765,7 +765,7 @@
     "fam2": "jazz",
     "year": 1992,
     "role": "hybrid",
-    "yOff": -610,
+    "yOff": -640,
     "def": "Techno's pulse softened into atmosphere — beats present but gentle, wrapped in ambient pads and deep space.",
     "traits": [
       {
@@ -1360,7 +1360,7 @@
     "fam": "electronic",
     "year": 2003,
     "role": "branch",
-    "yOff": -210,
+    "yOff": -200,
     "def": "Dutch hard dance — a distorted, pitched reverse-bass kick at 150 BPM, euphoric trance melodies in the breakdown and a stadium-rave scale that now fills Defqon.1 and Tomorrowland.",
     "traits": [
       {
