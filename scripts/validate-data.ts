@@ -5,7 +5,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Edge, Family, Genre, Journey, ArtistIndex, Rel, Role, Source } from '../src/data/types';
+import type { Edge, Family, Genre, Journey, ArtistIndex, Gear, GearKind, Rel, Role, Source } from '../src/data/types';
 import { BY_STYLE } from '../src/titleStyles';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -14,6 +14,7 @@ const read = <T,>(p: string): T => JSON.parse(readFileSync(path.join(dataDir, p)
 
 const families = read<Family[]>('families.json');
 const edges = read<Edge[]>('edges.json');
+const gear = read<Gear[]>('gear.json');
 const journeys = read<Journey[]>('journeys.json');
 const artistIndex = read<ArtistIndex>('artist-index.json');
 
@@ -167,6 +168,28 @@ Object.entries(artistIndex).forEach(([name, ids]) => {
   });
 }
 
+// ── gear ──────────────────────────────────────────────────────────────────
+const GEAR_KINDS: GearKind[] = ['Drum machine', 'Synthesizer', 'Sampler', 'Keyboard', 'Effect', 'Instrument', 'Technique', 'Software'];
+const gearIds = new Set<string>();
+gear.forEach((x, i) => {
+  const where = `gear ${x.id || `#${i}`}`;
+  (['id', 'name', 'when', 'def'] as const).forEach((k) => { if (typeof x[k] !== 'string' || !x[k].trim()) err(`${where}: missing ${k}`); });
+  if (gearIds.has(x.id)) err(`${where}: duplicate id`);
+  gearIds.add(x.id);
+  if (!GEAR_KINDS.includes(x.kind)) err(`${where}: unknown kind "${x.kind}"`);
+  if (!x.sources) err(`${where}: missing sources`); else checkSources(where, x.sources);
+  if (!Array.isArray(x.genres) || !x.genres.length) { err(`${where}: needs at least one genre`); return; }
+  const seen = new Set<string>();
+  x.genres.forEach((l) => {
+    const at = `${where} → ${l.id}`;
+    if (!genres.some((g) => g.id === l.id)) err(`${at}: unknown genre`);
+    if (seen.has(l.id)) err(`${at}: listed twice`);
+    seen.add(l.id);
+    if (!l.note || l.note.length < 15) err(`${at}: missing note`);
+    if (!l.sources) err(`${at}: missing sources`); else checkSources(at, l.sources);
+  });
+});
+
 // ── sources ───────────────────────────────────────────────────────────────
 const bare = { genres: genres.filter((g) => !g.sources).length, links: edges.filter((e) => !e.sources).length };
 (['genres', 'links'] as const).forEach((k) => {
@@ -175,7 +198,7 @@ const bare = { genres: genres.filter((g) => !g.sources).length, links: edges.fil
 });
 
 // ── report ────────────────────────────────────────────────────────────────
-const summary = `${families.length} families · ${genres.length} genres · ${edges.length} edges · ${journeys.length} journeys · ${Object.keys(artistIndex).length} indexed artists · sources on ${genres.length - bare.genres} genres, ${edges.length - bare.links} links`;
+const summary = `${families.length} families · ${genres.length} genres · ${edges.length} edges · ${journeys.length} journeys · ${Object.keys(artistIndex).length} indexed artists · ${gear.length} gear · sources on ${genres.length - bare.genres} genres, ${edges.length - bare.links} links`;
 if (warnings.length && process.env.QUIET !== '1') {
   console.log(`\n${warnings.length} warning(s):`);
   warnings.forEach((w) => console.log('  ⚠ ' + w));

@@ -106,10 +106,29 @@ export interface Journey {
 /** Artist name → genre ids, most specific first; later ids are parents / roll-ups. */
 export type ArtistIndex = Record<string, string[]>;
 
+/** What gear is, as shown on its page. */
+export type GearKind = 'Drum machine' | 'Synthesizer' | 'Sampler' | 'Keyboard' | 'Effect' | 'Instrument' | 'Technique' | 'Software';
+
+/** An instrument, machine, piece of software or technique, and the genres it shaped. Kept apart from the edges: it
+ *  has no place on the map and does not count towards a genre's size, name rank or seat. */
+export interface Gear {
+  id: string;
+  name: string;
+  /** Alternate names, "·"-separated, searchable */
+  aka?: string;
+  kind: GearKind;
+  /** Free text, since some have a release year and others only a century: "1980", "17th century" */
+  when: string;
+  def: string;
+  sources: Source[];
+  genres: { id: string; note: string; sources: Source[] }[];
+}
+
 export interface AtlasData {
   families: Family[];
   genres: Genre[];
   edges: Edge[];
   journeys: Journey[];
   artistIndex: ArtistIndex;
+  gear: Gear[];
 }

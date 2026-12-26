@@ -3,13 +3,14 @@
 // Reads only. Needs the network, so it is not part of `npm run validate`.
 //
 //   node scripts/check-sources.mjs                     every source
-//   node scripts/check-sources.mjs grunge              sources of one genre and of the links into or out of it
+//   node scripts/check-sources.mjs grunge              one genre, the links into or out of it and the gear tied to it
+//   node scripts/check-sources.mjs tr808               one piece of gear
 //   node scripts/check-sources.mjs --since origin/main only records whose sources, note or date differ from that ref
 //
 // Pages on one site are fetched one after another (Wikipedia refuses parallel requests), sites side by side.
 // Prints one line per source: ok, MISSING (the page opened and the passage is not on it) or UNREADABLE (the site
 // refused the script; open the page by hand). Exits 1 if any passage is missing or, with
-// --since, if a new genre or link has no sources.
+// --since, if a new genre, link or piece of gear has no sources.
 import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
@@ -22,28 +23,31 @@ const since = at >= 0 ? args.splice(at, 2)[1] : null;
 if (at >= 0 && !since) { console.error('--since needs a git ref'); process.exit(2); }
 const only = args[0];
 
-const FILES = ['data/edges.json', ...readdirSync(path.join(root, 'data/genres')).sort().map((f) => `data/genres/${f}`)];
+const FILES = ['data/edges.json', 'data/gear.json', ...readdirSync(path.join(root, 'data/genres')).sort().map((f) => `data/genres/${f}`)];
 const load = (read) => {
   const m = new Map();
   for (const f of FILES) {
     let list = [];
     try { list = JSON.parse(read(f)); } catch (e) { if (!since) throw e; }
-    for (const r of list) m.set(r.from ? `${r.from} → ${r.to}` : r.id, r);
+    for (const r of list) {
+      m.set(r.from ? `${r.from} → ${r.to}` : r.kind ? `gear ${r.id}` : r.id, r);
+      if (r.kind) for (const l of r.genres) m.set(`gear ${r.id} → ${l.id}`, { ...l, id: undefined, gear: r.id, genre: l.id });
+    }
   }
   return m;
 };
 const now = load((f) => readFileSync(path.join(root, f), 'utf8'));
 let keep = [...now];
 if (only) {
-  if (!now.has(only)) { console.error(`no genre "${only}"`); process.exit(2); }
-  keep = keep.filter(([, r]) => r.id === only || r.from === only || r.to === only);
+  if (!now.has(only) && !now.has(`gear ${only}`)) { console.error(`no genre or gear "${only}"`); process.exit(2); }
+  keep = keep.filter(([, r]) => [r.id, r.from, r.to, r.gear, r.genre].includes(only));
 }
 let bare = 0; // new records without sources
 if (since) {
   try { execFileSync('git', ['rev-parse', '--verify', '-q', `${since}^{commit}`], { cwd: root, stdio: 'ignore' }); }
   catch { console.error(`no git ref "${since}"`); process.exit(2); }
   const then = load((f) => execFileSync('git', ['show', `${since}:${f}`], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] }));
-  const sig = (r) => r && JSON.stringify([r.sources, r.note, r.year]);
+  const sig = (r) => r && JSON.stringify([r.sources, r.note, r.year, r.when, r.kind && r.def]);
   keep = keep.filter(([k, r]) => sig(r) !== sig(then.get(k)));
   for (const [k, r] of keep) if (!r.sources) { console.log(`${then.has(k) ? 'no source  ' : 'NO SOURCE  '} ${k}${then.has(k) ? '' : '  (new: it needs one)'}`); if (!then.has(k)) bare++; }
 }
