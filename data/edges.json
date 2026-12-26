@@ -7436,7 +7436,7 @@
     "to": "newwave",
     "rel": "scene",
     "strength": 0.55,
-    "note": "Until the early 1980s the two names were used for many of the same bands; they parted as each style narrowed.",
+    "note": "The two names were once used interchangeably; they parted as each style narrowed.",
     "sources": [
       {
         "t": "Wikipedia: Post-punk",
@@ -7450,7 +7450,7 @@
     "to": "industrialrock",
     "rel": "scene",
     "strength": 0.5,
-    "note": "Ministry helped found both, turning from synth-pop to heavy metal guitars on The Land of Rape and Honey (1988).",
+    "note": "Ministry helped found both; The Land of Rape and Honey (1988) set heavy metal guitars into their industrial sound.",
     "sources": [
       {
         "t": "Wikipedia: Ministry",
@@ -7469,7 +7469,7 @@
     "to": "canterbury",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Soft Machine turned from psychedelia towards jazz-rock on Volume Two (1969) and completed the move on Third (1970).",
+    "note": "Soft Machine turned from psychedelia towards jazz-rock on Volume Two (1969) and completed the move on Third (1970) and Fourth (1971).",
     "sources": [
       {
         "t": "Wikipedia: Soft Machine",
@@ -7483,7 +7483,7 @@
     "to": "altdance",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "House reached the bands at the end of the 1980s: New Order began Technique in Ibiza, and Paul Oakenfold remixed Happy Mondays' 'Wrote for Luck'.",
+    "note": "House reached the bands at the end of the 1980s: New Order recorded part of Technique in Ibiza, and Paul Oakenfold remixed Happy Mondays' 'Wrote for Luck'.",
     "sources": [
       {
         "t": "Wikipedia: Technique",
@@ -7493,7 +7493,7 @@
       {
         "t": "Wikipedia: Wrote for Luck",
         "u": "https://en.wikipedia.org/wiki/Wrote_for_Luck",
-        "q": "were made by Paul Oakenfold and Vince Clarke of Erasure"
+        "q": "remixes of \"Wrote for Luck\" – retitled \"W.F.L.\" – were made by Paul Oakenfold and Vince Clarke of Erasure"
       }
     ]
   },
@@ -7526,12 +7526,22 @@
     "to": "indie",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "K Records and Slumberland spread indie pop's DIY jangle across America in the years indie rock was taking shape.",
+    "note": "Beat Happening, early leaders in American indie pop, had become one of the most popular bands in indie rock by 1991; labels like K and Slumberland spread the style across the country.",
     "sources": [
+      {
+        "t": "Wikipedia: Beat Happening",
+        "u": "https://en.wikipedia.org/wiki/Beat_Happening",
+        "q": "Beat Happening were early leaders in the American indie pop and slacker rock movements"
+      },
+      {
+        "t": "Wikipedia: Beat Happening",
+        "u": "https://en.wikipedia.org/wiki/Beat_Happening",
+        "q": "By the release of Dreamy in 1991, Beat Happening was one of the most popular bands in the indie rock community"
+      },
       {
         "t": "Wikipedia: Indie pop",
         "u": "https://en.wikipedia.org/wiki/Indie_pop",
-        "q": "encouraged the genre's spread across the country"
+        "q": "K and later labels like Slumberland (Velocity Girl, Rocketship, Henry's Dress, Black Tambourine) and Harriet (Tullycraft, the Magnetic Fields) encouraged the genre's spread across the country"
       }
     ]
   },
@@ -7554,7 +7564,7 @@
     "to": "emorevival",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "The World Is a Beautiful Place & I Am No Longer Afraid to Die work post-rock's slow-building instrumentals into their songs.",
+    "note": "The World Is a Beautiful Place & I Am No Longer Afraid to Die draw on both 1990s post-rock and first-generation emo.",
     "sources": [
       {
         "t": "Wikipedia: The World Is a Beautiful Place & I Am No Longer Afraid to Die",
@@ -7587,7 +7597,7 @@
     "to": "fusion",
     "rel": "stylistic",
     "strength": 0.55,
-    "note": "Miles Davis drew on James Brown and Sly Stone for On the Corner (1972); Herbie Hancock did the same on Head Hunters (1973).",
+    "note": "Miles Davis drew on James Brown and Sly Stone for On the Corner (1972), and Herbie Hancock named a track on Head Hunters (1973) after Stone.",
     "sources": [
       {
         "t": "Wikipedia: On the Corner",
@@ -7606,12 +7616,12 @@
     "to": "darkwave",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Depeche Mode's darker synthesizer sound fed into it, and can be heard in the German darkwave duo Deine Lakaien.",
+    "note": "Depeche Mode's dark synthesizer sound can be heard in the German darkwave band Deine Lakaien.",
     "sources": [
       {
         "t": "Wikipedia: Dark wave",
         "u": "https://en.wikipedia.org/wiki/Dark_wave",
-        "q": "is audibly influenced by the dark synthesizer sounds of Depeche Mode"
+        "q": "The German band Deine Lakaien ... is audibly influenced by the dark synthesizer sounds of Depeche Mode"
       }
     ]
   },
@@ -7639,7 +7649,7 @@
     "to": "proghouse",
     "rel": "scene",
     "strength": 0.5,
-    "note": "For much of the 1990s the line between them was thin: Sasha and John Digweed's sets and mix albums ran across both.",
+    "note": "Sasha and John Digweed helped define the sound of both in the late 1990s, on tour and on their mix albums.",
     "sources": [
       {
         "t": "Wikipedia: Sasha & John Digweed",
@@ -7653,12 +7663,17 @@
     "to": "country",
     "rel": "scene",
     "strength": 0.6,
-    "note": "Two branches of old-time music on one stage: Bill Monroe joined the Grand Ole Opry in 1939.",
+    "note": "Bluegrass was heard alongside mainstream country on the Grand Ole Opry, where Bill Monroe won a regular spot in 1939.",
     "sources": [
       {
         "t": "Wikipedia: Bill Monroe",
         "u": "https://en.wikipedia.org/wiki/Bill_Monroe",
         "q": "In October 1939, Monroe successfully auditioned for a regular spot on the Grand Ole Opry"
+      },
+      {
+        "t": "Wikipedia: Bluegrass music",
+        "u": "https://en.wikipedia.org/wiki/Bluegrass_music",
+        "q": "the exposure traditional bluegrass received alongside mainstream country music on radio and televised programs such as the Grand Ole Opry"
       }
     ]
   },
@@ -7715,7 +7730,7 @@
     "to": "citypop",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "The players overlapped: Jun Aoyama drummed for the fusion band The Square (later T-Square) and, from 1979, for Tatsuro Yamashita.",
+    "note": "Jun Aoyama drummed on both sides: for the fusion band The Square (later T-Square) and, from 1979, for Tatsuro Yamashita.",
     "sources": [
       {
         "t": "Wikipedia: T-Square",
@@ -7729,12 +7744,17 @@
     "to": "afrorock",
     "rel": "scene",
     "strength": 0.5,
-    "note": "The scenes shared bands and players: The Funkees became prominent in London after moving there in 1973, and their guitarist Jake Sollo later joined Osibisa.",
+    "note": "The Funkees played both, in London from 1973: funky, danceable Afro-rock, often sung in Igbo. Their guitarist Jake Sollo went on to a brief stint with Osibisa.",
     "sources": [
       {
         "t": "Wikipedia: The Funkees",
         "u": "https://en.wikipedia.org/wiki/The_Funkees",
         "q": "They moved to London in 1973 and quickly gained prominence in the expatriate West African and West Indian music scene"
+      },
+      {
+        "t": "Wikipedia: The Funkees",
+        "u": "https://en.wikipedia.org/wiki/The_Funkees",
+        "q": "They specialised in funky, upbeat, highly danceable afro-rock"
       },
       {
         "t": "African Music Library: Jake Sollo",
@@ -7829,12 +7849,17 @@
     "to": "ambienttechno",
     "rel": "scene",
     "strength": 0.55,
-    "note": "Warp's Artificial Intelligence (1992) put both on one record of techno for home listening, with Autechre beside The Black Dog's Ken Downie.",
+    "note": "Warp's Artificial Intelligence (1992) put both on one record of techno for home listening: Autechre, and The Black Dog's Ken Downie as I.A.O.",
     "sources": [
       {
         "t": "Wikipedia: Artificial Intelligence",
         "u": "https://en.wikipedia.org/wiki/Artificial_Intelligence_(compilation_album)",
         "q": "Here was dance music you could listen to at home, like a rock album."
+      },
+      {
+        "t": "Ban Ban Ton Ton: Black Dog Productions",
+        "u": "https://banbantonton.com/2023/08/21/black-dog-productions-bytes-warp",
+        "q": "Ken’s Clan, as I.A.O., is another out-and-out “raver”"
       },
       {
         "t": "Wikipedia: The Black Dog",

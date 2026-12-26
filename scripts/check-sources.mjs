@@ -8,7 +8,8 @@
 //
 // Pages on one site are fetched one after another (Wikipedia refuses parallel requests), sites side by side.
 // Prints one line per source: ok, MISSING (the page opened and the passage is not on it) or UNREADABLE (the site
-// refused the script; open the page by hand). Exits 1 if any passage is missing.
+// refused the script; open the page by hand). Exits 1 if any passage is missing or, with
+// --since, if a new genre or link has no sources.
 import { readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
@@ -37,12 +38,14 @@ if (only) {
   if (!now.has(only)) { console.error(`no genre "${only}"`); process.exit(2); }
   keep = keep.filter(([, r]) => r.id === only || r.from === only || r.to === only);
 }
+let bare = 0; // new records without sources
 if (since) {
-  execFileSync('git', ['rev-parse', '--verify', '-q', `${since}^{commit}`], { cwd: root });
+  try { execFileSync('git', ['rev-parse', '--verify', '-q', `${since}^{commit}`], { cwd: root, stdio: 'ignore' }); }
+  catch { console.error(`no git ref "${since}"`); process.exit(2); }
   const then = load((f) => execFileSync('git', ['show', `${since}:${f}`], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] }));
   const sig = (r) => r && JSON.stringify([r.sources, r.note, r.year]);
   keep = keep.filter(([k, r]) => sig(r) !== sig(then.get(k)));
-  for (const [k, r] of keep) if (!r.sources) console.log(`no source   ${k}`);
+  for (const [k, r] of keep) if (!r.sources) { console.log(`${then.has(k) ? 'no source  ' : 'NO SOURCE  '} ${k}${then.has(k) ? '' : '  (new: it needs one)'}`); if (!then.has(k)) bare++; }
 }
 
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', ndash: '-', mdash: '-', rsquo: "'", lsquo: "'", ldquo: '"', rdquo: '"', hellip: '...' };
@@ -88,4 +91,4 @@ await Promise.all([...hosts.values()].map(async (list) => {
   }
 }));
 console.log(`\n${n.ok} ok · ${n.missing} missing · ${n.unreadable} unreadable, on ${pages.size} pages`);
-process.exit(n.missing ? 1 : 0);
+process.exit(n.missing || bare ? 1 : 0);

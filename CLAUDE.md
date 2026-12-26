@@ -42,9 +42,9 @@ npm run build        # validate + typecheck + production build into dist/
    exactly 3 representative tracks. Prefer the earliest canonical record for the year. Say in the reply which
    facts were verified by search and which came from memory. Record where they were found: every new genre and every
    new link carries `sources`, a list of `{"t": "Wikipedia: Grunge", "u": "https://…", "q": "the passage that backs it"}`.
-   `q` is copied word for word from the page, 25 to 300 characters, and is what the note is checked against: write the
-   note from the passage and claim no more than it does. For a genre, quote what dates it. Not from a search summary:
-   open the page. `node scripts/check-sources.mjs --since origin/main` confirms the passages (behind a proxy, as in a
+   `q` is copied word for word from the page, 25 to 300 characters. Write the note from the pages themselves, not from a
+   search summary: quote what carries its main claim, and claim nothing the cited pages do not say. For a genre, quote
+   what dates it. `node scripts/check-sources.mjs --since origin/main` confirms the passages (behind a proxy, as in a
    cloud session, with `NODE_USE_ENV_PROXY=1` in front). The panels list the pages, not the passages. Genres and
    links from before December 2026 have none; the validator holds their number and it only goes down, so add sources
    when you rework one.
@@ -301,9 +301,9 @@ them on the PR branch and reports back (as a PR comment) before merge:
 5. **Data review**: each new genre follows *Adding or changing a genre* and *Editorial tone*. Check the
    date is the first canonical record, there are exactly 3 tracks, the edges are plausible with no duplicate
    `from`/`to`, and the artist-index entries are correct. Run `node scripts/check-sources.mjs --since origin/main`
-   (exit 0, and open by hand any page it could not read), then read each new note against its quoted passages: a note
-   that says more than they do is a finding. Spot-check the rest by search, and flag anything doubtful rather than
-   silently fixing it.
+   (exit 0, and open by hand any page it could not read), then read each new note against its passages and
+   pages: a claim that is on none of the cited pages is a finding. Spot-check the rest by search, and flag anything
+   doubtful rather than silently fixing it.
 
 The verifier reports each check as passed or failed with evidence (command output, screenshots). It does not
 approve or merge.
