@@ -9,7 +9,7 @@
  */
 import React from 'react';
 import { atlasData } from './data';
-import type { Edge, Family, FamilyId, Genre, Journey, Rel, Role, Source } from './data';
+import type { Edge, Family, FamilyId, Gear, Genre, Journey, Rel, Role, Source } from './data';
 import { css } from './css';
 import { titleScale, titleStyle } from './titleStyles';
 
@@ -22,6 +22,8 @@ interface State {
   year: number;
   selectedNodeId: string | null;
   selectedEdgeId: string | null;
+  /** the gear whose page is open: at most one of these three is set */
+  gearId: string | null;
   hoverNodeId: string | null;
   mode: 'explore' | 'journey';
   activeJourney: Journey | null;
@@ -44,6 +46,9 @@ interface State {
   timeline: boolean;
   sheetFull: boolean;
 }
+
+/** A genre, a link or a piece of gear is open in the side panel (on a phone, the sheet). */
+const panelOpen = (s: State) => !!(s.selectedNodeId || s.selectedEdgeId || s.gearId);
 
 /** Display tweaks that were exposed as editor props in the prototype. */
 const DIM_INACTIVE = 0.22;
@@ -124,6 +129,8 @@ const LOD_CSS = LOD_K.map((_, t) => {
     + (hidden ? hidden.replace(/\] \[data-lt/g, '] .gx-lit [data-lt') + '{transform:scale(' + Math.max(1, Math.round(LOD_S[t] * 72) / 100) + ');}' : '')
     // ...except the selected genre (or the current journey step), whose name is always full size
     + '[data-lod="' + t + '"] .gx-sel .gx-nl{transform:scale(' + LOD_S[t] + ') !important;}'
+    // and with gear open, where the map is framed far out and a step smaller would be about 7px on a phone
+    + '.gx-gear [data-lod="' + t + '"] .gx-lit .gx-nl{transform:scale(' + LOD_S[t] + ');}'
     + (LOD_S[t] > LOD_YEAR_MAX_S ? '[data-lod="' + t + '"] .gx-ny{visibility:hidden;}' : '');
 }).join('\n');
 /** Years on the time ruler; the first is where the dated timeline starts. */
@@ -201,6 +208,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   /** Each name's natural width and height in px, as computeLod reckons them (used again to frame a journey step). */
   nameBox: Record<string, { w: number; h: number }> = {};
   artistMap: Record<string, { name: string; ids: string[] }> = {};
+  gearById: Record<string, Gear> = {};
+  /** Genre id → the gear that shaped it, in the order of data/gear.json. */
+  gearOf: Record<string, Gear[]> = {};
   rootSpan = { y0: 0, y1: 0 };
 
   private _ready = false;
@@ -251,7 +261,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const mob = typeof window !== 'undefined' && window.innerWidth <= 720;
     let svc = 'spotify';
     try { svc = localStorage.getItem('la-svc') || 'spotify'; } catch { /* private mode */ }
-    this.state = { year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, hoverNodeId: null, mode: 'explore', activeJourney: null, journeyStep: 0, breadcrumb: [], showPaths: false, showListen: false, playing: false, bridgeMode: false, focusFam: null, openTrait: null, legendOpen: !mob, legendKey: false, isMobile: mob, query: '', svc, isFs: false, immersive: false, timeline: false, sheetFull: false };
+    this.state = { year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, gearId: null, hoverNodeId: null, mode: 'explore', activeJourney: null, journeyStep: 0, breadcrumb: [], showPaths: false, showListen: false, playing: false, bridgeMode: false, focusFam: null, openTrait: null, legendOpen: !mob, legendKey: false, isMobile: mob, query: '', svc, isFs: false, immersive: false, timeline: false, sheetFull: false };
   }
 
   // ── data + layout ────────────────────────────────────────────────────────
@@ -323,6 +333,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const addArtist = (name: string, gid: string) => { if (!this.byId[gid]) return; const k = fold(name); const rec = this.artistMap[k] || (this.artistMap[k] = { name, ids: [] }); if (rec.ids.indexOf(gid) < 0) rec.ids.push(gid); };
     Object.keys(D.artistIndex).forEach((name) => { D.artistIndex[name].forEach((gid) => addArtist(name, gid)); });
     this.GENRES.forEach((g) => { (g.artists || []).forEach((a) => addArtist(a, g.id)); });
+    this.gearById = {}; this.gearOf = {};
+    D.gear.forEach((x) => { this.gearById[x.id] = x; x.genres.forEach((l) => { (this.gearOf[l.id] = this.gearOf[l.id] || []).push(x); }); });
     this._ready = true;
     return true;
   }
@@ -729,7 +741,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const wx = (clientX - r.left - vx) / k, wy = (clientY - r.top - vy) / k, th = 10 / k;
     // While something is highlighted, only the lit edges are tappable so a background tap still closes the panel;
     // in the neutral view every resting edge can be tapped to inspect it.
-    const s = this.state, busy = !!(s.selectedNodeId || s.selectedEdgeId || s.focusFam || s.bridgeMode || s.mode === 'journey');
+    const s = this.state, busy = !!(panelOpen(s) || s.focusFam || s.bridgeMode || s.mode === 'journey');
     const minOp = busy ? 0.3 : 0.06;
     let best: string | null = null, bestD = th;
     this.EDGES.forEach((e, i) => {
@@ -755,7 +767,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this._edgesDirty = true;
     const s = this.state, year = s.year;
     const inJourney = s.mode === 'journey' && !!s.activeJourney;
-    const active = s.selectedNodeId || (s.selectedEdgeId || s.bridgeMode || s.focusFam || s.playing || inJourney ? null : hoverId);
+    const active = s.selectedNodeId || (s.selectedEdgeId || s.gearId || s.bridgeMode || s.focusFam || s.playing || inJourney ? null : hoverId);
     const famOnly = !inJourney && !s.bridgeMode && !active && s.focusFam;
     const famRank: Record<string, number> = {}; let famStep = 0, famElapsed = 0;
     if (famOnly) {
@@ -774,7 +786,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       else if (active) act = (e.from === active || e.to === active);
       else if (s.focusFam) { act = (e._i in famRank); side = !act && (a.fam === s.focusFam || b.fam === s.focusFam); }
       if (active && s.focusFam && !act && (a.fam === s.focusFam && b.fam === s.focusFam)) side = true;
-      const anyMode = inJourney || s.bridgeMode || active || s.focusFam;
+      const anyMode = inJourney || s.bridgeMode || active || s.focusFam || s.gearId;
       const dim = anyMode ? !act : false;
       const selE = e._i === s.selectedEdgeId, hot = act || selE;
       let op = !vis ? 0 : (side ? ((a.fam === b.fam) ? 0.16 : 0.07) : (dim ? 0.04 : (hot ? 0.95 : (this.trunk[e._i] ? REST_TRUNK : (e.rel === 'bridge' ? 0.12 : 0.07)))));
@@ -812,7 +824,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   private _tall = false;
   /** A sheet, a journey card or the open legend stands on a phone's screen: the map is framed for that (or the fit
    *  would be worked out around it), and the whole-map settle keeps out of it. */
-  private overlayUp(s: State) { return !!(s.selectedNodeId || s.selectedEdgeId || (s.mode === 'journey' && s.activeJourney) || s.legendOpen); }
+  private overlayUp(s: State) { return !!(panelOpen(s) || (s.mode === 'journey' && s.activeJourney) || s.legendOpen); }
   /** Zoomed all the way out on a phone is the whole map, so after a pinch, a drag, the minus button or closing a
    *  sheet it comes to rest where the fit frames it, not wherever the gesture left it (hard under the ruler, behind
    *  the controls). The fit is worked out afresh each time: what fitView last left behind was computed under
@@ -924,12 +936,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
    *  at (see nodeExt; the fixed room below is in map units, a third of a name's width at a phone's zoom, which left
    *  names off the side of the screen and under the zoom buttons), and that genre is kept in the room whatever else
    *  has to give: three steps rows apart can be more than the smallest zoom holds above a journey card. */
-  private frameOf(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[]; cur?: string } = {}) {
+  private frameOf(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[]; cur?: string; floor?: number } = {}) {
     const vp = this.viewportRef.current; if (!vp || !list || !list.length) return null;
     const r = vp.getBoundingClientRect(); const mob = this.state.isMobile;
     let top = Math.max(mob ? 112 : 116, this.clearances(r).top + 10), bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
     const root: ParentNode = this.rootRef.current || document;
     const els = Array.prototype.slice.call(root.querySelectorAll('[data-ui]')) as HTMLElement[];
+    // the panel first: it is the largest, and what is left beside it decides which side of the other overlays is free
+    els.sort((a, b) => +b.classList.contains('gx-panel') - +a.classList.contains('gx-panel'));
     els.forEach((el) => {
       if (el.parentElement && el.parentElement.closest('[data-ui]')) return;
       const b = el.getBoundingClientRect(); if (b.width < 4 || b.height < 4) return;
@@ -959,7 +973,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         return [a, b, c, d];
       };
       // The largest zoom that holds them. Stepped down, not solved: a name's share of the frame jumps at every tier.
-      const lo = Math.max(this.kMin, opts.minK || 0);
+      const lo = Math.max(opts.floor || this.kMin, opts.minK || 0);
       let q = Math.max(lo, Math.min(this.KMAX, opts.maxK || 1.1)), e = span(q);
       while ((e[2] - e[0] > aw || e[3] - e[1] > ah) && q > lo) { q = Math.max(lo, q * 0.97); e = span(q); }
       if (opts.minK && (e[2] - e[0] > aw || e[3] - e[1] > ah)) return null;
@@ -1039,7 +1053,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   private _applyHover(id: string | null) {
     const s = this.state;
     // hover dim only in neutral explore mode — selection, journeys, bridge and family focus own the highlight
-    if (s.selectedNodeId || s.selectedEdgeId || s.bridgeMode || s.focusFam || s.playing || s.mode === 'journey') { this._clearHoverDim(); return; }
+    if (panelOpen(s) || s.bridgeMode || s.focusFam || s.playing || s.mode === 'journey') { this._clearHoverDim(); return; }
     const E = this._hoverEls(); if (!E) return;
     if (!id) { this._clearHoverDim(); return; }
     const rel = new Set([id]);
@@ -1064,7 +1078,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.setState((p) => {
       let bc = p.breadcrumb.slice();
       if (viaLink) { const i = bc.indexOf(id); bc = i >= 0 ? bc.slice(0, i + 1) : bc.concat([id]); } else bc = [id];
-      return { selectedNodeId: id, selectedEdgeId: null, mode: 'explore', activeJourney: null, showPaths: false, showListen: false, breadcrumb: bc, year: Math.max(p.year, this.byId[id].year), playing: false, hoverNodeId: null, bridgeMode: false, focusFam: null, openTrait: null, sheetFull: false, query: '' } as State;
+      return { selectedNodeId: id, selectedEdgeId: null, gearId: null, mode: 'explore', activeJourney: null, showPaths: false, showListen: false, breadcrumb: bc, year: Math.max(p.year, this.byId[id].year), playing: false, hoverNodeId: null, bridgeMode: false, focusFam: null, openTrait: null, sheetFull: false, query: '' } as State;
     });
     const node = this.byId[id];
     const k = this.state.isMobile ? Math.max(this.view.k, 0.6) : Math.max(this.view.k, 0.85);
@@ -1072,15 +1086,33 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
   selectEdge(i: string) {
     clearInterval(this._t);
-    this.setState({ selectedEdgeId: i, selectedNodeId: null, showPaths: false, showListen: false, playing: false, hoverNodeId: null, sheetFull: false });
+    this.setState({ selectedEdgeId: i, selectedNodeId: null, gearId: null, showPaths: false, showListen: false, playing: false, hoverNodeId: null, sheetFull: false });
     const e = this.EDGES.find((x) => x._i === i);
     if (e) { const a = this.byId[e.from], b = this.byId[e.to]; requestAnimationFrame(() => { this.centerOnNode({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, Math.max(this.view.k, 0.8), true); }); }
   }
-  closePanel() { this.setState({ selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], showListen: false, showPaths: false, sheetFull: false }); }
+  /** Open a piece of gear: its page in the panel, the genres it shaped lit on the map and brought into view. */
+  selectGear(id: string) {
+    const x = this.gearById[id]; if (!x) return;
+    clearInterval(this._t);
+    const list = x.genres.map((l) => this.byId[l.id]);
+    this.setState((p) => ({ gearId: id, selectedNodeId: null, selectedEdgeId: null, mode: 'explore' as const, activeJourney: null, showPaths: false, showListen: false, breadcrumb: [] as string[], year: Math.max(p.year, ...list.map((g) => g.year)), playing: false, hoverNodeId: null, bridgeMode: false, focusFam: null, sheetFull: false, query: '',
+      // on a tablet held upright the open legend and the panel leave no room between them for the genres
+      legendOpen: p.legendOpen && (p.isMobile || window.innerWidth - 408 >= 600) }), () => {
+      // two frames: the sheet has to be laid out before the room it leaves can be measured
+      requestAnimationFrame(() => { requestAnimationFrame(() => {
+        if (this.state.gearId !== id) return;
+        // A few pieces reach from the first row to the last, more than the smallest zoom holds beside the panel or
+        // above the sheet: those may go as far out as the whole-map fit may (fitCalc), which then sets it again.
+        const f = this.frameOf(list, { maxK: 0.85, cur: list[0].id, floor: this.state.isMobile ? 0.085 : 0.105 }); if (!f) return;
+        this.kMin = Math.min(this.kMin, f.k); this.view = { x: f.x, y: f.y, k: f.k }; this.applyTransform(true);
+      }); });
+    });
+  }
+  closePanel() { this.setState({ selectedNodeId: null, selectedEdgeId: null, gearId: null, breadcrumb: [], showListen: false, showPaths: false, sheetFull: false }); }
   togglePlay() {
     if (this.state.playing) { clearInterval(this._t); this.setState({ playing: false }); return; }
     this._pos = this.state.year >= this.maxYear ? 0 : this.posFromYear(this.state.year);
-    this.setState({ year: this.yearFromPos(this._pos), playing: true, selectedNodeId: null, selectedEdgeId: null });
+    this.setState({ year: this.yearFromPos(this._pos), playing: true, selectedNodeId: null, selectedEdgeId: null, gearId: null });
     this._t = setInterval(() => {
       this._pos += 0.008;
       if (this._pos >= 1) { clearInterval(this._t); this.setState({ year: this.maxYear, playing: false }); return; }
@@ -1090,14 +1122,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   startJourney(id: string) {
     clearInterval(this._t);
     const j = this.JOURNEYS.find((x) => x.id === id) || null;
-    this.setState({ mode: 'journey', activeJourney: j, journeyStep: 0, selectedNodeId: null, selectedEdgeId: null, showPaths: false, showListen: false, breadcrumb: [], year: this.maxYear, playing: false, hoverNodeId: null, bridgeMode: false, focusFam: null });
+    this.setState({ mode: 'journey', activeJourney: j, journeyStep: 0, selectedNodeId: null, selectedEdgeId: null, gearId: null, showPaths: false, showListen: false, breadcrumb: [], year: this.maxYear, playing: false, hoverNodeId: null, bridgeMode: false, focusFam: null });
     requestAnimationFrame(() => { requestAnimationFrame(() => { this.fitJourney(); }); });
   }
   journeyGo(delta: number) {
     this.setState((p) => { const ns = Math.max(0, Math.min(p.activeJourney!.steps.length - 1, p.journeyStep + delta)); return { journeyStep: ns } as State; }, () => { requestAnimationFrame(() => { this.fitJourney(); }); });
   }
   exitJourney() { this.setState({ mode: 'explore', activeJourney: null, journeyStep: 0 }, () => { requestAnimationFrame(() => { this.fitView(true); }); }); }
-  toggleBridges() { clearInterval(this._t); this.setState((p) => ({ bridgeMode: !p.bridgeMode, focusFam: null, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [] as string[], mode: 'explore' as const, activeJourney: null, showPaths: false, playing: false })); }
+  toggleBridges() { clearInterval(this._t); this.setState((p) => ({ bridgeMode: !p.bridgeMode, focusFam: null, selectedNodeId: null, selectedEdgeId: null, gearId: null, breadcrumb: [] as string[], mode: 'explore' as const, activeJourney: null, showPaths: false, playing: false })); }
   /** A family's focus frames the map on that family. On a phone the frame is kept honest while the view is still
    *  the one the focus made (the user has not moved the map since): when the legend the family was picked in is
    *  put away, the family is framed again for the room that frees (under the open legend the frame is squeezed
@@ -1132,7 +1164,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const still = !!at && Math.abs(v.k - at.k) < 1e-4 && Math.abs(v.x - at.x) < 0.5 && Math.abs(v.y - at.y) < 0.5;
     if (prev.focusFam && !s.focusFam) {
       const from = this._focusFrom; this._focusFrom = this._focusView = null;
-      if (s.isMobile && still && from && !s.selectedNodeId && !s.selectedEdgeId && !s.bridgeMode && s.mode !== 'journey') { this._stopGlide(); this.view = from; this.applyTransform(true); }
+      if (s.isMobile && still && from && !panelOpen(s) && !s.bridgeMode && s.mode !== 'journey') { this._stopGlide(); this.view = from; this.applyTransform(true); }
     } else if (s.isMobile && s.focusFam && prev.focusFam === s.focusFam && prev.legendOpen && !s.legendOpen && still) {
       requestAnimationFrame(() => { this.frameFocus(); });
     }
@@ -1141,12 +1173,12 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (!this.state.focusFam) this._focusFrom = { ...this.view };
     this._focusT = Date.now(); clearInterval(this._focusTick);
     this._focusTick = setInterval(() => { if (Date.now() - this._focusT > 3600 || !this.state.focusFam) { clearInterval(this._focusTick); } this.forceUpdate(); }, 90);
-    this.setState((p) => ({ focusFam: p.focusFam === k ? null : k, bridgeMode: false, selectedNodeId: null, selectedEdgeId: null } as State), () => {
+    this.setState((p) => ({ focusFam: p.focusFam === k ? null : k, bridgeMode: false, selectedNodeId: null, selectedEdgeId: null, gearId: null } as State), () => {
       if (!this.state.focusFam) return;
       requestAnimationFrame(() => { this.frameFocus(); });
     });
   }
-  resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }, () => { requestAnimationFrame(() => { this.homeView(true); }); }); } // fit once the sheet or journey card is gone: the fit measures what stands at the bottom
+  resetView() { clearInterval(this._t); this.setState({ year: this.maxYear, selectedNodeId: null, selectedEdgeId: null, gearId: null, breadcrumb: [], mode: 'explore', activeJourney: null, showPaths: false, showListen: false, hoverNodeId: null, playing: false, bridgeMode: false, focusFam: null, openTrait: null, query: '' }, () => { requestAnimationFrame(() => { this.homeView(true); }); }); } // fit once the sheet or journey card is gone: the fit measures what stands at the bottom
   /** Open the year slider, or shut it (it is then only its button among the zoom buttons). On a phone the legend and
    *  the zoom buttons stand on the open slider, so the room for the map changes: a map that was resting at the whole-map fit is fitted again for the new room (the
    *  settle alone would not do it when the slider opens, since the view is then larger than the new fit). */
@@ -1248,7 +1280,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             if (lg && getComputedStyle(lg).display !== 'none') { this.setState({ legendOpen: false }); return; }
           }
           if (!(tgt.closest && tgt.closest('[data-node],[data-band]'))) { const hit = this.hitEdge(e.clientX, e.clientY); if (hit) { this.selectEdge(hit); return; } }
-          if (s.mode !== 'journey' && (s.selectedNodeId || s.selectedEdgeId || s.showListen || s.showPaths || s.focusFam)) { this.setState({ selectedNodeId: null, selectedEdgeId: null, breadcrumb: [], showListen: false, showPaths: false, focusFam: null }); }
+          if (s.mode !== 'journey' && (panelOpen(s) || s.showListen || s.showPaths || s.focusFam)) { this.setState({ selectedNodeId: null, selectedEdgeId: null, gearId: null, breadcrumb: [], showListen: false, showPaths: false, focusFam: null }); }
         }
       }
     };
@@ -1376,6 +1408,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const active = s.selectedNodeId || s.hoverNodeId;
     let rel: Set<string> | null = null;
     if (active && ok) { rel = new Set([active]); this.EDGES.forEach((e) => { if (e.from === active) rel!.add(e.to); if (e.to === active) rel!.add(e.from); }); }
+    const gear = s.gearId ? this.gearById[s.gearId] : null;
+    if (gear) rel = new Set(gear.genres.map((l) => l.id));
     let jset: Set<string> | null = null, curJ: string | null = null;
     if (inJourney) { jset = new Set(s.activeJourney!.steps.map((x) => x.id)); curJ = s.activeJourney!.steps[s.journeyStep].id; }
     let bridgeSet: Set<string> | null = null;
@@ -1393,18 +1427,18 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     // much the header gives up depends on the width that leaves: 0 nothing; 1 the toolbar's buttons lose their words
     // and the search box narrows; 2 the title also goes onto two lines; 3 the title goes (a tablet held upright with
     // the panel open has room for the toolbar or the title, and the toolbar is the one that does something).
-    const headW = s.isMobile ? 0 : window.innerWidth - ((s.selectedNodeId || s.selectedEdgeId) ? 408 : 0);
+    const headW = s.isMobile ? 0 : window.innerWidth - (panelOpen(s) ? 408 : 0);
     const headTight = s.isMobile ? 0 : headW >= 940 ? 0 : headW >= 716 ? 1 : headW >= 530 ? 2 : 3; // what each needs, with 20px between title and toolbar
     const iconsOnly = s.isMobile || headTight > 0;
-    const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + (s.timeline ? '' : ' gx-tl-min') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-sheet' : '') + ((s.isMobile && (s.selectedNodeId || s.selectedEdgeId) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && (s.selectedNodeId || s.selectedEdgeId)) ? ' gx-side' : '') + ((s.isMobile && s.mode === 'journey' && s.activeJourney) ? ' gx-jour' : '') + (headTight ? ' gx-hc gx-hc' + headTight : '');
+    const rootClass = 'gx-root' + (s.immersive ? ' gx-immersive' : '') + (s.timeline ? '' : ' gx-tl-min') + ((s.isMobile && panelOpen(s)) ? ' gx-sheet' : '') + ((s.isMobile && panelOpen(s) && !s.sheetFull) ? ' gx-peek' : '') + ((!s.isMobile && panelOpen(s)) ? ' gx-side' : '') + ((s.isMobile && s.mode === 'journey' && s.activeJourney) ? ' gx-jour' : '') + (gear ? ' gx-gear' : '') + (headTight ? ' gx-hc gx-hc' + headTight : '');
     const subtitle = s.bridgeMode ? 'Cross-family bridges' : (s.focusFam ? this.FAM[s.focusFam].label : 'How genres descend from one another · 1865 to now');
     const q = fold(s.query.trim());
     const rs = this.rootSpan;
-    const mobileSheet = s.isMobile && (!!s.selectedNodeId || !!s.selectedEdgeId);
+    const mobileSheet = s.isMobile && panelOpen(s);
     const sheetHint = s.sheetFull ? 'Collapse — see the map' : 'Tap for full details';
 
     // ── search ──
-    let sres: { g: GNode; sc: number; via: string }[] = [], noRes = false;
+    let sres: { g?: GNode; x?: Gear; sc: number; via: string }[] = [], noRes = false;
     if (ok && q) {
       const scored: { g: GNode; sc: number; via: string }[] = []; const seen: Record<string, { g: GNode; sc: number; via: string }> = {};
       const push = (g: GNode, sc: number, via?: string) => { const cur = seen[g.id]; if (cur) { if (sc < cur.sc) { cur.sc = sc; cur.via = via || ''; } return; } const it = { g, sc, via: via || '' }; seen[g.id] = it; scored.push(it); };
@@ -1430,8 +1464,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         });
       }
       scored.sort((a, b) => a.sc - b.sc || a.g.year - b.g.year);
-      sres = scored.slice(0, 10);
-      noRes = scored.length === 0;
+      // Gear by name or alias: a whole name ("808") goes just under a genre of that name, the start of a word in one
+      // from three letters on ("mell") above the artists.
+      const gear = q.length < 2 ? [] : Object.values(this.gearById).map((x) => {
+        const names = [x.name, ...(x.aka || '').split('·')].map((n) => fold(n.trim()));
+        return { x, via: '', sc: names.indexOf(q) >= 0 ? -0.7 : q.length > 2 && names.some((n) => (' ' + n.replace(/-/g, ' ')).indexOf(' ' + q) >= 0) ? 1.5 : 99 };
+      }).filter((r) => r.sc < 99);
+      sres = [...scored, ...gear].sort((a, b) => a.sc - b.sc).slice(0, 10);
+      noRes = sres.length === 0;
     }
 
     const svcPicker = (
@@ -1520,7 +1560,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             {/* lane labels: positions and sizes per zoom tier come from bandCss() */}
             {ok && <div data-band="stem" className="gx-band gx-band-stem" style={{ textShadow: LABEL_HALO }}><span className="gx-band-s">Antecedents</span><span className="gx-band-f">Antecedents · before 1865</span></div>}
             {ok && this.famOrder.map((k) => { const fam = this.FAM[k]; return (
-              <div key={'band' + k} data-band={k} className={'gx-band' + ((s.focusFam ? s.focusFam !== k : (inJourney || !!active || s.bridgeMode)) ? ' gx-band-dim' : '') + (this.famYear[k] > year ? ' gx-band-off' : '')} onClick={() => this.focusFamily(k)} style={{ '--c': this.hex(k), textShadow: LABEL_HALO } as React.CSSProperties}><span className="gx-band-s">{fam.short.split(' ')[0]}</span><span className="gx-band-f">{fam.short}</span></div>
+              <div key={'band' + k} data-band={k} className={'gx-band' + ((s.focusFam ? s.focusFam !== k : (inJourney || !!rel || s.bridgeMode)) ? ' gx-band-dim' : '') + (this.famYear[k] > year ? ' gx-band-off' : '')} onClick={() => this.focusFamily(k)} style={{ '--c': this.hex(k), textShadow: LABEL_HALO } as React.CSSProperties}><span className="gx-band-s">{fam.short.split(' ')[0]}</span><span className="gx-band-f">{fam.short}</span></div>
             ); })}
 
 
@@ -1529,7 +1569,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               let dim: boolean;
               if (inJourney) dim = !jset!.has(g.id);
               else if (s.bridgeMode) dim = !(g.role === 'hybrid' || bridgeSet!.has(g.id));
-              else if (active) dim = !rel!.has(g.id);
+              else if (rel) dim = !rel.has(g.id);
               else if (s.focusFam) dim = g.fam !== s.focusFam;
               else dim = false;
               if (vis && !dim) this._litRender!.add(g.id);
@@ -1584,12 +1624,20 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         {/* top bar: search + mode buttons */}
         <div data-ui="" className="gx-top" style={css('position:absolute;top:calc(20px + var(--hd));right:26px;z-index:24;display:flex;gap:10px;')}>
           <div className="gx-search" style={css('position:relative;')}>
-            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder={iconsOnly ? 'Search' : 'Search genres or artists…'} aria-label="Search genres or artists" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
+            <input value={s.query} onChange={(e) => this.setState({ query: e.target.value })} placeholder={iconsOnly ? 'Search' : 'Genres, artists or gear…'} aria-label="Search genres, artists or gear" style={css("font-family:var(--f);font-size:12.5px;padding:9px 30px 9px 13px;width:196px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.13);color:#f3f1ee;border-radius:9px;outline:none;")} />
             {q.length > 0 && (
               <>
                 <button onClick={() => this.setState({ query: '' })} className="hv-white" aria-label="Clear search" style={css('position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:none;color:#9a958b;font-size:12px;cursor:pointer;line-height:1;padding:4px;')}>✕</button>
                 <div className="gxscroll gx-srch-dd" style={css('position:absolute;top:44px;right:0;width:min(302px,88vw);max-height:56vh;overflow-y:auto;background:#191816;border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:7px;box-shadow:0 24px 70px rgba(0,0,0,.6);z-index:40;')}>
-                  {sres.map((x) => { const g = x.g; return (
+                  {sres.map((x) => { const g = x.g; if (!g) { const it = x.x!; return (
+                    <button key={'gear' + it.id} data-gear={it.id} onClick={() => this.selectGear(it.id)} className="hv-bg06" style={css('display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:none;border-radius:9px;padding:9px 10px;cursor:pointer;')}>
+                      <span style={css('width:9px;height:9px;border-radius:2px;border:1.5px solid #b6b3ac;box-sizing:border-box;flex:0 0 auto;')}></span>
+                      <span style={css('flex:1;min-width:0;')}>
+                        <span style={css("display:block;font-family:var(--f);font-size:13.5px;color:#f3f1ee;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{it.name}</span>
+                        <span style={css("display:block;font-size:11px;color:#8d877b;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{it.kind + ' · shaped ' + it.genres.length + (it.genres.length === 1 ? ' genre' : ' genres')}</span>
+                      </span>
+                    </button>
+                  ); } return (
                     <button key={g.id} onClick={() => this.selectNode(g.id, false)} className="hv-bg06" style={css('display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:none;border-radius:9px;padding:9px 10px;cursor:pointer;')}>
                       <span style={{ width: '9px', height: '9px', borderRadius: '50%', background: this.hex(g.fam), flex: '0 0 auto' }}></span>
                       <span style={css('flex:1;min-width:0;')}>
@@ -1598,7 +1646,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                       </span>
                     </button>
                   ); })}
-                  {noRes && <div style={css('padding:12px 10px;font-size:12.5px;color:#9a958b;')}>No genres or artists match "{s.query}"</div>}
+                  {noRes && <div style={css('padding:12px 10px;font-size:12.5px;color:#9a958b;')}>No genres, artists or gear match "{s.query}"</div>}
                 </div>
               </>
             )}
@@ -1802,6 +1850,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                 <div style={{ ...PROSE, fontSize: '15px', lineHeight: 1.5, color: '#dfdbd4', textWrap: 'pretty' } as React.CSSProperties}>{sel.why}</div>
               </div>
 
+              {this.gearOf[sel.id] && (
+                <>
+                  <div style={{ ...sectionHead, margin: '26px 0 11px' }}>Key Gear · tap to explore</div>
+                  <div style={css('display:flex;flex-wrap:wrap;gap:8px;')}>
+                    {this.gearOf[sel.id].map((x) => <button key={x.id} data-gear={x.id} onClick={() => this.selectGear(x.id)} className="hv-bg09" style={css("font-family:var(--f);font-size:13px;padding:8px 13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#e5e2dc;border-radius:9px;cursor:pointer;")}>{x.name}</button>)}
+                  </div>
+                </>
+              )}
+
               {preds.length > 0 && (<><div style={sectionHead}>Predecessors</div>{preds}</>)}
               {descs.length > 0 && (<><div style={sectionHead}>Descendants</div>{descs}</>)}
               {cross.length > 0 && (<><div style={sectionHead}>Cross-Scene Connections</div>{cross}</>)}
@@ -1886,6 +1943,40 @@ export class Atlas extends React.Component<Record<string, never>, State> {
             </div>
           );
         })()}
+
+        {/* gear panel. On a phone the collapsed sheet shows the name and the definition; the rest is .gx-gear-more */}
+        {gear && (
+          <div data-ui="" className="gxscroll gx-panel gx-panel-gear" style={panelStyle}>
+            <div style={css('padding:calc(26px + var(--hd)) 26px 40px;')}>
+              {mobileSheet && (
+                <button onClick={() => this.setState((p) => ({ sheetFull: !p.sheetFull } as State))} style={sheetHandleBtn}>
+                  <span style={css('width:44px;height:4px;border-radius:2px;background:rgba(255,255,255,.24);')}></span>
+                  <span style={css("font-family:var(--f);font-stretch:80%;font-weight:700;font-size:11px;letter-spacing:.07em;color:#9a958b;text-transform:uppercase;")}>{sheetHint}</span>
+                </button>
+              )}
+              <div style={css('display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;')}>
+                <span style={{ ...TAG, fontSize: '11px', color: '#9a958b' }}>{gear.kind} · {gear.when}</span>
+                <button onClick={() => this.closePanel()} className="hv-white" aria-label="Close" style={css('background:none;border:none;color:#9a958b;font-size:18px;cursor:pointer;line-height:1;padding:8px;margin:-8px;')}>✕</button>
+              </div>
+              <h2 style={{ ...DISPLAY, fontSize: '34px', lineHeight: 1, color: '#f7f6f5', margin: '0 0 14px' }}>{gear.name}</h2>
+              <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#ceccc7', textWrap: 'pretty' } as React.CSSProperties}>{gear.def}</div>
+              <div className="gx-gear-more">
+                <div style={sectionHead}>{gear.genres.length === 1 ? 'The genre it shaped' : gear.genres.length + ' genres it shaped'}</div>
+                {gear.genres.map((l) => ({ l, g: this.byId[l.id] })).sort((a, b) => a.g.year - b.g.year).map(({ l, g }) => (
+                  <button key={l.id} onClick={() => this.selectNode(l.id, false)} className="hv-bg03" style={css("display:block;width:100%;text-align:left;margin-bottom:9px;padding:11px 13px;background:none;border:1px solid rgba(255,255,255,.09);border-radius:11px;cursor:pointer;font-family:var(--f);")}>
+                    <span style={css('display:flex;align-items:center;gap:9px;')}>
+                      <span style={this.dot(g.fam)}></span>
+                      <span style={css('flex:1;font-size:14.5px;color:#edebe8;font-weight:500;')}>{g.name}</span>
+                      <span style={css('font-variant-numeric:tabular-nums;font-size:11.5px;color:#8d877b;')}>{this.fmtYear(g.year)}</span>
+                    </span>
+                    <span style={css('display:block;padding:6px 0 0 18px;font-size:13px;line-height:1.5;color:#aaa69d;')}>{l.note}</span>
+                  </button>
+                ))}
+                {sourceLine([...gear.sources, ...gear.genres.flatMap((l) => l.sources)])}
+              </div>
+            </div>
+          </div>
+        )}
 
         {/* listen modal */}
         {s.showListen && sel && (

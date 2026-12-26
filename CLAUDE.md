@@ -13,6 +13,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `data/edges.json` | All influence relationships (`from` → `to`, type, strength, one-sentence note). |
 | `data/journeys.json` | Curated guided paths (ordered genre steps with narration). |
 | `data/artist-index.json` | Artist name → genre ids, most specific first. Drives artist search. |
+| `data/gear.json` | Instruments, machines, software and techniques, each with the genres it shaped. Not part of the map's layout. |
 | `src/Atlas.tsx` | The whole interactive component (map, panels, search, journeys, gestures). |
 | `src/atlas.css` | Global styles, keyframes, hover states, the title-card styles and the `max-width:720px` mobile rules. |
 | `src/titleStyles.ts` | Which title-card style each genre's panel uses (family default plus per-genre exceptions). |
@@ -45,9 +46,9 @@ npm run build        # validate + typecheck + production build into dist/
    `q` is copied word for word from the page, 25 to 300 characters. Write the note from the pages themselves, not from a
    search summary: quote what carries its main claim, and claim nothing the cited pages do not say. For a genre, quote
    what dates it. `node scripts/check-sources.mjs --since origin/main` confirms the passages and fails on a new record
-   without any (behind a proxy, as in a cloud session, put `NODE_USE_ENV_PROXY=1` in front). The panels list the pages, not the passages. Genres and
-   links from before December 2026 have none; the validator holds their number and it only goes down, so add sources
-   when you rework one.
+   without any (behind a proxy, as in a cloud session, put `NODE_USE_ENV_PROXY=1` in front). The panels list the
+   pages, not the passages. Genres and links from before December 2026 have none; the validator holds their number and
+   it only goes down, so add sources when you rework one.
 2. **Pick the family file** (`data/genres/<fam>.json`) and append a record:
    ```json
    { "id": "lowercaseid", "name": "Display Name", "fam": "rock", "fam2": "soul", "year": 1971,
@@ -90,6 +91,11 @@ npm run build        # validate + typecheck + production build into dist/
 8. **Have a second agent verify the PR** before it is merged (see *Verifying a pull request*). The author's own
    checks don't count as the verification. Merging to `main` is the owner's call; GitHub Pages redeploys about a
    minute after the merge.
+
+**Gear** (`data/gear.json`): a record is `id`, `name`, `aka` (searchable), `kind` (the list is `GearKind` in
+`src/data/types.ts`), `when` (free text), `def`, `sources`, and `genres`, a list of `{id, note, sources}`. List a genre only
+where a page says the gear shaped its sound, not that someone once used it. Never put gear in `data/edges.json`: link count
+sets a genre's disc size, name rank and seat, so it would move the map. `node scripts/check-sources.mjs tr808` checks one.
 
 For a batch of several genres, write one additions JSON (see the header comment in
 `scripts/merge-additions.mjs` for the shape) and run `node scripts/merge-additions.mjs file.json`.
@@ -247,6 +253,12 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   note; `scene` and `bridge` links stand apart under Cross-scene connections as cards that print the note. The first
   Predecessors row is the strongest link, which is not always the trunk: the trunk prefers an `origin` link, then one
   from the genre's own family (Synthwave lists Synth Pop, 85%, first; its trunk comes from Italo Disco).
+- Gear is a third kind of selection beside a genre and a link (`gearId`; `panelOpen` is true for any of the three). It
+  is found by search or from the Key Gear chips in a genre's panel. Its genres are lit and framed, and no line is lit:
+  the genres share a tool, not a lineage. Some gear reaches from the first row to the last, so its frame may go as far
+  out as the whole-map fit (0.085 on a phone, 0.105 wider), and lit names are drawn at the landmarks' size (`.gx-gear`).
+  On a tablet held upright the open legend is folded, for there is no room between it and the panel. A phone held
+  sideways is too short for the widest-reaching gear: some of its genres are a pan away.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
   genre's own print idiom. Styles are CSS classes in `src/atlas.css`; keep a new one to type, flat colour and
   simple pattern, and render it with a short and a long genre name before adding it.

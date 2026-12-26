@@ -185,6 +185,10 @@ input[type=range].gxr::-moz-range-thumb{width:15px;height:15px;border:none;borde
   .gx-peek .gx-card{ margin-bottom:0; border-bottom:none; padding-bottom:calc(22px + var(--sb)); }
   .gx-peek .gx-card ~ *{ display:none !important; }
   .gx-peek .gx-card-stark .gx-card-name, .gx-peek .gx-card-air .gx-card-name{ margin-top:26px; }
+  /* a piece of gear shows its name and definition while collapsed, whole however many lines they take */
+  .gx-peek .gx-panel-gear{ max-height:64vh !important; }
+  .gx-peek .gx-panel-gear > div{ padding-bottom:calc(20px + var(--sb)) !important; }
+  .gx-peek .gx-gear-more{ display:none; }
   .gx-peek .gx-ctrl{ bottom:calc(var(--peek-h, 222px) + 14px) !important; }
   .gx-ctrl button{ width:38px !important; height:38px !important; }
   .gx-slider{ width:auto !important; left:12px !important; right:12px !important; transform:none !important; bottom:calc(var(--sb) + 14px) !important; }

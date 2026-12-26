@@ -2,7 +2,7 @@
 
 An interactive map of how music genres evolved and influenced one another, from the aulos and lyre of antiquity
 to the current frontiers. Pan and zoom a timeline-graph of 200+ genres in nine colour-coded super-families, scrub
-the time slider to watch genres emerge, follow curated journeys, search by genre or artist, and open any genre
+the time slider to watch genres emerge, follow curated journeys, search by genre, artist or gear, and open any genre
 for its definition, traits, lineage, representative artists, albums and tracks (with links out to Spotify,
 Apple Music, Bandcamp or YouTube).
 
