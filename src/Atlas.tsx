@@ -1464,11 +1464,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         });
       }
       scored.sort((a, b) => a.sc - b.sc || a.g.year - b.g.year);
-      // Gear by name or alias: a whole name ("808") goes just under a genre of that name, the start of a word in one
-      // from three letters on ("mell") above the artists.
+      // Gear by name or alias: a whole name ("808", and "tr808" or "autotune" for one written with a hyphen or a space)
+      // goes just under a genre of that name, the start of a word in one from three letters on ("mell") above the
+      // artists, and a kind ("drum machine") lists its gear last.
       const gear = q.length < 2 ? [] : Object.values(this.gearById).map((x) => {
-        const names = [x.name, ...(x.aka || '').split('·')].map((n) => fold(n.trim()));
-        return { x, via: '', sc: names.indexOf(q) >= 0 ? -0.7 : q.length > 2 && names.some((n) => (' ' + n.replace(/-/g, ' ')).indexOf(' ' + q) >= 0) ? 1.5 : 99 };
+        const names = [x.name, ...(x.aka || '').split('·')].map((n) => fold(n.trim()).replace(/-/g, ' '));
+        const whole = names.indexOf(q.replace(/-/g, ' ')) >= 0 || names.some((n) => n.split(' ').some((_, i, w) => i < w.length - 1 && w.slice(i).join('') === q));
+        const kind = x.kind.toLowerCase();
+        return { x, via: '', sc: whole ? -0.7 : q.length > 2 && names.some((n) => (' ' + n).indexOf(' ' + q) >= 0) ? 1.5 : q === kind || q === kind + 's' ? 3 : 99 };
       }).filter((r) => r.sc < 99);
       sres = [...scored, ...gear].sort((a, b) => a.sc - b.sc).slice(0, 10);
       noRes = sres.length === 0;
