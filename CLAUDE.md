@@ -21,6 +21,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + edits) to `data/`. |
 | `scripts/suggest-links.mjs` | Suggests links that may be missing, with evidence; changes nothing. `node scripts/suggest-links.mjs [genre]`, usage in its header. |
 | `scripts/wikidata-genre-links.json` | Wikidata's links between the atlas's genres, for that script. Rewritten by its `--refresh-wikidata`. |
+| `scripts/check-sources.mjs` | Opens the pages recorded as `sources` and checks that each quoted passage is on them. |
 | `scripts/check-layout.cjs` | Layout regression check in Chromium (see *Verifying a pull request*). |
 | `scripts/webkit-check.cjs` | Runs the atlas in WebKit, iPhone Safari's engine family, and exercises zooming. |
 | `scripts/check-journeys.cjs` | Walks every journey step at phone and wide sizes and fails where the step's genre is hidden. |
@@ -39,7 +40,14 @@ npm run build        # validate + typecheck + production build into dist/
 
 1. **Research first.** Verify the emergence year, 3–5 representative artists, 1–2 gateway albums and
    exactly 3 representative tracks. Prefer the earliest canonical record for the year. Say in the reply which
-   facts were verified by search and which came from memory.
+   facts were verified by search and which came from memory. Record where they were found: every new genre and every
+   new link carries `sources`, a list of `{"t": "Wikipedia: Grunge", "u": "https://…", "q": "the passage that backs it"}`.
+   `q` is copied word for word from the page, 25 to 300 characters, and is what the note is checked against: write the
+   note from the passage and claim no more than it does. For a genre, quote what dates it. Not from a search summary:
+   open the page. `node scripts/check-sources.mjs --since origin/main` confirms the passages (behind a proxy, as in a
+   cloud session, with `NODE_USE_ENV_PROXY=1` in front). The panels list the pages, not the passages. Genres and
+   links from before December 2026 have none; the validator holds their number and it only goes down, so add sources
+   when you rework one.
 2. **Pick the family file** (`data/genres/<fam>.json`) and append a record:
    ```json
    { "id": "lowercaseid", "name": "Display Name", "fam": "rock", "fam2": "soul", "year": 1971,
@@ -292,8 +300,10 @@ them on the PR branch and reports back (as a PR comment) before merge:
    `node scripts/check-journeys.cjs all` must exit 0.
 5. **Data review**: each new genre follows *Adding or changing a genre* and *Editorial tone*. Check the
    date is the first canonical record, there are exactly 3 tracks, the edges are plausible with no duplicate
-   `from`/`to`, and the artist-index entries are correct. Spot-check facts by search, and flag anything doubtful
-   rather than silently fixing it.
+   `from`/`to`, and the artist-index entries are correct. Run `node scripts/check-sources.mjs --since origin/main`
+   (exit 0, and open by hand any page it could not read), then read each new note against its quoted passages: a note
+   that says more than they do is a finding. Spot-check the rest by search, and flag anything doubtful rather than
+   silently fixing it.
 
 The verifier reports each check as passed or failed with evidence (command output, screenshots). It does not
 approve or merge.

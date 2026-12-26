@@ -7417,167 +7417,430 @@
     "to": "grunge",
     "rel": "stylistic",
     "strength": 0.6,
-    "note": "Nirvana took the quiet-verse, loud-chorus shape from the Pixies, and Sonic Youth championed the Seattle bands."
+    "note": "Nirvana took the quiet-verse, loud-chorus shape from the Pixies, and Sonic Youth championed the Seattle bands.",
+    "sources": [
+      {
+        "t": "Wikipedia: Grunge",
+        "u": "https://en.wikipedia.org/wiki/Grunge",
+        "q": "We used their sense of dynamics, being soft and quiet and then loud and hard."
+      },
+      {
+        "t": "Wikipedia: Grunge",
+        "u": "https://en.wikipedia.org/wiki/Grunge",
+        "q": "Through their patronage of Seattle bands, Sonic Youth \"inadvertently nurtured\" the grunge scene"
+      }
+    ]
   },
   {
     "from": "postpunk",
     "to": "newwave",
     "rel": "scene",
     "strength": 0.55,
-    "note": "Until the early 1980s the two names were used for many of the same bands; they parted as each style narrowed."
+    "note": "Until the early 1980s the two names were used for many of the same bands; they parted as each style narrowed.",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-punk",
+        "u": "https://en.wikipedia.org/wiki/Post-punk",
+        "q": "\"post-punk\" was used interchangeably with \"new musick\" and \"new wave\", though the terms became differentiated as their styles perceptibly narrowed"
+      }
+    ]
   },
   {
     "from": "industrialmetal",
     "to": "industrialrock",
     "rel": "scene",
     "strength": 0.5,
-    "note": "Ministry helped found both: The Land of Rape and Honey (1988) was the first of their records with distorted guitar."
+    "note": "Ministry helped found both, turning from synth-pop to heavy metal guitars on The Land of Rape and Honey (1988).",
+    "sources": [
+      {
+        "t": "Wikipedia: Ministry",
+        "u": "https://en.wikipedia.org/wiki/Ministry_(band)",
+        "q": "Ministry evolved into one of the pioneers of industrial rock and industrial metal in the late 1980s"
+      },
+      {
+        "t": "Wikipedia: The Land of Rape and Honey",
+        "u": "https://en.wikipedia.org/wiki/The_Land_of_Rape_and_Honey",
+        "q": "It incorporates heavy metal guitars and industrial music influences"
+      }
+    ]
   },
   {
     "from": "jazzrock",
     "to": "canterbury",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Soft Machine turned from psychedelia towards jazz-rock on Volume Two (1969) and completed the move on Third (1970)."
+    "note": "Soft Machine turned from psychedelia towards jazz-rock on Volume Two (1969) and completed the move on Third (1970).",
+    "sources": [
+      {
+        "t": "Wikipedia: Soft Machine",
+        "u": "https://en.wikipedia.org/wiki/Soft_Machine",
+        "q": "Volume Two (1969), marked their move towards progressive rock and jazz rock, which was fully realised with the subsequent two albums, Third (1970) and Fourth (1971)"
+      }
+    ]
   },
   {
     "from": "house",
     "to": "altdance",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "House reached the bands at the end of the 1980s: New Order began Technique in Ibiza, and Paul Oakenfold remixed Happy Mondays' 'Wrote for Luck'."
+    "note": "House reached the bands at the end of the 1980s: New Order began Technique in Ibiza, and Paul Oakenfold remixed Happy Mondays' 'Wrote for Luck'.",
+    "sources": [
+      {
+        "t": "Wikipedia: Technique",
+        "u": "https://en.wikipedia.org/wiki/Technique_(album)",
+        "q": "the album was partly recorded on the island of Ibiza, and incorporates Balearic beat and acid house influences"
+      },
+      {
+        "t": "Wikipedia: Wrote for Luck",
+        "u": "https://en.wikipedia.org/wiki/Wrote_for_Luck",
+        "q": "were made by Paul Oakenfold and Vince Clarke of Erasure"
+      }
+    ]
   },
   {
     "from": "indie",
     "to": "slowcore",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Codeine's Frigid Stars (1990) slows an indie-rock guitar trio to a crawl, its starkness broken by loud guitars."
+    "note": "Codeine's Frigid Stars drops an indie-rock guitar trio into perpetual low gear, broken by waves of sustained guitar.",
+    "sources": [
+      {
+        "t": "Trouser Press: Codeine",
+        "u": "https://trouserpress.com/reviews/codeine/",
+        "q": "just about the first band to risk terminal transmission damage by operating in perpetual low gear"
+      },
+      {
+        "t": "Trouser Press: Codeine",
+        "u": "https://trouserpress.com/reviews/codeine/",
+        "q": "when John Engle's sustained guitar waves break just so"
+      },
+      {
+        "t": "Wikipedia: Codeine",
+        "u": "https://en.wikipedia.org/wiki/Codeine_(band)",
+        "q": "Codeine pioneered the indie rock subgenre slowcore"
+      }
+    ]
   },
   {
     "from": "indiepop",
     "to": "indie",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "K Records and Slumberland spread indie pop's DIY jangle across America in the years indie rock was taking shape."
+    "note": "K Records and Slumberland spread indie pop's DIY jangle across America in the years indie rock was taking shape.",
+    "sources": [
+      {
+        "t": "Wikipedia: Indie pop",
+        "u": "https://en.wikipedia.org/wiki/Indie_pop",
+        "q": "encouraged the genre's spread across the country"
+      }
+    ]
   },
   {
     "from": "indiepop",
     "to": "indietronica",
     "rel": "stylistic",
     "strength": 0.45,
-    "note": "The Postal Service's Give Up (2003) sets Ben Gibbard's indie-pop songs to Jimmy Tamborello's programmed beats."
+    "note": "The Postal Service's Give Up (2003) sets Ben Gibbard's indie-pop songs to Jimmy Tamborello's programmed beats.",
+    "sources": [
+      {
+        "t": "Wikipedia: Give Up",
+        "u": "https://en.wikipedia.org/wiki/Give_Up",
+        "q": "Tamborello was responsible for the programming, while Gibbard wrote lyrics, provided vocals, and contributed additional instrumentation"
+      }
+    ]
   },
   {
     "from": "postrock",
     "to": "emorevival",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "The World Is a Beautiful Place & I Am No Longer Afraid to Die work post-rock's slow-building instrumentals into their songs."
+    "note": "The World Is a Beautiful Place & I Am No Longer Afraid to Die work post-rock's slow-building instrumentals into their songs.",
+    "sources": [
+      {
+        "t": "Wikipedia: The World Is a Beautiful Place & I Am No Longer Afraid to Die",
+        "u": "https://en.wikipedia.org/wiki/The_World_Is_a_Beautiful_Place_%26_I_Am_No_Longer_Afraid_to_Die",
+        "q": "the band draws inspiration from '90s post-rock and first-generation emo"
+      }
+    ]
   },
   {
     "from": "trap",
     "to": "cloudrap",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Trap's 808 drums carry over; where trap usually keeps them dry, cloud rap often soaks them in reverb."
+    "note": "Cloud rap keeps trap's drums and wraps them in ambient and new age haze, with heavy use of reverb.",
+    "sources": [
+      {
+        "t": "Wikipedia: Cloud rap",
+        "u": "https://en.wikipedia.org/wiki/Cloud_rap",
+        "q": "The style draws influences from trap, ambient and new age music to create a hazy, dreamlike, atmospheric and relaxed production style through the extensive use of reverb"
+      },
+      {
+        "t": "Wikipedia: Cloud rap",
+        "u": "https://en.wikipedia.org/wiki/Cloud_rap",
+        "q": "the inclusion of trap style drums"
+      }
+    ]
   },
   {
     "from": "funk",
     "to": "fusion",
     "rel": "stylistic",
     "strength": 0.55,
-    "note": "Miles Davis drew on James Brown and Sly Stone for On the Corner (1972); Herbie Hancock did the same on Head Hunters (1973)."
+    "note": "Miles Davis drew on James Brown and Sly Stone for On the Corner (1972); Herbie Hancock did the same on Head Hunters (1973).",
+    "sources": [
+      {
+        "t": "Wikipedia: On the Corner",
+        "u": "https://en.wikipedia.org/wiki/On_the_Corner",
+        "q": "explicitly drew on the funk of Sly Stone and James Brown"
+      },
+      {
+        "t": "Wikipedia: Head Hunters",
+        "u": "https://en.wikipedia.org/wiki/Head_Hunters",
+        "q": "\"Sly\" was dedicated to Sly Stone of Sly and the Family Stone"
+      }
+    ]
   },
   {
     "from": "synthpop",
     "to": "darkwave",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Depeche Mode's darker synthesizer sound fed into it, and can be heard in the German darkwave duo Deine Lakaien."
+    "note": "Depeche Mode's darker synthesizer sound fed into it, and can be heard in the German darkwave duo Deine Lakaien.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dark wave",
+        "u": "https://en.wikipedia.org/wiki/Dark_wave",
+        "q": "is audibly influenced by the dark synthesizer sounds of Depeche Mode"
+      }
+    ]
   },
   {
     "from": "trance",
     "to": "hardstyle",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "Hard trance gave hardstyle its reverse bass, and the two were often blended in hardstyle's early years."
+    "note": "Hard trance gave hardstyle its reverse bass, and eventually morphed into it.",
+    "sources": [
+      {
+        "t": "Wikipedia: Hardstyle",
+        "u": "https://en.wikipedia.org/wiki/Hardstyle",
+        "q": "the characteristic of hardstyle originates from hard trance (notably hard trance's 'reverse bass'"
+      },
+      {
+        "t": "Wikipedia: Hard trance",
+        "u": "https://en.wikipedia.org/wiki/Hard_trance",
+        "q": "It eventually morphed into hardstyle, jumpstyle and gabber."
+      }
+    ]
   },
   {
     "from": "trance",
     "to": "proghouse",
     "rel": "scene",
     "strength": 0.5,
-    "note": "For much of the 1990s the line between them was thin: Sasha and John Digweed's sets and mix albums ran across both."
+    "note": "For much of the 1990s the line between them was thin: Sasha and John Digweed's sets and mix albums ran across both.",
+    "sources": [
+      {
+        "t": "Wikipedia: Sasha & John Digweed",
+        "u": "https://en.wikipedia.org/wiki/Sasha_%26_John_Digweed",
+        "q": "helping define the sound of progressive house & trance music in the late 1990s"
+      }
+    ]
   },
   {
     "from": "bluegrass",
     "to": "country",
     "rel": "scene",
     "strength": 0.6,
-    "note": "Two branches of old-time music on one stage: Bill Monroe joined the Grand Ole Opry in 1939."
+    "note": "Two branches of old-time music on one stage: Bill Monroe joined the Grand Ole Opry in 1939.",
+    "sources": [
+      {
+        "t": "Wikipedia: Bill Monroe",
+        "u": "https://en.wikipedia.org/wiki/Bill_Monroe",
+        "q": "In October 1939, Monroe successfully auditioned for a regular spot on the Grand Ole Opry"
+      }
+    ]
   },
   {
     "from": "industrial",
     "to": "postpunk",
     "rel": "scene",
     "strength": 0.5,
-    "note": "Cabaret Voltaire belonged to both, with records on Rough Trade and Factory and a tape on Throbbing Gristle's Industrial Records."
+    "note": "Cabaret Voltaire belonged to both, with records on Rough Trade and Factory and a tape on Throbbing Gristle's Industrial Records.",
+    "sources": [
+      {
+        "t": "Wikipedia: Cabaret Voltaire",
+        "u": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+        "q": "first documented on the Industrial Records cassette 1974-1976 (1980)"
+      },
+      {
+        "t": "Wikipedia: Cabaret Voltaire",
+        "u": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+        "q": "With Rough Trade, they released several acclaimed, musically experimental singles and EPs"
+      },
+      {
+        "t": "Wikipedia: Cabaret Voltaire",
+        "u": "https://en.wikipedia.org/wiki/Cabaret_Voltaire_(band)",
+        "q": "The 12-inch single was released by Factory Records in May 1983"
+      }
+    ]
   },
   {
     "from": "postpunk",
     "to": "nowave",
     "rel": "scene",
     "strength": 0.45,
-    "note": "Pat Place left the Contortions, one of the four bands on No New York (1978), and formed the post-punk Bush Tetras in 1979."
+    "note": "Pat Place left the Contortions, one of the four bands on No New York (1978), and formed the post-punk Bush Tetras in 1979.",
+    "sources": [
+      {
+        "t": "Wikipedia: Pat Place",
+        "u": "https://en.wikipedia.org/wiki/Pat_Place",
+        "q": "one of the founding members of the Contortions, one of the central bands in the New York no wave music scene. She then formed the Bush Tetras"
+      },
+      {
+        "t": "Wikipedia: Bush Tetras",
+        "u": "https://en.wikipedia.org/wiki/Bush_Tetras",
+        "q": "an American post-punk No Wave band from New York City, formed in 1979"
+      },
+      {
+        "t": "Wikipedia: No New York",
+        "u": "https://en.wikipedia.org/wiki/No_New_York",
+        "q": "DNA, the Contortions, Teenage Jesus and the Jerks and Mars"
+      }
+    ]
   },
   {
     "from": "fusion",
     "to": "citypop",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "The players overlapped: Jun Aoyama drummed for the fusion band The Square (later T-Square) and, from 1979, for Tatsuro Yamashita."
+    "note": "The players overlapped: Jun Aoyama drummed for the fusion band The Square (later T-Square) and, from 1979, for Tatsuro Yamashita.",
+    "sources": [
+      {
+        "t": "Wikipedia: T-Square",
+        "u": "https://en.wikipedia.org/wiki/T-Square_(band)",
+        "q": "drummer Jun Aoyama (better known as Tatsuro Yamashita's support drummer from 1979 to 2003)"
+      }
+    ]
   },
   {
     "from": "afrofunk",
     "to": "afrorock",
     "rel": "scene",
     "strength": 0.5,
-    "note": "The scenes shared bands and players: The Funkees became prominent in London after moving there in 1973, and their guitarist Jake Sollo later joined Osibisa."
+    "note": "The scenes shared bands and players: The Funkees became prominent in London after moving there in 1973, and their guitarist Jake Sollo later joined Osibisa.",
+    "sources": [
+      {
+        "t": "Wikipedia: The Funkees",
+        "u": "https://en.wikipedia.org/wiki/The_Funkees",
+        "q": "They moved to London in 1973 and quickly gained prominence in the expatriate West African and West Indian music scene"
+      },
+      {
+        "t": "African Music Library: Jake Sollo",
+        "u": "https://africanmusiclibrary.org/artist/Jake%20Sollo",
+        "q": "The Funkees' disbandment in 1976, followed by a brief stint with Osibisa"
+      }
+    ]
   },
   {
     "from": "acidrock",
     "to": "hardrock",
     "rel": "stylistic",
     "strength": 0.55,
-    "note": "Acid rock's volume and distortion carried over; Blue Cheer's Vincebus Eruptum (1968) is filed under both."
+    "note": "Acid rock's volume and distortion carried over; Blue Cheer's Vincebus Eruptum (1968) is filed under both.",
+    "sources": [
+      {
+        "t": "Wikipedia: Acid rock",
+        "u": "https://en.wikipedia.org/wiki/Acid_rock",
+        "q": "elements of acid rock split into two directions, with hard rock and heavy metal on one side and progressive rock on the other"
+      },
+      {
+        "t": "Wikipedia: Vincebus Eruptum",
+        "u": "https://en.wikipedia.org/wiki/Vincebus_Eruptum",
+        "q": "Being an example of hard rock"
+      },
+      {
+        "t": "Wikipedia: Vincebus Eruptum",
+        "u": "https://en.wikipedia.org/wiki/Vincebus_Eruptum",
+        "q": "VH1 called it an \"acid rock masterwork\""
+      }
+    ]
   },
   {
     "from": "funk",
     "to": "psychsoul",
     "rel": "stylistic",
     "strength": 0.6,
-    "note": "Norman Whitfield modelled the Temptations' 'Cloud Nine' (1968) on Sly & the Family Stone: a harder, driving beat, and lead lines passed from voice to voice."
+    "note": "Norman Whitfield modelled the Temptations' 'Cloud Nine' (1968) on Sly & the Family Stone: a harder, driving beat, and lead lines passed from voice to voice.",
+    "sources": [
+      {
+        "t": "Wikipedia: Cloud Nine",
+        "u": "https://en.wikipedia.org/wiki/Cloud_Nine_(The_Temptations_song)",
+        "q": "trading lead vocals à la The Family Stone"
+      },
+      {
+        "t": "Wikipedia: Cloud Nine",
+        "u": "https://en.wikipedia.org/wiki/Cloud_Nine_(The_Temptations_song)",
+        "q": "wah-wah guitars and a harder, driving beat propelled the record"
+      }
+    ]
   },
   {
     "from": "psychfunk",
     "to": "funkrock",
     "rel": "stylistic",
     "strength": 0.6,
-    "note": "George Clinton of Funkadelic produced Red Hot Chili Peppers' Freaky Styley (1985), and the band opened for Parliament-Funkadelic in Germany that summer."
+    "note": "George Clinton of Funkadelic produced Red Hot Chili Peppers' Freaky Styley (1985), and the band opened for Parliament-Funkadelic in Germany that summer.",
+    "sources": [
+      {
+        "t": "Guitar World: Flea on Eddie Hazel",
+        "u": "https://www.guitarworld.com/artists/bassists/flea-jam-with-eddie-hazel",
+        "q": "opening for George Clinton's Parliament-Funkadelic"
+      },
+      {
+        "t": "Wikipedia: Freaky Styley",
+        "u": "https://en.wikipedia.org/wiki/Freaky_Styley",
+        "q": "Freaky Styley was produced by George Clinton, of Parliament-Funkadelic"
+      }
+    ]
   },
   {
     "from": "funk",
     "to": "ethiojazz",
     "rel": "stylistic",
     "strength": 0.5,
-    "note": "James Brown's records reached Addis Ababa, and Mulatu Astatke's Yekatit Ethio Jazz (1974) mixes funk with jazz and Ethiopian music."
+    "note": "Ethio-jazz took in funk and James Brown; Mulatu Astatke's Yekatit Ethio Jazz (1974) combined Ethiopian music with American jazz, funk and soul.",
+    "sources": [
+      {
+        "t": "Monocle: Ethio-jazz revival",
+        "u": "https://monocle.com/culture/ethio-jazz-revival-addis-ababa/",
+        "q": "They chucked in a bit of funk and some James Brown influences"
+      },
+      {
+        "t": "Wikipedia: Mulatu Astatke",
+        "u": "https://en.wikipedia.org/wiki/Mulatu_Astatke",
+        "q": "combined traditional Ethiopian music with American jazz, funk, and soul"
+      }
+    ]
   },
   {
     "from": "idm",
     "to": "ambienttechno",
     "rel": "scene",
     "strength": 0.55,
-    "note": "Warp's Artificial Intelligence (1992) put both on one record of techno for home listening, with Autechre beside The Black Dog's Ken Downie."
+    "note": "Warp's Artificial Intelligence (1992) put both on one record of techno for home listening, with Autechre beside The Black Dog's Ken Downie.",
+    "sources": [
+      {
+        "t": "Wikipedia: Artificial Intelligence",
+        "u": "https://en.wikipedia.org/wiki/Artificial_Intelligence_(compilation_album)",
+        "q": "Here was dance music you could listen to at home, like a rock album."
+      },
+      {
+        "t": "Wikipedia: The Black Dog",
+        "u": "https://en.wikipedia.org/wiki/The_Black_Dog_(band)",
+        "q": "pioneering figures of techno's ruminative \"home-listening\" aesthetic in the early 1990s"
+      }
+    ]
   }
 ]
