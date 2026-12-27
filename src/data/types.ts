@@ -106,8 +106,9 @@ export interface Journey {
 /** Artist name → genre ids, most specific first; later ids are parents / roll-ups. */
 export type ArtistIndex = Record<string, string[]>;
 
-/** What gear is, as shown on its page. */
-export type GearKind = 'Drum machine' | 'Synthesizer' | 'Sampler' | 'Keyboard' | 'Effect' | 'Instrument' | 'Technique' | 'Software';
+/** What gear is, as shown on its page, in the order a genre's panel lists it. 'Guitar' takes in basses and steels. */
+export const GEAR_KINDS = ['Guitar', 'Amplifier', 'Pedal', 'Effect', 'Microphone', 'Studio gear', 'Keyboard', 'Synthesizer', 'Drum machine', 'Sampler', 'Software', 'Instrument', 'Technique'] as const;
+export type GearKind = typeof GEAR_KINDS[number];
 
 /** An instrument, machine, piece of software or technique, and the genres it shaped. Kept apart from the edges: it
  *  has no place on the map and does not count towards a genre's size, name rank or seat. */

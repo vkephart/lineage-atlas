@@ -9,7 +9,8 @@
  */
 import React from 'react';
 import { atlasData } from './data';
-import type { Edge, Family, FamilyId, Gear, Genre, Journey, Rel, Role, Source } from './data';
+import { GEAR_KINDS } from './data/types';
+import type { Edge, Family, FamilyId, Gear, GearKind, Genre, Journey, Rel, Role, Source } from './data';
 import { css } from './css';
 import { titleScale, titleStyle } from './titleStyles';
 
@@ -47,6 +48,13 @@ interface State {
   sheetFull: boolean;
 }
 
+/** Words people search gear by, besides the kinds' own names. */
+const KIND_WORDS: Record<string, GearKind[]> = {
+  amp: ['Amplifier'], mic: ['Microphone'], synth: ['Synthesizer'], fx: ['Pedal', 'Effect'], effect: ['Pedal', 'Effect'], 'effects pedal': ['Pedal'], 'guitar pedal': ['Pedal'],
+  'guitar amp': ['Amplifier'], rack: ['Studio gear'], rackmount: ['Studio gear'], 'rack mount': ['Studio gear'], outboard: ['Studio gear'], studio: ['Studio gear'], plugin: ['Software'], vst: ['Software'], daw: ['Software'],
+};
+/** The kinds of gear a folded query names, singular or plural: "amps", "drum machine". */
+const gearKinds = (q: string): GearKind[] => [q, q.replace(/s$/, '')].map((w) => KIND_WORDS[w] || GEAR_KINDS.filter((k) => k.toLowerCase() === w)).find((l) => l.length) || [];
 /** A genre, a link or a piece of gear is open in the side panel (on a phone, the sheet). */
 const panelOpen = (s: State) => !!(s.selectedNodeId || s.selectedEdgeId || s.gearId);
 
@@ -209,7 +217,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   nameBox: Record<string, { w: number; h: number }> = {};
   artistMap: Record<string, { name: string; ids: string[] }> = {};
   gearById: Record<string, Gear> = {};
-  /** Genre id → the gear that shaped it, in the order of data/gear.json. */
+  /** Genre id → the gear that shaped it, by kind (GEAR_KINDS), then in the order of data/gear.json. */
   gearOf: Record<string, Gear[]> = {};
   rootSpan = { y0: 0, y1: 0 };
 
@@ -335,6 +343,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     this.GENRES.forEach((g) => { (g.artists || []).forEach((a) => addArtist(a, g.id)); });
     this.gearById = {}; this.gearOf = {};
     D.gear.forEach((x) => { this.gearById[x.id] = x; x.genres.forEach((l) => { (this.gearOf[l.id] = this.gearOf[l.id] || []).push(x); }); });
+    Object.values(this.gearOf).forEach((l) => l.sort((a, b) => GEAR_KINDS.indexOf(a.kind) - GEAR_KINDS.indexOf(b.kind)));
     this._ready = true;
     return true;
   }
@@ -1466,14 +1475,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       scored.sort((a, b) => a.sc - b.sc || a.g.year - b.g.year);
       // Gear by name or alias: a whole name ("808", and "tr808" or "autotune" for one written with a hyphen or a space)
       // goes just under a genre of that name, the start of a word in one from three letters on ("mell") above the
-      // artists, and a kind ("drum machine") lists its gear last.
+      // artists. A kind ("drum machine", "amps", "fx") lists all of its gear, under the few best other matches.
+      const kinds = gearKinds(q);
       const gear = q.length < 2 ? [] : Object.values(this.gearById).map((x) => {
         const names = [x.name, ...(x.aka || '').split('·')].map((n) => fold(n.trim()).replace(/-/g, ' '));
         const whole = names.indexOf(q.replace(/-/g, ' ')) >= 0 || names.some((n) => n.split(' ').some((_, i, w) => i < w.length - 1 && w.slice(i).join('') === q));
-        const kind = x.kind.toLowerCase();
-        return { x, via: '', sc: whole ? -0.7 : q.length > 2 && names.some((n) => (' ' + n).indexOf(' ' + q) >= 0) ? 1.5 : q === kind || q === kind + 's' ? 3 : 99 };
+        return { x, via: '', sc: whole ? -0.7 : q.length > 2 && names.some((n) => (' ' + n).indexOf(' ' + q) >= 0) ? 1.5 : kinds.includes(x.kind) ? 3 : 99 };
       }).filter((r) => r.sc < 99);
-      sres = [...scored, ...gear].sort((a, b) => a.sc - b.sc).slice(0, 10);
+      sres = kinds.length ? [...scored.slice(0, 5), ...gear].sort((a, b) => a.sc - b.sc)
+        : [...scored, ...gear].sort((a, b) => a.sc - b.sc).slice(0, 10);
       noRes = sres.length === 0;
     }
 
@@ -1856,9 +1866,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               {this.gearOf[sel.id] && (
                 <>
                   <div style={{ ...sectionHead, margin: '26px 0 11px' }}>Key Gear · tap to explore</div>
-                  <div style={css('display:flex;flex-wrap:wrap;gap:8px;')}>
-                    {this.gearOf[sel.id].map((x) => <button key={x.id} data-gear={x.id} onClick={() => this.selectGear(x.id)} className="hv-bg09" style={css("font-family:var(--f);font-size:13px;padding:8px 13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#e5e2dc;border-radius:9px;cursor:pointer;")}>{x.name}</button>)}
-                  </div>
+                  {/* a long list is broken up by kind, each under its name */}
+                  {(this.gearOf[sel.id].length > 6 ? GEAR_KINDS.map((k) => this.gearOf[sel.id].filter((x) => x.kind === k)) : [this.gearOf[sel.id]]).filter((l) => l.length).map((l, i, all) => (
+                    <div key={l[0].kind} style={{ marginTop: i ? '12px' : 0 }}>
+                      {all.length > 1 && <div className="gx-gear-kind" style={css('font-size:12px;color:#9a958b;margin-bottom:6px;')}>{l[0].kind}</div>}
+                      <div style={css('display:flex;flex-wrap:wrap;gap:8px;')}>
+                        {l.map((x) => <button key={x.id} data-gear={x.id} onClick={() => this.selectGear(x.id)} className="hv-bg09" style={css("font-family:var(--f);font-size:13px;padding:8px 13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#e5e2dc;border-radius:9px;cursor:pointer;")}>{x.name}</button>)}
+                      </div>
+                    </div>
+                  ))}
                 </>
               )}
 

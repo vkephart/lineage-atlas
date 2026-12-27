@@ -5,7 +5,8 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Edge, Family, Genre, Journey, ArtistIndex, Gear, GearKind, Rel, Role, Source } from '../src/data/types';
+import type { Edge, Family, Genre, Journey, ArtistIndex, Gear, Rel, Role, Source } from '../src/data/types';
+import { GEAR_KINDS } from '../src/data/types';
 import { BY_STYLE } from '../src/titleStyles';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -169,7 +170,6 @@ Object.entries(artistIndex).forEach(([name, ids]) => {
 }
 
 // ── gear ──────────────────────────────────────────────────────────────────
-const GEAR_KINDS: GearKind[] = ['Drum machine', 'Synthesizer', 'Sampler', 'Keyboard', 'Effect', 'Instrument', 'Technique', 'Software'];
 const gearIds = new Set<string>();
 gear.forEach((x, i) => {
   const where = `gear ${x.id || `#${i}`}`;
