@@ -32,6 +32,8 @@ const load = (read) => {
     for (const r of list) {
       m.set(r.from ? `${r.from} → ${r.to}` : r.kind ? `gear ${r.id}` : r.id, r);
       if (r.kind) for (const l of r.genres) m.set(`gear ${r.id} → ${l.id}`, { ...l, id: undefined, gear: r.id, genre: l.id });
+      // "often used": one source per artist. A picture has no passage, so its page only has to name the artist.
+      if (r.kind) for (const l of r.used || []) for (const b of l.by) m.set(`gear ${r.id} → ${l.id} (${b.a})`, { gear: r.id, genre: l.id, sources: [{ ...b, q: b.q || b.a }] });
     }
   }
   return m;

@@ -171,6 +171,9 @@ const sourceLine = (list?: Source[]) => (list && list.length > 0 ? (
     ))}
   </div>
 ) : null);
+const count = (n: number) => n + (n === 1 ? ' genre' : ' genres');
+const gearChip = css("font-family:var(--f);font-size:13px;padding:8px 13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#e5e2dc;border-radius:9px;cursor:pointer;");
+const gearCard = css('margin-bottom:9px;border:1px solid rgba(255,255,255,.09);border-radius:11px;');
 const legendRow = css('display:flex;align-items:center;gap:9px;margin-bottom:7px;');
 const legendTxt = css('font-size:11.5px;color:#d5d0c7;');
 const roleRow = css('display:flex;align-items:center;gap:7px;');
@@ -219,6 +222,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   gearById: Record<string, Gear> = {};
   /** Genre id → the gear that shaped it, by kind (GEAR_KINDS), then in the order of data/gear.json. */
   gearOf: Record<string, Gear[]> = {};
+  /** Genre id → the gear its artists often use, most used first. */
+  usedOf: Record<string, { x: Gear; n: number }[]> = {};
   rootSpan = { y0: 0, y1: 0 };
 
   private _ready = false;
@@ -341,9 +346,10 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const addArtist = (name: string, gid: string) => { if (!this.byId[gid]) return; const k = fold(name); const rec = this.artistMap[k] || (this.artistMap[k] = { name, ids: [] }); if (rec.ids.indexOf(gid) < 0) rec.ids.push(gid); };
     Object.keys(D.artistIndex).forEach((name) => { D.artistIndex[name].forEach((gid) => addArtist(name, gid)); });
     this.GENRES.forEach((g) => { (g.artists || []).forEach((a) => addArtist(a, g.id)); });
-    this.gearById = {}; this.gearOf = {};
-    D.gear.forEach((x) => { this.gearById[x.id] = x; x.genres.forEach((l) => { (this.gearOf[l.id] = this.gearOf[l.id] || []).push(x); }); });
+    this.gearById = {}; this.gearOf = {}; this.usedOf = {};
+    D.gear.forEach((x) => { this.gearById[x.id] = x; x.genres.forEach((l) => { (this.gearOf[l.id] = this.gearOf[l.id] || []).push(x); }); (x.used || []).forEach((l) => { (this.usedOf[l.id] = this.usedOf[l.id] || []).push({ x, n: l.by.length }); }); });
     Object.values(this.gearOf).forEach((l) => l.sort((a, b) => GEAR_KINDS.indexOf(a.kind) - GEAR_KINDS.indexOf(b.kind)));
+    Object.values(this.usedOf).forEach((l) => l.sort((a, b) => b.n - a.n));
     this._ready = true;
     return true;
   }
@@ -1099,11 +1105,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const e = this.EDGES.find((x) => x._i === i);
     if (e) { const a = this.byId[e.from], b = this.byId[e.to]; requestAnimationFrame(() => { this.centerOnNode({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, Math.max(this.view.k, 0.8), true); }); }
   }
-  /** Open a piece of gear: its page in the panel, the genres it shaped lit on the map and brought into view. */
+  /** Every genre on a piece of gear's page: those it shaped, then those whose artists often use it. */
+  gearGenres(x: Gear) { return [...x.genres, ...(x.used || [])].map((l) => l.id); }
+  /** Open a piece of gear: its page in the panel, its genres lit on the map and brought into view. */
   selectGear(id: string) {
     const x = this.gearById[id]; if (!x) return;
     clearInterval(this._t);
-    const list = x.genres.map((l) => this.byId[l.id]);
+    const list = this.gearGenres(x).map((id) => this.byId[id]);
     this.setState((p) => ({ gearId: id, selectedNodeId: null, selectedEdgeId: null, mode: 'explore' as const, activeJourney: null, showPaths: false, showListen: false, breadcrumb: [] as string[], year: Math.max(p.year, ...list.map((g) => g.year)), playing: false, hoverNodeId: null, bridgeMode: false, focusFam: null, sheetFull: false, query: '',
       // on a tablet held upright the open legend and the panel leave no room between them for the genres
       legendOpen: p.legendOpen && (p.isMobile || window.innerWidth - 408 >= 600) }), () => {
@@ -1418,7 +1426,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     let rel: Set<string> | null = null;
     if (active && ok) { rel = new Set([active]); this.EDGES.forEach((e) => { if (e.from === active) rel!.add(e.to); if (e.to === active) rel!.add(e.from); }); }
     const gear = s.gearId ? this.gearById[s.gearId] : null;
-    if (gear) rel = new Set(gear.genres.map((l) => l.id));
+    if (gear) rel = new Set(this.gearGenres(gear));
     let jset: Set<string> | null = null, curJ: string | null = null;
     if (inJourney) { jset = new Set(s.activeJourney!.steps.map((x) => x.id)); curJ = s.activeJourney!.steps[s.journeyStep].id; }
     let bridgeSet: Set<string> | null = null;
@@ -1647,7 +1655,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                       <span style={css('width:9px;height:9px;border-radius:2px;border:1.5px solid #b6b3ac;box-sizing:border-box;flex:0 0 auto;')}></span>
                       <span style={css('flex:1;min-width:0;')}>
                         <span style={css("display:block;font-family:var(--f);font-size:13.5px;color:#f3f1ee;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{it.name}</span>
-                        <span style={css("display:block;font-size:11px;color:#8d877b;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{it.kind + ' · shaped ' + it.genres.length + (it.genres.length === 1 ? ' genre' : ' genres')}</span>
+                        <span style={css("display:block;font-size:11px;color:#8d877b;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;")}>{it.kind + (it.genres.length ? ' · shaped ' + count(it.genres.length) : ' · often used in ' + count(it.used!.length))}</span>
                       </span>
                     </button>
                   ); } return (
@@ -1871,10 +1879,22 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                     <div key={l[0].kind} style={{ marginTop: i ? '12px' : 0 }}>
                       {all.length > 1 && <div className="gx-gear-kind" style={css('font-size:12px;color:#9a958b;margin-bottom:6px;')}>{l[0].kind}</div>}
                       <div style={css('display:flex;flex-wrap:wrap;gap:8px;')}>
-                        {l.map((x) => <button key={x.id} data-gear={x.id} onClick={() => this.selectGear(x.id)} className="hv-bg09" style={css("font-family:var(--f);font-size:13px;padding:8px 13px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#e5e2dc;border-radius:9px;cursor:pointer;")}>{x.name}</button>)}
+                        {l.map((x) => <button key={x.id} data-gear={x.id} onClick={() => this.selectGear(x.id)} className="hv-bg09" style={gearChip}>{x.name}</button>)}
                       </div>
                     </div>
                   ))}
+                </>
+              )}
+              {this.usedOf[sel.id] && (
+                <>
+                  <div style={{ ...sectionHead, margin: '26px 0 11px' }}>Often Used by Its Artists · tap to explore</div>
+                  <div className="gx-used" style={css('display:flex;flex-wrap:wrap;gap:8px;')}>
+                    {this.usedOf[sel.id].map(({ x, n }) => (
+                      <button key={x.id} data-gear={x.id} onClick={() => this.selectGear(x.id)} className="hv-bg09" style={gearChip}>
+                        {x.name} <span style={css('font-variant-numeric:tabular-nums;font-size:11.5px;color:#9a958b;white-space:nowrap;')}>{n} of {atlasData.gearSurvey[sel.id].artists.length}</span>
+                      </button>
+                    ))}
+                  </div>
                 </>
               )}
 
@@ -1980,7 +2000,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
               <h2 style={{ ...DISPLAY, fontSize: '34px', lineHeight: 1, color: '#f7f6f5', margin: '0 0 14px' }}>{gear.name}</h2>
               <div style={{ ...PROSE, fontSize: '16px', lineHeight: 1.5, color: '#ceccc7', textWrap: 'pretty' } as React.CSSProperties}>{gear.def}</div>
               <div className="gx-gear-more">
-                <div style={sectionHead}>{gear.genres.length === 1 ? 'The genre it shaped' : gear.genres.length + ' genres it shaped'}</div>
+                {gear.genres.length > 0 && <div style={sectionHead}>{gear.genres.length === 1 ? 'The genre it shaped' : gear.genres.length + ' genres it shaped'}</div>}
                 {gear.genres.map((l) => ({ l, g: this.byId[l.id] })).sort((a, b) => a.g.year - b.g.year).map(({ l, g }) => (
                   <button key={l.id} onClick={() => this.selectNode(l.id, false)} className="hv-bg03" style={css("display:block;width:100%;text-align:left;margin-bottom:9px;padding:11px 13px;background:none;border:1px solid rgba(255,255,255,.09);border-radius:11px;cursor:pointer;font-family:var(--f);")}>
                     <span style={css('display:flex;align-items:center;gap:9px;')}>
@@ -1991,6 +2011,27 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                     <span style={css('display:block;padding:6px 0 0 18px;font-size:13px;line-height:1.5;color:#aaa69d;')}>{l.note}</span>
                   </button>
                 ))}
+                {gear.used && (
+                  <>
+                    <div style={sectionHead}>Often used by the artists of</div>
+                    {gear.used.map((l) => ({ l, g: this.byId[l.id], sv: atlasData.gearSurvey[l.id] })).map(({ l, g, sv }) => (
+                      <div key={l.id} className="gx-used-card" style={gearCard}>
+                        <button onClick={() => this.selectNode(l.id, false)} className="hv-bg03" style={css('display:flex;align-items:center;gap:9px;width:100%;text-align:left;padding:11px 13px 6px;background:none;border:none;border-radius:11px;cursor:pointer;font-family:var(--f);')}>
+                          <span style={this.dot(g.fam)}></span>
+                          <span style={css('flex:1;font-size:14.5px;color:#edebe8;font-weight:500;')}>{g.name}</span>
+                          <span style={css('font-variant-numeric:tabular-nums;font-size:11.5px;color:#8d877b;')}>{this.fmtYear(g.year)}</span>
+                        </button>
+                        <div style={css('padding:0 13px 11px 31px;font-size:13px;line-height:1.5;color:#aaa69d;')}>
+                          {l.by.length} of the {sv.artists.length} artists checked used it, against {l.elsewhere || 'none'} of {sv.elsewhere.of} {sv.elsewhere.what}.
+                          <div style={css('margin-top:5px;line-height:1.9;')}>
+                            {l.by.map((b, i) => <React.Fragment key={b.a}>{i > 0 ? ' · ' : ''}<a href={b.u} title={b.t} target="_blank" rel="noopener noreferrer" className="hv-white" style={css('color:#b3ada2;text-decoration:underline;text-underline-offset:2px;')}>{b.a}</a></React.Fragment>)}
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                    <div style={css('font-size:12px;line-height:1.5;color:#8d877b;')}>A count from interviews and rig diagrams, not a claim that it shaped the sound. Each name opens its source.</div>
+                  </>
+                )}
                 {sourceLine([...gear.sources, ...gear.genres.flatMap((l) => l.sources)])}
               </div>
             </div>

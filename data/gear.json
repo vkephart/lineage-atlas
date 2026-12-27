@@ -127,6 +127,22 @@
             "q": "techno, dub, and electro sounds combined with the Roland TR-808 drum samples"
           }
         ]
+      },
+      {
+        "id": "house",
+        "note": "It plays the kicks and shuffling snares of \"On and On\" (1984), widely regarded as the first house track, and was among the affordable Roland machines that early Chicago producers built the genre on.",
+        "sources": [
+          {
+            "t": "MusicRadar: The origin of house music in 5 key tracks",
+            "u": "https://www.musicradar.com/artists/this-particular-808-is-arguably-the-single-most-important-drum-machine-in-history-the-origin-of-house-music-in-5-key-tracks",
+            "q": "a TR-808 producing the kicks and those shuffling snares that would define the genre"
+          },
+          {
+            "t": "Wikipedia: Chicago house",
+            "u": "https://en.wikipedia.org/wiki/Chicago_house",
+            "q": "especially those from the Japanese Roland Corporation, including the TR-909, TR-808 and TR-707 drum machines, TR-727 Latin percussion machine, Juno synthesizers"
+          }
+        ]
       }
     ]
   },
@@ -1791,6 +1807,44 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "newpostpunk",
+        "elsewhere": 34,
+        "by": [
+          {
+            "a": "Fontaines D.C.",
+            "t": "Premier Guitar: Fontaines D.C. rig rundown",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/fontaines-dc-2025",
+            "q": "Fender sent Curley this Jazzmaster a couple of years ago"
+          },
+          {
+            "a": "Squid",
+            "t": "Guitar.com: Squid interview",
+            "u": "https://guitar.com/features/squid-interview-cowards/",
+            "q": "he turned to his USA Telecaster or his Japanese Jazzmaster"
+          },
+          {
+            "a": "The Murder Capital",
+            "t": "Guitar.com: The Murder Capital interview",
+            "u": "https://guitar.com/features/interviews/the-murder-capital-second-album-gigis-recovery/",
+            "q": "Tuit has designs on trading his Jazzmaster for a Jaguar"
+          },
+          {
+            "a": "Wet Leg",
+            "t": "Guitar.com: Wet Leg interview",
+            "u": "https://guitar.com/features/interviews/meet-wet-leg-self-titled-album/",
+            "q": "having played a Jazzmaster since she first picked up a guitar"
+          },
+          {
+            "a": "English Teacher",
+            "t": "Guitar.com: English Teacher interview",
+            "u": "https://guitar.com/features/interviews/fretbuzz-english-teacher/",
+            "q": "recently bought a new classic player Jazzmaster"
+          }
+        ]
+      }
     ]
   },
   {
@@ -1849,6 +1903,141 @@
             "t": "Wikipedia: Grunge",
             "u": "https://en.wikipedia.org/wiki/Grunge",
             "q": "Grunge guitarists like Kurt Cobain often used \"offset\" guitars like the Fender Jaguar, Jazzmaster, or Mustang"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mustang",
+    "name": "Fender Mustang",
+    "kind": "Guitar",
+    "when": "1964",
+    "def": "A light, short-scale solid-body electric guitar, first sold to students. There is a bass version too.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Mustang",
+        "u": "https://en.wikipedia.org/wiki/Fender_Mustang",
+        "q": "It was introduced in 1964 as the basis of a major redesign of Fender's student models"
+      },
+      {
+        "t": "Wikipedia: Fender Mustang",
+        "u": "https://en.wikipedia.org/wiki/Fender_Mustang",
+        "q": "The short scale may make playing easier for people with small hands"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "newpostpunk",
+        "elsewhere": 5,
+        "by": [
+          {
+            "a": "Fontaines D.C.",
+            "t": "Premier Guitar: Fontaines D.C. rig rundown",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/fontaines-dc-2025",
+            "q": "Carlos O'Connell favors this 1964 Fender Mustang"
+          },
+          {
+            "a": "IDLES",
+            "t": "Guitar World: IDLES on Tangk",
+            "u": "https://www.guitarworld.com/features/idles-lee-kiernan-mark-bowen-tangk-live-shows",
+            "q": "while Lee continues to rely on his Fender Esquire and Mustang"
+          },
+          {
+            "a": "Wet Leg",
+            "t": "Guitar.com: Wet Leg interview",
+            "u": "https://guitar.com/features/interviews/meet-wet-leg-self-titled-album/",
+            "q": "Teasdale used a Mustang during recording"
+          },
+          {
+            "a": "Black Country, New Road",
+            "t": "Mixdown: Black Country, New Road gear rundown",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-black-country-new-road/",
+            "q": "The Fender Player Series Mustang PJ Bass in a striking Firemist Gold takes centre stage with Tyler Hyde at the helm"
+          },
+          {
+            "a": "English Teacher",
+            "t": "Guitar.com: English Teacher interview",
+            "u": "https://guitar.com/features/interviews/fretbuzz-english-teacher/",
+            "q": "Fontaine's go-to is her Fender Mustang"
+          },
+          {
+            "a": "The Lounge Society",
+            "t": "Guitar.com: The Lounge Society interview",
+            "u": "https://guitar.com/features/interviews/the-lounge-society-new-album-tired-of-liberty-dan-carey-speedy-wundaground/",
+            "q": "We also used Dan's 1960s Mustang on the record"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rickenbacker",
+    "name": "Rickenbacker electric guitar",
+    "aka": "330 · 360 · Rickenbacker 12-string",
+    "kind": "Guitar",
+    "when": "1958 on (300 series)",
+    "def": "Semi-hollow electric guitars with six or twelve strings, known for a bright jangle and chime.",
+    "sources": [
+      {
+        "t": "Wikipedia: Rickenbacker",
+        "u": "https://en.wikipedia.org/wiki/Rickenbacker",
+        "q": "Known for their bright jangle and chime"
+      },
+      {
+        "t": "Wikipedia: Rickenbacker 330",
+        "u": "https://en.wikipedia.org/wiki/Rickenbacker_330",
+        "q": "The 330 entered the Rickenbacker product line in 1958"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "shoegaze",
+        "elsewhere": 1,
+        "by": [
+          {
+            "a": "Ride",
+            "t": "Premier Guitar: Andy Bell interview",
+            "u": "https://www.premierguitar.com/artists/guitarists/rides-andy-bell-addicted-to-noise",
+            "q": "when we got signed I bought two Rickenbacker 12-strings"
+          },
+          {
+            "a": "Slowdive",
+            "t": "Guitar.com rig diagram: Neil Halstead",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-neil-halstead-slowdive-1993/",
+            "pic": "Rickenbacker 360 12-string"
+          },
+          {
+            "a": "Chapterhouse",
+            "t": "Guitar.com rig diagram: Simon Rowe",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-simon-rowe-chapterhouse-1992/",
+            "pic": "Rickenbacker 330 12-string"
+          },
+          {
+            "a": "Pale Saints",
+            "t": "Guitar.com rig diagram: Graeme Naysmith",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-graeme-naysmith-pale-saints-1991/",
+            "pic": "Rickenbacker 360"
+          },
+          {
+            "a": "Closedown",
+            "t": "Guitar.com rig diagram: Jerry Battles",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-jerry-battles-closedown-1997/",
+            "pic": "Rickenbacker 330"
+          },
+          {
+            "a": "Adorable",
+            "t": "Guitar.com rig diagram: Robert Dillam",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-robert-dillam-adorable-1993/",
+            "pic": "Rickenbacker 330 12-string"
+          },
+          {
+            "a": "Alison's Halo",
+            "t": "Guitar.com rig diagram: Catherine Cooper",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-catherine-cooper-alisons-halo-1992/",
+            "pic": "Rickenbacker 330"
           }
         ]
       }
@@ -1998,15 +2187,20 @@
   {
     "id": "baritone",
     "name": "Baritone guitar",
-    "aka": "tic-tac bass",
+    "aka": "tic-tac bass · Bass VI",
     "kind": "Guitar",
     "when": "1956 on (electric)",
-    "def": "A guitar with a longer scale than standard, built to be tuned lower.",
+    "def": "A guitar with a longer scale than standard, built to be tuned lower. The Fender Bass VI goes a full octave down.",
     "sources": [
       {
         "t": "Wikipedia: Baritone guitar",
         "u": "https://en.wikipedia.org/wiki/Baritone_guitar",
         "q": "is a guitar with a longer scale length than standard, typically a larger body, and heavier internal bracing"
+      },
+      {
+        "t": "Wikipedia: Fender Bass VI",
+        "u": "https://en.wikipedia.org/wiki/Fender_Bass_VI",
+        "q": "The instrument is tuned an octave below a standard electric guitar"
       }
     ],
     "genres": [
@@ -2029,6 +2223,38 @@
             "t": "Wikipedia: Baritone guitar",
             "u": "https://en.wikipedia.org/wiki/Baritone_guitar",
             "q": "Baritone guitars became popular in heavy metal music during the late 1980s"
+          }
+        ]
+      }
+    ],
+    "used": [
+      {
+        "id": "newpostpunk",
+        "elsewhere": 22,
+        "by": [
+          {
+            "a": "IDLES",
+            "t": "Guitar World: IDLES on Tangk",
+            "u": "https://www.guitarworld.com/features/idles-lee-kiernan-mark-bowen-tangk-live-shows",
+            "q": "Bowen says the album is \"99 per cent\" his baritone Strat"
+          },
+          {
+            "a": "Fontaines D.C.",
+            "t": "Premier Guitar: Fontaines D.C. rig rundown",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/fontaines-dc-2025",
+            "q": "Deegan picked up the Squier Bass VI (left) for its \"surfy vibes,\""
+          },
+          {
+            "a": "Shame",
+            "t": "Guitar World: Shame on Drunk Tank Pink",
+            "u": "https://www.guitarworld.com/features/shame-drunk-tank-pink",
+            "q": "doubled a lot of the bass parts with the producer's Squier Bass VI"
+          },
+          {
+            "a": "black midi",
+            "t": "Guitar.com: black midi interview",
+            "u": "https://guitar.com/features/interviews/black-midi/",
+            "q": "Reverend Baritone guitar. It can handle baritone gauge strings"
           }
         ]
       }
@@ -2476,6 +2702,44 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "shoegaze",
+        "elsewhere": 0,
+        "by": [
+          {
+            "a": "Slowdive",
+            "t": "Guitar.com rig diagram: Neil Halstead",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-neil-halstead-slowdive-1993/",
+            "pic": "Roland JC-120"
+          },
+          {
+            "a": "Closedown",
+            "t": "Guitar.com rig diagram: Jerry Battles",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-jerry-battles-closedown-1997/",
+            "pic": "Roland JC-120"
+          },
+          {
+            "a": "Adorable",
+            "t": "Guitar.com rig diagram: Robert Dillam",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-robert-dillam-adorable-1993/",
+            "pic": "Roland JC-120"
+          },
+          {
+            "a": "The Curtain Society",
+            "t": "Guitar.com rig diagram: Roger Lavallee",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-roger-lavallee-the-curtain-society-1995/",
+            "pic": "Roland JC-120"
+          },
+          {
+            "a": "DIIV",
+            "t": "Guitar World: DIIV on Frog in Boiling Water",
+            "u": "https://www.guitarworld.com/features/diiv-zachary-cole-smith-andrew-bailey-frog-in-boiling-water",
+            "q": "For years we used a Roland Jazz Chorus"
+          }
+        ]
+      }
     ]
   },
   {
@@ -2561,6 +2825,53 @@
             "t": "Wikipedia: Funk",
             "u": "https://en.wikipedia.org/wiki/Funk",
             "q": "plugged into a Fender Twin Reverb amp with the mid turned down low and the treble turned up high"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "deville",
+    "name": "Fender DeVille",
+    "aka": "Hot Rod DeVille · Blues DeVille",
+    "kind": "Amplifier",
+    "when": "1990s on",
+    "def": "A loud 60-watt valve combo, sold as the Blues DeVille and then, with more gain, as the Hot Rod DeVille.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Hot Rod DeVille",
+        "u": "https://en.wikipedia.org/wiki/Fender_Hot_Rod_DeVille",
+        "q": "The Hot Rod DeVille is a modified version of the earlier Fender Blues DeVille from the Blues amplifier line and has a higher level of gain"
+      },
+      {
+        "t": "Wikipedia: Fender Hot Rod DeVille",
+        "u": "https://en.wikipedia.org/wiki/Fender_Hot_Rod_DeVille",
+        "q": "The DeVille incorporates a 60 watt amplifier"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "newpostpunk",
+        "elsewhere": 7,
+        "by": [
+          {
+            "a": "Shame",
+            "t": "Guitar World: Shame on Drunk Tank Pink",
+            "u": "https://www.guitarworld.com/features/shame-drunk-tank-pink",
+            "q": "They all go into an Orange Tiny Terror, which is joined by a Fender Hot Rod DeVille"
+          },
+          {
+            "a": "Dry Cleaning",
+            "t": "Guitar.com: Dry Cleaning interview",
+            "u": "https://guitar.com/features/interviews/dry-cleaning-new-long-leg/",
+            "q": "I'd been playing with a Fender Hot Rod DeVille, which I absolutely love"
+          },
+          {
+            "a": "Yard Act",
+            "t": "Guitar.com: Yard Act interview",
+            "u": "https://guitar.com/features/yard-act-sam-shipstone-interview/",
+            "q": "little bit nasty\" Fender Blues Deville amp"
           }
         ]
       }
@@ -3307,6 +3618,49 @@
     ]
   },
   {
+    "id": "rackfx",
+    "name": "Rack multi-effects units",
+    "aka": "Roland GP-16 · Alesis Quadraverb · Alesis MIDIverb · Yamaha FX500",
+    "kind": "Studio gear",
+    "when": "mid-1980s on",
+    "def": "Digital processors in a rack case that hold reverb, delay, chorus and more in one box, with whole settings stored for recall.",
+    "sources": [
+      {
+        "t": "Wikipedia: Alesis",
+        "u": "https://en.wikipedia.org/wiki/Alesis",
+        "q": "In 1986, Alesis produced the first 16-bit professional effects processor priced below $1000, the MIDIverb"
+      },
+      {
+        "t": "MusicRadar: Andy Bell on returning to Ride",
+        "u": "https://www.musicradar.com/news/guitars/andy-bell-talks-returning-to-ride-and-his-rickenbackerd-rig-629764",
+        "q": "It was a rack and it was programmable and you had a foot controller with eight switches"
+      }
+    ],
+    "genres": [
+      {
+        "id": "shoegaze",
+        "note": "Ride got all of their early sounds from the Roland GP-16, which Andy Bell calls \"the Ride sound\". The Yamaha FX500 is used heavily on Slowdive's \"Souvlaki\".",
+        "sources": [
+          {
+            "t": "MusicRadar: Andy Bell on returning to Ride",
+            "u": "https://www.musicradar.com/news/guitars/andy-bell-talks-returning-to-ride-and-his-rickenbackerd-rig-629764",
+            "q": "which were the Roland rack effect units that we used to get all of the early Ride sounds"
+          },
+          {
+            "t": "MusicRadar: Andy Bell on returning to Ride",
+            "u": "https://www.musicradar.com/news/guitars/andy-bell-talks-returning-to-ride-and-his-rickenbackerd-rig-629764",
+            "q": "I think [the GP-16] is the Ride sound, really."
+          },
+          {
+            "t": "Guitar World: 5 pedals that offer a shortcut to shoegaze tones",
+            "u": "https://www.guitarworld.com/gear/guitar-pedals/these-5-pedals-offer-a-shortcut-to-shoegaze-tones",
+            "q": "studio rack processor used heavily on Slowdive's Souvlaki"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "alesis3630",
     "name": "Alesis 3630",
     "aka": "rack compressor",
@@ -3737,6 +4091,22 @@
             "t": "Wikipedia: Goa trance",
             "u": "https://en.wikipedia.org/wiki/Goa_trance",
             "q": "popular analogue synthesizers such as the Roland TB-303, Roland Juno-60/106"
+          }
+        ]
+      },
+      {
+        "id": "house",
+        "note": "A favourite of the early Chicago producers, heard on Mr. Fingers' \"Can You Feel It\".",
+        "sources": [
+          {
+            "t": "Attack Magazine: The Genesis of Synthesis",
+            "u": "https://www.attackmagazine.com/features/long-read/the-genesis-of-synthesis/",
+            "q": "The Juno was a favorite synth of the influential early house music producers out of Chicago"
+          },
+          {
+            "t": "Wikipedia: Chicago house",
+            "u": "https://en.wikipedia.org/wiki/Chicago_house",
+            "q": "especially those from the Japanese Roland Corporation, including the TR-909, TR-808 and TR-707 drum machines, TR-727 Latin percussion machine, Juno synthesizers"
           }
         ]
       }

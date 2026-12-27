@@ -1,0 +1,50 @@
+{
+  "shoegaze": {
+    "artists": [
+      "My Bloody Valentine",
+      "Slowdive",
+      "Ride",
+      "Lush",
+      "Swervedriver",
+      "DIIV",
+      "A Place to Bury Strangers",
+      "Alcest",
+      "Wisp",
+      "Alison's Halo",
+      "Chapterhouse",
+      "Half String",
+      "Catherine Wheel",
+      "Pale Saints",
+      "Closedown",
+      "Adorable",
+      "The Curtain Society",
+      "Loveliescrushing"
+    ],
+    "elsewhere": {
+      "of": 39,
+      "what": "other bands, 1988–2000"
+    }
+  },
+  "newpostpunk": {
+    "artists": [
+      "Fontaines D.C.",
+      "IDLES",
+      "Shame",
+      "Viagra Boys",
+      "Dry Cleaning",
+      "Squid",
+      "The Murder Capital",
+      "black midi",
+      "Yard Act",
+      "Wet Leg",
+      "Black Country, New Road",
+      "English Teacher",
+      "The Lounge Society",
+      "Parquet Courts"
+    ],
+    "elsewhere": {
+      "of": 205,
+      "what": "acts in other rig rundowns"
+    }
+  }
+}
