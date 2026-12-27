@@ -724,7 +724,7 @@
     "id": "wah",
     "name": "Wah-wah pedal",
     "aka": "Cry Baby · wah wah",
-    "kind": "Effect",
+    "kind": "Pedal",
     "when": "1966",
     "def": "A foot pedal that sweeps a filter up and down, so that a guitar seems to say its name.",
     "sources": [
@@ -811,8 +811,8 @@
   {
     "id": "fuzz",
     "name": "Fuzz pedal",
-    "aka": "Fuzz-Tone · fuzzbox · Big Muff · Fuzz Face",
-    "kind": "Effect",
+    "aka": "Fuzz-Tone · fuzzbox · Fuzz Face",
+    "kind": "Pedal",
     "when": "1962",
     "def": "A box that clips a guitar's signal into a thick, buzzing, sustained tone. Gibson's Maestro Fuzz-Tone was one of the first to sell widely.",
     "sources": [
@@ -1124,7 +1124,7 @@
     "id": "pedalsteel",
     "name": "Pedal steel guitar",
     "aka": "steel guitar · pedal steel",
-    "kind": "Instrument",
+    "kind": "Guitar",
     "when": "1940s",
     "def": "A steel guitar on a frame, with pedals and knee levers that change the pitch of chosen strings while they ring.",
     "sources": [
@@ -1333,7 +1333,7 @@
     "id": "twelvestring",
     "name": "Twelve-string guitar",
     "aka": "12-string · Rickenbacker",
-    "kind": "Instrument",
+    "kind": "Guitar",
     "when": "popular from the 1920s",
     "def": "A guitar with its strings in six close pairs, which gives a thick, shimmering ring. The electric version took off with the Rickenbacker 360 of 1964.",
     "sources": [
@@ -1629,6 +1629,3690 @@
             "t": "Wikipedia: Roland JP-8000",
             "u": "https://en.wikipedia.org/wiki/Roland_JP-8000",
             "q": "where a melodic, powerful lead based on a Supersaw patch provided the hook and melody throughout the song"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "telecaster",
+    "name": "Fender Telecaster",
+    "aka": "Tele · Esquire",
+    "kind": "Guitar",
+    "when": "1950s on",
+    "def": "The first solid-body electric guitar to succeed as a mass-produced instrument. Its bridge pickup is bright and cutting, the source of country \"twang\"; its neck pickup is mellower.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Telecaster",
+        "u": "https://en.wikipedia.org/wiki/Fender_Telecaster",
+        "q": "it was the world's first mass-produced, commercially successful solid-body electric guitar"
+      },
+      {
+        "t": "Wikipedia: Fender Telecaster",
+        "u": "https://en.wikipedia.org/wiki/Fender_Telecaster",
+        "q": "a bright, rich cutting tone (the typical Telecaster country twang) and a mellow, warm, bluesy jazz tone"
+      }
+    ],
+    "genres": [
+      {
+        "id": "country",
+        "note": "The Bakersfield sound was built on a raw pair of Telecasters, picked rather than strummed.",
+        "sources": [
+          {
+            "t": "Wikipedia: Bakersfield sound",
+            "u": "https://en.wikipedia.org/wiki/Bakersfield_sound",
+            "q": "The music style features a raw set of twin Fender Telecasters with a picking style (as opposed to strumming)"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "Rhythm players wanted a clean, crisp, high sound, and Telecasters and Stratocasters had the treble for it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "Fender Stratocasters and Telecasters were widely used for their cutting treble tone"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stratocaster",
+    "name": "Fender Stratocaster",
+    "aka": "Strat",
+    "kind": "Guitar",
+    "when": "1954",
+    "def": "A double-cutaway solid-body electric guitar with three single-coil pickups. Two of them switched on together give its hollow, \"quacky\" tone.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Stratocaster",
+        "u": "https://en.wikipedia.org/wiki/Fender_Stratocaster",
+        "q": "is a model of double-cutaway electric guitar designed between 1952 and 1954"
+      },
+      {
+        "t": "Wikipedia: Fender Stratocaster",
+        "u": "https://en.wikipedia.org/wiki/Fender_Stratocaster",
+        "q": "The \"quacky\" or \"doinky\" tone of the bridge and middle pickups in parallel"
+      }
+    ],
+    "genres": [
+      {
+        "id": "surfrock",
+        "note": "One of the Fender models surf players favoured, for single-coil pickups with plenty of treble.",
+        "sources": [
+          {
+            "t": "Wikipedia: Surf music",
+            "u": "https://en.wikipedia.org/wiki/Surf_music",
+            "q": "Guitar models favored included those made by Fender (particularly the Jazzmaster, Jaguar and Stratocaster)"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "Rhythm players wanted a clean, crisp, high sound, and Stratocasters and Telecasters had the treble for it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "Fender Stratocasters and Telecasters were widely used for their cutting treble tone"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jazzmaster",
+    "name": "Fender Jazzmaster",
+    "aka": "offset guitar",
+    "kind": "Guitar",
+    "when": "1958",
+    "def": "A solid-body electric guitar meant for jazz players, who largely ignored it. Surf, indie and shoegaze guitarists took it up instead.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Jazzmaster",
+        "u": "https://en.wikipedia.org/wiki/Fender_Jazzmaster",
+        "q": "it was initially marketed to jazz guitarists, but found favor among surf rock guitarists in the early 1960s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "surfrock",
+        "note": "Its greatest success was in the Southern California surf and instrumental scene of the late 1950s and early 1960s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Jazzmaster",
+            "u": "https://en.wikipedia.org/wiki/Fender_Jazzmaster",
+            "q": "it was most successful in the burgeoning Southern California-based surf music and instrumental rock scene"
+          }
+        ]
+      },
+      {
+        "id": "shoegaze",
+        "note": "Kevin Shields of My Bloody Valentine was lent one, started strumming with the tremolo arm in hand, and arrived at his \"glide\" guitar sound.",
+        "sources": [
+          {
+            "t": "Guitar World: 5 ways My Bloody Valentine changed guitar playing",
+            "u": "https://www.guitarworld.com/features/5-ways-my-bloody-valentine-changed-the-sound-of-guitar-playing-forever",
+            "q": "Kevin Shields was lent a Fender Jazzmaster, and started experimenting with the tremolo arm"
+          },
+          {
+            "t": "Guitar World: 5 ways My Bloody Valentine changed guitar playing",
+            "u": "https://www.guitarworld.com/features/5-ways-my-bloody-valentine-changed-the-sound-of-guitar-playing-forever",
+            "q": "it's Slow that has the best example of what would become his signature \"glide\" guitar tone"
+          }
+        ]
+      },
+      {
+        "id": "indie",
+        "note": "The American indie rock scene embraced it after the surf years.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Jazzmaster",
+            "u": "https://en.wikipedia.org/wiki/Fender_Jazzmaster",
+            "q": "the Jazzmaster would soon be embraced by the American indie rock scene"
+          }
+        ]
+      },
+      {
+        "id": "grunge",
+        "note": "Grunge players often chose \"offset\" Fenders because they were unfashionable: a different image from the Les Pauls and Stratocasters of mainstream rock.",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "Grunge guitarists like Kurt Cobain often used \"offset\" guitars like the Fender Jaguar, Jazzmaster, or Mustang"
+          },
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "They used primarily offset guitars because at the time they were unpopular enough to offer a new image"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jaguar",
+    "name": "Fender Jaguar",
+    "aka": "offset guitar",
+    "kind": "Guitar",
+    "when": "1962",
+    "def": "A short-scale electric guitar with an offset body and separate lead and rhythm circuits. It sold modestly when new and became popular second-hand.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Jaguar",
+        "u": "https://en.wikipedia.org/wiki/Fender_Jaguar",
+        "q": "characterized by an offset-waist body, a relatively unusual switching system with two separate circuits for lead and rhythm"
+      }
+    ],
+    "genres": [
+      {
+        "id": "surfrock",
+        "note": "The surf scene was where it was most popular in its first production run.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Jaguar",
+            "u": "https://en.wikipedia.org/wiki/Fender_Jaguar",
+            "q": "achieved its most noticeable popularity in the surf music scene"
+          }
+        ]
+      },
+      {
+        "id": "alternative",
+        "note": "Discontinued in 1975, old Jaguars were taken up by American punks and then by the alternative rock movement.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Jaguar",
+            "u": "https://en.wikipedia.org/wiki/Fender_Jaguar",
+            "q": "vintage Jaguars became popular first with American punk rock players, and then more so during the alternative rock, shoegazing and indie rock movements of the 1980s and 1990s"
+          }
+        ]
+      },
+      {
+        "id": "shoegaze",
+        "note": "Among the movements of the 1980s and 1990s that made vintage Jaguars popular again.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Jaguar",
+            "u": "https://en.wikipedia.org/wiki/Fender_Jaguar",
+            "q": "vintage Jaguars became popular first with American punk rock players, and then more so during the alternative rock, shoegazing and indie rock movements of the 1980s and 1990s"
+          }
+        ]
+      },
+      {
+        "id": "grunge",
+        "note": "One of the \"offset\" Fenders grunge players chose because mainstream rock had passed them over.",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "Grunge guitarists like Kurt Cobain often used \"offset\" guitars like the Fender Jaguar, Jazzmaster, or Mustang"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hollowbody",
+    "name": "Hollow-body electric guitar",
+    "aka": "Gretsch 6120 · archtop · semi-acoustic",
+    "kind": "Guitar",
+    "when": "1930s on",
+    "def": "An electric guitar with a fully or partly hollow body that the sound can resonate in. The Gretsch 6120, made with Chet Atkins, is a famous example.",
+    "sources": [
+      {
+        "t": "Wikipedia: Semi-acoustic guitar",
+        "u": "https://en.wikipedia.org/wiki/Semi-acoustic_guitar",
+        "q": "First created in the 1930s, they became popular in jazz and blues, where they remain widely used, and the early period of rock & roll"
+      },
+      {
+        "t": "Wikipedia: Gretsch 6120",
+        "u": "https://en.wikipedia.org/wiki/Gretsch_6120",
+        "q": "is a hollow body electric guitar with f-holes, manufactured by Gretsch and first appearing in the mid-1950s with the endorsement of Chet Atkins"
+      }
+    ],
+    "genres": [
+      {
+        "id": "rockabilly",
+        "note": "A classic part of the line-up, with upright bass and a pared-down drum kit. Eddie Cochran and Duane Eddy were quick to adopt the Gretsch 6120.",
+        "sources": [
+          {
+            "t": "Wikipedia: Rockabilly",
+            "u": "https://en.wikipedia.org/wiki/Rockabilly",
+            "q": "Classic instruments associated with rockabilly are a hollow-body electric guitar, an upright bass, and a pared-down drum kit"
+          },
+          {
+            "t": "Wikipedia: Gretsch 6120",
+            "u": "https://en.wikipedia.org/wiki/Gretsch_6120",
+            "q": "It was quickly adopted by rockabilly artists Eddie Cochran and Duane Eddy"
+          }
+        ]
+      },
+      {
+        "id": "psychobilly",
+        "note": "Players often keep the rockabilly guitar: a hollow archtop with f-holes and a tremolo bar.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychobilly",
+            "u": "https://en.wikipedia.org/wiki/Psychobilly",
+            "q": "Psychobilly guitarists often play rockabilly-style hollowbody archtop guitars with f-holes and a tremolo bar"
+          }
+        ]
+      },
+      {
+        "id": "country",
+        "note": "For decades Nashville session players preferred the warm tone of Gibson and Gretsch archtops, until a hotter Fender sound won out.",
+        "sources": [
+          {
+            "t": "Wikipedia: Country music",
+            "u": "https://en.wikipedia.org/wiki/Country_music",
+            "q": "For several decades Nashville session players preferred the warm tones of the Gibson and Gretsch archtop electrics"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "Jimmy Nolen of James Brown's band got his clean, trebly tone from hollow-body jazz guitars.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "hollow-body jazz guitars with single-coil P-90 pickups"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lespaul",
+    "name": "Gibson Les Paul",
+    "kind": "Guitar",
+    "when": "1952",
+    "def": "A solid-body electric guitar with a mahogany body and a carved maple top. Players prize the humbucker-equipped models of the late 1950s for their tone.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gibson Les Paul",
+        "u": "https://en.wikipedia.org/wiki/Gibson_Les_Paul",
+        "q": "is a solid-body electric guitar that was first sold by the Gibson Guitar Corporation in 1952"
+      },
+      {
+        "t": "Wikipedia: Gibson Les Paul",
+        "u": "https://en.wikipedia.org/wiki/Gibson_Les_Paul",
+        "q": "the unique tonal quality of the humbucker-equipped \"Burst\" models became a favorite among rock guitarists"
+      }
+    ],
+    "genres": [
+      {
+        "id": "blues",
+        "note": "Through a Marshall amp it gave Eric Clapton the full, distorted sound that became the classic combination of British blues.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electric blues",
+            "u": "https://en.wikipedia.org/wiki/Electric_blues",
+            "q": "became something of a classic combination for British blues (and later rock) guitarists"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "extendedrange",
+    "name": "Seven- and eight-string guitar",
+    "aka": "extended-range guitar · 7-string · 8-string",
+    "kind": "Guitar",
+    "when": "1990 on (electric)",
+    "def": "An electric guitar with one or two strings more than usual, most often added below the low E for deeper riffs.",
+    "sources": [
+      {
+        "t": "Wikipedia: Eight-string guitar",
+        "u": "https://en.wikipedia.org/wiki/Eight-string_guitar",
+        "q": "The eight-string guitar allows a wider tonal range, or non-standard tunings"
+      },
+      {
+        "t": "Wikipedia: Seven-string guitar",
+        "u": "https://en.wikipedia.org/wiki/Seven-string_guitar",
+        "q": "The first mass-produced seven-string was the Ibanez UV7, a signature model for Steve Vai"
+      }
+    ],
+    "genres": [
+      {
+        "id": "progmetal",
+        "note": "Dream Theater were early to bring seven strings into progressive metal. The eight-string spread among metal bands largely through Meshuggah.",
+        "sources": [
+          {
+            "t": "Wikipedia: Progressive metal",
+            "u": "https://en.wikipedia.org/wiki/Progressive_metal",
+            "q": "Dream Theater having been one of the earliest progressive metal bands to incorporate seven-stringed guitars into their music"
+          },
+          {
+            "t": "Wikipedia: Eight-string guitar",
+            "u": "https://en.wikipedia.org/wiki/Eight-string_guitar",
+            "q": "largely inspired by Swedish progressive metal band Meshuggah"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baritone",
+    "name": "Baritone guitar",
+    "aka": "tic-tac bass",
+    "kind": "Guitar",
+    "when": "1956 on (electric)",
+    "def": "A guitar with a longer scale than standard, built to be tuned lower.",
+    "sources": [
+      {
+        "t": "Wikipedia: Baritone guitar",
+        "u": "https://en.wikipedia.org/wiki/Baritone_guitar",
+        "q": "is a guitar with a longer scale length than standard, typically a larger body, and heavier internal bracing"
+      }
+    ],
+    "genres": [
+      {
+        "id": "country",
+        "note": "Doubling the bass line, it is the \"tic-tac bass\" of country records.",
+        "sources": [
+          {
+            "t": "Wikipedia: Baritone guitar",
+            "u": "https://en.wikipedia.org/wiki/Baritone_guitar",
+            "q": "is dubbed \"tic-tac bass\" when used in country music to play in unison with a string bass or bass guitar"
+          }
+        ]
+      },
+      {
+        "id": "heavymetal",
+        "note": "It caught on in the late 1980s, as metal guitarists took to lower tunings.",
+        "sources": [
+          {
+            "t": "Wikipedia: Baritone guitar",
+            "u": "https://en.wikipedia.org/wiki/Baritone_guitar",
+            "q": "Baritone guitars became popular in heavy metal music during the late 1980s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "resonator",
+    "name": "Resonator guitar",
+    "aka": "Dobro · National · resophonic guitar",
+    "kind": "Guitar",
+    "when": "1920s on",
+    "def": "An acoustic guitar whose strings drive one or more spun metal cones instead of a wooden top. It was built for volume and kept for its tone.",
+    "sources": [
+      {
+        "t": "Wikipedia: Resonator guitar",
+        "u": "https://en.wikipedia.org/wiki/Resonator_guitar",
+        "q": "to one or more spun metal cones (resonators), instead of to the guitar's sounding board"
+      },
+      {
+        "t": "Wikipedia: Resonator guitar",
+        "u": "https://en.wikipedia.org/wiki/Resonator_guitar",
+        "q": "They became prized for their distinctive tone"
+      }
+    ],
+    "genres": [
+      {
+        "id": "bluegrass",
+        "note": "Josh Graves of Flatt and Scruggs brought it into bluegrass in the mid-1950s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Resonator guitar",
+            "u": "https://en.wikipedia.org/wiki/Resonator_guitar",
+            "q": "The resonator guitar was introduced to bluegrass music by Josh Graves, who played with Flatt and Scruggs, in the mid-1950s"
+          }
+        ]
+      },
+      {
+        "id": "delta",
+        "note": "Significant in the Southern country blues that grew out of the Mississippi Delta and Louisiana. Blues players often use a bottleneck on it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Resonator guitar",
+            "u": "https://en.wikipedia.org/wiki/Resonator_guitar",
+            "q": "particularly the Southern style of country blues that grew out of the Mississippi Delta and Louisiana"
+          },
+          {
+            "t": "Wikipedia: Resonator guitar",
+            "u": "https://en.wikipedia.org/wiki/Resonator_guitar",
+            "q": "blues players favored round-necked National-style guitars, often played with a bottleneck"
+          }
+        ]
+      },
+      {
+        "id": "country",
+        "note": "Heard in older country music, notably with Roy Acuff's band, until the pedal steel largely replaced it in the 1950s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Resonator guitar",
+            "u": "https://en.wikipedia.org/wiki/Resonator_guitar",
+            "q": "was largely supplanted by the pedal steel guitar during the 1950s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lapsteel",
+    "name": "Lap steel guitar",
+    "aka": "Hawaiian guitar",
+    "kind": "Guitar",
+    "when": "1880s on; electric from the 1930s",
+    "def": "A guitar laid across the lap and played with a steel bar, which lets notes glide. It came from Hawaii.",
+    "sources": [
+      {
+        "t": "Wikipedia: Lap steel guitar",
+        "u": "https://en.wikipedia.org/wiki/Lap_steel_guitar",
+        "q": "It originated in the Hawaiian Kingdom about 1885, popularized by an Oahu youth named Joseph Kekuku"
+      }
+    ],
+    "genres": [
+      {
+        "id": "country",
+        "note": "Newly electrified, it stood out in Western swing in the early 1930s, and by the late 1940s in honky-tonk.",
+        "sources": [
+          {
+            "t": "Wikipedia: Lap steel guitar",
+            "u": "https://en.wikipedia.org/wiki/Lap_steel_guitar",
+            "q": "In the early 1930s, the newly electrified lap steel guitar took a prominent position in a type of dance music known as \"Western swing\""
+          },
+          {
+            "t": "Wikipedia: Lap steel guitar",
+            "u": "https://en.wikipedia.org/wiki/Lap_steel_guitar",
+            "q": "By the late 1940s, the steel guitar featured prominently in the emerging \"honky-tonk\" style of country music"
+          }
+        ]
+      },
+      {
+        "id": "gospel",
+        "note": "In \"sacred steel\", which began in the 1930s services of a small African-American church, the steel guitar takes the place of the organ.",
+        "sources": [
+          {
+            "t": "Wikipedia: Lap steel guitar",
+            "u": "https://en.wikipedia.org/wiki/Lap_steel_guitar",
+            "q": "where the steel guitar emerged as an alternative to the church organ"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flamencoguitar",
+    "name": "Flamenco guitar",
+    "kind": "Guitar",
+    "when": "19th century on",
+    "def": "A close relative of the classical guitar with a thinner top, lighter bracing and a lower action. Tap plates protect the top from the player's fingers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Flamenco guitar",
+        "u": "https://en.wikipedia.org/wiki/Flamenco_guitar",
+        "q": "is a guitar similar to a classical guitar, but with lower action, thinner tops, smaller bodies, and less internal bracing"
+      }
+    ],
+    "genres": [
+      {
+        "id": "flamenco",
+        "note": "The instrument of toque, the guitar-playing part of the art.",
+        "sources": [
+          {
+            "t": "Wikipedia: Flamenco guitar",
+            "u": "https://en.wikipedia.org/wiki/Flamenco_guitar",
+            "q": "It is used in toque, the guitar-playing part of the art of flamenco"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nylonguitar",
+    "name": "Classical guitar",
+    "aka": "nylon-string guitar · Spanish guitar",
+    "kind": "Guitar",
+    "when": "19th century on",
+    "def": "An acoustic guitar with gut or nylon strings, softer in tone than a steel-string and played with the fingers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Classical guitar",
+        "u": "https://en.wikipedia.org/wiki/Classical_guitar",
+        "q": "As an acoustic wooden string instrument with strings made of gut or nylon, it is a precursor of the modern steel-string acoustic and electric guitars"
+      }
+    ],
+    "genres": [
+      {
+        "id": "bossanova",
+        "note": "Carrying the samba rhythm on the classical guitar was one of the style's major innovations. It is played with the fingers rather than a pick.",
+        "sources": [
+          {
+            "t": "Wikipedia: Bossa nova",
+            "u": "https://en.wikipedia.org/wiki/Bossa_nova",
+            "q": "One of the major innovations of bossa nova was the way to synthesize the rhythm of samba on the classical guitar"
+          },
+          {
+            "t": "Wikipedia: Bossa nova",
+            "u": "https://en.wikipedia.org/wiki/Bossa_nova",
+            "q": "Bossa nova is most commonly performed on the nylon-string classical guitar, played with the fingers rather than with a pick"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pbass",
+    "name": "Fender Precision Bass",
+    "aka": "P-Bass",
+    "kind": "Guitar",
+    "when": "1951",
+    "def": "The first commercially successful electric bass: a solid body, four strings and a fretted neck in place of the upright's.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Precision Bass",
+        "u": "https://en.wikipedia.org/wiki/Fender_Precision_Bass",
+        "q": "The Precision Bass, as the first commercially successful electric bass, was a \"landmark in the evolution of musical instruments\""
+      }
+    ],
+    "genres": [
+      {
+        "id": "soul",
+        "note": "It found wide success with new styles such as Motown's. James Jamerson played a wave of the label's hits on a 1962 Precision he called the Funk Machine.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Precision Bass",
+            "u": "https://en.wikipedia.org/wiki/Fender_Precision_Bass",
+            "q": "did not find widespread success until the emergence of new styles of music like rock and roll and Motown"
+          },
+          {
+            "t": "Wikipedia: Fender Precision Bass",
+            "u": "https://en.wikipedia.org/wiki/Fender_Precision_Bass",
+            "q": "James Jamerson provided the bass lines for a wave of Motown hits using a 1962 Precision he dubbed \"the Funk Machine\""
+          }
+        ]
+      },
+      {
+        "id": "surfrock",
+        "note": "Surf was one of the first genres to adopt the electric bass universally, the Precision above all.",
+        "sources": [
+          {
+            "t": "Wikipedia: Surf music",
+            "u": "https://en.wikipedia.org/wiki/Surf_music",
+            "q": "Surf music was one of the first genres to universally adopt the electric bass, particularly the Fender Precision Bass"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slapbass",
+    "name": "Slap bass",
+    "aka": "slapping and popping",
+    "kind": "Technique",
+    "when": "1900s on (upright); late 1960s on (electric)",
+    "def": "Striking and plucking the bass strings so that they snap percussively. It began on the upright bass and moved to the electric.",
+    "sources": [
+      {
+        "t": "Wikipedia: Slapping (music)",
+        "u": "https://en.wikipedia.org/wiki/Slapping_(music)",
+        "q": "Slapping and popping are ways to produce percussive sounds on a stringed instrument"
+      }
+    ],
+    "genres": [
+      {
+        "id": "noladixie",
+        "note": "On the upright bass, the technique was developed by New Orleans jazz bands in the early 1900s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Slapping (music)",
+            "u": "https://en.wikipedia.org/wiki/Slapping_(music)",
+            "q": "the technique was developed by jazz bands in New Orleans in the early 1900s"
+          }
+        ]
+      },
+      {
+        "id": "rockabilly",
+        "note": "An important component of the style, as in Bill Black's percussive bass on Elvis Presley's Sun recordings.",
+        "sources": [
+          {
+            "t": "Wikipedia: Slapping (music)",
+            "u": "https://en.wikipedia.org/wiki/Slapping_(music)",
+            "q": "It became an important component of an early form of rock and roll"
+          },
+          {
+            "t": "Wikipedia: Rockabilly",
+            "u": "https://en.wikipedia.org/wiki/Rockabilly",
+            "q": "Bill Black's percussive slapped bass"
+          }
+        ]
+      },
+      {
+        "id": "psychobilly",
+        "note": "Carried over from rockabilly on the upright bass, and made faster and more percussive.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychobilly",
+            "u": "https://en.wikipedia.org/wiki/Psychobilly",
+            "q": "Kim Nekroman and Geoff Kresge are two examples of psychobilly bassists who have developed a rapid, percussive slap bass technique"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "Larry Graham of Sly and the Family Stone is widely credited with bringing it to the bass guitar. It gives the bass a drum-like role.",
+        "sources": [
+          {
+            "t": "Wikipedia: Slapping (music)",
+            "u": "https://en.wikipedia.org/wiki/Slapping_(music)",
+            "q": "the technique is widely credited to Larry Graham, an electric bassist playing with Sly and the Family Stone in the late 1960s"
+          },
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "allowing the bass to have a drum-like rhythmic role, which became a distinctive element of funk"
+          }
+        ]
+      },
+      {
+        "id": "disco",
+        "note": "The electric-bass technique spread quickly from Larry Graham to funk and disco.",
+        "sources": [
+          {
+            "t": "Wikipedia: Slapping (music)",
+            "u": "https://en.wikipedia.org/wiki/Slapping_(music)",
+            "q": "The technique quickly spread to the funk and disco genres"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marshall",
+    "name": "Marshall stack",
+    "aka": "Marshall amp · JCM800 · JCM900",
+    "kind": "Amplifier",
+    "when": "1962 on",
+    "def": "British valve amplifiers, first built as an alternative to costly American Fenders. Set on top of large speaker cabinets, they form the \"Marshall stack\".",
+    "sources": [
+      {
+        "t": "Wikipedia: Marshall Amplification",
+        "u": "https://en.wikipedia.org/wiki/Marshall_Amplification",
+        "q": "to provide an alternative to expensive, American-made Fender amps"
+      }
+    ],
+    "genres": [
+      {
+        "id": "blues",
+        "note": "A Marshall amp and a Gibson Les Paul gave Eric Clapton the full, distorted sound that became the classic combination of British blues.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electric blues",
+            "u": "https://en.wikipedia.org/wiki/Electric_blues",
+            "q": "a full distorted sound derived from a Gibson Les Paul and a Marshall amp"
+          }
+        ]
+      },
+      {
+        "id": "hardrock",
+        "note": "Players adopted the JCM800 widely for its bright, intense distortion.",
+        "sources": [
+          {
+            "t": "Wikipedia: Marshall Amplification",
+            "u": "https://en.wikipedia.org/wiki/Marshall_Amplification",
+            "q": "which was widely adopted by the hard rock and metal community"
+          },
+          {
+            "t": "Wikipedia: Marshall Amplification",
+            "u": "https://en.wikipedia.org/wiki/Marshall_Amplification",
+            "q": "bright, intense distortion – far more than any other amp of the day"
+          }
+        ]
+      },
+      {
+        "id": "heavymetal",
+        "note": "The metal community adopted the JCM800 as widely as hard rock did.",
+        "sources": [
+          {
+            "t": "Wikipedia: Marshall Amplification",
+            "u": "https://en.wikipedia.org/wiki/Marshall_Amplification",
+            "q": "which was widely adopted by the hard rock and metal community"
+          }
+        ]
+      },
+      {
+        "id": "grunge",
+        "note": "Grunge guitarists played very loud Marshalls. For their dirty sound they typically relied on pedals and used the amp to make it louder.",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "Grunge guitarists use very loud Marshall guitar amplifiers"
+          },
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "with the amp just used to make the sound louder"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rectifier",
+    "name": "Mesa/Boogie Rectifier",
+    "aka": "Dual Rectifier · Mesa Boogie",
+    "kind": "Amplifier",
+    "when": "1991",
+    "def": "A Californian high-gain amplifier with a raw, bass-heavy sound, conceived as a \"big, monster-metal head\".",
+    "sources": [
+      {
+        "t": "Wikipedia: Mesa/Boogie",
+        "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
+        "q": "Mesa introduced the Dual Rectifier in 1991"
+      },
+      {
+        "t": "Wikipedia: Mesa/Boogie",
+        "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
+        "q": "raw, aggressive bass-heavy sound"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hardrock",
+        "note": "Immensely popular in the heavier rock that followed grunge, hard rock included.",
+        "sources": [
+          {
+            "t": "Wikipedia: Mesa/Boogie",
+            "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
+            "q": "immensely popular among heavier styles of rock music in the wake of grunge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jazzchorus",
+    "name": "Roland Jazz Chorus",
+    "aka": "JC-120",
+    "kind": "Amplifier",
+    "when": "1975",
+    "def": "A solid-state amplifier with a chorus effect built in, known for a tone that stays clean when loud.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland Jazz Chorus",
+        "u": "https://en.wikipedia.org/wiki/Roland_Jazz_Chorus",
+        "q": "a series of solid-state instrument amplifiers produced by the Roland Corporation in Japan since 1975"
+      }
+    ],
+    "genres": [
+      {
+        "id": "newwave",
+        "note": "It grew popular in the scene for a clean yet powerful sound at a price below valve amps.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland Jazz Chorus",
+            "u": "https://en.wikipedia.org/wiki/Roland_Jazz_Chorus",
+            "q": "became increasingly popular in the late 1970s and early 1980s new wave and post-punk scenes because of its clean yet powerful sound"
+          }
+        ]
+      },
+      {
+        "id": "postpunk",
+        "note": "The same clean, powerful sound and relatively low cost made it popular here.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland Jazz Chorus",
+            "u": "https://en.wikipedia.org/wiki/Roland_Jazz_Chorus",
+            "q": "became increasingly popular in the late 1970s and early 1980s new wave and post-punk scenes because of its clean yet powerful sound"
+          }
+        ]
+      },
+      {
+        "id": "heavymetal",
+        "note": "A popular choice for the clean passages, most famously Metallica's.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland Jazz Chorus",
+            "u": "https://en.wikipedia.org/wiki/Roland_Jazz_Chorus",
+            "q": "It also became popular to use for clean tones in heavy metal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peavey5150",
+    "name": "Peavey 5150",
+    "aka": "6505",
+    "kind": "Amplifier",
+    "when": "1992",
+    "def": "A valve amplifier first made as Eddie Van Halen's signature model, known for its high-gain distortion.",
+    "sources": [
+      {
+        "t": "Wikipedia: Peavey 5150",
+        "u": "https://en.wikipedia.org/wiki/Peavey_5150",
+        "q": "is a vacuum tube based guitar amplifier made by Peavey Electronics from 1992 on"
+      }
+    ],
+    "genres": [
+      {
+        "id": "heavymetal",
+        "note": "Machine Head's Burn My Eyes (1994) helped make its name for a sound said to have \"defined a generation of guitar tone\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Peavey 5150",
+            "u": "https://en.wikipedia.org/wiki/Peavey_5150",
+            "q": "The 5150 has been widely used in metal and is renowned for its high gain distortion and character"
+          },
+          {
+            "t": "Wikipedia: Peavey 5150",
+            "u": "https://en.wikipedia.org/wiki/Peavey_5150",
+            "q": "defined a generation of guitar tone"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ac30",
+    "name": "Vox AC30",
+    "kind": "Amplifier",
+    "when": "1959",
+    "def": "A British valve combo with a bright, \"jangly\" tone, introduced for players who wanted more volume than the AC15 gave.",
+    "sources": [
+      {
+        "t": "Wikipedia: Vox AC30",
+        "u": "https://en.wikipedia.org/wiki/Vox_AC30",
+        "q": "The AC30 was introduced in 1959 as a higher-wattage solution to players wanting more volume"
+      }
+    ],
+    "genres": [
+      {
+        "id": "beat",
+        "note": "In the hands of George Harrison, John Lennon and other British Invasion guitarists, it helped create the jangly tone of the period.",
+        "sources": [
+          {
+            "t": "Wikipedia: Vox AC30",
+            "u": "https://en.wikipedia.org/wiki/Vox_AC30",
+            "q": "the AC30 helped create a distinctly \"jangly\" guitar tone that defined much of the sound of rock music in the 1960s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "twinreverb",
+    "name": "Fender Twin Reverb",
+    "aka": "Fender Twin",
+    "kind": "Amplifier",
+    "when": "1952 on; reverb from 1963",
+    "def": "A loud valve combo with two speakers, the standard choice for a clean tone and known for its built-in spring reverb.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Twin",
+        "u": "https://en.wikipedia.org/wiki/Fender_Twin",
+        "q": "is considered a standard model for players seeking a clean sound, and it is especially known for the quality of its built-in spring reverb"
+      }
+    ],
+    "genres": [
+      {
+        "id": "funk",
+        "note": "Jimmy Nolen of James Brown's band got his clean, trebly tone through one, with the mids low and the treble high.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "plugged into a Fender Twin Reverb amp with the mid turned down low and the treble turned up high"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "laney",
+    "name": "Laney Supergroup",
+    "aka": "Laney amp",
+    "kind": "Amplifier",
+    "when": "1967 on",
+    "def": "An early amplifier by the Birmingham maker Laney. Tony Iommi drove his with a Dallas Rangemaster treble booster.",
+    "sources": [
+      {
+        "t": "Wikipedia: Laney Amplification",
+        "u": "https://en.wikipedia.org/wiki/Laney_Amplification",
+        "q": "Laney Amplification was founded in 1967 by Lyndon Laney"
+      }
+    ],
+    "genres": [
+      {
+        "id": "heavymetal",
+        "note": "Iommi's heavier tone through it, with Black Sabbath, inspired players in the growing genre to pursue more aggressive sounds.",
+        "sources": [
+          {
+            "t": "Wikipedia: Guitar amplifier",
+            "u": "https://en.wikipedia.org/wiki/Guitar_amplifier",
+            "q": "inspired players in the growing heavy metal genre to pursue more aggressive tones"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tubeamp",
+    "name": "Overdriven valve amp",
+    "aka": "tube amp · amp distortion · overdrive",
+    "kind": "Amplifier",
+    "when": "1940s on",
+    "def": "A valve (tube) guitar amplifier turned up until it distorts. That is how electric blues guitarists first got a dirty tone.",
+    "sources": [
+      {
+        "t": "Wikipedia: Distortion (music)",
+        "u": "https://en.wikipedia.org/wiki/Distortion_(music)",
+        "q": "Guitarists playing electric blues originally obtained an overdriven sound by turning up their vacuum tube-powered guitar amplifiers to high volumes, which caused the signal to distort"
+      }
+    ],
+    "genres": [
+      {
+        "id": "chicago",
+        "note": "Guitar and harmonica alike were played through loud amplifiers, often to the point of distortion.",
+        "sources": [
+          {
+            "t": "Wikipedia: Chicago blues",
+            "u": "https://en.wikipedia.org/wiki/Chicago_blues",
+            "q": "both loudly amplified, often to the point of distortion"
+          }
+        ]
+      },
+      {
+        "id": "rocknroll",
+        "note": "The solo on Chuck Berry's \"Maybellene\" (1955) has the warm distortion of an inexpensive valve amp.",
+        "sources": [
+          {
+            "t": "Wikipedia: Distortion (music)",
+            "u": "https://en.wikipedia.org/wiki/Distortion_(music)",
+            "q": "features \"warm\" overtone distortion produced by an inexpensive valve (tube) amplifier"
+          }
+        ]
+      },
+      {
+        "id": "psychobilly",
+        "note": "As in rockabilly, the overdrive usually comes from the amp itself rather than from a pedal.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychobilly",
+            "u": "https://en.wikipedia.org/wiki/Psychobilly",
+            "q": "the overdrive tone usually comes from what is produced naturally by overdriving the tube amp, rather than by plugging into a distortion pedal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "leslie",
+    "name": "Leslie speaker",
+    "aka": "rotary speaker",
+    "kind": "Amplifier",
+    "when": "1941 on",
+    "def": "A combined amplifier and loudspeaker with rotating parts that make the sound swirl. It was made for the organ and later used on guitars.",
+    "sources": [
+      {
+        "t": "Wikipedia: Leslie speaker",
+        "u": "https://en.wikipedia.org/wiki/Leslie_speaker",
+        "q": "is a combined amplifier and loudspeaker that modifies the sound of an electric musical instrument by rotating a baffle chamber (drum) in front of the loudspeaker"
+      }
+    ],
+    "genres": [
+      {
+        "id": "psych",
+        "note": "Sounds fed through a Leslie became a prominent feature of psychedelic music.",
+        "sources": [
+          {
+            "t": "Wikipedia: Leslie speaker",
+            "u": "https://en.wikipedia.org/wiki/Leslie_speaker",
+            "q": "Leslie-processed sounds soon became a prominent feature of psychedelic music"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bigmuff",
+    "name": "Big Muff",
+    "aka": "Electro-Harmonix Big Muff Pi",
+    "kind": "Pedal",
+    "when": "1969",
+    "def": "A fuzz pedal with a smooth, heavily saturated distortion and long sustain.",
+    "sources": [
+      {
+        "t": "Wikipedia: Big Muff",
+        "u": "https://en.wikipedia.org/wiki/Big_Muff",
+        "q": "the Big Muff produces a smooth and heavily saturated distortion with long sustain"
+      }
+    ],
+    "genres": [
+      {
+        "id": "alternative",
+        "note": "An integral part of the sound of the Smashing Pumpkins, Dinosaur Jr. and many other bands of the 1990s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Big Muff",
+            "u": "https://en.wikipedia.org/wiki/Big_Muff",
+            "q": "the Big Muff became an integral part of the sound of many alternative rock bands, including the Smashing Pumpkins, Dinosaur Jr."
+          }
+        ]
+      },
+      {
+        "id": "grunge",
+        "note": "One of the key pedals of the style. Mudhoney named their debut EP, Superfuzz Bigmuff, after it and the Univox Super-Fuzz.",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "in the title of their debut EP Superfuzz Bigmuff"
+          },
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "Other key pedals used by grunge bands included four brands of distortion pedals (the Big Muff"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hm2",
+    "name": "Boss HM-2",
+    "aka": "Heavy Metal pedal · chainsaw tone",
+    "kind": "Pedal",
+    "when": "1983",
+    "def": "A distortion pedal designed to imitate a Marshall stack. With every control turned up full it gives a buzzing \"chainsaw\" tone.",
+    "sources": [
+      {
+        "t": "Wikipedia: Boss HM-2",
+        "u": "https://en.wikipedia.org/wiki/Boss_HM-2",
+        "q": "is a distortion pedal manufactured by Boss from October 1983 until October 1991"
+      },
+      {
+        "t": "Wikipedia: Boss HM-2",
+        "u": "https://en.wikipedia.org/wiki/Boss_HM-2",
+        "q": "These settings became well known in the Swedish death metal scene to achieve the \"Chainsaw\" tone"
+      }
+    ],
+    "genres": [
+      {
+        "id": "death",
+        "note": "The Swedish style was made with down-tuned guitars and a maxed-out HM-2, as used by Nihilist, Entombed and Dismember.",
+        "sources": [
+          {
+            "t": "Wikipedia: Swedish death metal",
+            "u": "https://en.wikipedia.org/wiki/Swedish_death_metal",
+            "q": "a maxed out Boss HM-2 Heavy Metal pedal"
+          },
+          {
+            "t": "Wikipedia: Boss HM-2",
+            "u": "https://en.wikipedia.org/wiki/Boss_HM-2",
+            "q": "used the pedal with the controls \"dimed,\" and bands like Entombed, Dismember, and Bloodbath followed suit"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ds1",
+    "name": "Boss DS-1 and DS-2",
+    "aka": "DS-1 · DS-2 · distortion pedal",
+    "kind": "Pedal",
+    "when": "1978 on",
+    "def": "A cheap, widely sold distortion pedal with a tight, aggressive tone. The pedals that followed its hard-clipping circuit are called distortion pedals after it.",
+    "sources": [
+      {
+        "t": "Wikipedia: Boss DS-1",
+        "u": "https://en.wikipedia.org/wiki/Boss_DS-1",
+        "q": "helped popularize tight, aggressive tones through the use of \"hard-clipping\" circuitry, a class of effects pedals that became known as distortion pedals after the DS-1"
+      }
+    ],
+    "genres": [
+      {
+        "id": "grunge",
+        "note": "One of the key effects behind the growling guitar sound, and behind Kurt Cobain's switches from quiet to loud and back.",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "was one of the key effects (including the related DS-1) that created the growling, overdriven guitar sound in grunge"
+          },
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "distortion pedal played a key role in Cobain's switching from quiet to loud and back to quiet approach to songwriting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tubescreamer",
+    "name": "Ibanez Tube Screamer",
+    "aka": "TS808 · TS9 · overdrive pedal",
+    "kind": "Pedal",
+    "when": "1979",
+    "def": "An overdrive pedal with a boosted midrange and a distortion close to that of an amp.",
+    "sources": [
+      {
+        "t": "Wikipedia: Ibanez Tube Screamer",
+        "u": "https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer",
+        "q": "became popular among guitarists for its characteristic midrange-boosted tone and amp-like distortion"
+      }
+    ],
+    "genres": [
+      {
+        "id": "heavymetal",
+        "note": "Many metal guitarists put it in front of a high-gain amp to focus the distortion and cut the low end.",
+        "sources": [
+          {
+            "t": "Wikipedia: Ibanez Tube Screamer",
+            "u": "https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer",
+            "q": "to make distortion more focused and to cut the low end"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phaser",
+    "name": "Phaser",
+    "aka": "phase shifter",
+    "kind": "Effect",
+    "when": "Late 1960s on",
+    "def": "An effect that moves peaks and troughs through the frequency spectrum, making the sound sweep.",
+    "sources": [
+      {
+        "t": "Wikipedia: Phaser (effect)",
+        "u": "https://en.wikipedia.org/wiki/Phaser_(effect)",
+        "q": "is an electronic sound processor used to filter a signal by creating a series of peaks and troughs in the frequency spectrum"
+      }
+    ],
+    "genres": [
+      {
+        "id": "frenchtouch",
+        "note": "Filter and phaser effects, on and alongside samples of old disco records, define the style.",
+        "sources": [
+          {
+            "t": "Wikipedia: French house",
+            "u": "https://en.wikipedia.org/wiki/French_house",
+            "q": "The defining characteristics of the genre are filter and phaser effects both on and alongside samples from late 1970s and early 1980s European disco tracks"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "Often used on funk and R&B guitar for its sweep, as in the Isley Brothers' \"Who's That Lady\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "The phaser effect is often used in funk and R&B guitar playing for its filter sweeping sound effect"
+          }
+        ]
+      },
+      {
+        "id": "psychsoul",
+        "note": "Phasing was among the effects soul musicians took over from psychedelic rock.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychedelic soul",
+            "u": "https://en.wikipedia.org/wiki/Psychedelic_soul",
+            "q": "effects units such as wah-wah and phasing"
+          }
+        ]
+      },
+      {
+        "id": "bigbeat",
+        "note": "Phasing was common in the style, along with filters and flanging.",
+        "sources": [
+          {
+            "t": "Wikipedia: Big beat",
+            "u": "https://en.wikipedia.org/wiki/Big_beat",
+            "q": "the use of effects such as filters, phasing, and flanging was common in the genre"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flanger",
+    "name": "Flanger",
+    "aka": "flanging",
+    "kind": "Effect",
+    "when": "1950s on",
+    "def": "Two copies of a sound, one delayed by a tiny, changing amount, so that the mix sweeps like a passing jet. It was first done with tape or disc machines, later with a pedal.",
+    "sources": [
+      {
+        "t": "Wikipedia: Flanging",
+        "u": "https://en.wikipedia.org/wiki/Flanging",
+        "q": "is an audio effect produced by mixing two identical signals together, one signal delayed by a small and (usually) gradually changing period"
+      }
+    ],
+    "genres": [
+      {
+        "id": "psych",
+        "note": "One of the studio effects that mark the style, above all in Britain.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychedelic rock",
+            "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+            "q": "certain studio effects (principally in British psychedelia), such as backwards tapes, panning, flanging, tape loops, and extreme reverb"
+          }
+        ]
+      },
+      {
+        "id": "ethereal",
+        "note": "Flanger is among the guitar effects typical of the style, with chorus, echo and delay.",
+        "sources": [
+          {
+            "t": "Wikipedia: Ethereal wave",
+            "u": "https://en.wikipedia.org/wiki/Ethereal_wave",
+            "q": "the use of guitar effects such as flanger, chorus, echo, and delay"
+          }
+        ]
+      },
+      {
+        "id": "bigbeat",
+        "note": "Common in the style, along with filters and phasing.",
+        "sources": [
+          {
+            "t": "Wikipedia: Big beat",
+            "u": "https://en.wikipedia.org/wiki/Big_beat",
+            "q": "the use of effects such as filters, phasing, and flanging was common in the genre"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chorus",
+    "name": "Chorus pedal",
+    "aka": "Small Clone · Boss CE-2",
+    "kind": "Pedal",
+    "when": "1976 on",
+    "def": "An effect that adds slightly detuned copies of a sound, so that one guitar shimmers like several.",
+    "sources": [
+      {
+        "t": "Wikipedia: Chorus (audio effect)",
+        "u": "https://en.wikipedia.org/wiki/Chorus_(audio_effect)",
+        "q": "Chorus is an audio effect that occurs when individual sounds with approximately the same time, and very similar pitches, converge"
+      }
+    ],
+    "genres": [
+      {
+        "id": "dreampop",
+        "note": "Chorus and tremolo help give recordings their \"floaty, surreal, cloud-like haze\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Dream pop",
+            "u": "https://en.wikipedia.org/wiki/Dream_pop",
+            "q": "with tremolo and chorus also heard on recordings to achieve the style's \"floaty, surreal, cloud-like haze\""
+          }
+        ]
+      },
+      {
+        "id": "ethereal",
+        "note": "Among the guitar effects typical of the style, with flanger, echo and delay.",
+        "sources": [
+          {
+            "t": "Wikipedia: Ethereal wave",
+            "u": "https://en.wikipedia.org/wiki/Ethereal_wave",
+            "q": "the use of guitar effects such as flanger, chorus, echo, and delay"
+          }
+        ]
+      },
+      {
+        "id": "shoegaze",
+        "note": "Part of the wide range of pedals behind the genre's wall of guitar.",
+        "sources": [
+          {
+            "t": "Wikipedia: Shoegaze",
+            "u": "https://en.wikipedia.org/wiki/Shoegaze",
+            "q": "often employ a wide range of effects pedals, including reverb, delay, chorus, tremolo, and distortion"
+          }
+        ]
+      },
+      {
+        "id": "grunge",
+        "note": "The Small Clone was one of the style's key pedals. Kurt Cobain used it on Nirvana's \"Come As You Are\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "the Small Clone chorus effect, used by Kurt Cobain on \"Come As You Are\""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "envelopefilter",
+    "name": "Envelope filter",
+    "aka": "Mu-Tron III · auto-wah",
+    "kind": "Pedal",
+    "when": "1972",
+    "def": "A wah effect worked by how hard the note is played instead of by the foot.",
+    "sources": [
+      {
+        "t": "Wikipedia: Mu-Tron III",
+        "u": "https://en.wikipedia.org/wiki/Mu-Tron_III",
+        "q": "was first made in 1972 by Mike Beigel and quickly became an essential effect for many funk musicians"
+      }
+    ],
+    "genres": [
+      {
+        "id": "funk",
+        "note": "An essential effect for many funk players. On bass it gives a \"gooey, slurpy, quacky, and syrupy\" sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: Mu-Tron III",
+            "u": "https://en.wikipedia.org/wiki/Mu-Tron_III",
+            "q": "was first made in 1972 by Mike Beigel and quickly became an essential effect for many funk musicians"
+          },
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "an auto-wah effect that creates a \"gooey, slurpy, quacky, and syrupy\" sound"
+          }
+        ]
+      },
+      {
+        "id": "disco",
+        "note": "The choppy rhythm guitar on many disco and funk records of the 1970s made the effect popular.",
+        "sources": [
+          {
+            "t": "Wikipedia: Auto-wah",
+            "u": "https://en.wikipedia.org/wiki/Auto-wah",
+            "q": "The distinctive choppy rhythm guitar sound on many funk and disco recordings from the 1970s popularized the effect"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "delay",
+    "name": "Delay",
+    "aka": "echo pedal · digital delay",
+    "kind": "Effect",
+    "when": "1940s on",
+    "def": "A sound recorded and played back a moment later, once or many times over. It has been done with tape, with chips and in software.",
+    "sources": [
+      {
+        "t": "Wikipedia: Delay (audio effect)",
+        "u": "https://en.wikipedia.org/wiki/Delay_(audio_effect)",
+        "q": "The delayed signal may be played back multiple times, or fed back into the recording, to create the sound of a repeating, decaying echo"
+      }
+    ],
+    "genres": [
+      {
+        "id": "dub",
+        "note": "Jamaican producers of the 1970s used delay extensively, Lee \"Scratch\" Perry among them.",
+        "sources": [
+          {
+            "t": "Wikipedia: Delay (audio effect)",
+            "u": "https://en.wikipedia.org/wiki/Delay_(audio_effect)",
+            "q": "In the 1970s, Jamaican dub reggae producers used delay effects extensively"
+          }
+        ]
+      },
+      {
+        "id": "dubtechno",
+        "note": "Heavy delay and reverb on slowly developing chords and percussion make the style. Basic Channel led the way.",
+        "sources": [
+          {
+            "t": "Wikipedia: Dub techno",
+            "u": "https://en.wikipedia.org/wiki/Dub_techno",
+            "q": "slowly developing musical phrases featuring heavy delay and reverb effects"
+          },
+          {
+            "t": "Wikipedia: Dub techno",
+            "u": "https://en.wikipedia.org/wiki/Dub_techno",
+            "q": "the duo credited with merging the echo-heavy production techniques of dub with the minimal structures of techno"
+          }
+        ]
+      },
+      {
+        "id": "shoegaze",
+        "note": "Part of the wide range of pedals behind the genre's wall of guitar.",
+        "sources": [
+          {
+            "t": "Wikipedia: Shoegaze",
+            "u": "https://en.wikipedia.org/wiki/Shoegaze",
+            "q": "often employ a wide range of effects pedals, including reverb, delay, chorus, tremolo, and distortion"
+          }
+        ]
+      },
+      {
+        "id": "minimalism",
+        "note": "Terry Riley's early tape-delay pieces injected the idea of repetition into minimalism.",
+        "sources": [
+          {
+            "t": "Wikipedia: Minimal music",
+            "u": "https://en.wikipedia.org/wiki/Minimal_music",
+            "q": "Riley made two electronic works using tape delay, Mescalin Mix (1960-1962) and The Gift (1963), which injected the idea of repetition into minimalism"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "looper",
+    "name": "Loop pedal",
+    "aka": "looper · live looping",
+    "kind": "Pedal",
+    "when": "2001 on",
+    "def": "A pedal that records a phrase and repeats it while the player adds more on top.",
+    "sources": [
+      {
+        "t": "Wikipedia: Live looping",
+        "u": "https://en.wikipedia.org/wiki/Live_looping",
+        "q": "Roland and DigiTech loop pedals entered the market in 2001"
+      }
+    ],
+    "genres": [
+      {
+        "id": "mathrock",
+        "note": "Guitarists build up the genre's interlocking rhythms with tapping and loop pedals, as Battles do.",
+        "sources": [
+          {
+            "t": "Wikipedia: Math rock",
+            "u": "https://en.wikipedia.org/wiki/Math_rock",
+            "q": "Math rock guitarists make use of tapping techniques and loop pedals to build on these rhythms"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "talkbox",
+    "name": "Talk box",
+    "kind": "Effect",
+    "when": "1960s on",
+    "def": "A tube carries an instrument's sound into the player's mouth, which shapes it into words in front of a microphone.",
+    "sources": [
+      {
+        "t": "Wikipedia: Talk box",
+        "u": "https://en.wikipedia.org/wiki/Talk_box",
+        "q": "Typically, a talk box directs sound from the instrument into the musician's mouth by means of a plastic tube adjacent to a vocal microphone"
+      }
+    ],
+    "genres": [
+      {
+        "id": "funk",
+        "note": "Roger Troutman of Zapp was well known for singing through one, on a run of funk and R&B hits in the 1980s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Talk box",
+            "u": "https://en.wikipedia.org/wiki/Talk_box",
+            "q": "Troutman was well known for his use of the talkbox"
+          },
+          {
+            "t": "Wikipedia: Talk box",
+            "u": "https://en.wikipedia.org/wiki/Talk_box",
+            "q": "he scored a bevy of funk and R&B hits throughout the 1980s"
+          }
+        ]
+      },
+      {
+        "id": "hiphop",
+        "note": "Troutman's records were sampled heavily on the West Coast, and he sang on 2Pac's \"California Love\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Talk box",
+            "u": "https://en.wikipedia.org/wiki/Talk_box",
+            "q": "heavily influenced West Coast hip hop due to the scene's heavy sampling of his music over the years"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slapback",
+    "name": "Slapback echo",
+    "aka": "Sun Records echo",
+    "kind": "Effect",
+    "when": "1954",
+    "def": "A single quick repeat of the sound. Sam Phillips made it at Sun Records with two tape recorders.",
+    "sources": [
+      {
+        "t": "Wikipedia: Delay (audio effect)",
+        "u": "https://en.wikipedia.org/wiki/Delay_(audio_effect)",
+        "q": "American producer Sam Phillips created a slapback echo effect with two Ampex 350 tape recorders in 1954"
+      }
+    ],
+    "genres": [
+      {
+        "id": "rockabilly",
+        "note": "One of the style's key sonic traits, heard on Elvis Presley's Sun recordings.",
+        "sources": [
+          {
+            "t": "Wikipedia: Echo chamber",
+            "u": "https://en.wikipedia.org/wiki/Echo_chamber",
+            "q": "is one of the key sonic characteristics of 1950s rock and roll and rockabilly, and can be heard on the classic mid-50s Sun Records recordings by Elvis Presley and others"
+          }
+        ]
+      },
+      {
+        "id": "rocknroll",
+        "note": "A key sonic trait of 1950s rock and roll as well as rockabilly.",
+        "sources": [
+          {
+            "t": "Wikipedia: Echo chamber",
+            "u": "https://en.wikipedia.org/wiki/Echo_chamber",
+            "q": "is one of the key sonic characteristics of 1950s rock and roll and rockabilly"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "echochamber",
+    "name": "Echo chamber",
+    "aka": "reverb chamber",
+    "kind": "Studio gear",
+    "when": "1930s on",
+    "def": "A hard-walled room with a loudspeaker and a microphone in it. Sound played into the room comes back with real reverberation.",
+    "sources": [
+      {
+        "t": "Wikipedia: Echo chamber",
+        "u": "https://en.wikipedia.org/wiki/Echo_chamber",
+        "q": "A traditional echo chamber is covered in highly acoustically reflective surfaces"
+      }
+    ],
+    "genres": [
+      {
+        "id": "soul",
+        "note": "Motown's sound owes much to the chambers in its studio's attics. Atlantic got a similar effect from an office bathroom.",
+        "sources": [
+          {
+            "t": "Universal Audio: Recreating the Reverb of Motown",
+            "u": "https://www.uaudio.com/blogs/ua/recreating-the-reverb-of-motown",
+            "q": "its lasting influence on Soul and R&B music had much to credit to the reverb chambers located in the studio's attics"
+          },
+          {
+            "t": "Wikipedia: Echo chamber",
+            "u": "https://en.wikipedia.org/wiki/Echo_chamber",
+            "q": "feature echo and reverb effects produced by simply placing a speaker and microphone in the office bathroom"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gatedreverb",
+    "name": "Gated reverb",
+    "aka": "AMS RMX16 · NonLin2",
+    "kind": "Studio gear",
+    "when": "1978 on",
+    "def": "A big reverb cut off sharply, so that a drum hit sounds huge and then stops dead. Most 1980s records got it from a program in the AMS RMX16 rack unit.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gated reverb",
+        "u": "https://en.wikipedia.org/wiki/Gated_reverb",
+        "q": "the version heard on most 1980s recordings was produced using the AMS RMX16's NonLin2 algorithm"
+      },
+      {
+        "t": "Wikipedia: Gated reverb",
+        "u": "https://en.wikipedia.org/wiki/Gated_reverb",
+        "q": "is an audio processing technique that combines strong reverb and a noise gate that cuts the tail of the reverb"
+      }
+    ],
+    "genres": [
+      {
+        "id": "synthpop",
+        "note": "Yellow Magic Orchestra put it on the snare of early synth-pop songs such as \"Computer Game\" (1978) and \"Behind the Mask\" (1979).",
+        "sources": [
+          {
+            "t": "Wikipedia: Gated reverb",
+            "u": "https://en.wikipedia.org/wiki/Gated_reverb",
+            "q": "Gated reverb was prominently used for the snare drum by Japanese electronic music band Yellow Magic Orchestra (YMO) for the synth-pop songs"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spx90",
+    "name": "Yamaha SPX90",
+    "aka": "reverse reverb",
+    "kind": "Studio gear",
+    "when": "1980s",
+    "def": "A digital effects unit for the studio rack. Its early-reflections patch swells up almost like a sound played backwards.",
+    "sources": [
+      {
+        "t": "Mixdown: Catalinbread Early Verb FX90",
+        "u": "https://mixdownmag.com.au/news/catalinbread-squeezes-the-yamaha-spx90s-shoegaze-reverb-into-the-early-verb-fx90/",
+        "q": "The SPX90 was a fixture in late-'80s studios, and its Early Reflections patch"
+      }
+    ],
+    "genres": [
+      {
+        "id": "shoegaze",
+        "note": "Reverse reverb from the SPX90 and the Alesis Midiverb II is part of the hazy guitar sound of My Bloody Valentine.",
+        "sources": [
+          {
+            "t": "Gearnews: My Bloody Valentine Loveless, 30 years on",
+            "u": "https://www.gearnews.com/my-bloody-valentine-loveless-30-years-on-the-gear-and-how-to-glide/",
+            "q": "The main studio reverse reverbs were provided by the Yamaha SPX90 and Alesis Midiverb II"
+          },
+          {
+            "t": "Mixdown: Catalinbread Early Verb FX90",
+            "u": "https://mixdownmag.com.au/news/catalinbread-squeezes-the-yamaha-spx90s-shoegaze-reverb-into-the-early-verb-fx90/",
+            "q": "became part of the sound of that era's shoegaze records"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alesis3630",
+    "name": "Alesis 3630",
+    "aka": "rack compressor",
+    "kind": "Studio gear",
+    "when": "1989",
+    "def": "A cheap rack compressor, limiter and noise gate that many producers look down on.",
+    "sources": [
+      {
+        "t": "Attack Magazine: Top 20 hardware compressors",
+        "u": "https://www.attackmagazine.com/features/top-20-best-hardware-compressors-ever-made/",
+        "q": "the 3630 has been the bane of many producers' lives"
+      },
+      {
+        "t": "Gearnews: Alesis 3630, the Daft Punk compressor",
+        "u": "https://www.gearnews.com/alesis-3630-studio/",
+        "q": "This budget stereo compressor/limiter/noise gate became synonymous with the sound of French House"
+      }
+    ],
+    "genres": [
+      {
+        "id": "frenchtouch",
+        "note": "The pump of the first two Daft Punk albums came from this budget box, and the sound became a trademark of the style.",
+        "sources": [
+          {
+            "t": "Ableton: Sidechain Compression, Part 1",
+            "u": "https://www.ableton.com/en/blog/sidechain-compression-part-1/",
+            "q": "their first two classic albums Homework and Discovery relied on the consumer-priced Alesis 3630 compressor for pump"
+          },
+          {
+            "t": "Attack Magazine: Top 20 hardware compressors",
+            "u": "https://www.attackmagazine.com/features/top-20-best-hardware-compressors-ever-made/",
+            "q": "it basically defined the pumping sidechain compression sound which became a trademark of French house in the late 90s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sidechain",
+    "name": "Sidechain compression",
+    "aka": "pumping · ducking",
+    "kind": "Technique",
+    "when": "1930s on; in dance music from the 1990s",
+    "def": "A compressor on one sound is controlled by another. In dance music the kick drum ducks everything else, so the track pumps in time.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dynamic range compression",
+        "u": "https://en.wikipedia.org/wiki/Dynamic_range_compression",
+        "q": "to prevent the two from conflicting, and provide a pulsating, rhythmic dynamic to the sound"
+      }
+    ],
+    "genres": [
+      {
+        "id": "frenchtouch",
+        "note": "The kick pushes the whole sample down on every beat. Daft Punk, Motorbass and Cassius made this pumping their style.",
+        "sources": [
+          {
+            "t": "Ableton: Sidechain Compression, Part 1",
+            "u": "https://www.ableton.com/en/blog/sidechain-compression-part-1/",
+            "q": "Daft Punk and their peers – such as Motorbass and Cassius – created a fun monster with this style"
+          }
+        ]
+      },
+      {
+        "id": "trance",
+        "note": "Uplifting trance relies on it very commonly.",
+        "sources": [
+          {
+            "t": "Wikipedia: Uplifting trance",
+            "u": "https://en.wikipedia.org/wiki/Uplifting_trance",
+            "q": "Uplifting trance very commonly employs side-chain compression, a modern production technique"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mixingdesk",
+    "name": "Mixing desk",
+    "aka": "mixing console · mixer · faders",
+    "kind": "Studio gear",
+    "when": "20th century on",
+    "def": "The console where separate recorded tracks are balanced and treated. It can also be played, by moving the controls as the tape runs.",
+    "sources": [
+      {
+        "t": "Wikipedia: Mixing console",
+        "u": "https://en.wikipedia.org/wiki/Mixing_console",
+        "q": "is an electronic device for mixing audio signals, used in sound recording and reproduction and sound reinforcement systems"
+      }
+    ],
+    "genres": [
+      {
+        "id": "dub",
+        "note": "King Tubby played the desk like an instrument, bringing parts in and out of the mix, and dub came out of it.",
+        "sources": [
+          {
+            "t": "Wikipedia: King Tubby",
+            "u": "https://en.wikipedia.org/wiki/King_Tubby",
+            "q": "Tubby \"played\" the mixing desk like an instrument, bringing instruments and vocals in and out of the mix to create an entirely new genre known as dub music"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tape",
+    "name": "Tape recorder and tape loops",
+    "aka": "tape machine · tape music",
+    "kind": "Studio gear",
+    "when": "1940s on",
+    "def": "Magnetic tape can be cut, reversed, slowed down or joined into a loop that repeats, which turned a recording machine into an instrument.",
+    "sources": [
+      {
+        "t": "Wikipedia: Tape loop",
+        "u": "https://en.wikipedia.org/wiki/Tape_loop",
+        "q": "tape loops are loops of magnetic tape used to create repetitive, rhythmic musical patterns or dense layers of sound when played on a tape recorder"
+      }
+    ],
+    "genres": [
+      {
+        "id": "concrete",
+        "note": "The studio's central tool once it replaced discs: tape could be looped, layered and run at any speed.",
+        "sources": [
+          {
+            "t": "Wikipedia: Tape loop",
+            "u": "https://en.wikipedia.org/wiki/Tape_loop",
+            "q": "was developed and initially used by musique concrète and tape music composers"
+          },
+          {
+            "t": "Wikipedia: Electroacoustic music",
+            "u": "https://en.wikipedia.org/wiki/Electroacoustic_music",
+            "q": "Tape music is an integral part of musique concrète, which uses the tape recorder as its central musical source"
+          }
+        ]
+      },
+      {
+        "id": "minimalism",
+        "note": "Steve Reich let identical loops drift out of step in \"It's Gonna Rain\" and \"Come Out\", the start of his phasing pieces.",
+        "sources": [
+          {
+            "t": "Wikipedia: Tape loop",
+            "u": "https://en.wikipedia.org/wiki/Tape_loop",
+            "q": "was most extensively utilized by Steve Reich for his \"phasing\" pieces"
+          }
+        ]
+      },
+      {
+        "id": "psych",
+        "note": "Backwards tapes and tape loops mark the style. The Beatles based \"Tomorrow Never Knows\" on five loops at once.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychedelic rock",
+            "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+            "q": "certain studio effects (principally in British psychedelia), such as backwards tapes, panning, flanging, tape loops, and extreme reverb"
+          },
+          {
+            "t": "Wikipedia: Tape loop",
+            "u": "https://en.wikipedia.org/wiki/Tape_loop",
+            "q": "based on five tape loops running simultaneously"
+          }
+        ]
+      },
+      {
+        "id": "industrial",
+        "note": "Tape editing and distorted loops run through the early records of Cabaret Voltaire and Throbbing Gristle.",
+        "sources": [
+          {
+            "t": "Wikipedia: Industrial music",
+            "u": "https://en.wikipedia.org/wiki/Industrial_music",
+            "q": "featured tape editing, stark percussion, vocal effects and loops which were distorted"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "portastudio",
+    "name": "Tascam Portastudio",
+    "aka": "four-track · 4-track · cassette recorder · TEAC 144",
+    "kind": "Studio gear",
+    "when": "1979",
+    "def": "A multitrack recorder and mixer in one box that ran on ordinary cassettes. It made recording at home affordable.",
+    "sources": [
+      {
+        "t": "Wikipedia: Portastudio",
+        "u": "https://en.wikipedia.org/wiki/Portastudio",
+        "q": "beginning in 1979 with the introduction of the TEAC 144, the first four-track compact cassette-based recorder"
+      },
+      {
+        "t": "Wikipedia: Portastudio",
+        "u": "https://en.wikipedia.org/wiki/Portastudio",
+        "q": "is credited with launching the home recording revolution"
+      }
+    ],
+    "genres": [
+      {
+        "id": "lofi",
+        "note": "Cassette Portastudios became popular again in the 1990s, this time for lo-fi recording.",
+        "sources": [
+          {
+            "t": "Wikipedia: Portastudio",
+            "u": "https://en.wikipedia.org/wiki/Portastudio",
+            "q": "Beginning in the 1990s, cassette-based Portastudios experienced new popularity for lo-fi recording"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bitcrusher",
+    "name": "Bitcrusher",
+    "aka": "bit reduction",
+    "kind": "Effect",
+    "when": "Digital era",
+    "def": "An effect that lowers the resolution of digital sound until it turns harsh and grainy.",
+    "sources": [
+      {
+        "t": "Wikipedia: Bitcrusher",
+        "u": "https://en.wikipedia.org/wiki/Bitcrusher",
+        "q": "is an audio effect that produces distortion by reducing the resolution or bandwidth of digital audio data"
+      }
+    ],
+    "genres": [
+      {
+        "id": "glitch",
+        "note": "A core effect of the style, which makes music out of digital faults.",
+        "sources": [
+          {
+            "t": "Wikipedia: Bitcrusher",
+            "u": "https://en.wikipedia.org/wiki/Bitcrusher",
+            "q": "Bitcrushing is a core effect in glitch, lo-fi electronic, and chiptune music"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ribbonmic",
+    "name": "Ribbon microphone",
+    "aka": "RCA 44 · RCA 77",
+    "kind": "Microphone",
+    "when": "1920s on; RCA 44, 1931",
+    "def": "A microphone with a thin metal ribbon between the poles of a magnet. It hears equally well front and back, and its sound is smooth.",
+    "sources": [
+      {
+        "t": "Wikipedia: RCA Type 44",
+        "u": "https://en.wikipedia.org/wiki/RCA_Type_44",
+        "q": "is a bi-directional ribbon microphone, or pressure-gradient microphone, first introduced by the RCA Corporation in 1931"
+      }
+    ],
+    "genres": [
+      {
+        "id": "swing",
+        "note": "By one history of the instrument, all the great swing recordings were made with ribbon microphones.",
+        "sources": [
+          {
+            "t": "Thomann: History of ribbon microphones",
+            "u": "https://www.thomann.de/be/onlineexpert_page_ribbon_microphones_history.html",
+            "q": "All the great swing, jazz and early rock & roll recordings were done with ribbon microphones"
+          }
+        ]
+      },
+      {
+        "id": "tradpop",
+        "note": "Better microphones made crooning possible, by catching a quiet voice up close. Bing Crosby was recorded on ribbons.",
+        "sources": [
+          {
+            "t": "Wikipedia: Crooner",
+            "u": "https://en.wikipedia.org/wiki/Crooner",
+            "q": "The crooning style was made possible by improved microphones that picked up quieter sounds and a wider range of frequencies than before"
+          },
+          {
+            "t": "Thomann: History of ribbon microphones",
+            "u": "https://www.thomann.de/be/onlineexpert_page_ribbon_microphones_history.html",
+            "q": "Hollywood stars such as Bing Crosby or Judy Garland"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "greenbullet",
+    "name": "Shure Green Bullet",
+    "aka": "Shure 520 · harp mic · bullet mic",
+    "kind": "Microphone",
+    "when": "1949",
+    "def": "A bullet-shaped microphone small enough to cup in the hands with a harmonica. Through a guitar amp it distorts, with a punchy midrange.",
+    "sources": [
+      {
+        "t": "Shure: How the Green Bullet became the definitive blues harp mic",
+        "u": "https://www.shure.com/en-US/insights/how-the-green-bullet-became-the-definitive-blues-harp-mic",
+        "q": "Since the 1950s, blues harmonica players have amplified their instruments with bullet-shaped microphones and tube amplifiers"
+      }
+    ],
+    "genres": [
+      {
+        "id": "chicago",
+        "note": "Little Walter set the model: harmonica through a small microphone into a guitar amplifier. The 520 became one of the style's two standard harp microphones.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electric blues",
+            "u": "https://en.wikipedia.org/wiki/Electric_blues",
+            "q": "Little Walter was a featured soloist on blues harmonica using a small hand-held microphone fed into a guitar amplifier"
+          },
+          {
+            "t": "Shure: How the Green Bullet became the definitive blues harp mic",
+            "u": "https://www.shure.com/en-US/insights/how-the-green-bullet-became-the-definitive-blues-harp-mic",
+            "q": "became one of two blues harp must-haves (the other is the Astatic JT-30)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c800g",
+    "name": "Sony C-800G",
+    "aka": "tube vocal microphone",
+    "kind": "Microphone",
+    "when": "1992",
+    "def": "An expensive valve studio microphone with a cooling fin on its back, made for clear, detailed vocals.",
+    "sources": [
+      {
+        "t": "Sound On Sound: Sony C-800G",
+        "u": "https://www.soundonsound.com/reviews/golden-gear-sony-c-800g",
+        "q": "the C-800G is the vocal mic of choice for a huge number of A-list singers and rappers"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hiphop",
+        "note": "Rap producers favour it because it catches the crisp top of a voice without added EQ. Dr. Dre, Eminem and Kanye West are among those who have used it.",
+        "sources": [
+          {
+            "t": "Happy Mag: The Sony C-800G",
+            "u": "https://happymag.tv/the-sony-c-800g-the-recording-enigma-that-achieved-immortality/",
+            "q": "effortless captures crucial high-end detail in rap verses, without needing to artificially boost high-end frequencies with EQ"
+          }
+        ]
+      },
+      {
+        "id": "contempornb",
+        "note": "Known as a classic vocal microphone of 1990s R&B as well as hip-hop.",
+        "sources": [
+          {
+            "t": "Mixdown: Warm Audio WA-8000",
+            "u": "https://mixdownmag.com.au/news/warm-audio-recreates-a-classic-hip-hop-and-rb-microphone-with-the-wa-8000/",
+            "q": "the famous Sony C-800G, a classic 90s Hip hop and R&B vocal microphone"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "contactmic",
+    "name": "Contact microphone",
+    "aka": "piezo",
+    "kind": "Microphone",
+    "when": "20th century on",
+    "def": "A microphone that picks up vibration through a solid object rather than through the air.",
+    "sources": [
+      {
+        "t": "Wikipedia: Contact microphone",
+        "u": "https://en.wikipedia.org/wiki/Contact_microphone",
+        "q": "is a form of microphone that senses audio vibrations through contact with solid objects"
+      }
+    ],
+    "genres": [
+      {
+        "id": "electroacoustic",
+        "note": "In wide use among electroacoustic artists experimenting with sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: Contact microphone",
+            "u": "https://en.wikipedia.org/wiki/Contact_microphone",
+            "q": "they also enjoy wide usage by electroacoustic music artists experimenting with sound"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "juno",
+    "name": "Roland Juno-60 and Juno-106",
+    "aka": "Juno-6",
+    "kind": "Synthesizer",
+    "when": "1982 on",
+    "def": "Affordable analog polyphonic synthesizers with steady tuning and a built-in chorus that thickens the sound.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland Juno-60",
+        "u": "https://en.wikipedia.org/wiki/Roland_Juno-60",
+        "q": "is an analog synthesizer manufactured by the Roland Corporation between 1982 and 1984"
+      },
+      {
+        "t": "Wikipedia: Roland Juno-60",
+        "u": "https://en.wikipedia.org/wiki/Roland_Juno-60",
+        "q": "Its built-in chorus effect was designed to make up for the weaker sound"
+      }
+    ],
+    "genres": [
+      {
+        "id": "deephouse",
+        "note": "Larry Heard made the deep bassline of \"Can You Feel It\" on a Juno-60, and the record became the style's blueprint.",
+        "sources": [
+          {
+            "t": "Wikipedia: Deep house",
+            "u": "https://en.wikipedia.org/wiki/Deep_house",
+            "q": "Heard used a Roland Juno-60 synthesizer to create the deep bassline"
+          }
+        ]
+      },
+      {
+        "id": "synthwave",
+        "note": "The Juno-60 came back into demand from the 2000s, with synthwave artists among those who wanted it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland Juno-60",
+            "u": "https://en.wikipedia.org/wiki/Roland_Juno-60",
+            "q": "gaining popularity amongst modern pop, indie and synthwave artists"
+          }
+        ]
+      },
+      {
+        "id": "goatrance",
+        "note": "One of the analog synthesizers that were popular in the style.",
+        "sources": [
+          {
+            "t": "Wikipedia: Goa trance",
+            "u": "https://en.wikipedia.org/wiki/Goa_trance",
+            "q": "popular analogue synthesizers such as the Roland TB-303, Roland Juno-60/106"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jupiter8",
+    "name": "Roland Jupiter-8",
+    "aka": "JP-8",
+    "kind": "Synthesizer",
+    "when": "1981",
+    "def": "Roland's flagship of the early 1980s, an eight-voice analog synthesizer.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland Jupiter-8",
+        "u": "https://en.wikipedia.org/wiki/Roland_Jupiter-8",
+        "q": "is an eight-voice polyphonic analog subtractive synthesizer introduced by Roland Corporation in early 1981"
+      }
+    ],
+    "genres": [
+      {
+        "id": "synthpop",
+        "note": "Roland's Jupiters were widely used in 1980s synth-pop, alongside the Prophet-5 and the DX7.",
+        "sources": [
+          {
+            "t": "Wikipedia: Synth-pop",
+            "u": "https://en.wikipedia.org/wiki/Synth-pop",
+            "q": "It was widely used in 1980s synth-pop, along with the Roland Jupiter and Yamaha DX7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sh101",
+    "name": "Roland SH-101",
+    "kind": "Synthesizer",
+    "when": "1982",
+    "def": "A small one-voice analog synthesizer. It was no great commercial success when new and became a dance-music staple in the 1990s.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland SH-101",
+        "u": "https://en.wikipedia.org/wiki/Roland_SH-101",
+        "q": "is an analog synthesizer manufactured by the Roland Corporation between 1982 and 1986"
+      }
+    ],
+    "genres": [
+      {
+        "id": "house",
+        "note": "It became a staple of electronic music in the 1990s, of house above all.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland SH-101",
+            "u": "https://en.wikipedia.org/wiki/Roland_SH-101",
+            "q": "it later became a staple of electronic music in the 1990s, particularly house music"
+          }
+        ]
+      },
+      {
+        "id": "ebm",
+        "note": "One of the synthesizers that defined the style when it arose.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electronic body music",
+            "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+            "q": "At the time the genre arose, style-defining synthesizers included Korg MS-20, Roland SH-101, ARP Odyssey, Emulator II"
+          }
+        ]
+      },
+      {
+        "id": "detroit",
+        "note": "Part of the original Detroit producers' equipment, and sought after today for that reason.",
+        "sources": [
+          {
+            "t": "Wikipedia: Techno",
+            "u": "https://en.wikipedia.org/wiki/Techno",
+            "q": "Instruments used by the original techno producers based in Detroit, many of which are highly sought after on the retro music technology market"
+          },
+          {
+            "t": "Wikipedia: Techno",
+            "u": "https://en.wikipedia.org/wiki/Techno",
+            "q": "synthesizers such as the Roland SH-101"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prophet5",
+    "name": "Prophet-5",
+    "aka": "Sequential Circuits",
+    "kind": "Synthesizer",
+    "when": "1977",
+    "def": "The first polyphonic synthesizer whose sounds could be fully stored and recalled at the press of a button.",
+    "sources": [
+      {
+        "t": "Wikipedia: Prophet-5",
+        "u": "https://en.wikipedia.org/wiki/Prophet-5",
+        "q": "It was the first polyphonic synthesizer with fully programmable memory"
+      }
+    ],
+    "genres": [
+      {
+        "id": "synthpop",
+        "note": "Widely used in 1980s synth-pop, alongside the Roland Jupiter and the DX7.",
+        "sources": [
+          {
+            "t": "Wikipedia: Synth-pop",
+            "u": "https://en.wikipedia.org/wiki/Synth-pop",
+            "q": "It was widely used in 1980s synth-pop, along with the Roland Jupiter and Yamaha DX7"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "One of the new synthesizers that began to take over from the Hammond, Clavinet and Rhodes in the 1980s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "microprocessor-controlled analog synthesizers like the Prophet-5 and Oberheim OB-X"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obx",
+    "name": "Oberheim OB-X",
+    "aka": "OB-Xa",
+    "kind": "Synthesizer",
+    "when": "1979",
+    "def": "A polyphonic analog synthesizer built to compete with the Prophet-5.",
+    "sources": [
+      {
+        "t": "Wikipedia: Oberheim OB-X",
+        "u": "https://en.wikipedia.org/wiki/Oberheim_OB-X",
+        "q": "The OB-X was introduced in 1979 to compete with the year-old Sequential Circuits Prophet-5"
+      }
+    ],
+    "genres": [
+      {
+        "id": "funk",
+        "note": "One of the new synthesizers that began to take over from the Hammond, Clavinet and Rhodes in the 1980s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "microprocessor-controlled analog synthesizers like the Prophet-5 and Oberheim OB-X"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moogmodular",
+    "name": "Moog modular synthesizer",
+    "aka": "Moog",
+    "kind": "Synthesizer",
+    "when": "1964",
+    "def": "The first commercial synthesizer: separate modules patched together with cables, played one note at a time.",
+    "sources": [
+      {
+        "t": "Wikipedia: Moog synthesizer",
+        "u": "https://en.wikipedia.org/wiki/Moog_synthesizer",
+        "q": "It was the first commercial synthesizer and established the analog synthesizer concept"
+      }
+    ],
+    "genres": [
+      {
+        "id": "progrock",
+        "note": "A staple of the style in the 1970s, with Yes and Emerson, Lake & Palmer.",
+        "sources": [
+          {
+            "t": "Wikipedia: Moog synthesizer",
+            "u": "https://en.wikipedia.org/wiki/Moog_synthesizer",
+            "q": "At its height of popularity, it was a staple of 1970s progressive rock"
+          }
+        ]
+      },
+      {
+        "id": "kosmische",
+        "note": "Among the synthesizers behind its spacy, mostly instrumental soundscapes.",
+        "sources": [
+          {
+            "t": "Wikipedia: Krautrock",
+            "u": "https://en.wikipedia.org/wiki/Krautrock",
+            "q": "Artists used synthesizers such as the EMS VCS 3 and Moog Modular"
+          }
+        ]
+      },
+      {
+        "id": "disco",
+        "note": "Where most disco was backed by an orchestra, Donna Summer's \"I Feel Love\" (1977) was made with a Moog.",
+        "sources": [
+          {
+            "t": "Wikipedia: I Feel Love",
+            "u": "https://en.wikipedia.org/wiki/I_Feel_Love",
+            "q": "Whereas most disco recordings had been backed by orchestras, the team produced \"I Feel Love\" with a Moog synthesizer"
+          }
+        ]
+      },
+      {
+        "id": "synthpop",
+        "note": "Hot Butter's 1972 hit version of \"Popcorn\", played on a Moog, is recognised as a forerunner.",
+        "sources": [
+          {
+            "t": "Wikipedia: Synth-pop",
+            "u": "https://en.wikipedia.org/wiki/Synth-pop",
+            "q": "using a Moog synthesizer, which is recognised as a forerunner to synth-pop and disco"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taurus",
+    "name": "Moog Taurus",
+    "aka": "bass pedals",
+    "kind": "Synthesizer",
+    "when": "1975",
+    "def": "An analog bass synthesizer played with the feet, on pedals like an organ's.",
+    "sources": [
+      {
+        "t": "Wikipedia: Moog Taurus",
+        "u": "https://en.wikipedia.org/wiki/Moog_Taurus",
+        "q": "is a foot-operated analog synthesizer designed and manufactured by Moog Music"
+      }
+    ],
+    "genres": [
+      {
+        "id": "progrock",
+        "note": "The genre it is mostly associated with: Genesis, Yes and Rush could add deep bass while their hands were busy.",
+        "sources": [
+          {
+            "t": "Wikipedia: Moog Taurus",
+            "u": "https://en.wikipedia.org/wiki/Moog_Taurus",
+            "q": "The Taurus is mostly associated with progressive rock, and has been used by bands like Genesis, Yes, Rush"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "odyssey",
+    "name": "ARP Odyssey",
+    "kind": "Synthesizer",
+    "when": "1972",
+    "def": "A portable analog synthesizer built as a rival to the Minimoog, and one of the first that could play two notes at once.",
+    "sources": [
+      {
+        "t": "Wikipedia: ARP Odyssey",
+        "u": "https://en.wikipedia.org/wiki/ARP_Odyssey",
+        "q": "ARP developed the Odyssey as a direct competitor to the Moog Minimoog"
+      }
+    ],
+    "genres": [
+      {
+        "id": "ebm",
+        "note": "One of the synthesizers that defined the style when it arose.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electronic body music",
+            "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+            "q": "At the time the genre arose, style-defining synthesizers included Korg MS-20, Roland SH-101, ARP Odyssey, Emulator II"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "solina",
+    "name": "Solina String Ensemble",
+    "aka": "ARP String Ensemble · string machine",
+    "kind": "Synthesizer",
+    "when": "1974",
+    "def": "A keyboard that imitates a string section, with a built-in chorus that gives it a distinctive shimmer.",
+    "sources": [
+      {
+        "t": "Wikipedia: ARP String Ensemble",
+        "u": "https://en.wikipedia.org/wiki/ARP_String_Ensemble",
+        "q": "The built-in chorus effect gives the instrument its distinctive sound"
+      }
+    ],
+    "genres": [
+      {
+        "id": "disco",
+        "note": "String synthesizers were among the style's backing keyboards, and disco artists of the 1970s used this one extensively.",
+        "sources": [
+          {
+            "t": "Wikipedia: Disco",
+            "u": "https://en.wikipedia.org/wiki/Disco",
+            "q": "string synthesizers, and electromechanical keyboards such as the Fender Rhodes electric piano"
+          },
+          {
+            "t": "Wikipedia: ARP String Ensemble",
+            "u": "https://en.wikipedia.org/wiki/ARP_String_Ensemble",
+            "q": "was extensively used by pop, rock, jazz and disco artists of the 1970s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vcs3",
+    "name": "EMS VCS 3",
+    "aka": "Synthi A · The Putney",
+    "kind": "Synthesizer",
+    "when": "1969",
+    "def": "A small British synthesizer, patched with pins on a grid instead of cables and often used for effects and strange textures.",
+    "sources": [
+      {
+        "t": "Wikipedia: EMS VCS 3",
+        "u": "https://en.wikipedia.org/wiki/EMS_VCS_3",
+        "q": "is a portable analogue synthesizer with a flexible modular voice architecture introduced by Electronic Music Studios (EMS) in 1969"
+      }
+    ],
+    "genres": [
+      {
+        "id": "progrock",
+        "note": "It was popular among progressive bands. Hawkwind, King Crimson and Pink Floyd recorded with it.",
+        "sources": [
+          {
+            "t": "Wikipedia: EMS VCS 3",
+            "u": "https://en.wikipedia.org/wiki/EMS_VCS_3",
+            "q": "The VCS 3 was popular among progressive rock bands"
+          }
+        ]
+      },
+      {
+        "id": "kosmische",
+        "note": "Among the synthesizers behind its spacy, mostly instrumental soundscapes.",
+        "sources": [
+          {
+            "t": "Wikipedia: Krautrock",
+            "u": "https://en.wikipedia.org/wiki/Krautrock",
+            "q": "Artists used synthesizers such as the EMS VCS 3 and Moog Modular"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m1",
+    "name": "Korg M1",
+    "aka": "M1 piano · M1 organ",
+    "kind": "Synthesizer",
+    "when": "1988",
+    "def": "A keyboard with sampled sounds, effects and a sequencer in one box, and one of the best-selling synthesizers ever made.",
+    "sources": [
+      {
+        "t": "Wikipedia: Korg M1",
+        "u": "https://en.wikipedia.org/wiki/Korg_M1",
+        "q": "It is one of the bestselling synthesizers in history"
+      }
+    ],
+    "genres": [
+      {
+        "id": "house",
+        "note": "Its piano and organ presets are the sound of 1990s house hits such as Robin S's \"Show Me Love\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Korg M1",
+            "u": "https://en.wikipedia.org/wiki/Korg_M1",
+            "q": "The piano and organ presets were used in 1990s house music"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ms20",
+    "name": "Korg MS-20",
+    "kind": "Synthesizer",
+    "when": "1978",
+    "def": "A small one-voice analog synthesizer with a patch panel.",
+    "sources": [
+      {
+        "t": "Wikipedia: Korg MS-20",
+        "u": "https://en.wikipedia.org/wiki/Korg_MS-20",
+        "q": "is a patchable semi-modular monophonic analog synthesizer which Korg released in 1978"
+      }
+    ],
+    "genres": [
+      {
+        "id": "ebm",
+        "note": "One of the synthesizers that defined the style when it arose.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electronic body music",
+            "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+            "q": "At the time the genre arose, style-defining synthesizers included Korg MS-20, Roland SH-101, ARP Odyssey, Emulator II"
+          }
+        ]
+      },
+      {
+        "id": "coldwave",
+        "note": "The style was made on affordable, portable synthesizers like this one.",
+        "sources": [
+          {
+            "t": "Wikipedia: Cold wave (music)",
+            "u": "https://en.wikipedia.org/wiki/Cold_wave_(music)",
+            "q": "Artists made use of affordable, portable synthesizers such as the Korg MS-20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cs80",
+    "name": "Yamaha CS-80",
+    "kind": "Synthesizer",
+    "when": "1977",
+    "def": "A large eight-voice analog synthesizer with two layers of sound behind every note.",
+    "sources": [
+      {
+        "t": "Wikipedia: Yamaha CS-80",
+        "u": "https://en.wikipedia.org/wiki/Yamaha_CS-80",
+        "q": "It supports true 8-voice polyphony, with two independent synthesizer layers per voice"
+      }
+    ],
+    "genres": [
+      {
+        "id": "citypop",
+        "note": "One of the Japanese instruments that influenced the style.",
+        "sources": [
+          {
+            "t": "Wikipedia: City pop",
+            "u": "https://en.wikipedia.org/wiki/City_pop",
+            "q": "such as the Casio CZ-101 and Yamaha CS-80 synthesizers"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "casiocz",
+    "name": "Casio CZ series",
+    "aka": "CZ-101 · CZ-1000",
+    "kind": "Synthesizer",
+    "when": "1984",
+    "def": "Low-cost digital synthesizers that bend simple waves into brighter ones, a method called phase distortion.",
+    "sources": [
+      {
+        "t": "Wikipedia: Casio CZ synthesizers",
+        "u": "https://en.wikipedia.org/wiki/Casio_CZ_synthesizers",
+        "q": "is a line of low-cost phase distortion synthesizers produced by Casio beginning in 1984"
+      }
+    ],
+    "genres": [
+      {
+        "id": "drumandbass",
+        "note": "Kevin Saunderson played the bassline of \"Just Want Another Chance\" (1988) on a CZ-1000. As the \"Reese\" bass it became one of the genre's standard sounds.",
+        "sources": [
+          {
+            "t": "Wikipedia: Kevin Saunderson",
+            "u": "https://en.wikipedia.org/wiki/Kevin_Saunderson",
+            "q": "The bassline itself was performed by a Casio CZ-1000 using phase distortion synthesis"
+          },
+          {
+            "t": "Wikipedia: Drum and bass",
+            "u": "https://en.wikipedia.org/wiki/Drum_and_bass",
+            "q": "was indeed sampled on Renegade's Terrorist and countless others since, being known simply as the 'Reese' bassline"
+          }
+        ]
+      },
+      {
+        "id": "jungle",
+        "note": "The \"Reese\" bassline, played on a CZ-1000, was very influential here too.",
+        "sources": [
+          {
+            "t": "Wikipedia: Kevin Saunderson",
+            "u": "https://en.wikipedia.org/wiki/Kevin_Saunderson",
+            "q": "became very influential in the jungle and drum and bass music genres"
+          }
+        ]
+      },
+      {
+        "id": "citypop",
+        "note": "One of the Japanese instruments that influenced the style.",
+        "sources": [
+          {
+            "t": "Wikipedia: City pop",
+            "u": "https://en.wikipedia.org/wiki/City_pop",
+            "q": "such as the Casio CZ-101 and Yamaha CS-80 synthesizers"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alphajuno",
+    "name": "Roland Alpha Juno",
+    "aka": "hoover · mentasm",
+    "kind": "Synthesizer",
+    "when": "1985",
+    "def": "An analog synthesizer remembered for one factory preset, the thick, swirling \"hoover\", named for its likeness to a vacuum cleaner.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland Alpha Juno",
+        "u": "https://en.wikipedia.org/wiki/Roland_Alpha_Juno",
+        "q": "One of the factory presets, nicknamed a 'hoover sound', became a staple in jungle and rave music"
+      },
+      {
+        "t": "Wikipedia: Hoover sound",
+        "u": "https://en.wikipedia.org/wiki/Hoover_sound",
+        "q": "The sound is characterised by its thick swirliness that stems from a fast LFO controlling the PWM and the chorus"
+      }
+    ],
+    "genres": [
+      {
+        "id": "breakbeathardcore",
+        "note": "The hoover is one of the noises the style took from new beat and Belgian techno.",
+        "sources": [
+          {
+            "t": "Wikipedia: Breakbeat hardcore",
+            "u": "https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+            "q": "hoover, and other noises originating from new beat and Belgian techno"
+          }
+        ]
+      },
+      {
+        "id": "techno",
+        "note": "Widely heard in Belgian techno of the early 1990s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Hoover sound",
+            "u": "https://en.wikipedia.org/wiki/Hoover_sound",
+            "q": "This sound was widely used in Belgian techno tracks of the early 1990s"
+          }
+        ]
+      },
+      {
+        "id": "jungle",
+        "note": "The hoover preset became a staple of the style.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland Alpha Juno",
+            "u": "https://en.wikipedia.org/wiki/Roland_Alpha_Juno",
+            "q": "One of the factory presets, nicknamed a 'hoover sound', became a staple in jungle and rave music"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "triton",
+    "name": "Korg Triton",
+    "kind": "Synthesizer",
+    "when": "1999",
+    "def": "A keyboard with sampled sounds, effects and a sequencer in one box, successor to the Korg Trinity.",
+    "sources": [
+      {
+        "t": "Wikipedia: Korg Triton",
+        "u": "https://en.wikipedia.org/wiki/Korg_Triton",
+        "q": "is a music workstation synthesizer, featuring digital sampling and sequencing, released in 1999"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hiphop",
+        "note": "Its full sound won over hip-hop producers, among them Timbaland, the Neptunes and Swizz Beatz.",
+        "sources": [
+          {
+            "t": "Korg: Triton history",
+            "u": "https://www.korg.com/us/products/software/kc_triton/history.php",
+            "q": "the full sound not only won the hearts of hip-hop and R&B artists"
+          },
+          {
+            "t": "Korg: Triton history",
+            "u": "https://www.korg.com/us/products/software/kc_triton/history.php",
+            "q": "From Timbaland to The Neptunes, Swizz Beats"
+          }
+        ]
+      },
+      {
+        "id": "contempornb",
+        "note": "R&B artists took to it along with hip-hop producers.",
+        "sources": [
+          {
+            "t": "Korg: Triton history",
+            "u": "https://www.korg.com/us/products/software/kc_triton/history.php",
+            "q": "the full sound not only won the hearts of hip-hop and R&B artists"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "theremin",
+    "name": "Theremin",
+    "kind": "Synthesizer",
+    "when": "1920",
+    "def": "An early electronic instrument played without touching it: one hand near an antenna sets the pitch, the other the volume.",
+    "sources": [
+      {
+        "t": "Wikipedia: Theremin",
+        "u": "https://en.wikipedia.org/wiki/Theremin",
+        "q": "is an electronic musical instrument controlled without physical contact by the performer"
+      }
+    ],
+    "genres": [
+      {
+        "id": "filmscore",
+        "note": "Known to the public from science-fiction films of the 1950s, such as Bernard Herrmann's score for The Day the Earth Stood Still.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electronic music",
+            "u": "https://en.wikipedia.org/wiki/Electronic_music",
+            "q": "it attained a degree of popular recognition through its use in science-fiction film soundtrack music in the 1950s"
+          }
+        ]
+      },
+      {
+        "id": "psych",
+        "note": "One of the electronic instruments used in the style, along with synthesizers.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychedelic rock",
+            "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+            "q": "electronic instruments such as synthesizers and the theremin"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ondes",
+    "name": "Ondes Martenot",
+    "kind": "Synthesizer",
+    "when": "1928",
+    "def": "An early electronic instrument played with a ring on a wire or from a keyboard, so that notes can slide and tremble like a voice or a cello.",
+    "sources": [
+      {
+        "t": "Wikipedia: Ondes Martenot",
+        "u": "https://en.wikipedia.org/wiki/Ondes_Martenot",
+        "q": "was invented in 1928 by the French inventor Maurice Martenot"
+      }
+    ],
+    "genres": [
+      {
+        "id": "modernclassical",
+        "note": "It made its name in modern orchestral music, above all in Olivier Messiaen's Turangalîla-symphonie.",
+        "sources": [
+          {
+            "t": "Wikipedia: Ondes Martenot",
+            "u": "https://en.wikipedia.org/wiki/Ondes_Martenot",
+            "q": "was originally owed to its usage in various classical compositions, most notably by the French composer Olivier Messiaen"
+          }
+        ]
+      },
+      {
+        "id": "filmscore",
+        "note": "It appears in many film and television soundtracks, science fiction and horror in particular.",
+        "sources": [
+          {
+            "t": "Wikipedia: Ondes Martenot",
+            "u": "https://en.wikipedia.org/wiki/Ondes_Martenot",
+            "q": "It appears in numerous film and television soundtracks, particularly science fiction and horror films"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lm1",
+    "name": "Linn LM-1 and LinnDrum",
+    "aka": "LM-1 · LinnDrum · Linn",
+    "kind": "Drum machine",
+    "when": "1980 on",
+    "def": "The first drum machine to use recordings of real drums. The LinnDrum of 1982 was its cheaper, more common successor.",
+    "sources": [
+      {
+        "t": "Wikipedia: Linn LM-1",
+        "u": "https://en.wikipedia.org/wiki/Linn_LM-1",
+        "q": "It was one of the first programmable drum machines and the first to use samples of acoustic drums"
+      },
+      {
+        "t": "Wikipedia: LinnDrum",
+        "u": "https://en.wikipedia.org/wiki/LinnDrum",
+        "q": "It was cheaper and more widely produced than his first drum machine"
+      }
+    ],
+    "genres": [
+      {
+        "id": "funk",
+        "note": "One of the machines that began to replace the \"funky drummers\" of the past.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "Electronic drum machines such as the Roland TR-808, Linn LM-1, and Oberheim DMX began to replace the \"funky drummers\" of the past"
+          }
+        ]
+      },
+      {
+        "id": "synthpop",
+        "note": "A staple of 1980s pop, taken up early by the Human League and used by Gary Numan.",
+        "sources": [
+          {
+            "t": "The Vinyl Factory: An introduction to the Linn LM-1",
+            "u": "https://www.thevinylfactory.com/features/an-introduction-to-the-linn-lm-1-and-10-records-it-helped-define",
+            "q": "In the hands of The Human League, the LM-1 received one of its first major pop endorsements"
+          },
+          {
+            "t": "Wikipedia: Linn LM-1",
+            "u": "https://en.wikipedia.org/wiki/Linn_LM-1",
+            "q": "The LM-1 became a staple of 1980s pop music, used by acts including the Human League, Gary Numan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dmx",
+    "name": "Oberheim DMX",
+    "aka": "Oberheim DX",
+    "kind": "Drum machine",
+    "when": "1980",
+    "def": "A digital drum machine with punchy, realistic sounds. The smaller DX followed.",
+    "sources": [
+      {
+        "t": "Wikipedia: Oberheim DMX",
+        "u": "https://en.wikipedia.org/wiki/Oberheim_DMX",
+        "q": "was the second digital drum machine ever to be sold as a commercial product"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hiphop",
+        "note": "Its punchy drums are on many of the genre's early landmark records. Run-DMC made \"It's Like That\" and \"Sucker M.C.'s\" with one and no samples.",
+        "sources": [
+          {
+            "t": "Wikipedia: Oberheim DMX",
+            "u": "https://en.wikipedia.org/wiki/Oberheim_DMX",
+            "q": "it is featured on many of the genre's early landmark recordings"
+          },
+          {
+            "t": "Wikipedia: Hip-hop production",
+            "u": "https://en.wikipedia.org/wiki/Hip-hop_production",
+            "q": "two songs which relied completely on synthetic sounds, in this case via an Oberheim DMX drum machine"
+          }
+        ]
+      },
+      {
+        "id": "synthpop",
+        "note": "It contributed to the sound and evolution of the style in the 1980s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Oberheim DMX",
+            "u": "https://en.wikipedia.org/wiki/Oberheim_DMX",
+            "q": "Its popularity among musicians of the era contributed to the sound and evolution of 1980s new wave, synth-pop and hip-hop music"
+          }
+        ]
+      },
+      {
+        "id": "newwave",
+        "note": "It contributed to the sound and evolution of the style in the 1980s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Oberheim DMX",
+            "u": "https://en.wikipedia.org/wiki/Oberheim_DMX",
+            "q": "Its popularity among musicians of the era contributed to the sound and evolution of 1980s new wave, synth-pop and hip-hop music"
+          }
+        ]
+      },
+      {
+        "id": "dancehall",
+        "note": "The smaller Oberheim DX is one of the instruments the digital style was built on.",
+        "sources": [
+          {
+            "t": "Wikipedia: Dancehall",
+            "u": "https://en.wikipedia.org/wiki/Dancehall",
+            "q": "particularly the Casio Casiotone MT-40 electronic keyboard, the Oberheim DX drum machine"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "One of the machines that began to replace the \"funky drummers\" of the past.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "Electronic drum machines such as the Roland TR-808, Linn LM-1, and Oberheim DMX began to replace the \"funky drummers\" of the past"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cr78",
+    "name": "Roland CR-78",
+    "aka": "CompuRhythm",
+    "kind": "Drum machine",
+    "when": "1978",
+    "def": "A rhythm box with preset beats, and the first drum machine on which users could write and save their own.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland CR-78",
+        "u": "https://en.wikipedia.org/wiki/Roland_CR-78",
+        "q": "is a drum machine released by Roland Corporation in 1978"
+      },
+      {
+        "t": "Wikipedia: Roland CR-78",
+        "u": "https://en.wikipedia.org/wiki/Roland_CR-78",
+        "q": "the first drum machine with which users could write, save and replay their own patterns"
+      }
+    ],
+    "genres": [
+      {
+        "id": "newwave",
+        "note": "New wave musicians adopted it. It is heard on Blondie's \"Heart of Glass\" and OMD's \"Enola Gay\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland CR-78",
+            "u": "https://en.wikipedia.org/wiki/Roland_CR-78",
+            "q": "It became popular with new wave musicians in the late 1970s and early 1980s"
+          },
+          {
+            "t": "Wikipedia: Roland CR-78",
+            "u": "https://en.wikipedia.org/wiki/Roland_CR-78",
+            "q": "\"Enola Gay\" by OMD, \"Mad World\" by Tears for Fears, \"Heart of Glass\" by Blondie"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tr707",
+    "name": "Roland TR-707",
+    "aka": "TR-727",
+    "kind": "Drum machine",
+    "when": "1985",
+    "def": "A drum machine that plays recorded drum sounds. Its sister, the TR-727, has Latin percussion.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland TR-707",
+        "u": "https://en.wikipedia.org/wiki/Roland_TR-707",
+        "q": "is a drum machine released by Roland Corporation in 1985"
+      }
+    ],
+    "genres": [
+      {
+        "id": "house",
+        "note": "With the TR-808 and TR-909, one of the machines behind the genre's beat.",
+        "sources": [
+          {
+            "t": "Wikipedia: House music",
+            "u": "https://en.wikipedia.org/wiki/House_music",
+            "q": "are almost always provided by an electronic drum machine, often a Roland TR-808, TR-909, or a TR-707"
+          }
+        ]
+      },
+      {
+        "id": "acid",
+        "note": "A staple of early house, of acid house in particular.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland TR-707",
+            "u": "https://en.wikipedia.org/wiki/Roland_TR-707",
+            "q": "The TR-707 was a staple in early house music, particularly with acid house"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tr606",
+    "name": "Roland TR-606",
+    "aka": "Drumatix",
+    "kind": "Drum machine",
+    "when": "1981",
+    "def": "A small analog drum machine made as a partner for the TB-303, with metallic hi-hats.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland TR-606",
+        "u": "https://en.wikipedia.org/wiki/Roland_TR-606",
+        "q": "was designed to be used with the Roland TB-303 bass synthesizer"
+      }
+    ],
+    "genres": [
+      {
+        "id": "idm",
+        "note": "Used frequently in the style, by Aphex Twin and Autechre among others.",
+        "sources": [
+          {
+            "t": "Wikipedia: Roland TR-606",
+            "u": "https://en.wikipedia.org/wiki/Roland_TR-606",
+            "q": "It is used frequently in IDM"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "simmons",
+    "name": "Simmons drums",
+    "aka": "SDS-V · hexagonal pads · electronic drums",
+    "kind": "Drum machine",
+    "when": "1978 on",
+    "def": "Electronic drums played with sticks, made in Britain. The six-sided pads of the SDS-V, from 1981, are the best-known design.",
+    "sources": [
+      {
+        "t": "Wikipedia: Simmons (electronic drum company)",
+        "u": "https://en.wikipedia.org/wiki/Simmons_(electronic_drum_company)",
+        "q": "the SDSV featured the famous hexagonal pads and distinctive sounds heard in countless songs by 1980s bands"
+      }
+    ],
+    "genres": [
+      {
+        "id": "disco",
+        "note": "Electronic drums such as these joined the drum kit and Latin percussion in the rhythm section.",
+        "sources": [
+          {
+            "t": "Wikipedia: Disco",
+            "u": "https://en.wikipedia.org/wiki/Disco",
+            "q": "electronic drums such as Simmons and Roland drum modules"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mt40",
+    "name": "Casio MT-40",
+    "aka": "Casiotone · Sleng Teng",
+    "kind": "Keyboard",
+    "when": "1981",
+    "def": "A small home keyboard with preset rhythms. One of them, labelled \"rock\", became the most famous backing track in Jamaican music.",
+    "sources": [
+      {
+        "t": "Wikipedia: Casiotone MT-40",
+        "u": "https://en.wikipedia.org/wiki/Casiotone_MT-40",
+        "q": "is an electronic keyboard produced by Casio, released in 1981"
+      }
+    ],
+    "genres": [
+      {
+        "id": "dancehall",
+        "note": "Wayne Smith's \"Under Mi Sleng Teng\" (1985) is built on its rock preset. The keyboard is one of the instruments the digital style was built on.",
+        "sources": [
+          {
+            "t": "Wikipedia: Casiotone MT-40",
+            "u": "https://en.wikipedia.org/wiki/Casiotone_MT-40",
+            "q": "on the 1985 song \"Under Mi Sleng Teng\""
+          },
+          {
+            "t": "Wikipedia: Dancehall",
+            "u": "https://en.wikipedia.org/wiki/Dancehall",
+            "q": "particularly the Casio Casiotone MT-40 electronic keyboard, the Oberheim DX drum machine"
+          }
+        ]
+      },
+      {
+        "id": "reggae",
+        "note": "The preset became the Sleng Teng riddim, used in more than 400 tracks by 2015.",
+        "sources": [
+          {
+            "t": "Wikipedia: Casiotone MT-40",
+            "u": "https://en.wikipedia.org/wiki/Casiotone_MT-40",
+            "q": "had been used in more than 400 tracks by 2015"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akais",
+    "name": "Akai S series",
+    "aka": "S900 · S950 · S1000",
+    "kind": "Sampler",
+    "when": "1986 on",
+    "def": "Rack samplers that were standard studio equipment from the mid-1980s to the mid-1990s.",
+    "sources": [
+      {
+        "t": "Wikipedia: Akai S900",
+        "u": "https://en.wikipedia.org/wiki/Akai_S900",
+        "q": "It was common in recording studios until it was superseded two years later by the S1000"
+      },
+      {
+        "t": "Wikipedia: Akai S1000",
+        "u": "https://en.wikipedia.org/wiki/Akai_S1000",
+        "q": "made it popular among producers in the late 80s through to the mid 90s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "jungle",
+        "note": "An S1000 and an Atari ST were enough for a bedroom producer, and in Britain that was a popular way to make jungle.",
+        "sources": [
+          {
+            "t": "Wikipedia: Akai S1000",
+            "u": "https://en.wikipedia.org/wiki/Akai_S1000",
+            "q": "in the UK this combination was a popular way of producing music in genres from jungle to speed garage"
+          },
+          {
+            "t": "Attack Magazine: Nine samplers that defined dance music",
+            "u": "https://www.attackmagazine.com/features/long-read/nine-samplers-that-defined-dance-music/5",
+            "q": "Hardcore, jungle and drum and bass would have turned out very differently without the S series"
+          }
+        ]
+      },
+      {
+        "id": "breakbeathardcore",
+        "note": "One dance-music magazine holds that hardcore would have turned out very differently without them.",
+        "sources": [
+          {
+            "t": "Attack Magazine: Nine samplers that defined dance music",
+            "u": "https://www.attackmagazine.com/features/long-read/nine-samplers-that-defined-dance-music/5",
+            "q": "Hardcore, jungle and drum and bass would have turned out very differently without the S series"
+          }
+        ]
+      },
+      {
+        "id": "drumandbass",
+        "note": "Akai's samplers shaped the style: one dance-music magazine holds that it would have turned out very differently without them.",
+        "sources": [
+          {
+            "t": "Attack Magazine: Nine samplers that defined dance music",
+            "u": "https://www.attackmagazine.com/features/long-read/nine-samplers-that-defined-dance-music/5",
+            "q": "Hardcore, jungle and drum and bass would have turned out very differently without the S series"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fairlight",
+    "name": "Fairlight CMI",
+    "aka": "orchestra hit · ORCH5",
+    "kind": "Sampler",
+    "when": "1979",
+    "def": "An Australian computer instrument, among the first with a sampler built in. Its orchestra-hit preset became one of the best-known sounds in pop.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fairlight CMI",
+        "u": "https://en.wikipedia.org/wiki/Fairlight_CMI",
+        "q": "It was one of the earliest electronic music workstations with an embedded sampler"
+      },
+      {
+        "t": "Wikipedia: Fairlight CMI",
+        "u": "https://en.wikipedia.org/wiki/Fairlight_CMI",
+        "q": "its most commonly used presets included an orchestra hit"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hiphop",
+        "note": "Its orchestra hit was all over the rap records of the early 1980s and had become a cliché by the middle of the decade.",
+        "sources": [
+          {
+            "t": "Wikipedia: Orchestra hit",
+            "u": "https://en.wikipedia.org/wiki/Orchestra_hit",
+            "q": "the orchestral hit that was heard on every rap and techno-pop record of the early 1980s"
+          },
+          {
+            "t": "Wikipedia: Orchestra hit",
+            "u": "https://en.wikipedia.org/wiki/Orchestra_hit",
+            "q": "By the mid-1980s, the orchestra hit had become commonplace in hip hop music"
+          }
+        ]
+      },
+      {
+        "id": "synthpop",
+        "note": "\"Techno-pop\" records of the early 1980s leaned on the orchestra hit as heavily as rap did.",
+        "sources": [
+          {
+            "t": "Wikipedia: Orchestra hit",
+            "u": "https://en.wikipedia.org/wiki/Orchestra_hit",
+            "q": "the orchestral hit that was heard on every rap and techno-pop record of the early 1980s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "asr10",
+    "name": "Ensoniq ASR-10",
+    "aka": "EPS · EPS-16 Plus",
+    "kind": "Sampler",
+    "when": "1988 on",
+    "def": "Keyboard samplers with a sequencer and, on the later models, built-in effects: a whole studio for one producer.",
+    "sources": [
+      {
+        "t": "Fact: 15 samplers that shaped modern music",
+        "u": "https://www.factmag.com/2016/09/15/15-samplers-that-shaped-modern-music/",
+        "q": "the Ensoniq EPS was an 'affordable' keyboard sampler"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hiphop",
+        "note": "Kanye West, Timbaland and the Alchemist favoured the ASR-10. RZA made Wu-Tang Clan's \"C.R.E.A.M.\" on an EPS-16 Plus.",
+        "sources": [
+          {
+            "t": "MusicRadar: The story of hip-hop production in 10 bits of gear",
+            "u": "https://www.musicradar.com/news/808s-mpcs-auto-tune-hip-hop",
+            "q": "Kanye West, Timbaland, and The Alchemist all favoured the ASR-10 for a decent chunk of their careers"
+          },
+          {
+            "t": "Wikipedia: Ensoniq EPS-16 Plus",
+            "u": "https://en.wikipedia.org/wiki/Ensoniq_EPS-16_Plus",
+            "q": "on an EPS-16 Plus, including their biggest single \"C.R.E.A.M.\""
+          }
+        ]
+      },
+      {
+        "id": "insthiphop",
+        "note": "RZA's gritty style, with its low bass and sharp snares, was based on an Ensoniq sampler.",
+        "sources": [
+          {
+            "t": "Wikipedia: Hip-hop production",
+            "u": "https://en.wikipedia.org/wiki/Hip-hop_production",
+            "q": "unique sampling style based on Ensoniq sampler"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emulator",
+    "name": "E-mu Emulator",
+    "aka": "Emulator II",
+    "kind": "Sampler",
+    "when": "1981 on",
+    "def": "A keyboard sampler that stored its sounds on floppy disks.",
+    "sources": [
+      {
+        "t": "Wikipedia: E-mu Emulator",
+        "u": "https://en.wikipedia.org/wiki/E-mu_Emulator",
+        "q": "is a series of digital sampling synthesizers using floppy-disk storage that was manufactured by E-mu Systems from 1981 until 2002"
+      }
+    ],
+    "genres": [
+      {
+        "id": "ebm",
+        "note": "The Emulator II was one of the instruments that defined the style when it arose.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electronic body music",
+            "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+            "q": "At the time the genre arose, style-defining synthesizers included Korg MS-20, Roland SH-101, ARP Odyssey, Emulator II"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "clavinet",
+    "name": "Hohner Clavinet",
+    "kind": "Keyboard",
+    "when": "1964",
+    "def": "An electric clavichord: each key strikes a string, and pickups send it to an amp. It sounds percussive, close to a muted electric guitar.",
+    "sources": [
+      {
+        "t": "Wikipedia: Clavinet",
+        "u": "https://en.wikipedia.org/wiki/Clavinet",
+        "q": "is an electric clavichord invented by Ernst Zacharias and manufactured by the Hohner company"
+      }
+    ],
+    "genres": [
+      {
+        "id": "funk",
+        "note": "Prized for its percussive tone, often through a wah-wah pedal. Stevie Wonder's \"Superstition\" is the model.",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "The clavinet is used for its percussive tone"
+          },
+          {
+            "t": "Wikipedia: Clavinet",
+            "u": "https://en.wikipedia.org/wiki/Clavinet",
+            "q": "The Clavinet was used in funk music, often played through a wah-wah pedal"
+          }
+        ]
+      },
+      {
+        "id": "reggae",
+        "note": "A regular part of reggae in the 1960s and 1970s. The Termites' \"Attractive Girl\" (1967) had it first.",
+        "sources": [
+          {
+            "t": "Wikipedia: Clavinet",
+            "u": "https://en.wikipedia.org/wiki/Clavinet",
+            "q": "The first reggae recording to feature the Clavinet was the Termites' \"Attractive Girl\" (1967)"
+          },
+          {
+            "t": "Wikipedia: Clavinet",
+            "u": "https://en.wikipedia.org/wiki/Clavinet",
+            "q": "was regularly featured in rock, funk and reggae music throughout the 1960s and 1970s"
+          }
+        ]
+      },
+      {
+        "id": "disco",
+        "note": "One of the genre's backing keyboards, with the Rhodes and the Wurlitzer.",
+        "sources": [
+          {
+            "t": "Wikipedia: Disco",
+            "u": "https://en.wikipedia.org/wiki/Disco",
+            "q": "Wurlitzer electric piano, and Hohner Clavinet"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wurlitzer",
+    "name": "Wurlitzer electric piano",
+    "aka": "Wurli",
+    "kind": "Keyboard",
+    "when": "1954",
+    "def": "An electric piano whose hammers strike metal reeds. A relative of the Rhodes, with a different sound.",
+    "sources": [
+      {
+        "t": "Wikipedia: Wurlitzer electronic piano",
+        "u": "https://en.wikipedia.org/wiki/Wurlitzer_electronic_piano",
+        "q": "sound is generated by striking a metal reed with a hammer"
+      }
+    ],
+    "genres": [
+      {
+        "id": "soul",
+        "note": "Rhodes or Wurlitzer pads over a muted, funky bass are a key element of neo-soul.",
+        "sources": [
+          {
+            "t": "Wikipedia: Soul music",
+            "u": "https://en.wikipedia.org/wiki/Soul_music",
+            "q": "A key element in neo-soul is a heavy dose of Fender Rhodes or Wurlitzer electronic piano \"pads\""
+          }
+        ]
+      },
+      {
+        "id": "disco",
+        "note": "One of the genre's backing keyboards, with the Rhodes and the Clavinet.",
+        "sources": [
+          {
+            "t": "Wikipedia: Disco",
+            "u": "https://en.wikipedia.org/wiki/Disco",
+            "q": "Wurlitzer electric piano, and Hohner Clavinet"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "farfisa",
+    "name": "Farfisa organ",
+    "aka": "combo organ · Farfisa Compact",
+    "kind": "Keyboard",
+    "when": "1960s",
+    "def": "A compact electronic organ from Italy, light enough to take on stage.",
+    "sources": [
+      {
+        "t": "Wikipedia: Farfisa",
+        "u": "https://en.wikipedia.org/wiki/Farfisa",
+        "q": "They manufactured a series of compact electronic organs in the 1960s and 1970s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "garage",
+        "note": "Garage bands used portable organs like this one frequently. The cheesy Farfisa riff of Chris Montez's \"Let's Dance\" (1962) anticipates the sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: Garage rock",
+            "u": "https://en.wikipedia.org/wiki/Garage_rock",
+            "q": "Portable organs such as the Farfisa were used frequently"
+          },
+          {
+            "t": "Wikipedia: Garage rock",
+            "u": "https://en.wikipedia.org/wiki/Garage_rock",
+            "q": "with its use of \"cheesy\"-sounding Farfisa organ riffs"
+          }
+        ]
+      },
+      {
+        "id": "newwave",
+        "note": "Punk and new wave bands who looked back to 1960s garage rock revived it in the late 1970s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Farfisa",
+            "u": "https://en.wikipedia.org/wiki/Farfisa",
+            "q": "were revived in the late 1970s by several punk rock and new wave bands"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "voxcontinental",
+    "name": "Vox Continental",
+    "aka": "combo organ",
+    "kind": "Keyboard",
+    "when": "1962",
+    "def": "A transistor organ with drawbars like a Hammond's and the colours of its keys reversed.",
+    "sources": [
+      {
+        "t": "Wikipedia: Vox Continental",
+        "u": "https://en.wikipedia.org/wiki/Vox_Continental",
+        "q": "is a transistorised combo organ that was manufactured between 1962 and 1971"
+      }
+    ],
+    "genres": [
+      {
+        "id": "garage",
+        "note": "A favourite of garage bands in the 1960s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Vox Continental",
+            "u": "https://en.wikipedia.org/wiki/Vox_Continental",
+            "q": "especially with garage and later new wave bands"
+          }
+        ]
+      },
+      {
+        "id": "newwave",
+        "note": "It came back with the punk and new wave movements of the late 1970s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Vox Continental",
+            "u": "https://en.wikipedia.org/wiki/Vox_Continental",
+            "q": "The Vox Continental was revived during the punk and new wave movements in the late 1970s"
+          }
+        ]
+      },
+      {
+        "id": "twotone",
+        "note": "Several 2-Tone groups used it, with Jerry Dammers of the Specials and Mike Barson of Madness at the keys.",
+        "sources": [
+          {
+            "t": "Wikipedia: Vox Continental",
+            "u": "https://en.wikipedia.org/wiki/Vox_Continental",
+            "q": "It was also used by several 2-Tone groups"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harpsichord",
+    "name": "Harpsichord",
+    "kind": "Keyboard",
+    "when": "Late 14th century on",
+    "def": "A keyboard instrument that plucks its strings, where a piano strikes them.",
+    "sources": [
+      {
+        "t": "Wikipedia: Harpsichord",
+        "u": "https://en.wikipedia.org/wiki/Harpsichord",
+        "q": "is a keyboard instrument that makes its sound by plucking a set of metal strings"
+      }
+    ],
+    "genres": [
+      {
+        "id": "baroquepop",
+        "note": "Producers moved it to the foreground of 1960s pop, and one critic traces the style's origins to that.",
+        "sources": [
+          {
+            "t": "Wikipedia: Baroque pop",
+            "u": "https://en.wikipedia.org/wiki/Baroque_pop",
+            "q": "placing the harpsichord in the foreground of their arrangements"
+          }
+        ]
+      },
+      {
+        "id": "psych",
+        "note": "One of the keyboards that mark the style, with electronic organ and Mellotron.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychedelic rock",
+            "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+            "q": "a strong keyboard presence, especially electronic organs, harpsichords, or the Mellotron"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sitar",
+    "name": "Sitar",
+    "kind": "Instrument",
+    "when": "18th century on",
+    "def": "A long-necked plucked instrument from the Indian subcontinent. Extra strings ring in sympathy with the melody.",
+    "sources": [
+      {
+        "t": "Wikipedia: Sitar",
+        "u": "https://en.wikipedia.org/wiki/Sitar",
+        "q": "is a plucked stringed instrument originating from the Indian subcontinent and used in Hindustani classical music"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hindustani",
+        "note": "One of the tradition's main melody instruments. It reached its present form in the 19th century.",
+        "sources": [
+          {
+            "t": "Wikipedia: Hindustani classical music",
+            "u": "https://en.wikipedia.org/wiki/Hindustani_classical_music",
+            "q": "It is played on instruments like the veena, sitar and sarod"
+          }
+        ]
+      },
+      {
+        "id": "psych",
+        "note": "Western bands took it up in the mid-1960s. The Beatles' \"Norwegian Wood\" set off a craze for it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychedelic rock",
+            "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+            "q": "Norwegian Wood sparked a craze for the sitar and other Indian instrumentation"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "melodica",
+    "name": "Melodica",
+    "kind": "Instrument",
+    "when": "1950s on",
+    "def": "A small keyboard blown through a mouthpiece, with reeds like a harmonica's.",
+    "sources": [
+      {
+        "t": "Wikipedia: Melodica",
+        "u": "https://en.wikipedia.org/wiki/Melodica",
+        "q": "is a handheld free reed instrument"
+      }
+    ],
+    "genres": [
+      {
+        "id": "dub",
+        "note": "Augustus Pablo brought its distinct sound to the genre.",
+        "sources": [
+          {
+            "t": "Wikipedia: Dub music",
+            "u": "https://en.wikipedia.org/wiki/Dub_music",
+            "q": "Augustus Pablo, who collaborated with many of these producers, is credited with bringing the distinct-sounding melodica to dub"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "accordion",
+    "name": "Accordion",
+    "kind": "Instrument",
+    "when": "1820s on",
+    "def": "A box of reeds sounded by bellows and played with keys or buttons.",
+    "sources": [
+      {
+        "t": "Wikipedia: Accordion",
+        "u": "https://en.wikipedia.org/wiki/Accordion",
+        "q": "are a family of box-shaped musical instruments of the bellows-driven free reed aerophone type"
+      }
+    ],
+    "genres": [
+      {
+        "id": "norteno",
+        "note": "With the bajo sexto, the genre's most characteristic instrument.",
+        "sources": [
+          {
+            "t": "Wikipedia: Norteño (music)",
+            "u": "https://en.wikipedia.org/wiki/Norteño_(music)",
+            "q": "The accordion and the bajo sexto are traditional norteño's most characteristic instruments"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cubase",
+    "name": "Steinberg Cubase",
+    "aka": "Atari ST",
+    "kind": "Software",
+    "when": "1989",
+    "def": "A sequencer, later a full recording program. It started on the Atari ST, a home computer with MIDI ports built in.",
+    "sources": [
+      {
+        "t": "Wikipedia: Atari ST",
+        "u": "https://en.wikipedia.org/wiki/Atari_ST",
+        "q": "With built-in MIDI ports, it was popular for music sequencing"
+      }
+    ],
+    "genres": [
+      {
+        "id": "breakbeathardcore",
+        "note": "Cheap home studios built around Cubase and an Atari ST brought a rush of new producers into the scene.",
+        "sources": [
+          {
+            "t": "Wikipedia: Breakbeat hardcore",
+            "u": "https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+            "q": "The huge increase in producers was also driven by the increasing availability of cheap home computer-based studio setups, particularly Cubase for the Atari ST"
+          }
+        ]
+      },
+      {
+        "id": "postrock",
+        "note": "Post-rock acts sequenced fragments of guitar and voice with it, over drum patterns and beats.",
+        "sources": [
+          {
+            "t": "Wikipedia: Post-rock",
+            "u": "https://en.wikipedia.org/wiki/Post-rock",
+            "q": "software like Cubase to sequence tracks"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maxmsp",
+    "name": "Max/MSP",
+    "aka": "Max · Cycling '74",
+    "kind": "Software",
+    "when": "1985 on",
+    "def": "A visual programming language for music: instruments and effects are built by joining boxes on a screen.",
+    "sources": [
+      {
+        "t": "Wikipedia: Max (programming language)",
+        "u": "https://en.wikipedia.org/wiki/Max_(programming_language)",
+        "q": "is a visual programming language for music and multimedia"
+      }
+    ],
+    "genres": [
+      {
+        "id": "glitch",
+        "note": "One of the modular software environments popular in the style.",
+        "sources": [
+          {
+            "t": "Wikipedia: Glitch (music)",
+            "u": "https://en.wikipedia.org/wiki/Glitch_(music)",
+            "q": "modular environments including Reaktor, Ableton Live, Reason, AudioMulch, Bidule, SuperCollider, FLStudio, Max/MSP"
+          }
+        ]
+      },
+      {
+        "id": "techno",
+        "note": "From the late 1990s, programs like this let producers and performers work from a single laptop.",
+        "sources": [
+          {
+            "t": "Wikipedia: Techno",
+            "u": "https://en.wikipedia.org/wiki/Techno",
+            "q": "Some of the more popular programs for achieving such ends included commercial releases such as Max/Msp and Reaktor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trackers",
+    "name": "Music trackers",
+    "aka": "Renoise · Jeskola Buzz · ProTracker",
+    "kind": "Software",
+    "when": "1987 on",
+    "def": "Sequencers in which a song runs down the screen along a vertical timeline. The kind began on the Commodore Amiga.",
+    "sources": [
+      {
+        "t": "Wikipedia: Renoise",
+        "u": "https://en.wikipedia.org/wiki/Renoise",
+        "q": "characteristic vertical timeline sequencer used by tracking software"
+      },
+      {
+        "t": "Wikipedia: Chiptune",
+        "u": "https://en.wikipedia.org/wiki/Chiptune",
+        "q": "Amiga tracker music software, beginning from Karsten Obarski's Ultimate Soundtracker (1987)"
+      }
+    ],
+    "genres": [
+      {
+        "id": "glitch",
+        "note": "Trackers such as Jeskola Buzz and Renoise are popular tools of the style.",
+        "sources": [
+          {
+            "t": "Wikipedia: Glitch (music)",
+            "u": "https://en.wikipedia.org/wiki/Glitch_(music)",
+            "q": "Popular tools include trackers such as Jeskola Buzz and Renoise"
           }
         ]
       }
