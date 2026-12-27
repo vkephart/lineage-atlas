@@ -6,10 +6,6 @@
       "Ride",
       "Lush",
       "Swervedriver",
-      "DIIV",
-      "A Place to Bury Strangers",
-      "Alcest",
-      "Wisp",
       "Alison's Halo",
       "Chapterhouse",
       "Half String",
@@ -22,7 +18,57 @@
     ],
     "elsewhere": {
       "of": 39,
-      "what": "other bands, 1988–2000"
+      "what": "other bands, 1988–2000",
+      "how": "Every Guitar.com rig diagram of those years by a band outside the genre, read by eye. Close neighbours of the genre are left out of both groups.",
+      "artists": [
+        "Low",
+        "Ivy",
+        "Death Cab for Cutie",
+        "Gin Blossoms",
+        "Fuel",
+        "Queen",
+        "Be/Non",
+        "Death",
+        "Foo Fighters",
+        "The Presidents of the United States of America",
+        "Dick Dale",
+        "Pantera",
+        "The Jesus Lizard",
+        "Van Halen",
+        "Edwyn Collins",
+        "East River Pipe",
+        "Blur",
+        "Fugazi",
+        "Yo La Tengo",
+        "Dinosaur Jr.",
+        "The Go-Go's",
+        "Joe Satriani",
+        "Ramones",
+        "The Crabs",
+        "Radiohead",
+        "Boyracer",
+        "For Against",
+        "Mötley Crüe",
+        "The Dandy Warhols",
+        "Dart",
+        "Band of Susans",
+        "The Cure",
+        "Chigger",
+        "Descendents",
+        "Steve Vai",
+        "Belle and Sebastian",
+        "Rage Against the Machine",
+        "Yngwie Malmsteen",
+        "Ozzy Osbourne"
+      ],
+      "leftOut": [
+        "The Jesus and Mary Chain",
+        "Flying Saucer Attack",
+        "Bowery Electric",
+        "The Boo Radleys",
+        "Black Tambourine",
+        "Hurricane #1"
+      ]
     }
   },
   "newpostpunk": {
@@ -44,7 +90,8 @@
     ],
     "elsewhere": {
       "of": 205,
-      "what": "acts in other rig rundowns"
+      "what": "acts in other rig rundowns",
+      "how": "Premier Guitar rig rundowns that name at least two pieces of gear, counted by script and not read."
     }
   }
 }

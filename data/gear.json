@@ -2186,11 +2186,11 @@
   },
   {
     "id": "baritone",
-    "name": "Baritone guitar",
-    "aka": "tic-tac bass · Bass VI",
+    "name": "Baritone guitar and Bass VI",
+    "aka": "tic-tac bass · six-string bass · Fender VI",
     "kind": "Guitar",
     "when": "1956 on (electric)",
-    "def": "A guitar with a longer scale than standard, built to be tuned lower. The Fender Bass VI goes a full octave down.",
+    "def": "Guitars with a longer scale than standard, built to be tuned lower. The Fender Bass VI goes a full octave down: strictly a six-string bass, but often counted among the baritones.",
     "sources": [
       {
         "t": "Wikipedia: Baritone guitar",
@@ -2201,6 +2201,11 @@
         "t": "Wikipedia: Fender Bass VI",
         "u": "https://en.wikipedia.org/wiki/Fender_Bass_VI",
         "q": "The instrument is tuned an octave below a standard electric guitar"
+      },
+      {
+        "t": "Premier Guitar: A brief history of the electric baritone guitar",
+        "u": "https://www.premierguitar.com/deep-6-a-brief-history-of-the-tragically-underused-electric-baritone-guitar",
+        "q": "some guitars being termed “baritones” were simply 6-string basses—they were made to be tuned from E to E, an octave below a standard-scale guitar"
       }
     ],
     "genres": [
@@ -2731,12 +2736,6 @@
             "t": "Guitar.com rig diagram: Roger Lavallee",
             "u": "https://guitar.com/rig-diagrams/rig-diagram-roger-lavallee-the-curtain-society-1995/",
             "pic": "Roland JC-120"
-          },
-          {
-            "a": "DIIV",
-            "t": "Guitar World: DIIV on Frog in Boiling Water",
-            "u": "https://www.guitarworld.com/features/diiv-zachary-cole-smith-andrew-bailey-frog-in-boiling-water",
-            "q": "For years we used a Roland Jazz Chorus"
           }
         ]
       }
@@ -3623,7 +3622,7 @@
     "aka": "Roland GP-16 · Alesis Quadraverb · Alesis MIDIverb · Yamaha FX500",
     "kind": "Studio gear",
     "when": "mid-1980s on",
-    "def": "Digital processors in a rack case that hold reverb, delay, chorus and more in one box, with whole settings stored for recall.",
+    "def": "Digital processors in a rack case that hold several effects, such as compression, delay and phasing, in one programmable box.",
     "sources": [
       {
         "t": "Wikipedia: Alesis",
@@ -3634,6 +3633,11 @@
         "t": "MusicRadar: Andy Bell on returning to Ride",
         "u": "https://www.musicradar.com/news/guitars/andy-bell-talks-returning-to-ride-and-his-rickenbackerd-rig-629764",
         "q": "It was a rack and it was programmable and you had a foot controller with eight switches"
+      },
+      {
+        "t": "MusicRadar: Andy Bell on returning to Ride",
+        "u": "https://www.musicradar.com/news/guitars/andy-bell-talks-returning-to-ride-and-his-rickenbackerd-rig-629764",
+        "q": "Then you'd choose the amount of delay you wanted and the phaser and this and that"
       }
     ],
     "genres": [

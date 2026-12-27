@@ -102,13 +102,14 @@ Famous gear is missing where its pages only list users: the SM57, the U47, the S
 **Often used gear** (`used` on a gear record) is the second list, for gear that many of a genre's artists play but no page says
 shaped its sound. It is a count: `{id, elsewhere, by}`, where `by` names each artist with a source and either the passage (`q`)
 or, for a rig diagram that is only a picture, what it shows (`pic`), and `elsewhere` is how many of the comparison artists use
-it. The artists looked up, users or not, and the comparison group stand once per genre in `data/gear-survey.json`. The
+it. The artists looked up, users or not, and the comparison group (who, how counted, who was left out)
+stand once per genre in `data/gear-survey.json`. The
 validator holds the rule: at least 3 artists, and at least twice the rate elsewhere. A genre is under `genres` or `used`, never both.
 To survey a genre: gather interviews and rig pages for its artists (Guitar.com, Premier Guitar, Guitar World, MusicRadar,
 Attack, MusicTech), drop artists with fewer than two pieces named, and compare with artists of the same years where you can
 (1990s shoegaze against today's rigs made every rack unit look special). A script may find candidates but not entries: in the
-December 2026 pilot about a quarter of its matches were wrong (sidebar links, someone else's guitar), so read every one. The
-comparison side was counted by script and not read. Equipboard refuses automated visits; do not work around that.
+December 2026 pilot about a quarter of its matches were wrong (sidebar links, someone else's guitar), so read every one. New Post-Punk's comparison
+side was counted by script and not read; shoegaze's was. Equipboard refuses automated visits; do not work around that.
 
 For a batch of several genres, write one additions JSON (see the header comment in
 `scripts/merge-additions.mjs` for the shape) and run `node scripts/merge-additions.mjs file.json`.

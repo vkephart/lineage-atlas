@@ -136,8 +136,9 @@ export interface GearUse {
   elsewhere: number;
 }
 
-/** Genre id → the artists whose gear was looked up, and what they are compared with. */
-export type GearSurvey = Record<string, { artists: string[]; elsewhere: { of: number; what: string } }>;
+/** Genre id → the artists whose gear was looked up, and what they are compared with: how many, who they are in a few
+ *  words (shown on the gear's page), how they were counted and, where recorded, their names and who was left out. */
+export type GearSurvey = Record<string, { artists: string[]; elsewhere: { of: number; what: string; how: string; artists?: string[]; leftOut?: string[] } }>;
 
 export interface AtlasData {
   families: Family[];

@@ -190,6 +190,7 @@ gear.forEach((x, i) => {
     if (!l.sources) err(`${at}: missing sources`); else checkSources(at, l.sources);
   });
   // "often used": at least 3 of the surveyed artists, at twice the rate elsewhere or more
+  if (x.used && !x.used.length) err(`${where}: used is empty: leave it out`);
   (x.used || []).forEach((l) => {
     const at = `${where} → ${l.id} (used)`, sv = survey[l.id];
     if (seen.has(l.id)) err(`${at}: listed twice`);
@@ -208,7 +209,10 @@ gear.forEach((x, i) => {
 
 Object.entries(survey).forEach(([id, sv]) => {
   if (!genres.some((g) => g.id === id)) err(`gear survey ${id}: unknown genre`);
-  if (!(sv.elsewhere?.of > 0) || !sv.elsewhere.what) err(`gear survey ${id}: needs what it was compared with (elsewhere: of, what)`);
+  if (!(sv.elsewhere?.of > 0) || !sv.elsewhere.what || !sv.elsewhere.how) err(`gear survey ${id}: needs what it was compared with (elsewhere: of, what, how)`);
+  const names = sv.elsewhere.artists, all = [...sv.artists, ...(names || []), ...(sv.elsewhere.leftOut || [])];
+  if (new Set(all).size !== all.length) err(`gear survey ${id}: an artist is listed twice`);
+  if (names && names.length !== sv.elsewhere.of) err(`gear survey ${id}: names ${names.length} other artists, not ${sv.elsewhere.of}`);
   if (!gear.some((x) => x.used?.some((l) => l.id === id))) warn(`gear survey ${id}: no gear is listed as often used there`);
 });
 
