@@ -49,12 +49,12 @@ interface State {
 }
 
 /** Words people search gear by, besides the kinds' own names. */
-const KIND_WORDS: Record<string, GearKind[]> = {
+const KIND_WORDS = new Map<string, GearKind[]>(Object.entries({
   amp: ['Amplifier'], mic: ['Microphone'], synth: ['Synthesizer'], fx: ['Pedal', 'Effect'], effect: ['Pedal', 'Effect'], 'effects pedal': ['Pedal'], 'guitar pedal': ['Pedal'],
   'guitar amp': ['Amplifier'], rack: ['Studio gear'], rackmount: ['Studio gear'], 'rack mount': ['Studio gear'], outboard: ['Studio gear'], studio: ['Studio gear'], plugin: ['Software'], vst: ['Software'], daw: ['Software'],
-};
+} as Record<string, GearKind[]>));
 /** The kinds of gear a folded query names, singular or plural: "amps", "drum machine". */
-const gearKinds = (q: string): GearKind[] => [q, q.replace(/s$/, '')].map((w) => KIND_WORDS[w] || GEAR_KINDS.filter((k) => k.toLowerCase() === w)).find((l) => l.length) || [];
+const gearKinds = (q: string): GearKind[] => [q, q.replace(/s$/, '')].map((w) => KIND_WORDS.get(w) || GEAR_KINDS.filter((k) => k.toLowerCase() === w)).find((l) => l.length) || [];
 /** A genre, a link or a piece of gear is open in the side panel (on a phone, the sheet). */
 const panelOpen = (s: State) => !!(s.selectedNodeId || s.selectedEdgeId || s.gearId);
 
@@ -1473,16 +1473,16 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         });
       }
       scored.sort((a, b) => a.sc - b.sc || a.g.year - b.g.year);
-      // Gear by name or alias: a whole name ("808", and "tr808" or "autotune" for one written with a hyphen or a space)
+      // Gear by name or alias: a whole name ("808", "m1", and "tr808" or "autotune" for one written with a hyphen or a space)
       // goes just under a genre of that name, the start of a word in one from three letters on ("mell") above the
-      // artists. A kind ("drum machine", "amps", "fx") lists all of its gear, under the few best other matches.
+      // artists. A kind ("drum machine", "amps", "fx") lists all of its gear, above the artists.
       const kinds = gearKinds(q);
       const gear = q.length < 2 ? [] : Object.values(this.gearById).map((x) => {
         const names = [x.name, ...(x.aka || '').split('·')].map((n) => fold(n.trim()).replace(/-/g, ' '));
-        const whole = names.indexOf(q.replace(/-/g, ' ')) >= 0 || names.some((n) => n.split(' ').some((_, i, w) => i < w.length - 1 && w.slice(i).join('') === q));
-        return { x, via: '', sc: whole ? -0.7 : q.length > 2 && names.some((n) => (' ' + n).indexOf(' ' + q) >= 0) ? 1.5 : kinds.includes(x.kind) ? 3 : 99 };
+        const whole = names.indexOf(q.replace(/-/g, ' ')) >= 0 || names.some((n) => n.split(' ').some((_, i, w) => (i < w.length - 1 || /\d/.test(w[i])) && w.slice(i).join('') === q));
+        return { x, via: '', sc: whole ? -0.7 : q.length > 2 && names.some((n) => (' ' + n).indexOf(' ' + q) >= 0) ? 1.5 : kinds.includes(x.kind) ? 1.9 : 99 };
       }).filter((r) => r.sc < 99);
-      sres = kinds.length ? [...scored.slice(0, 5), ...gear].sort((a, b) => a.sc - b.sc)
+      sres = kinds.length ? [...scored.slice(0, 10), ...gear].sort((a, b) => a.sc - b.sc)
         : [...scored, ...gear].sort((a, b) => a.sc - b.sc).slice(0, 10);
       noRes = sres.length === 0;
     }

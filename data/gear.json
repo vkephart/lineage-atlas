@@ -2215,8 +2215,13 @@
     "genres": [
       {
         "id": "soul",
-        "note": "James Jamerson played the bass lines of a wave of Motown hits on a 1962 Precision he called the Funk Machine.",
+        "note": "It found wide success with new styles such as Motown's. James Jamerson played a wave of the label's hits on a 1962 Precision he called the Funk Machine.",
         "sources": [
+          {
+            "t": "Wikipedia: Fender Precision Bass",
+            "u": "https://en.wikipedia.org/wiki/Fender_Precision_Bass",
+            "q": "did not find widespread success until the emergence of new styles of music like rock and roll and Motown"
+          },
           {
             "t": "Wikipedia: Fender Precision Bass",
             "u": "https://en.wikipedia.org/wiki/Fender_Precision_Bass",
@@ -2399,13 +2404,13 @@
     "def": "A Californian high-gain amplifier with a raw, bass-heavy sound, conceived as a \"big, monster-metal head\".",
     "sources": [
       {
-        "t": "Wikipedia: Mesa Boogie",
-        "u": "https://en.wikipedia.org/wiki/Mesa_Boogie",
+        "t": "Wikipedia: Mesa/Boogie",
+        "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
         "q": "Mesa introduced the Dual Rectifier in 1991"
       },
       {
-        "t": "Wikipedia: Mesa Boogie",
-        "u": "https://en.wikipedia.org/wiki/Mesa_Boogie",
+        "t": "Wikipedia: Mesa/Boogie",
+        "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
         "q": "raw, aggressive bass-heavy sound"
       }
     ],
@@ -2415,8 +2420,8 @@
         "note": "Immensely popular in the heavier rock that followed grunge, hard rock included.",
         "sources": [
           {
-            "t": "Wikipedia: Mesa Boogie",
-            "u": "https://en.wikipedia.org/wiki/Mesa_Boogie",
+            "t": "Wikipedia: Mesa/Boogie",
+            "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
             "q": "immensely popular among heavier styles of rock music in the wake of grunge"
           }
         ]
@@ -2564,7 +2569,7 @@
   {
     "id": "laney",
     "name": "Laney Supergroup",
-    "aka": "Laney amp · Dallas Rangemaster · treble booster",
+    "aka": "Laney amp",
     "kind": "Amplifier",
     "when": "1967 on",
     "def": "An early amplifier by the Birmingham maker Laney. Tony Iommi drove his with a Dallas Rangemaster treble booster.",
@@ -2752,7 +2757,7 @@
   {
     "id": "ds1",
     "name": "Boss DS-1 and DS-2",
-    "aka": "distortion pedal",
+    "aka": "DS-1 · DS-2 · distortion pedal",
     "kind": "Pedal",
     "when": "1978 on",
     "def": "A cheap, widely sold distortion pedal with a tight, aggressive tone. The pedals that followed its hard-clipping circuit are called distortion pedals after it.",
@@ -2814,7 +2819,7 @@
     "id": "phaser",
     "name": "Phaser",
     "aka": "phase shifter",
-    "kind": "Pedal",
+    "kind": "Effect",
     "when": "Late 1960s on",
     "def": "An effect that moves peaks and troughs through the frequency spectrum, making the sound sweep.",
     "sources": [
@@ -2949,12 +2954,12 @@
       },
       {
         "id": "ethereal",
-        "note": "Bands shared a sound made with choruses, flangers and other pedals.",
+        "note": "Among the guitar effects typical of the style, with flanger, echo and delay.",
         "sources": [
           {
             "t": "Wikipedia: Ethereal wave",
             "u": "https://en.wikipedia.org/wiki/Ethereal_wave",
-            "q": "they all used choruses, flangers and other effects pedals to create a certain kind of sound"
+            "q": "the use of guitar effects such as flanger, chorus, echo, and delay"
           }
         ]
       },
@@ -2971,7 +2976,7 @@
       },
       {
         "id": "grunge",
-        "note": "The Small Clone was one of the style's key pedals. It is the watery guitar of Nirvana's \"Come As You Are\".",
+        "note": "The Small Clone was one of the style's key pedals. Kurt Cobain used it on Nirvana's \"Come As You Are\".",
         "sources": [
           {
             "t": "Wikipedia: Grunge",
@@ -3124,7 +3129,7 @@
     "id": "talkbox",
     "name": "Talk box",
     "kind": "Effect",
-    "when": "1970s on",
+    "when": "1960s on",
     "def": "A tube carries an instrument's sound into the player's mouth, which shapes it into words in front of a microphone.",
     "sources": [
       {
@@ -3136,7 +3141,7 @@
     "genres": [
       {
         "id": "funk",
-        "note": "Roger Troutman's sung keyboard lines with Zapp made it a signature of 1980s funk.",
+        "note": "Roger Troutman of Zapp was well known for singing through one, on a run of funk and R&B hits in the 1980s.",
         "sources": [
           {
             "t": "Wikipedia: Talk box",
@@ -3166,7 +3171,7 @@
   {
     "id": "slapback",
     "name": "Slapback echo",
-    "aka": "tape echo · Sun Records echo",
+    "aka": "Sun Records echo",
     "kind": "Effect",
     "when": "1954",
     "def": "A single quick repeat of the sound. Sam Phillips made it at Sun Records with two tape recorders.",
@@ -3271,7 +3276,7 @@
   {
     "id": "spx90",
     "name": "Yamaha SPX90",
-    "aka": "Alesis Midiverb II · reverse reverb",
+    "aka": "reverse reverb",
     "kind": "Studio gear",
     "when": "1980s",
     "def": "A digital effects unit for the studio rack. Its early-reflections patch swells up almost like a sound played backwards.",
@@ -3302,42 +3307,9 @@
     ]
   },
   {
-    "id": "urei1176",
-    "name": "UREI 1176",
-    "aka": "1176 compressor · Universal Audio 1176 · peak limiter",
-    "kind": "Studio gear",
-    "when": "1967",
-    "def": "A rack compressor that used transistors where its predecessors had valves. With all four ratio buttons pressed at once it turns aggressive.",
-    "sources": [
-      {
-        "t": "Wikipedia: 1176 Peak Limiter",
-        "u": "https://en.wikipedia.org/wiki/1176_Peak_Limiter",
-        "q": "is an audio compressor introduced by UREI in 1967"
-      },
-      {
-        "t": "MusicTech: UREI 1176",
-        "u": "https://www.musictech.com/reviews/studio-icons-urei-1176/",
-        "q": "selecting all four compression ratios simultaneously will produce an aggressive character with some mild saturation"
-      }
-    ],
-    "genres": [
-      {
-        "id": "hardrock",
-        "note": "Its maker's best-known examples of what it does to drums and guitars are Led Zeppelin's \"When the Levee Breaks\" and \"Black Dog\".",
-        "sources": [
-          {
-            "t": "Universal Audio: What makes the 1176 so good?",
-            "u": "https://www.uaudio.com/blogs/ua/what-makes-the-ua-1176-compressor-so-good",
-            "q": "But perhaps the most famous example of the 1176"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "alesis3630",
     "name": "Alesis 3630",
-    "aka": "compressor",
+    "aka": "rack compressor",
     "kind": "Studio gear",
     "when": "1989",
     "def": "A cheap rack compressor, limiter and noise gate that many producers look down on.",
@@ -3414,9 +3386,9 @@
   {
     "id": "mixingdesk",
     "name": "Mixing desk",
-    "aka": "mixing console · faders",
+    "aka": "mixing console · mixer · faders",
     "kind": "Studio gear",
-    "when": "Mid-20th century on",
+    "when": "20th century on",
     "def": "The console where separate recorded tracks are balanced and treated. It can also be played, by moving the controls as the tape runs.",
     "sources": [
       {
@@ -3442,7 +3414,7 @@
   {
     "id": "tape",
     "name": "Tape recorder and tape loops",
-    "aka": "tape machine · tape music · musique concrète",
+    "aka": "tape machine · tape music",
     "kind": "Studio gear",
     "when": "1940s on",
     "def": "Magnetic tape can be cut, reversed, slowed down or joined into a loop that repeats, which turned a recording machine into an instrument.",
@@ -3513,7 +3485,7 @@
   {
     "id": "portastudio",
     "name": "Tascam Portastudio",
-    "aka": "four-track · cassette recorder · TEAC 144",
+    "aka": "four-track · 4-track · cassette recorder · TEAC 144",
     "kind": "Studio gear",
     "when": "1979",
     "def": "A multitrack recorder and mixer in one box that ran on ordinary cassettes. It made recording at home affordable.",
@@ -3538,22 +3510,6 @@
             "t": "Wikipedia: Portastudio",
             "u": "https://en.wikipedia.org/wiki/Portastudio",
             "q": "Beginning in the 1990s, cassette-based Portastudios experienced new popularity for lo-fi recording"
-          }
-        ]
-      },
-      {
-        "id": "bedroompop",
-        "note": "The first portable machine to do overdubbing, mixing and bouncing in one. Four-track home recording became common enough to need a name.",
-        "sources": [
-          {
-            "t": "Wikipedia: Bedroom pop",
-            "u": "https://en.wikipedia.org/wiki/Bedroom_pop",
-            "q": "Tascam introduced the Portastudio, the first portable multi-track recorder of its kind to incorporate an \"all-in-one\" approach"
-          },
-          {
-            "t": "Wikipedia: Bedroom pop",
-            "u": "https://en.wikipedia.org/wiki/Bedroom_pop",
-            "q": "Using a four-track became common enough that they had to find a category for it"
           }
         ]
       }
@@ -3592,7 +3548,7 @@
     "name": "Ribbon microphone",
     "aka": "RCA 44 · RCA 77",
     "kind": "Microphone",
-    "when": "1931 on",
+    "when": "1920s on; RCA 44, 1931",
     "def": "A microphone with a thin metal ribbon between the poles of a magnet. It hears equally well front and back, and its sound is smooth.",
     "sources": [
       {
@@ -3604,7 +3560,7 @@
     "genres": [
       {
         "id": "swing",
-        "note": "One history of the ribbon microphone credits it with all the great swing recordings, big bands included.",
+        "note": "By one history of the instrument, all the great swing recordings were made with ribbon microphones.",
         "sources": [
           {
             "t": "Thomann: History of ribbon microphones",
@@ -3634,7 +3590,7 @@
   {
     "id": "greenbullet",
     "name": "Shure Green Bullet",
-    "aka": "Shure 520 · harp mic · bullet mic · Astatic JT-30",
+    "aka": "Shure 520 · harp mic · bullet mic",
     "kind": "Microphone",
     "when": "1949",
     "def": "A bullet-shaped microphone small enough to cup in the hands with a harmonica. Through a guitar amp it distorts, with a punchy midrange.",
@@ -3803,7 +3759,7 @@
     "genres": [
       {
         "id": "synthpop",
-        "note": "One of the instruments that made 1980s synth-pop, with the Prophet-5 and the DX7.",
+        "note": "Roland's Jupiters were widely used in 1980s synth-pop, alongside the Prophet-5 and the DX7.",
         "sources": [
           {
             "t": "Wikipedia: Synth-pop",
@@ -3963,11 +3919,11 @@
       },
       {
         "id": "kosmische",
-        "note": "Among the instruments behind the long electronic pieces of the Berlin School.",
+        "note": "Among the synthesizers behind its spacy, mostly instrumental soundscapes.",
         "sources": [
           {
-            "t": "Wikipedia: Berlin School of electronic music",
-            "u": "https://en.wikipedia.org/wiki/Berlin_School_of_electronic_music",
+            "t": "Wikipedia: Krautrock",
+            "u": "https://en.wikipedia.org/wiki/Krautrock",
             "q": "Artists used synthesizers such as the EMS VCS 3 and Moog Modular"
           }
         ]
@@ -4093,8 +4049,8 @@
     "def": "A small British synthesizer, patched with pins on a grid instead of cables and often used for effects and strange textures.",
     "sources": [
       {
-        "t": "Wikipedia: VCS 3",
-        "u": "https://en.wikipedia.org/wiki/VCS_3",
+        "t": "Wikipedia: EMS VCS 3",
+        "u": "https://en.wikipedia.org/wiki/EMS_VCS_3",
         "q": "is a portable analogue synthesizer with a flexible modular voice architecture introduced by Electronic Music Studios (EMS) in 1969"
       }
     ],
@@ -4104,19 +4060,19 @@
         "note": "It was popular among progressive bands. Hawkwind, King Crimson and Pink Floyd recorded with it.",
         "sources": [
           {
-            "t": "Wikipedia: VCS 3",
-            "u": "https://en.wikipedia.org/wiki/VCS_3",
+            "t": "Wikipedia: EMS VCS 3",
+            "u": "https://en.wikipedia.org/wiki/EMS_VCS_3",
             "q": "The VCS 3 was popular among progressive rock bands"
           }
         ]
       },
       {
         "id": "kosmische",
-        "note": "Among the instruments behind the long electronic pieces of the Berlin School.",
+        "note": "Among the synthesizers behind its spacy, mostly instrumental soundscapes.",
         "sources": [
           {
-            "t": "Wikipedia: Berlin School of electronic music",
-            "u": "https://en.wikipedia.org/wiki/Berlin_School_of_electronic_music",
+            "t": "Wikipedia: Krautrock",
+            "u": "https://en.wikipedia.org/wiki/Krautrock",
             "q": "Artists used synthesizers such as the EMS VCS 3 and Moog Modular"
           }
         ]
@@ -4213,17 +4169,6 @@
             "q": "such as the Casio CZ-101 and Yamaha CS-80 synthesizers"
           }
         ]
-      },
-      {
-        "id": "filmscore",
-        "note": "Vangelis's main synthesizer of the period, prominent in his scores for Chariots of Fire and Blade Runner.",
-        "sources": [
-          {
-            "t": "Wikipedia: Yamaha CS-80",
-            "u": "https://en.wikipedia.org/wiki/Yamaha_CS-80",
-            "q": "the soundtracks for Chariots of Fire and Blade Runner"
-          }
-        ]
       }
     ]
   },
@@ -4247,8 +4192,8 @@
         "note": "Kevin Saunderson played the bassline of \"Just Want Another Chance\" (1988) on a CZ-1000. As the \"Reese\" bass it became one of the genre's standard sounds.",
         "sources": [
           {
-            "t": "Wikipedia: Reese bass",
-            "u": "https://en.wikipedia.org/wiki/Reese_bass",
+            "t": "Wikipedia: Kevin Saunderson",
+            "u": "https://en.wikipedia.org/wiki/Kevin_Saunderson",
             "q": "The bassline itself was performed by a Casio CZ-1000 using phase distortion synthesis"
           },
           {
@@ -4263,8 +4208,8 @@
         "note": "The \"Reese\" bassline, played on a CZ-1000, was very influential here too.",
         "sources": [
           {
-            "t": "Wikipedia: Reese bass",
-            "u": "https://en.wikipedia.org/wiki/Reese_bass",
+            "t": "Wikipedia: Kevin Saunderson",
+            "u": "https://en.wikipedia.org/wiki/Kevin_Saunderson",
             "q": "became very influential in the jungle and drum and bass music genres"
           }
         ]
@@ -4288,12 +4233,17 @@
     "aka": "hoover · mentasm",
     "kind": "Synthesizer",
     "when": "1985",
-    "def": "An analog synthesizer remembered for one factory preset, a swooping, detuned drone nicknamed the \"hoover\".",
+    "def": "An analog synthesizer remembered for one factory preset, the thick, swirling \"hoover\", named for its likeness to a vacuum cleaner.",
     "sources": [
       {
         "t": "Wikipedia: Roland Alpha Juno",
         "u": "https://en.wikipedia.org/wiki/Roland_Alpha_Juno",
         "q": "One of the factory presets, nicknamed a 'hoover sound', became a staple in jungle and rave music"
+      },
+      {
+        "t": "Wikipedia: Hoover sound",
+        "u": "https://en.wikipedia.org/wiki/Hoover_sound",
+        "q": "The sound is characterised by its thick swirliness that stems from a fast LFO controlling the PWM and the chorus"
       }
     ],
     "genres": [
@@ -4402,7 +4352,7 @@
       },
       {
         "id": "psych",
-        "note": "Listed with synthesizers among the electronic instruments typical of the style.",
+        "note": "One of the electronic instruments used in the style, along with synthesizers.",
         "sources": [
           {
             "t": "Wikipedia: Psychedelic rock",
@@ -4454,7 +4404,7 @@
   {
     "id": "lm1",
     "name": "Linn LM-1 and LinnDrum",
-    "aka": "Linn",
+    "aka": "LM-1 · LinnDrum · Linn",
     "kind": "Drum machine",
     "when": "1980 on",
     "def": "The first drum machine to use recordings of real drums. The LinnDrum of 1982 was its cheaper, more common successor.",
@@ -4484,12 +4434,17 @@
       },
       {
         "id": "synthpop",
-        "note": "The Human League gave it one of its first major outings in pop.",
+        "note": "A staple of 1980s pop, taken up early by the Human League and used by Gary Numan.",
         "sources": [
           {
             "t": "The Vinyl Factory: An introduction to the Linn LM-1",
             "u": "https://www.thevinylfactory.com/features/an-introduction-to-the-linn-lm-1-and-10-records-it-helped-define",
             "q": "In the hands of The Human League, the LM-1 received one of its first major pop endorsements"
+          },
+          {
+            "t": "Wikipedia: Linn LM-1",
+            "u": "https://en.wikipedia.org/wiki/Linn_LM-1",
+            "q": "The LM-1 became a staple of 1980s pop music, used by acts including the Human League, Gary Numan"
           }
         ]
       }
@@ -4520,8 +4475,8 @@
             "q": "it is featured on many of the genre's early landmark recordings"
           },
           {
-            "t": "Wikipedia: Instrumental hip-hop",
-            "u": "https://en.wikipedia.org/wiki/Instrumental_hip-hop",
+            "t": "Wikipedia: Hip-hop production",
+            "u": "https://en.wikipedia.org/wiki/Hip-hop_production",
             "q": "two songs which relied completely on synthetic sounds, in this case via an Oberheim DMX drum machine"
           }
         ]
@@ -4683,7 +4638,7 @@
     "aka": "SDS-V · hexagonal pads · electronic drums",
     "kind": "Drum machine",
     "when": "1978 on",
-    "def": "Electronic drums played with sticks. The six-sided pads of the SDS-V became an emblem of the 1980s.",
+    "def": "Electronic drums played with sticks, made in Britain. The six-sided pads of the SDS-V, from 1981, are the best-known design.",
     "sources": [
       {
         "t": "Wikipedia: Simmons (electronic drum company)",
@@ -4714,8 +4669,8 @@
     "def": "A small home keyboard with preset rhythms. One of them, labelled \"rock\", became the most famous backing track in Jamaican music.",
     "sources": [
       {
-        "t": "Wikipedia: Casio MT-40",
-        "u": "https://en.wikipedia.org/wiki/Casio_MT-40",
+        "t": "Wikipedia: Casiotone MT-40",
+        "u": "https://en.wikipedia.org/wiki/Casiotone_MT-40",
         "q": "is an electronic keyboard produced by Casio, released in 1981"
       }
     ],
@@ -4725,8 +4680,8 @@
         "note": "Wayne Smith's \"Under Mi Sleng Teng\" (1985) is built on its rock preset. The keyboard is one of the instruments the digital style was built on.",
         "sources": [
           {
-            "t": "Wikipedia: Casio MT-40",
-            "u": "https://en.wikipedia.org/wiki/Casio_MT-40",
+            "t": "Wikipedia: Casiotone MT-40",
+            "u": "https://en.wikipedia.org/wiki/Casiotone_MT-40",
             "q": "on the 1985 song \"Under Mi Sleng Teng\""
           },
           {
@@ -4741,8 +4696,8 @@
         "note": "The preset became the Sleng Teng riddim, used in more than 400 tracks by 2015.",
         "sources": [
           {
-            "t": "Wikipedia: Casio MT-40",
-            "u": "https://en.wikipedia.org/wiki/Casio_MT-40",
+            "t": "Wikipedia: Casiotone MT-40",
+            "u": "https://en.wikipedia.org/wiki/Casiotone_MT-40",
             "q": "had been used in more than 400 tracks by 2015"
           }
         ]
@@ -4761,6 +4716,11 @@
         "t": "Wikipedia: Akai S900",
         "u": "https://en.wikipedia.org/wiki/Akai_S900",
         "q": "It was common in recording studios until it was superseded two years later by the S1000"
+      },
+      {
+        "t": "Wikipedia: Akai S1000",
+        "u": "https://en.wikipedia.org/wiki/Akai_S1000",
+        "q": "made it popular among producers in the late 80s through to the mid 90s"
       }
     ],
     "genres": [
@@ -4782,7 +4742,7 @@
       },
       {
         "id": "breakbeathardcore",
-        "note": "By one magazine's reckoning, hardcore would have turned out very differently without them.",
+        "note": "One dance-music magazine holds that hardcore would have turned out very differently without them.",
         "sources": [
           {
             "t": "Attack Magazine: Nine samplers that defined dance music",
@@ -4793,7 +4753,7 @@
       },
       {
         "id": "drumandbass",
-        "note": "By one magazine's reckoning, drum and bass would have turned out very differently without them.",
+        "note": "Akai's samplers shaped the style: one dance-music magazine holds that it would have turned out very differently without them.",
         "sources": [
           {
             "t": "Attack Magazine: Nine samplers that defined dance music",
@@ -4889,8 +4849,8 @@
         "note": "RZA's gritty style, with its low bass and sharp snares, was based on an Ensoniq sampler.",
         "sources": [
           {
-            "t": "Wikipedia: Instrumental hip-hop",
-            "u": "https://en.wikipedia.org/wiki/Instrumental_hip-hop",
+            "t": "Wikipedia: Hip-hop production",
+            "u": "https://en.wikipedia.org/wiki/Hip-hop_production",
             "q": "unique sampling style based on Ensoniq sampler"
           }
         ]
@@ -5064,17 +5024,6 @@
             "q": "were revived in the late 1970s by several punk rock and new wave bands"
           }
         ]
-      },
-      {
-        "id": "soul",
-        "note": "Spooner Oldham played it on many southern soul records, Percy Sledge's \"When a Man Loves a Woman\" among them.",
-        "sources": [
-          {
-            "t": "Wikipedia: Farfisa",
-            "u": "https://en.wikipedia.org/wiki/Farfisa",
-            "q": "can be heard playing the Farfisa on numerous southern soul recordings from the 1960s"
-          }
-        ]
       }
     ]
   },
@@ -5133,7 +5082,7 @@
     "name": "Harpsichord",
     "kind": "Keyboard",
     "when": "Late 14th century on",
-    "def": "A keyboard instrument that plucks its strings, so its notes are bright and die away quickly.",
+    "def": "A keyboard instrument that plucks its strings, where a piano strikes them.",
     "sources": [
       {
         "t": "Wikipedia: Harpsichord",
@@ -5286,7 +5235,7 @@
       },
       {
         "id": "postrock",
-        "note": "British post-rock acts sequenced fragments of guitar and voice with it, over drum patterns and beats.",
+        "note": "Post-rock acts sequenced fragments of guitar and voice with it, over drum patterns and beats.",
         "sources": [
           {
             "t": "Wikipedia: Post-rock",
@@ -5306,8 +5255,8 @@
     "def": "A visual programming language for music: instruments and effects are built by joining boxes on a screen.",
     "sources": [
       {
-        "t": "Wikipedia: Max (software)",
-        "u": "https://en.wikipedia.org/wiki/Max_(software)",
+        "t": "Wikipedia: Max (programming language)",
+        "u": "https://en.wikipedia.org/wiki/Max_(programming_language)",
         "q": "is a visual programming language for music and multimedia"
       }
     ],
@@ -5342,7 +5291,7 @@
     "aka": "Renoise · Jeskola Buzz · ProTracker",
     "kind": "Software",
     "when": "1987 on",
-    "def": "Sequencers that show the music as columns of text scrolling down the screen. The first ran on the Commodore Amiga.",
+    "def": "Sequencers in which a song runs down the screen along a vertical timeline. The kind began on the Commodore Amiga.",
     "sources": [
       {
         "t": "Wikipedia: Renoise",
