@@ -1,9 +1,10 @@
-import type { AtlasData, Edge, Family, Genre, Journey, ArtistIndex, Gear } from './types';
+import type { AtlasData, Edge, Family, Genre, Journey, ArtistIndex, Gear, GearSurvey } from './types';
 import familiesJson from '../../data/families.json';
 import edgesJson from '../../data/edges.json';
 import journeysJson from '../../data/journeys.json';
 import artistIndexJson from '../../data/artist-index.json';
 import gearJson from '../../data/gear.json';
+import gearSurveyJson from '../../data/gear-survey.json';
 
 // One JSON file per family under data/genres/. Adding a file there is enough; the
 // family must also exist in data/families.json.
@@ -31,6 +32,7 @@ export const atlasData: AtlasData = {
   journeys: journeysJson as Journey[],
   artistIndex: artistIndexJson as ArtistIndex,
   gear: gearJson as Gear[],
+  gearSurvey: gearSurveyJson as GearSurvey,
 };
 
 export * from './types';

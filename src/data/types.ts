@@ -122,8 +122,23 @@ export interface Gear {
   when: string;
   def: string;
   sources: Source[];
+  /** Genres whose sound it shaped, each on the word of a page that says so ("Key Gear") */
   genres: { id: string; note: string; sources: Source[] }[];
+  /** Genres whose artists often use it, by count (data/gear-survey.json), where no page says it shaped the sound */
+  used?: GearUse[];
 }
+
+/** `by`: the surveyed artists who use it, each with the passage (`q`) or the picture (`pic`: what it shows) that says
+ *  so. `elsewhere`: how many of the survey's other artists do. */
+export interface GearUse {
+  id: string;
+  by: { a: string; t: string; u: string; q?: string; pic?: string }[];
+  elsewhere: number;
+}
+
+/** Genre id → the artists whose gear was looked up, and what they are compared with: how many, who they are in a few
+ *  words (shown on the gear's page), how they were counted and, where recorded, their names and who was left out. */
+export type GearSurvey = Record<string, { artists: string[]; elsewhere: { of: number; what: string; how: string; artists?: string[]; leftOut?: string[] } }>;
 
 export interface AtlasData {
   families: Family[];
@@ -132,4 +147,5 @@ export interface AtlasData {
   journeys: Journey[];
   artistIndex: ArtistIndex;
   gear: Gear[];
+  gearSurvey: GearSurvey;
 }

@@ -5,7 +5,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Edge, Family, Genre, Journey, ArtistIndex, Gear, Rel, Role, Source } from '../src/data/types';
+import type { Edge, Family, Genre, Journey, ArtistIndex, Gear, GearSurvey, Rel, Role, Source } from '../src/data/types';
 import { GEAR_KINDS } from '../src/data/types';
 import { BY_STYLE } from '../src/titleStyles';
 
@@ -16,6 +16,7 @@ const read = <T,>(p: string): T => JSON.parse(readFileSync(path.join(dataDir, p)
 const families = read<Family[]>('families.json');
 const edges = read<Edge[]>('edges.json');
 const gear = read<Gear[]>('gear.json');
+const survey = read<GearSurvey>('gear-survey.json');
 const journeys = read<Journey[]>('journeys.json');
 const artistIndex = read<ArtistIndex>('artist-index.json');
 
@@ -178,7 +179,7 @@ gear.forEach((x, i) => {
   gearIds.add(x.id);
   if (!GEAR_KINDS.includes(x.kind)) err(`${where}: unknown kind "${x.kind}"`);
   if (!x.sources) err(`${where}: missing sources`); else checkSources(where, x.sources);
-  if (!Array.isArray(x.genres) || !x.genres.length) { err(`${where}: needs at least one genre`); return; }
+  if (!Array.isArray(x.genres) || !(x.genres.length || x.used?.length)) { err(`${where}: needs at least one genre, under genres or used`); return; }
   const seen = new Set<string>();
   x.genres.forEach((l) => {
     const at = `${where} → ${l.id}`;
@@ -188,6 +189,31 @@ gear.forEach((x, i) => {
     if (!l.note || l.note.length < 15) err(`${at}: missing note`);
     if (!l.sources) err(`${at}: missing sources`); else checkSources(at, l.sources);
   });
+  // "often used": at least 3 of the surveyed artists, at twice the rate elsewhere or more
+  if (x.used && !x.used.length) err(`${where}: used is empty: leave it out`);
+  (x.used || []).forEach((l) => {
+    const at = `${where} → ${l.id} (used)`, sv = survey[l.id];
+    if (seen.has(l.id)) err(`${at}: listed twice`);
+    seen.add(l.id);
+    if (!sv) { err(`${at}: no such genre in gear-survey.json`); return; }
+    if (new Set(l.by.map((b) => b.a)).size !== l.by.length) err(`${at}: an artist is listed twice`);
+    l.by.forEach((b) => {
+      if (!sv.artists.includes(b.a)) err(`${at}: ${b.a} is not among the artists surveyed`);
+      if (!b.q === !b.pic) err(`${at}: ${b.a} needs either the passage (q) or what the picture shows (pic)`);
+      checkSources(`${at} ${b.a}`, [{ t: b.t, u: b.u, q: b.q ?? `the picture shows the ${b.pic}` }]);
+    });
+    if (l.by.length < 3) err(`${at}: needs at least 3 artists`);
+    if (!(l.elsewhere >= 0) || l.by.length / sv.artists.length < 2 * l.elsewhere / sv.elsewhere.of) err(`${at}: not used at twice the rate elsewhere`);
+  });
+});
+
+Object.entries(survey).forEach(([id, sv]) => {
+  if (!genres.some((g) => g.id === id)) err(`gear survey ${id}: unknown genre`);
+  if (!(sv.elsewhere?.of > 0) || !sv.elsewhere.what || !sv.elsewhere.how) err(`gear survey ${id}: needs what it was compared with (elsewhere: of, what, how)`);
+  const names = sv.elsewhere.artists, all = [...sv.artists, ...(names || []), ...(sv.elsewhere.leftOut || [])];
+  if (new Set(all).size !== all.length) err(`gear survey ${id}: an artist is listed twice`);
+  if (names && names.length !== sv.elsewhere.of) err(`gear survey ${id}: names ${names.length} other artists, not ${sv.elsewhere.of}`);
+  if (!gear.some((x) => x.used?.some((l) => l.id === id))) warn(`gear survey ${id}: no gear is listed as often used there`);
 });
 
 // ── sources ───────────────────────────────────────────────────────────────

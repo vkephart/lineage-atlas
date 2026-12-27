@@ -14,6 +14,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `data/journeys.json` | Curated guided paths (ordered genre steps with narration). |
 | `data/artist-index.json` | Artist name → genre ids, most specific first. Drives artist search. |
 | `data/gear.json` | Guitars, amps, pedals, studio gear, microphones, synthesizers, software and techniques, each with the genres it shaped. Not part of the map's layout. |
+| `data/gear-survey.json` | Per genre, the artists whose gear was looked up and what they are compared with: the basis of the "often used" counts. |
 | `src/Atlas.tsx` | The whole interactive component (map, panels, search, journeys, gestures). |
 | `src/atlas.css` | Global styles, keyframes, hover states, the title-card styles and the `max-width:720px` mobile rules. |
 | `src/titleStyles.ts` | Which title-card style each genre's panel uses (family default plus per-genre exceptions). |
@@ -97,6 +98,18 @@ npm run build        # validate + typecheck + production build into dist/
 where a page says the gear shaped its sound, not that someone once used it. Never put gear in `data/edges.json`: link count
 sets a genre's disc size, name rank and seat, so it would move the map. `node scripts/check-sources.mjs tr808` checks one.
 Famous gear is missing where its pages only list users: the SM57, the U47, the SG. Add it when a page ties it to a genre's sound.
+
+**Often used gear** (`used` on a gear record) is the second list, for gear that many of a genre's artists play but no page says
+shaped its sound. It is a count: `{id, elsewhere, by}`, where `by` names each artist with a source and either the passage (`q`)
+or, for a rig diagram that is only a picture, what it shows (`pic`), and `elsewhere` is how many of the comparison artists use
+it. The artists looked up, users or not, and the comparison group (who, how counted, who was left out)
+stand once per genre in `data/gear-survey.json`. The
+validator holds the rule: at least 3 artists, and at least twice the rate elsewhere. A genre is under `genres` or `used`, never both.
+To survey a genre: gather interviews and rig pages for its artists (Guitar.com, Premier Guitar, Guitar World, MusicRadar,
+Attack, MusicTech), drop artists with fewer than two pieces named, and compare with artists of the same years where you can
+(1990s shoegaze against today's rigs made every rack unit look special). A script may find candidates but not entries: in the
+December 2026 pilot about a quarter of its matches were wrong (sidebar links, someone else's guitar), so read every one. New Post-Punk's comparison
+side was counted by script and not read; shoegaze's was. Equipboard refuses automated visits; do not work around that.
 
 For a batch of several genres, write one additions JSON (see the header comment in
 `scripts/merge-additions.mjs` for the shape) and run `node scripts/merge-additions.mjs file.json`.
@@ -255,8 +268,8 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   Predecessors row is the strongest link, which is not always the trunk: the trunk prefers an `origin` link, then one
   from the genre's own family (Synthwave lists Synth Pop, 85%, first; its trunk comes from Italo Disco).
 - Gear is a third kind of selection beside a genre and a link (`gearId`; `panelOpen` is true for any of the three). It
-  is found by search or from the Key Gear chips in a genre's panel, which are grouped by kind (`GEAR_KINDS`) once there
-  are more than six. A search for a kind ("amps", "fx", "rack": `KIND_WORDS` holds the everyday words) lists all of it. Its genres are lit and framed, and no line is lit:
+  is found by search or from the chips in a genre's panel: Key Gear, grouped by kind (`GEAR_KINDS`) once there are more
+  than six, and Often Used by Its Artists, each with its count. A piece's page keeps the two apart as well, and lights both on the map. A search for a kind ("amps", "fx", "rack": `KIND_WORDS` holds the everyday words) lists all of it. Its genres are lit and framed, and no line is lit:
   the genres share a tool, not a lineage. Some gear reaches from the first row to the last, so its frame may go as far
   out as the whole-map fit (0.085 on a phone, 0.105 wider), and lit names are drawn at the landmarks' size (`.gx-gear`).
   On a tablet held upright the open legend is folded, for there is no room between it and the panel. A phone held
