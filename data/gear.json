@@ -2190,7 +2190,7 @@
     "aka": "tic-tac bass · six-string bass · Fender VI",
     "kind": "Guitar",
     "when": "1956 on (electric)",
-    "def": "Guitars with a longer scale than standard, built to be tuned lower. The Fender Bass VI goes a full octave down: strictly a six-string bass, but often counted among the baritones.",
+    "def": "Guitars with a longer scale than standard, built to be tuned lower. The Fender Bass VI goes a full octave down: strictly a six-string bass, but sometimes counted among the baritones.",
     "sources": [
       {
         "t": "Wikipedia: Baritone guitar",
@@ -2235,7 +2235,7 @@
     "used": [
       {
         "id": "newpostpunk",
-        "elsewhere": 22,
+        "elsewhere": 20,
         "by": [
           {
             "a": "IDLES",
