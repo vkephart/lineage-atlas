@@ -341,6 +341,17 @@
             "q": "it was widely used in the emerging disco genre by artists including ABBA and Giorgio Moroder"
           }
         ]
+      },
+      {
+        "id": "synthpop",
+        "note": "Gary Numan came across one in a studio while making a punk album. The sound he found on it opens \"Are 'Friends' Electric?\"",
+        "sources": [
+          {
+            "t": "MusicTech: the 10 synths that made synth pop",
+            "u": "https://musictech.com/guides/essential-guide/the-10-synths-that-made-synth-pop-and-2-samplers/",
+            "q": "Gary Numan stumbled across one in a studio while he was recording a punk album, played a note which happened to be a sound that opened Are Friends Electric? and synth pop was born"
+          }
+        ]
       }
     ]
   },
@@ -545,6 +556,22 @@
             "t": "Wikipedia: Mellotron",
             "u": "https://en.wikipedia.org/wiki/Mellotron",
             "q": "the Mellotron became common in progressive rock, used by groups such as King Crimson, Yes, and Genesis"
+          }
+        ]
+      },
+      {
+        "id": "britpop",
+        "note": "The movement's fixation on the 1960s brought it back onto records. Cast and Kula Shaker are known for theirs.",
+        "sources": [
+          {
+            "t": "Planet Mellotron: Britpop",
+            "u": "https://www.planetmellotron.com/britpop.htm",
+            "q": "A side-effect of the movement's '60s fixation was the slow but steady appearance in album credits of 'Mellotron played by...'."
+          },
+          {
+            "t": "Sound on Sound: John Leckie",
+            "u": "https://www.soundonsound.com/people/john-leckie-true-brit",
+            "q": "Both Cast and Kula Shaker are known for their use of Leslies and Mellotrons, and that comes from me."
           }
         ]
       }
@@ -915,7 +942,7 @@
   {
     "id": "spaceecho",
     "name": "Roland Space Echo",
-    "aka": "tape echo · tape delay · RE-201",
+    "aka": "tape echo · tape delay · RE-201 · RE-301 · Chorus Echo",
     "kind": "Effect",
     "when": "1974",
     "def": "A tape delay sturdy enough to take on the road: a running loop of tape repeats whatever is played into it.",
@@ -964,6 +991,68 @@
             "q": "Radiohead and Portishead used the Space Echo's tape speed controls to create pitch-shifting effects"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "synthpop",
+        "by": [
+          {
+            "a": "John Foxx",
+            "t": "Sound on Sound: John Foxx",
+            "u": "https://www.soundonsound.com/people/generations-part1-john-foxx",
+            "q": "I sequenced the end of 'A New Kind Of Man' by overlapping the repeated ARP theme, using a Space Echo on its very long internal delay."
+          },
+          {
+            "a": "Eurythmics",
+            "t": "One Two Testing, Feb 1984 (mu:zines): Eurythmics",
+            "u": "https://www.muzines.co.uk/articles/touch-sensitivity/6443",
+            "q": "a Space Echo, an Oberheim DMX drum computer, a Roland SH09 synthesiser and a CSQ100 sequencer, and an Ibanez multi-effects rack"
+          },
+          {
+            "a": "Yello",
+            "t": "International Musician, Oct 1986 (mu:zines): Yello",
+            "u": "https://www.muzines.co.uk/articles/shades-of-yello/11153",
+            "q": "a Roland space echo dating back to the band's earliest days"
+          }
+        ],
+        "elsewhere": 1
+      },
+      {
+        "id": "newwave",
+        "by": [
+          {
+            "a": "The Police",
+            "t": "Guitar Player: The Police and the Space Echo",
+            "u": "https://www.guitarplayer.com/music/the-police-made-an-impulse-buy-that-shaped-their-sonic-identity-says-stewart-copeland-we-got-everything-in-triplicate",
+            "q": "Roland RE-301 Space Echo tape delays became a familiar sight in photographs of the band onstage and in the studio"
+          },
+          {
+            "a": "Blondie",
+            "t": "Guitar Player: Chris Stein of Blondie",
+            "u": "https://www.guitarplayer.com/players/chris-stein-my-career-in-five-songs",
+            "q": "I'm doing those whooshing sounds on my guitar - that's me going through a [Roland] Space Echo."
+          },
+          {
+            "a": "Talking Heads",
+            "t": "Mixdown: Talking Heads' Speaking in Tongues",
+            "u": "https://mixdownmag.com.au/features/rig-rundown-talking-heads-speaking-in-tongues/",
+            "q": "Byrne often got the band's live sound technician to run a Roland RE-501 Chorus Echo"
+          },
+          {
+            "a": "XTC",
+            "t": "One Two Testing, Nov 1984 (mu:zines): XTC",
+            "u": "https://www.muzines.co.uk/articles/xtc/8564",
+            "q": "very whistly, and that was put into a Chorus Echo"
+          },
+          {
+            "a": "A Flock of Seagulls",
+            "t": "Wikipedia: Paul Reynolds (musician)",
+            "u": "https://en.wikipedia.org/wiki/Paul_Reynolds_(musician)",
+            "q": "the Roland RE-501 Chorus Echo and Roland Chorus Echo SRE-555 that were used on the band's first three albums"
+          }
+        ],
+        "elsewhere": 5
       }
     ]
   },
@@ -1409,6 +1498,56 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "gothrock",
+        "by": [
+          {
+            "a": "Siouxsie and the Banshees",
+            "t": "Making Music, May 1986 (mu:zines): Siouxsie and the Banshees",
+            "u": "https://www.muzines.co.uk/articles/banshee-banter/4833",
+            "q": "Ovation 'Glen Cambell' 12 string acoustic"
+          },
+          {
+            "a": "The Cure",
+            "t": "Making Music, August 1987 (mu:zines): The Cure",
+            "u": "https://www.muzines.co.uk/articles/miracle-cure/13133",
+            "q": "like a 12-string Ovation, or a Fender Electric XII, and then there's a Fender six-string bass"
+          },
+          {
+            "a": "The Sisters of Mercy",
+            "t": "International Musician, July 1985 (mu:zines): The Sisters of Mercy",
+            "u": "https://www.muzines.co.uk/articles/sister-wayne/12559",
+            "q": "I've got an Aria 12-string electric which I picked up real cheap, for around £250."
+          },
+          {
+            "a": "The Cult",
+            "t": "Guitar World: Billy Duffy on Love",
+            "u": "https://www.guitarworld.com/artists/guitarists/the-cult-billy-duffy-love",
+            "q": "Teardrop 12-string that you can see in the Revolution music video"
+          },
+          {
+            "a": "All About Eve",
+            "t": "Phaze 1, November 1988 (mu:zines): All About Eve",
+            "u": "https://www.muzines.co.uk/articles/read-all-about-it/10858",
+            "q": "An Ovation 12-string, I think that's a Custom Balladeer"
+          },
+          {
+            "a": "The Mission",
+            "t": "Australian Guitar, 2005: Back to the Batcave",
+            "u": "https://jennyvalentish.com/?p=1570",
+            "q": "I was using Gretsches, Starcasters, Les Pauls, 12-string acoustics, and of course my old Vox Teardrop and White Falcon"
+          },
+          {
+            "a": "Rosetta Stone",
+            "t": "Kitmonsters: Terminal Gods",
+            "u": "https://kitmonsters.com/bands/t/terminal-gods",
+            "q": "He used this ultra wet 12 string sound that provided my starting point sound wise"
+          }
+        ],
+        "elsewhere": 9
+      }
     ]
   },
   {
@@ -1844,6 +1983,30 @@
             "q": "recently bought a new classic player Jazzmaster"
           }
         ]
+      },
+      {
+        "id": "janglepop",
+        "by": [
+          {
+            "a": "Orange Juice",
+            "t": "One Two Testing, Oct 1984 (mu:zines): Orange Juice",
+            "u": "https://www.muzines.co.uk/articles/oranges-ripened-in-the-topical-sun/8523",
+            "q": "the blue Jazzmaster, as featured in the nice photographs by Mr Sheehan"
+          },
+          {
+            "a": "The Church",
+            "t": "Musician, Sep 1990: The Church",
+            "u": "https://shadowcabi.net/archives/cuttings1990/OSC/OLDSC9009_sid.html",
+            "q": "Peter Koppes plays three Fender guitars onstage: a Jazzmaster, Telecaster and Stratocaster."
+          },
+          {
+            "a": "The Dream Syndicate",
+            "t": "My Rare Guitars: The Dream Syndicate",
+            "u": "https://www.myrareguitars.com/?p=245",
+            "q": "rarely has the plinky bell-like ring of a Jazzmaster been better used in rock than by Wynn on this record"
+          }
+        ],
+        "elsewhere": 1
       }
     ]
   },
@@ -2032,7 +2195,24 @@
         "q": "The 330 entered the Rickenbacker product line in 1958"
       }
     ],
-    "genres": [],
+    "genres": [
+      {
+        "id": "janglepop",
+        "note": "Jangle pop groups of the 1980s turned to it for its chime. Johnny Marr of The Smiths and Peter Buck of R.E.M. both commonly played one.",
+        "sources": [
+          {
+            "t": "Wikipedia: Rickenbacker",
+            "u": "https://en.wikipedia.org/wiki/Rickenbacker",
+            "q": "Rickenbacker guitars experienced a renaissance as new wave and jangle pop groups turned to them for their distinctive chime"
+          },
+          {
+            "t": "Russo Music: Flying Solo with Jangle Pop",
+            "u": "https://www.russomusic.com/blogs/insights/flying-solo-with-jangle-pop-1",
+            "q": "Guitarists Johnny Marr and Peter Buck commonly utilized semi-hollow Rickenbacker guitars and amplifiers like the Vox AC30 and Roland JC-120 to produce distinctly clean and resonant electric guitar tones."
+          }
+        ]
+      }
+    ],
     "used": [
       {
         "id": "shoegaze",
@@ -2153,6 +2333,62 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "britpop",
+        "by": [
+          {
+            "a": "Oasis",
+            "t": "Mixdown: Noel Gallagher, the Oasis years",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-noel-gallagher-the-oasis-years/",
+            "q": "Gallagher’s use of hollow body guitars was a big part of Oasis’s noisy, feedback-laden sound"
+          },
+          {
+            "a": "Suede",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson ES-355, Gibson Les Paul, Vox AC30, Boss DS-2 Turbo distortion"
+          },
+          {
+            "a": "The Bluetones",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Rickenbacker 360/360-12s, Gibson ES-335, Gretsch Duo Jet, Marshall half-stacks, Vox AC 30"
+          },
+          {
+            "a": "The Verve",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Alesis Quadraverb, Watkins Copicat Gibson ES-335, Gibson Les Paul, 1979 Fender Strat, JCM 800, Mesa/Boogie Mark III"
+          },
+          {
+            "a": "Ocean Colour Scene",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson Les Paul Custom, Gibson SG Standard, Gibson ES-335, Fender Twin Reverb, Blackstar Artisan 30"
+          },
+          {
+            "a": "Cast",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson Les Paul, Gibson ES-335, Fender Telecaster, numerous effects (delays, loopers, wah, distortions), Hiwatt and Vox amps"
+          },
+          {
+            "a": "Longpigs",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Fender Telecaster, Gretsch Country Gent"
+          },
+          {
+            "a": "Kula Shaker",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Fender 1970s Stratocaster, Squier Venus XII, Rickenbacker 360, Fender Twin Reverb, Crybaby wah, Boss ME-8"
+          }
+        ],
+        "elsewhere": 11
+      }
     ]
   },
   {
@@ -2216,6 +2452,72 @@
           }
         ],
         "elsewhere": 3
+      },
+      {
+        "id": "britpop",
+        "by": [
+          {
+            "a": "Blur",
+            "t": "Guitar.com rig diagram: Graham Coxon, 1993",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-graham-coxon-blur-1993/",
+            "pic": "Gibson Les Paul Custom reissue"
+          },
+          {
+            "a": "Oasis",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson Les Paul, Gibson ES-335, Epiphone Sheraton, Fender Telecaster, Ibanez Tubescreamer"
+          },
+          {
+            "a": "Suede",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson ES-355, Gibson Les Paul, Vox AC30, Boss DS-2 Turbo distortion"
+          },
+          {
+            "a": "Ocean Colour Scene",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson Les Paul Custom, Gibson SG Standard, Gibson ES-335, Fender Twin Reverb, Blackstar Artisan 30"
+          },
+          {
+            "a": "Manic Street Preachers",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson Les Pauls, Marshall JCM900"
+          },
+          {
+            "a": "Ash",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gretsch Silver Jet, Gibson Les Pauls, Gibson Flying V, Jim Dunlop Crybaby Wah"
+          },
+          {
+            "a": "The Verve",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Alesis Quadraverb, Watkins Copicat Gibson ES-335, Gibson Les Paul, 1979 Fender Strat, JCM 800, Mesa/Boogie Mark III"
+          },
+          {
+            "a": "Cast",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Gibson Les Paul, Gibson ES-335, Fender Telecaster, numerous effects (delays, loopers, wah, distortions), Hiwatt and Vox amps"
+          },
+          {
+            "a": "The Charlatans",
+            "t": "MusicRadar: 20 Britpop guitar gods",
+            "u": "https://www.musicradar.com/news/guitars/20-britpop-guitar-gods-621043",
+            "q": "Trademark gear: Les Paul Custom, Gretsch Duo Jet, Gibson SG (for slide), Gibson J-200, Vox AC 30"
+          },
+          {
+            "a": "Mansun",
+            "t": "MusicRadar: Paul Draper of Mansun",
+            "u": "https://www.musicradar.com/news/10-questions-for-paul-draper-being-in-an-indie-band-i-hid-that-i-could-play-guitar-solos",
+            "q": "a black Les Paul Standard - I used it right through my days in Mansun"
+          }
+        ],
+        "elsewhere": 9
       }
     ]
   },
@@ -2734,6 +3036,22 @@
             "q": "with the amp just used to make the sound louder"
           }
         ]
+      },
+      {
+        "id": "thrash",
+        "note": "The JCM800 gave Slayer the tone of \"Reign in Blood\". It was also the classic sound of Exodus and many other 1980s metal bands.",
+        "sources": [
+          {
+            "t": "MusicStrive: Gary Holt of Exodus",
+            "u": "https://musicstrive.com/gary-holt-guitar-tone",
+            "q": "The classic Exodus tone, however, as with so many of Gary Holt’s 80s metal contemporaries, was a Marshall JCM800."
+          },
+          {
+            "t": "Mixdown: Slayer's Reign in Blood",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-slayers-reign-in-blood/",
+            "q": "Both Hanneman and King used identical Marshall JCM800 2203 heads to achieve the gnarly thrash tone heard across Reign In Blood"
+          }
+        ]
       }
     ]
   },
@@ -2859,6 +3177,22 @@
             "q": "It also became popular to use for clean tones in heavy metal"
           }
         ]
+      },
+      {
+        "id": "janglepop",
+        "note": "One of the amplifiers behind the style's clean, resonant guitar. Johnny Marr used one in The Smiths, alongside a Fender Twin Reverb.",
+        "sources": [
+          {
+            "t": "Russo Music: Flying Solo with Jangle Pop",
+            "u": "https://www.russomusic.com/blogs/insights/flying-solo-with-jangle-pop-1",
+            "q": "Guitarists Johnny Marr and Peter Buck commonly utilized semi-hollow Rickenbacker guitars and amplifiers like the Vox AC30 and Roland JC-120 to produce distinctly clean and resonant electric guitar tones."
+          },
+          {
+            "t": "Mixdown: The Smiths rig rundown",
+            "u": "https://mixdownmag.com.au/features/rig-rundown-the-smiths-morrisey-johnny-marr/",
+            "q": "playing his Rickenbacker into a blend of two amplifiers; the Roland JC120 and the Fender Twin Reverb"
+          }
+        ]
       }
     ],
     "used": [
@@ -2924,6 +3258,42 @@
             "t": "MusicRadar: Jack Tatum interview",
             "u": "https://www.musicradar.com/news/wild-nothings-jack-tatum-ive-never-really-understood-the-argument-against-doing-something-that-has-been-done-before-well",
             "q": "a clean Fender Tele or Strat through a Twin or a [Roland] JC-120"
+          }
+        ],
+        "elsewhere": 6
+      },
+      {
+        "id": "gothrock",
+        "by": [
+          {
+            "a": "Siouxsie and the Banshees",
+            "t": "Making Music, May 1986 (mu:zines): Siouxsie and the Banshees",
+            "u": "https://www.muzines.co.uk/articles/banshee-banter/4833",
+            "q": "Roland JC120 with ATC speakers x2"
+          },
+          {
+            "a": "The Cure",
+            "t": "Making Music, August 1987 (mu:zines): The Cure",
+            "u": "https://www.muzines.co.uk/articles/miracle-cure/13133",
+            "q": "We always used to use Roland JCs in the group, but they didn't throw enough"
+          },
+          {
+            "a": "The Sisters of Mercy",
+            "t": "International Musician, July 1985 (mu:zines): The Sisters of Mercy",
+            "u": "https://www.muzines.co.uk/articles/sister-wayne/12559",
+            "q": "a Roland Jazz Chorus 120 and a Marshall top and 4x12 cabinet"
+          },
+          {
+            "a": "The Cult",
+            "t": "International Musician, September 1986 (mu:zines): The Cult",
+            "u": "https://www.muzines.co.uk/articles/the-cultural-revolution/11111",
+            "q": "I use a Roland JC120 as the backbone of the sound"
+          },
+          {
+            "a": "All About Eve",
+            "t": "Phaze 1, November 1988 (mu:zines): All About Eve",
+            "u": "https://www.muzines.co.uk/articles/read-all-about-it/10858",
+            "q": "The amps are two Roland JC120s, which I fitted with ElectroVoice speakers."
           }
         ],
         "elsewhere": 6
@@ -3436,6 +3806,17 @@
             "q": "the use of effects such as filters, phasing, and flanging was common in the genre"
           }
         ]
+      },
+      {
+        "id": "gothrock",
+        "note": "One of the staple goth effects, with chorus and distortion, as in The Mission.",
+        "sources": [
+          {
+            "t": "Australian Guitar, 2005: Back to the Batcave",
+            "u": "https://jennyvalentish.com/?p=1570",
+            "q": "Wayne and lead guitarist Simon Hinkler were using the staple goth effects phaser, chorus and distortion for a grand, doomy effect."
+          }
+        ]
       }
     ]
   },
@@ -3500,6 +3881,17 @@
             "t": "Guitar.com: The genius of Real Life by Magazine",
             "u": "https://guitar.com/features/opinion-analysis/the-genius-of-real-life-magazine/",
             "q": "his MXR flanger, the cornerstone of his sound"
+          }
+        ]
+      },
+      {
+        "id": "gothrock",
+        "note": "John McGeoch of Siouxsie and the Banshees set the tone for goth guitar with an MXR flanger and an analog delay.",
+        "sources": [
+          {
+            "t": "Australian Guitar, 2005: Back to the Batcave",
+            "u": "https://jennyvalentish.com/?p=1570",
+            "q": "Armed with a Yamaha SG1000, an MXR flanger and a Yamaha El005 Analog Delay, McGeoch set the tone for goth soundscaping."
           }
         ]
       }
@@ -3614,6 +4006,22 @@
             "t": "Wikipedia: Grunge",
             "u": "https://en.wikipedia.org/wiki/Grunge",
             "q": "the Small Clone chorus effect, used by Kurt Cobain on \"Come As You Are\""
+          }
+        ]
+      },
+      {
+        "id": "gothrock",
+        "note": "One of the staple goth effects, with phaser and distortion, as in The Mission.",
+        "sources": [
+          {
+            "t": "Australian Guitar, 2005: Back to the Batcave",
+            "u": "https://jennyvalentish.com/?p=1570",
+            "q": "Wayne and lead guitarist Simon Hinkler were using the staple goth effects phaser, chorus and distortion for a grand, doomy effect."
+          },
+          {
+            "t": "Guitar World: best chorus pedals",
+            "u": "https://www.guitarworld.com/features/best-chorus-pedals",
+            "q": "It's an essential effect for psych bands, goth, and new wave"
           }
         ]
       }
@@ -4749,6 +5157,22 @@
             "q": "At the time the genre arose, style-defining synthesizers included Korg MS-20, Roland SH-101, ARP Odyssey, Emulator II"
           }
         ]
+      },
+      {
+        "id": "synthpop",
+        "note": "Billy Currie played it on records by Ultravox, Visage and Gary Numan. MusicRadar counts it among the five synthesizers that gave us synth-pop.",
+        "sources": [
+          {
+            "t": "MusicRadar: the 5 synths that gave us synth-pop",
+            "u": "https://www.musicradar.com/news/the-5-synths-that-gave-us-synth-pop",
+            "q": "Really, the Odyssey wins a place in this list of top pop synths because of one man: Billy Currie."
+          },
+          {
+            "t": "MusicRadar: the 5 synths that gave us synth-pop",
+            "u": "https://www.musicradar.com/news/the-5-synths-that-gave-us-synth-pop",
+            "q": "Currie ended up playing it on iconic tracks by Visage, Numan and the second version of Ultravox."
+          }
+        ]
       }
     ]
   },
@@ -5308,6 +5732,44 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "synthpop",
+        "by": [
+          {
+            "a": "OMD",
+            "t": "One Two Testing, Jul 1985 (mu:zines): OMD",
+            "u": "https://www.muzines.co.uk/articles/omd-crushed/11811",
+            "q": "after five or six years having to stay in time with a CR78, Malcolm finds the Fairlight's click bliss to stay in with"
+          },
+          {
+            "a": "Ultravox",
+            "t": "Electronics & Music Maker, Apr 1981 (mu:zines): Ultravox",
+            "u": "https://www.muzines.co.uk/articles/ultravox/2609",
+            "q": "Above the TR77 is the Roland CR78 drum unit."
+          },
+          {
+            "a": "Gary Numan",
+            "t": "MusicRadar: Gary Numan's career in gear",
+            "u": "https://www.musicradar.com/news/gary-numan-synths-gear",
+            "q": "We already had a Roland CR-78, so I was used to the concept of drum machines, but the Linn LM-1 was so much more controllable"
+          },
+          {
+            "a": "John Foxx",
+            "t": "Sound on Sound: John Foxx",
+            "u": "https://www.soundonsound.com/people/generations-part1-john-foxx",
+            "q": "that little bastard wonder the [Roland] CR78"
+          },
+          {
+            "a": "Howard Jones",
+            "t": "One Two Testing, Apr 1984 (mu:zines): Howard Jones",
+            "u": "https://www.muzines.co.uk/articles/alias-synth-and-jones/6499",
+            "q": "Well, then I got a Roland CR78, but I quickly realised that the 808 was better, and got one."
+          }
+        ],
+        "elsewhere": 1
+      }
     ]
   },
   {
@@ -5351,6 +5813,30 @@
             "t": "Mixdown: The Sisters of Mercy gear rundown",
             "u": "https://mixdownmag.com.au/features/gear-rundown-the-sisters-of-mercy/",
             "q": "Boss's DR55 \"Doktor Rhythm\", from which Doktor Avalanche got its name"
+          }
+        ],
+        "elsewhere": 0
+      },
+      {
+        "id": "synthpop",
+        "by": [
+          {
+            "a": "Soft Cell",
+            "t": "MusicRadar: Dave Ball of Soft Cell",
+            "u": "https://www.musicradar.com/news/soft-cells-dave-ball-to-my-mind-kraftwerk-are-as-influential-as-the-beatles",
+            "q": "a Melos Echo Chamber, a Boss Dr. Rhythm and the best bit of kit"
+          },
+          {
+            "a": "Heaven 17",
+            "t": "One Two Testing, Nov 1982 (mu:zines): Heaven 17",
+            "u": "https://www.muzines.co.uk/articles/penthouse-and-statement/4588",
+            "q": "triggering the System 100 from the Accent on a Boss Doctor Rhythm for compositional ideas and counter-rhythms"
+          },
+          {
+            "a": "Depeche Mode",
+            "t": "Sound on Sound: Vince Clarke",
+            "u": "https://www.soundonsound.com/people/vince-clarke-electronic-music-pioneer",
+            "q": "To start off with, we had a Roland Dr Rhythm."
           }
         ],
         "elsewhere": 0
@@ -6107,6 +6593,405 @@
             "q": "Popular tools include trackers such as Jeskola Buzz and Renoise"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "microcomposer",
+    "name": "Roland MicroComposer",
+    "aka": "MC-4 · MC-8 · sequencer",
+    "kind": "Studio gear",
+    "when": "1977 (MC-8) · 1981 (MC-4)",
+    "def": "Among the first sequencers built around a microprocessor. Notes were typed in as numbers on a keypad, and the box then played the synthesizers wired to it.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland MC-4 Microcomposer",
+        "u": "https://en.wikipedia.org/wiki/Roland_MC-4_Microcomposer",
+        "q": "It was released in 1981 with a list price of US$3,295"
+      },
+      {
+        "t": "Wikipedia: Roland MC-8 Microcomposer",
+        "u": "https://en.wikipedia.org/wiki/Roland_MC-8_Microcomposer",
+        "q": "It was one of the earliest stand-alone microprocessor-driven CV/Gate music sequencers"
+      }
+    ],
+    "genres": [
+      {
+        "id": "synthpop",
+        "note": "The MC-8 left its mark on the pop of the early 1980s. The Human League's \"Dare\" and Landscape's \"From the Tea Rooms of Mars\" are classic examples.",
+        "sources": [
+          {
+            "t": "Sound on Sound: Roland MC8",
+            "u": "https://www.soundonsound.com/reviews/roland-mc8",
+            "q": "left its stamp on some of the seminal pop of the 1980s"
+          },
+          {
+            "t": "Sound on Sound: Roland MC8",
+            "u": "https://www.soundonsound.com/reviews/roland-mc8",
+            "q": "For classic examples of outstanding MC8 programming, just listen to early 1980s albums by electronic bands such as Kraftwerk (The Man Machine), Human League (Dare), and Landscape"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "system100",
+    "name": "Roland System 100, 100M and 700",
+    "aka": "System-100 · System-100M · System-700 · modular synthesizer",
+    "kind": "Synthesizer",
+    "when": "1975 on (System 100)",
+    "def": "Analog synthesizers built from separate units joined by patch cables. The System 100 came partly wired; the System 100M and the large System 700 are fully modular.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland System 100",
+        "u": "https://en.wikipedia.org/wiki/Roland_System_100",
+        "q": "released in 1975 and manufactured until 1979"
+      },
+      {
+        "t": "Wikipedia: Roland System 100",
+        "u": "https://en.wikipedia.org/wiki/Roland_System_100",
+        "q": "While the System 100 was not fully modular, unlike the later Roland System-100M and the Roland System 700"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "synthpop",
+        "by": [
+          {
+            "a": "The Human League",
+            "t": "Electronics & Music Maker, Feb 1983 (mu:zines): The Human League",
+            "u": "https://www.muzines.co.uk/articles/the-human-league/5876",
+            "q": "we like to give everything a try and used the Wave and System 700 quite a lot on 'Dare'"
+          },
+          {
+            "a": "Heaven 17",
+            "t": "One Two Testing, Nov 1982 (mu:zines): Heaven 17",
+            "u": "https://www.muzines.co.uk/articles/penthouse-and-statement/4588",
+            "q": "Certainly the System 100 that Martyn uses has been totally exploited and abused"
+          },
+          {
+            "a": "Vince Clarke (Yazoo, Erasure)",
+            "t": "Sound on Sound: Vince Clarke",
+            "u": "https://www.soundonsound.com/people/vince-clarke-electronic-music-pioneer",
+            "q": "The Roland System 100M was Vince's first fully modular synth."
+          },
+          {
+            "a": "Duran Duran",
+            "t": "MusicRadar: Nick Rhodes of Duran Duran",
+            "u": "https://www.musicradar.com/news/duran-durans-nick-rhodes-receives-rolands-lifetime-achievement-award-the-jupiter-8-is-like-my-les-paul-or-stratocaster",
+            "q": "I started out in 1980 with a Roland System-100, then I graduated to a Jupiter-4, and shortly after to a Jupiter-8."
+          }
+        ],
+        "elsewhere": 0
+      }
+    ]
+  },
+  {
+    "id": "jupiter4",
+    "name": "Roland Jupiter-4 and Promars",
+    "aka": "JP-4 · Promars",
+    "kind": "Synthesizer",
+    "when": "1978",
+    "def": "Roland's first self-contained synthesizer that could play chords, with four voices. The Promars of 1979 is often considered its one-note version.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland Jupiter-4",
+        "u": "https://en.wikipedia.org/wiki/Roland_Jupiter-4",
+        "q": "It was notable as the company's first self-contained polyphonic synthesizer"
+      },
+      {
+        "t": "Wikipedia: Roland Jupiter-4",
+        "u": "https://en.wikipedia.org/wiki/Roland_Jupiter-4",
+        "q": "which is often considered a monophonic version of the Jupiter-4"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "synthpop",
+        "by": [
+          {
+            "a": "The Human League",
+            "t": "Electronics & Music Maker, Apr 1982 (mu:zines): The Human League",
+            "u": "https://www.muzines.co.uk/articles/human-league-in-the-studio/4246",
+            "q": "INSTRUMENTS USED: ROLAND MC8, SYSTEM 700, JP4, KORG 770, DELTA"
+          },
+          {
+            "a": "Heaven 17",
+            "t": "Electronics & Music Maker, Mar 1982 (mu:zines): Heaven 17",
+            "u": "https://www.muzines.co.uk/articles/fact-file/4218",
+            "q": "We bought a JP4 a few years ago and it's served me well."
+          },
+          {
+            "a": "Depeche Mode",
+            "t": "Electronics & Music Maker, May 1982 (mu:zines): Depeche Mode",
+            "u": "https://www.muzines.co.uk/articles/depeche-mode/4282",
+            "q": "Alan (Wilder, who has joined the band recently) uses a Roland Promars"
+          },
+          {
+            "a": "Duran Duran",
+            "t": "MusicRadar: Nick Rhodes of Duran Duran",
+            "u": "https://www.musicradar.com/news/duran-durans-nick-rhodes-receives-rolands-lifetime-achievement-award-the-jupiter-8-is-like-my-les-paul-or-stratocaster",
+            "q": "I started out in 1980 with a Roland System-100, then I graduated to a Jupiter-4, and shortly after to a Jupiter-8."
+          }
+        ],
+        "elsewhere": 1
+      }
+    ]
+  },
+  {
+    "id": "umi",
+    "name": "UMI sequencer",
+    "aka": "UMI-2B · BBC Micro · MIDI sequencer",
+    "kind": "Software",
+    "when": "1980s",
+    "def": "A MIDI sequencer for the BBC Micro, a British home computer. The UMI-2B version recorded 16 tracks.",
+    "sources": [
+      {
+        "t": "Sound on Sound, Nov 1985: UMI-2B",
+        "u": "https://www.soundonsound.com/reviews/umi-2b-midi-sequencer",
+        "q": "MIDI sequencer runs on the BBC B micro and is gaining rapid acceptance amongst professional users for its versatility"
+      },
+      {
+        "t": "Sound on Sound, Nov 1985: UMI-2B",
+        "u": "https://www.soundonsound.com/reviews/umi-2b-midi-sequencer",
+        "q": "All of the 16 tracks can be assigned any of the 16 MIDI channels"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "synthpop",
+        "by": [
+          {
+            "a": "Vince Clarke (Yazoo, Erasure)",
+            "t": "Making Music, May 1986 (mu:zines): Vince Clarke",
+            "u": "https://www.muzines.co.uk/articles/clarke-techniques/4841",
+            "q": "all driven by a BBC computer using the almost universally praised UMI-2B MIDI sequencer"
+          },
+          {
+            "a": "Depeche Mode",
+            "t": "One Two Testing, Oct 1985 (mu:zines): Depeche Mode",
+            "u": "https://www.muzines.co.uk/articles/recording-mode/11894",
+            "q": "For 'It's Called A Heart', however, they used the UMI system with the BBC micro for the first time."
+          },
+          {
+            "a": "Blancmange",
+            "t": "One Two Testing, Nov 1985 (mu:zines): Blancmange",
+            "u": "https://www.muzines.co.uk/articles/blancmange/11927",
+            "q": "We've just got these UMI things. Having them makes life so much simpler, both writing and recording."
+          },
+          {
+            "a": "John Foxx",
+            "t": "Sound on Sound: John Foxx",
+            "u": "https://www.soundonsound.com/people/generations-part1-john-foxx",
+            "q": "Then a BBC [Micro] UMI. I used that to record some very early tracks on what became Cathedral Oceans."
+          }
+        ],
+        "elsewhere": 2
+      }
+    ]
+  },
+  {
+    "id": "movement",
+    "name": "Movement Drum Computer",
+    "aka": "MCS Percussion Computer",
+    "kind": "Drum machine",
+    "when": "1981",
+    "def": "A rare British drum machine that looks like a computer, with a screen showing its patterns. It mixes synthesized drums with short digital samples.",
+    "sources": [
+      {
+        "t": "Wikipedia: Movement Systems Drum Computer",
+        "u": "https://en.wikipedia.org/wiki/Movement_Systems_Drum_Computer",
+        "q": "is a British-made drum machine produced approximately between 1981 (MKI) and 1983 (MKII)"
+      },
+      {
+        "t": "Wikipedia: Movement Systems Drum Computer",
+        "u": "https://en.wikipedia.org/wiki/Movement_Systems_Drum_Computer",
+        "q": "its ability to display drum notes and sequencing graphically"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "synthpop",
+        "by": [
+          {
+            "a": "Thompson Twins",
+            "t": "One Two Testing, Jan 1984 (mu:zines): Thompson Twins",
+            "u": "https://www.muzines.co.uk/articles/a3/6418",
+            "q": "Electronic drum sounds come from the innards of their Movement Drum Computer, triggered live by a Simmons kit"
+          },
+          {
+            "a": "Eurythmics",
+            "t": "One Two Testing, Feb 1984 (mu:zines): Eurythmics",
+            "u": "https://www.muzines.co.uk/articles/touch-sensitivity/6443",
+            "q": "On 'Paint A Rumour' I wanted to fire the bass drum of the Movement from the Drumatix"
+          },
+          {
+            "a": "Tears for Fears",
+            "t": "One Two Testing, Oct 1984 (mu:zines): Tears for Fears",
+            "u": "https://www.muzines.co.uk/articles/tracks-of-our-tears/8538",
+            "q": "We've got a Movement drum machine, too"
+          },
+          {
+            "a": "Kajagoogoo",
+            "t": "One Two Testing, Nov 1983 (mu:zines): Kajagoogoo",
+            "u": "https://www.muzines.co.uk/articles/kaja-whos-who/4741",
+            "q": "The Movement combines \"real\" drum sounds encoded on cards (which Jez triggers from hexagonal Simmons pads)"
+          }
+        ],
+        "elsewhere": 2
+      }
+    ]
+  },
+  {
+    "id": "arp2600",
+    "name": "ARP 2600",
+    "kind": "Synthesizer",
+    "when": "1971",
+    "def": "An analog synthesizer whose parts are already wired together inside, though patch cords can change the connections.",
+    "sources": [
+      {
+        "t": "Wikipedia: ARP 2600",
+        "u": "https://en.wikipedia.org/wiki/ARP_2600",
+        "q": "is an analog synthesizer first produced by ARP Instruments from 1971 to 1981"
+      },
+      {
+        "t": "Wikipedia: ARP 2600",
+        "u": "https://en.wikipedia.org/wiki/ARP_2600",
+        "q": "internally prewired with connections that can be altered with patch cords"
+      }
+    ],
+    "genres": [
+      {
+        "id": "synthpop",
+        "note": "Many of the sounds on Depeche Mode's early albums came from it, above all the drums and percussion.",
+        "sources": [
+          {
+            "t": "MusicRadar: the 5 synths that gave us synth-pop",
+            "u": "https://www.musicradar.com/news/the-5-synths-that-gave-us-synth-pop",
+            "q": "Depeche Mode famously used the 2600 on their early albums"
+          },
+          {
+            "t": "MusicRadar: the 5 synths that gave us synth-pop",
+            "u": "https://www.musicradar.com/news/the-5-synths-that-gave-us-synth-pop",
+            "q": "[The 2600] was important because we created a lot of the sounds on it, especially the drum sounds and the percussion sounds and the ARP did that really well."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emg",
+    "name": "EMG active pickups",
+    "aka": "EMG 81 · active humbucker",
+    "kind": "Guitar",
+    "when": "1970s on",
+    "def": "Guitar pickups with a small preamplifier on board. Their high output and low noise make it easy to drive an amplifier into distortion.",
+    "sources": [
+      {
+        "t": "Wikipedia: EMG, Inc.",
+        "u": "https://en.wikipedia.org/wiki/EMG,_Inc.",
+        "q": "tend to have much higher output than passive pickups of similar design"
+      },
+      {
+        "t": "Wikipedia: EMG, Inc.",
+        "u": "https://en.wikipedia.org/wiki/EMG,_Inc.",
+        "q": "The high output, noise-reduction and responsiveness of EMG active pickups has made them popular with hard rock and heavy metal guitarists"
+      }
+    ],
+    "genres": [
+      {
+        "id": "thrash",
+        "note": "A defining sound of the style, and a key part of Gary Holt's tone in Exodus.",
+        "sources": [
+          {
+            "t": "MusicStrive: Gary Holt of Exodus",
+            "u": "https://musicstrive.com/gary-holt-guitar-tone",
+            "q": "EMG pickups were a defining sound in thrash metal, so it’s no surprise that they’re a key feature for the Gary Holt tone."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flyingv",
+    "name": "Flying V guitar",
+    "aka": "Gibson Flying V · V-shaped guitar",
+    "kind": "Guitar",
+    "when": "1958",
+    "def": "A solid-body electric guitar in the shape of a V, introduced by Gibson. Fewer than 100 of the first run were made, and it caught on years later.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gibson Flying V",
+        "u": "https://en.wikipedia.org/wiki/Gibson_Flying_V",
+        "q": "is an electric guitar model introduced by Gibson in 1958"
+      },
+      {
+        "t": "Wikipedia: Gibson Flying V",
+        "u": "https://en.wikipedia.org/wiki/Gibson_Flying_V",
+        "q": "the initial run of Flying V guitars was not successful and fewer than 100 were manufactured and sold"
+      }
+    ],
+    "genres": [
+      {
+        "id": "thrash",
+        "note": "A failure when it was new, it went on to be one of the guitars that define the style.",
+        "sources": [
+          {
+            "t": "Guitar World: the Gibson Flying V",
+            "u": "https://www.guitarworld.com/gear/electric-guitars/how-the-gibson-flying-v-conquered-the-guitar-world",
+            "q": "This forgotten failure somehow clawed its way back to define everything from raw Delta blues to thrash metal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whitefalcon",
+    "name": "Gretsch White Falcon",
+    "kind": "Guitar",
+    "when": "1954",
+    "def": "A wide hollow-body electric guitar in white and gold. Gretsch made it as a showpiece for a trade show, then put it into production.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gretsch White Falcon",
+        "u": "https://en.wikipedia.org/wiki/Gretsch_White_Falcon",
+        "q": "is an electric hollow-body guitar introduced in 1954 by Gretsch"
+      },
+      {
+        "t": "Wikipedia: Gretsch White Falcon",
+        "u": "https://en.wikipedia.org/wiki/Gretsch_White_Falcon",
+        "q": "The guitar was so popular that it was put into production and went on sale the following year"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "gothrock",
+        "by": [
+          {
+            "a": "The Cult",
+            "t": "Guitar World: Billy Duffy, my life in three guitars",
+            "u": "https://www.guitarworld.com/artists/guitarists/the-cult-billy-duffy-my-life-in-three-guitars",
+            "q": "I'd used a White Falcon exclusively in the Cult up to Electric [1987]."
+          },
+          {
+            "a": "The Mission",
+            "t": "Australian Guitar, 2005: Back to the Batcave",
+            "u": "https://jennyvalentish.com/?p=1570",
+            "q": "I was using Gretsches, Starcasters, Les Pauls, 12-string acoustics, and of course my old Vox Teardrop and White Falcon"
+          },
+          {
+            "a": "Flesh for Lulu",
+            "t": "Australian Guitar, 2005: Back to the Batcave",
+            "u": "https://jennyvalentish.com/?p=1570",
+            "q": "a lot of echo on a double cutaway White Falcon that he bought from Matthew Ashman"
+          }
+        ],
+        "elsewhere": 1
       }
     ]
   }
