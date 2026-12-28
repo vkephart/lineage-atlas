@@ -48,7 +48,24 @@
         "a": "Elvis Presley"
       }
     ],
-    "tempo": "130–180 BPM"
+    "tempo": "130–180 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Rock and roll",
+        "u": "https://en.wikipedia.org/wiki/Rock_and_roll",
+        "q": "The beat is essentially a dance rhythm with an accentuated backbeat, almost always provided by a snare drum."
+      },
+      {
+        "t": "Wikipedia: Rock and roll",
+        "u": "https://en.wikipedia.org/wiki/Rock_and_roll",
+        "q": "It was the realization that relatively affluent white teenagers were listening to this music that led to the development of what was to be defined as rock and roll as a distinct genre."
+      },
+      {
+        "t": "Wikipedia: Rock and roll",
+        "u": "https://en.wikipedia.org/wiki/Rock_and_roll",
+        "q": "the genre did not acquire its name until 1954"
+      }
+    ]
   },
   {
     "id": "rockabilly",
@@ -286,7 +303,19 @@
         "a": "? & the Mysterians"
       }
     ],
-    "tempo": "120–160 BPM"
+    "tempo": "120–160 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Garage rock",
+        "u": "https://en.wikipedia.org/wiki/Garage_rock",
+        "q": "The style is frequently characterized by basic chord structures played on electric guitars and other instruments, often distorted through a fuzzbox, as well as sometimes unsophisticated or aggressive lyrics and delivery."
+      },
+      {
+        "t": "Wikipedia: Garage rock",
+        "u": "https://en.wikipedia.org/wiki/Garage_rock",
+        "q": "The Kingsmen's 1963 off-the-cuff version of \"Louie Louie\" became the de facto \"big bang\" for three-chord rock, starting as a regional hit in Seattle, then rising to No. 1 on the national charts and eventually becoming a major success overseas."
+      }
+    ]
   },
   {
     "id": "beat",
@@ -709,7 +738,19 @@
       }
     ],
     "tempo": "80–130 BPM",
-    "tempoNote": "Variable — extended jams drift across tempos."
+    "tempoNote": "Variable — extended jams drift across tempos.",
+    "sources": [
+      {
+        "t": "Wikipedia: Psychedelic rock",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+        "q": "The music incorporated new electronic sound effects and recording techniques, extended instrumental solos, and improvisation."
+      },
+      {
+        "t": "Wikipedia: Psychedelic rock",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+        "q": "As the countercultural scene developed in San Francisco, the terms acid rock and psychedelic rock were used in 1966 to describe the new drug-influenced music and were being widely used by 1967."
+      }
+    ]
   },
   {
     "id": "hardrock",
@@ -1165,7 +1206,14 @@
       }
     ],
     "tempo": "160–200 BPM",
-    "wellKnown": true
+    "wellKnown": true,
+    "sources": [
+      {
+        "t": "Wikipedia: Punk rock",
+        "u": "https://en.wikipedia.org/wiki/Punk_rock",
+        "q": "In April 1976, the Ramones' debut album was released by Sire Records; the first single was \"Blitzkrieg Bop\""
+      }
+    ]
   },
   {
     "id": "newwave",
@@ -1215,7 +1263,19 @@
         "a": "Devo"
       }
     ],
-    "tempo": "120–150 BPM"
+    "tempo": "120–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: New wave music",
+        "u": "https://en.wikipedia.org/wiki/New_wave_music",
+        "q": "is a broad music genre term, usually understood to encompass pop-oriented styles that emerged in the United States and United Kingdom in the mid- to late 1970s, adjacent to or inspired by punk rock."
+      },
+      {
+        "t": "Wikipedia: New wave music",
+        "u": "https://en.wikipedia.org/wiki/New_wave_music",
+        "q": "In late 1978 and 1979, new wave acts began to make chart appearances and receive airplay on rock stations and rock discos in the US."
+      }
+    ]
   },
   {
     "id": "noiserock",
@@ -1266,7 +1326,19 @@
       }
     ],
     "tempo": "100–150 BPM",
-    "tempoNote": "Variable — tempo is secondary to texture and noise."
+    "tempoNote": "Variable — tempo is secondary to texture and noise.",
+    "sources": [
+      {
+        "t": "Wikipedia: Noise rock",
+        "u": "https://en.wikipedia.org/wiki/Noise_rock",
+        "q": "Artists fuse rock music to noise, while utilizing extreme levels of guitar distortion and feedback, primarily through the use of electric guitars."
+      },
+      {
+        "t": "Wikipedia: Noise rock",
+        "u": "https://en.wikipedia.org/wiki/Noise_rock",
+        "q": "During the 1980s, Big Black, Sonic Youth and Swans were the leading figures of noise rock"
+      }
+    ]
   },
   {
     "id": "nowave",
@@ -1433,7 +1505,19 @@
       }
     ],
     "tempo": "100–140 BPM",
-    "tempoNote": "Variable across scenes and eras."
+    "tempoNote": "Variable across scenes and eras.",
+    "sources": [
+      {
+        "t": "Wikipedia: Indie rock",
+        "u": "https://en.wikipedia.org/wiki/Indie_rock",
+        "q": "Indie rock is a subgenre of rock music that originated in the United Kingdom, United States and New Zealand in the early to mid-1980s."
+      },
+      {
+        "t": "Wikipedia: Indie rock",
+        "u": "https://en.wikipedia.org/wiki/Indie_rock",
+        "q": "Although the term was originally used to describe rock music released through independent record labels, by the 1990s it became more widely associated with the music such bands produced."
+      }
+    ]
   },
   {
     "id": "spacerock",
@@ -1555,7 +1639,19 @@
       }
     ],
     "tempo": "60–140 BPM",
-    "tempoNote": "Highly variable — long builds move through several tempos in one piece."
+    "tempoNote": "Highly variable — long builds move through several tempos in one piece.",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-rock",
+        "u": "https://en.wikipedia.org/wiki/Post-rock",
+        "q": "Post-rock is a subgenre of experimental rock that emphasizes texture, atmosphere, and non-traditional song structures over conventional rock techniques."
+      },
+      {
+        "t": "Wikipedia: Post-rock",
+        "u": "https://en.wikipedia.org/wiki/Post-rock",
+        "q": "He later employed it in a review of Bark Psychosis' 1994 album Hex, published in the March 1994 issue of Mojo."
+      }
+    ]
   },
   {
     "id": "gospelrock",
@@ -1693,7 +1789,19 @@
         "a": "Bad Brains"
       }
     ],
-    "tempo": "180–250 BPM"
+    "tempo": "180–250 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Hardcore punk",
+        "u": "https://en.wikipedia.org/wiki/Hardcore_punk",
+        "q": "It is generally faster, harder, and more aggressive than other forms of punk rock music."
+      },
+      {
+        "t": "Wikipedia: Hardcore punk",
+        "u": "https://en.wikipedia.org/wiki/Hardcore_punk",
+        "q": "Black Flag's tours in 1980 and 1981 brought them in contact with developing hardcore scenes in many parts of North America, and blazed trails that were followed by other touring bands."
+      }
+    ]
   },
   {
     "id": "posthardcore",
@@ -2564,6 +2672,18 @@
         "t": "For What It’s Worth",
         "a": "Buffalo Springfield"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Folk rock",
+        "u": "https://en.wikipedia.org/wiki/Folk_rock",
+        "q": "Performers such as Bob Dylan and the Byrds—several of whose members had earlier played in folk ensembles—attempted to blend the sounds of rock with their pre-existing folk repertoire, adopting the use of electric instrumentation and drums in a way previously discouraged in the U.S. folk community."
+      },
+      {
+        "t": "Wikipedia: Folk rock",
+        "u": "https://en.wikipedia.org/wiki/Folk_rock",
+        "q": "The term \"folk rock\" was initially used in the U.S. music press in June 1965 to describe the Byrds' music."
+      }
     ]
   },
   {
@@ -2629,7 +2749,14 @@
         "a": "Yazoo"
       }
     ],
-    "tempo": "110–130 BPM"
+    "tempo": "110–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Synth-pop",
+        "u": "https://en.wikipedia.org/wiki/Synth-pop",
+        "q": "After the breakthrough of Gary Numan in the UK Singles Chart in 1979, large numbers of artists began to enjoy success with a synthesizer-based sound in the early 1980s."
+      }
+    ]
   },
   {
     "id": "madchester",
@@ -3128,7 +3255,19 @@
         "a": "The Zombies"
       }
     ],
-    "tempo": "90–125 BPM"
+    "tempo": "90–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Baroque pop",
+        "u": "https://en.wikipedia.org/wiki/Baroque_pop",
+        "q": "Harpsichords figure prominently, while oboes, French horns, and string quartets are also common."
+      },
+      {
+        "t": "Wikipedia: Baroque pop",
+        "u": "https://en.wikipedia.org/wiki/Baroque_pop",
+        "q": "Stanley considers the band's \"Walk Away Renée\" (1966) to be the first recognizable baroque pop single."
+      }
+    ]
   },
   {
     "id": "elecrock",
@@ -3344,7 +3483,24 @@
         "a": "LCD Soundsystem"
       }
     ],
-    "tempo": "115–128 BPM"
+    "tempo": "115–128 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: House of Jealous Lovers",
+        "u": "https://en.wikipedia.org/wiki/House_of_Jealous_Lovers",
+        "q": "It was released as the lead single from their second studio album, Echoes, in March 2002, through DFA Records in the US and Output Recordings in the UK."
+      },
+      {
+        "t": "Wikipedia: House of Jealous Lovers",
+        "u": "https://en.wikipedia.org/wiki/House_of_Jealous_Lovers",
+        "q": "Produced by James Murphy and Tim Goldsworthy of the DFA, the song was designed to market the band through dance music distributors."
+      },
+      {
+        "t": "Wikipedia: House of Jealous Lovers",
+        "u": "https://en.wikipedia.org/wiki/House_of_Jealous_Lovers",
+        "q": "Upon release, it became DFA's best-selling single and helped re-establish dance-punk."
+      }
+    ]
   },
   {
     "id": "grungegaze",
@@ -3501,7 +3657,24 @@
         "a": "beabadoobee"
       }
     ],
-    "tempo": "75–110 BPM"
+    "tempo": "75–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Lo-fi music",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "Daniel Wray of The Guardian defined the term in 2020 as a genre of home-recorded music with a \"dreamy, introspective and intimate\" sound, and one which spans \"across indie, pop, R&B and emo\"."
+      },
+      {
+        "t": "Wikipedia: Lo-fi music",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "By the 2010s, journalists would apply the term to any music with a \"fuzzy\" production quality."
+      },
+      {
+        "t": "Wikipedia: Lo-fi music",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "Artists such as Clairo and Boy Pablo gained more recognition due to the virality of their DIY music videos on YouTube."
+      }
+    ]
   },
   {
     "id": "altpop",
@@ -4076,6 +4249,18 @@
       {
         "t": "I Am a Scientist",
         "a": "Guided by Voices"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Lo-fi music",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "is a music or production quality in which elements usually regarded as imperfections in the context of a recording or performance are present, sometimes as a deliberate stylistic choice."
+      },
+      {
+        "t": "Wikipedia: Lo-fi music",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "Since 1968, R. Stevie Moore had been recording full-length albums on reel-to-reel tape in his parents' basement in Tennessee, but it was not until 1976's Phonography that any of his recordings were issued on a record label."
       }
     ]
   },

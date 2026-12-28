@@ -49,7 +49,19 @@
         "a": "Wire"
       }
     ],
-    "tempo": "110–150 BPM"
+    "tempo": "110–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-punk",
+        "u": "https://en.wikipedia.org/wiki/Post-punk",
+        "q": "Although post-punk aims to defy convention, many identifiable musical traits and patterns can still be found across the genre, such as melodic basslines, angular guitars, steady drumming, and spoken singing."
+      },
+      {
+        "t": "Wikipedia: Post-punk",
+        "u": "https://en.wikipedia.org/wiki/Post-punk",
+        "q": "Later that year, several key acts made releases which helped define British post-punk such as Magazine (\"Shot by Both Sides\", January 1978), Siouxsie and the Banshees (\"Hong Kong Garden\", August 1978), Public Image Ltd (\"Public Image\", October 1978)"
+      }
+    ]
   },
   {
     "id": "gothrock",
@@ -156,7 +168,24 @@
         "a": "Nine Inch Nails"
       }
     ],
-    "tempo": "110–140 BPM"
+    "tempo": "110–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Industrial music",
+        "u": "https://en.wikipedia.org/wiki/Industrial_music",
+        "q": "Early industrial music made by groups such as Cabaret Voltaire and Throbbing Gristle, featured tape editing, stark percussion, vocal effects and loops which were distorted."
+      },
+      {
+        "t": "Wikipedia: The Second Annual Report",
+        "u": "https://en.wikipedia.org/wiki/The_Second_Annual_Report",
+        "q": "is the debut album by the English industrial music group Throbbing Gristle, released in November 1977 through Industrial Records."
+      },
+      {
+        "t": "Wikipedia: The Second Annual Report",
+        "u": "https://en.wikipedia.org/wiki/The_Second_Annual_Report",
+        "q": "The Second Annual Report is considered one of the first industrial albums."
+      }
+    ]
   },
   {
     "id": "dreampop",
@@ -207,7 +236,19 @@
         "a": "Galaxie 500"
       }
     ],
-    "tempo": "80–120 BPM"
+    "tempo": "80–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Dream pop",
+        "u": "https://en.wikipedia.org/wiki/Dream_pop",
+        "q": "Common characteristics include breathy vocals, dense productions, and effects such as reverb, echo, tremolo, and chorus."
+      },
+      {
+        "t": "Wikipedia: Dream pop",
+        "u": "https://en.wikipedia.org/wiki/Dream_pop",
+        "q": "The album's 1983 lead single, the Tim Buckley cover \"Song to the Siren\", was an influential work in the genre, and saw success in the UK Indie Chart, remaining there consistently for two years."
+      }
+    ]
   },
   {
     "id": "noisepop",
@@ -367,7 +408,19 @@
         "a": "Ride"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Shoegaze",
+        "u": "https://en.wikipedia.org/wiki/Shoegaze",
+        "q": "is a subgenre of indie and alternative rock characterised by ethereal soundscapes, obscured vocals, and extensive use of guitar effects and distortion."
+      },
+      {
+        "t": "Wikipedia: Shoegaze",
+        "u": "https://en.wikipedia.org/wiki/Shoegaze",
+        "q": "In 1988, after several stylistic and lineup changes, the group released their breakthrough third EP, You Made Me Realise, on Creation Records, which showcased frontman Kevin Shields' newfound approach to guitar playing, known as \"glide guitar\"."
+      }
+    ]
   },
   {
     "id": "neopsych",
@@ -1281,7 +1334,19 @@
         "a": "Nitzer Ebb"
       }
     ],
-    "tempo": "110–135 BPM"
+    "tempo": "110–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electronic body music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+        "q": "It combines sequenced repetitive basslines, programmed disco rhythms, and mostly undistorted vocals and command-like shouts with confrontational or provocative themes."
+      },
+      {
+        "t": "Wikipedia: Electronic body music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+        "q": "In 1981, DAF from Germany employed the term \"Körpermusik\" (body music) to describe their danceable electronic punk sound."
+      }
+    ]
   },
   {
     "id": "futurepop",

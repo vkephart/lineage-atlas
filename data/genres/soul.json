@@ -251,7 +251,19 @@
         "a": "Louis Jordan"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Rhythm and blues",
+        "u": "https://en.wikipedia.org/wiki/Rhythm_and_blues",
+        "q": "In 1948, RCA Victor was marketing black music under the name \"Blues and Rhythm\". In that year, Louis Jordan dominated the top five listings of the R&B charts with three songs"
+      },
+      {
+        "t": "Wikipedia: Rhythm and blues",
+        "u": "https://en.wikipedia.org/wiki/Rhythm_and_blues",
+        "q": "In 1948, Wynonie Harris's remake of Brown's 1947 recording \"Good Rockin' Tonight\" reached number two on the charts"
+      }
+    ]
   },
   {
     "id": "soul",
@@ -305,7 +317,19 @@
         "a": "Sam Cooke"
       }
     ],
-    "tempo": "75–115 BPM"
+    "tempo": "75–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Soul music",
+        "u": "https://en.wikipedia.org/wiki/Soul_music",
+        "q": "Soul music has its roots in traditional African-American gospel music and rhythm and blues and as the hybridization of their respective religious and secular styles – in both lyrical content and instrumentation – that began in the 1950s."
+      },
+      {
+        "t": "Wikipedia: Soul music",
+        "u": "https://en.wikipedia.org/wiki/Soul_music",
+        "q": "Soul started, in a sense, with the 1961 success of Solomon Burke's \"Just Out of Reach\"."
+      }
+    ]
   },
   {
     "id": "funk",
@@ -364,7 +388,19 @@
         "a": "Parliament"
       }
     ],
-    "tempo": "90–115 BPM"
+    "tempo": "90–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Funk",
+        "u": "https://en.wikipedia.org/wiki/Funk",
+        "q": "Funk typically consists of a complex percussive groove with rhythm instruments playing interlocking grooves that create a \"hypnotic\" and \"danceable\" feel."
+      },
+      {
+        "t": "Wikipedia: Funk",
+        "u": "https://en.wikipedia.org/wiki/Funk",
+        "q": "they also pushed the funk music style further to the forefront with releases such as \"Cold Sweat\" (1967), \"Mother Popcorn\" (1969) and \"Get Up (I Feel Like Being a) Sex Machine\" (1970)"
+      }
+    ]
   },
   {
     "id": "phillysoul",
@@ -489,7 +525,24 @@
         "a": "Giorgio Moroder"
       }
     ],
-    "tempo": "110–130 BPM"
+    "tempo": "110–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Disco",
+        "u": "https://en.wikipedia.org/wiki/Disco",
+        "q": "Its sound is typified by four-on-the-floor beats, syncopated basslines, string sections, brass and horns, electric pianos, synthesizers, and electric rhythm guitars."
+      },
+      {
+        "t": "Wikipedia: Rock the Boat (The Hues Corporation song)",
+        "u": "https://en.wikipedia.org/wiki/Rock_the_Boat_(The_Hues_Corporation_song)",
+        "q": "\"Rock the Boat\" is considered one of the earliest disco songs."
+      },
+      {
+        "t": "Wikipedia: Rock the Boat (The Hues Corporation song)",
+        "u": "https://en.wikipedia.org/wiki/Rock_the_Boat_(The_Hues_Corporation_song)",
+        "q": "Not until the song became a disco favorite in New York did Top 40 radio finally pick up on the song, leading the record to finally enter the Hot 100 and zip up the chart to number one the week of July 6, 1974"
+      }
+    ]
   },
   {
     "id": "spirituals",

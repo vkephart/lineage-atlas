@@ -479,7 +479,19 @@
         "a": "Kraftwerk"
       }
     ],
-    "tempo": "110–130 BPM"
+    "tempo": "110–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Krautrock",
+        "u": "https://en.wikipedia.org/wiki/Krautrock",
+        "q": "the 4/4 beat often used by drummers associated with krautrock, characterised by a kick drum-heavy, pulsating groove, that created a forward-flowing feel."
+      },
+      {
+        "t": "Wikipedia: Krautrock",
+        "u": "https://en.wikipedia.org/wiki/Krautrock",
+        "q": "The first use of the term however, was found in a full-page advertisement from Popo Music Management and Bacillus Records promoting German Rock in the UK, in April 1971."
+      }
+    ]
   },
   {
     "id": "ambient",
@@ -537,6 +549,18 @@
         "t": "Dance No. 1",
         "a": "Laraaji"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Ambient music",
+        "u": "https://en.wikipedia.org/wiki/Ambient_music",
+        "q": "Ambient music is a genre of music that emphasizes tone and atmosphere over traditional musical structure or rhythm."
+      },
+      {
+        "t": "Wikipedia: Ambient 1: Music for Airports",
+        "u": "https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports",
+        "q": "It was released in February 1979 through E.G. Records and Polydor Records. It was the first Eno album released under the label of ambient music, a genre intended to \"induce calm and a space to think\" while remaining \"as ignorable as it is interesting\"."
+      }
     ]
   },
   {
@@ -588,7 +612,19 @@
       }
     ],
     "tempo": "≈ 100–180 BPM",
-    "tempoNote": "Pulse-based but tempo is piece-specific, not genre-defining."
+    "tempoNote": "Pulse-based but tempo is piece-specific, not genre-defining.",
+    "sources": [
+      {
+        "t": "Wikipedia: Minimal music",
+        "u": "https://en.wikipedia.org/wiki/Minimal_music",
+        "q": "Prominent features of minimalist music include repetitive patterns or pulses, steady drones, consonant harmony, and reiteration of musical phrases or smaller units."
+      },
+      {
+        "t": "Wikipedia: Minimal music",
+        "u": "https://en.wikipedia.org/wiki/Minimal_music",
+        "q": "In 1964, Riley's In C made persuasively engaging textures from the layered performance of repeated melodic phrases."
+      }
+    ]
   },
   {
     "id": "drone",
@@ -977,6 +1013,18 @@
       {
         "t": "Presque rien No. 1",
         "a": "Luc Ferrari"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Musique concrète",
+        "u": "https://en.wikipedia.org/wiki/Musique_concrète",
+        "q": "is a type of music composition that utilizes recorded sounds as raw material. Sounds are often modified through the application of audio signal processing and tape music techniques, and may be assembled into a form of sound collage."
+      },
+      {
+        "t": "Wikipedia: Musique concrète",
+        "u": "https://en.wikipedia.org/wiki/Musique_concrète",
+        "q": "In 1948 Schaeffer formally initiated \"research in to noises\" at the Club d'Essai and on 5 October 1948 the results of his initial experimentation were premiered at a concert given in Paris."
       }
     ]
   },

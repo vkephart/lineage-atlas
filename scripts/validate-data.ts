@@ -30,7 +30,7 @@ const RELS: Rel[] = ['origin', 'stylistic', 'production', 'scene', 'revival', 'b
 const MIN_YEAR = -380;
 const MAX_YEAR = 2027;
 /** Records from before sources were kept (December 2026). A new genre or link needs `sources`, so these only go down. */
-const UNSOURCED = { genres: 305, links: 1056 };
+const UNSOURCED = { genres: 264, links: 1056 };
 
 const checkSources = (where: string, list: Source[] | undefined) => {
   if (list === undefined) return;

@@ -99,7 +99,24 @@
       }
     ],
     "tempo": "80–130 BPM",
-    "tempoNote": "Variable — weepers to two-steps."
+    "tempoNote": "Variable — weepers to two-steps.",
+    "sources": [
+      {
+        "t": "Wikipedia: Country music",
+        "u": "https://en.wikipedia.org/wiki/Country_music",
+        "q": "It is known for its ballads and dance tunes, identifiable by both traditional lyrics and harmonies accompanied by banjos, mandolins, fiddles, harmonicas, and many types of guitar; either acoustic, electric, steel, or resonator guitars."
+      },
+      {
+        "t": "Wikipedia: Country music",
+        "u": "https://en.wikipedia.org/wiki/Country_music",
+        "q": "Once called hillbilly music, the term country music was popularized in the 1940s."
+      },
+      {
+        "t": "Wikipedia: Bristol sessions",
+        "u": "https://en.wikipedia.org/wiki/Bristol_sessions",
+        "q": "The Bristol Sessions were a series of recording sessions held in 1927 in Bristol, Tennessee, considered by some as the \"Big Bang\" of modern country music."
+      }
+    ]
   },
   {
     "id": "cosmicamerican",
@@ -208,7 +225,19 @@
       }
     ],
     "tempo": "70–120 BPM",
-    "tempoNote": "Variable across its roots sources."
+    "tempoNote": "Variable across its roots sources.",
+    "sources": [
+      {
+        "t": "Wikipedia: Americana (music)",
+        "u": "https://en.wikipedia.org/wiki/Americana_(music)",
+        "q": "Artists such as Wilco, Lucinda Williams, and Gillian Welch helped to popularise a new style of Americana music that blended elements of rock, folk, country, and blues."
+      },
+      {
+        "t": "Wikipedia: Alternative country",
+        "u": "https://en.wikipedia.org/wiki/Alternative_country",
+        "q": "In the 1990s, the term alternative country, paralleling alternative rock, began to be used to describe a diverse group of musicians and singers operating outside the traditions and industry of mainstream country music."
+      }
+    ]
   },
   {
     "id": "oldtime",

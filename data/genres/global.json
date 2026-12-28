@@ -48,7 +48,19 @@
         "a": "King Tubby"
       }
     ],
-    "tempo": "60–90 BPM"
+    "tempo": "60–90 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Dub music",
+        "u": "https://en.wikipedia.org/wiki/Dub_music",
+        "q": "By 1973, through the efforts of several independent and competitive innovators, engineers, and producers, instrumental reggae \"versions\" from various studios had evolved into \"dub\" as a subgenre of reggae."
+      },
+      {
+        "t": "Wikipedia: Dub music",
+        "u": "https://en.wikipedia.org/wiki/Dub_music",
+        "q": "usually through the removal of vocal parts, emphasis of the rhythm section (the stripped-down drum-and-bass track is sometimes referred to as a riddim), the application of studio effects such as delay and reverb"
+      }
+    ]
   },
   {
     "id": "afrobeat",

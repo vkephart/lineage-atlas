@@ -197,7 +197,24 @@
         "a": "Farley \"Jackmaster\" Funk"
       }
     ],
-    "tempo": "118–128 BPM"
+    "tempo": "118–128 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: House music",
+        "u": "https://en.wikipedia.org/wiki/House_music",
+        "q": "is a type of electronic dance music which is characterized by a repetitive four-on-the-floor beat and a typical tempo of 115–130 beats per minute."
+      },
+      {
+        "t": "Wikipedia: House music",
+        "u": "https://en.wikipedia.org/wiki/House_music",
+        "q": "It was created in Chicago by DJs and music producers from the city's queer Black underground club culture"
+      },
+      {
+        "t": "Wikipedia: House music",
+        "u": "https://en.wikipedia.org/wiki/House_music",
+        "q": "Starting in 1985 and 1986, more and more Chicago DJs began producing and releasing original compositions."
+      }
+    ]
   },
   {
     "id": "detroit",
@@ -294,7 +311,19 @@
         "a": "Phuture"
       }
     ],
-    "tempo": "118–130 BPM"
+    "tempo": "118–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Acid house",
+        "u": "https://en.wikipedia.org/wiki/Acid_house",
+        "q": "The style is defined primarily by the squelching sounds and basslines of the Roland TB-303 electronic bass synthesizer-sequencer, an innovation attributed to Chicago artists Phuture and Sleezy D circa 1986."
+      },
+      {
+        "t": "Wikipedia: Phuture",
+        "u": "https://en.wikipedia.org/wiki/Phuture",
+        "q": "Phuture's seminal \"Acid Tracks\" is considered to be the first acid house record and credited for inventing and defining the genre."
+      }
+    ]
   },
   {
     "id": "techno",
@@ -348,7 +377,14 @@
         "a": "Surgeon"
       }
     ],
-    "tempo": "125–145 BPM"
+    "tempo": "125–145 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Techno",
+        "u": "https://en.wikipedia.org/wiki/Techno",
+        "q": "German literature on techno's origins describes it as a style that emerged in 1990 and based on Chicago house but influenced by Detroit techno, Belgian new beat and electronic body music. This version of techno became established in Europe and the United States in the early 90s."
+      }
+    ]
   },
   {
     "id": "deephouse",
@@ -453,7 +489,19 @@
         "a": "System F"
       }
     ],
-    "tempo": "130–145 BPM"
+    "tempo": "130–145 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Trance music",
+        "u": "https://en.wikipedia.org/wiki/Trance_music",
+        "q": "Trance music is typically characterized by a tempo between 120 and 150 beats per minute (BPM), repeating melodic phrases and a musical form that distinctly builds tension and elements throughout a track often culminating in 1 to 2 \"peaks\" or \"drops\"."
+      },
+      {
+        "t": "Wikipedia: Trance music",
+        "u": "https://en.wikipedia.org/wiki/Trance_music",
+        "q": "Väth launched Eye Q with Heinz Roth and Matthias Hoffman in 1991, followed by Harthouse in 1992, releasing some of the most well-known trance tracks of the era."
+      }
+    ]
   },
   {
     "id": "hardtrance",
@@ -756,7 +804,19 @@
       }
     ],
     "tempo": "≈ 80–170 BPM",
-    "tempoNote": "Range is nearly meaningless — glitch-edited programming resists a steady grid."
+    "tempoNote": "Range is nearly meaningless — glitch-edited programming resists a steady grid.",
+    "sources": [
+      {
+        "t": "Wikipedia: Intelligent dance music",
+        "u": "https://en.wikipedia.org/wiki/Intelligent_dance_music",
+        "q": "Music described as IDM was often promoted or regarded as suited to home listening, although artists associated with the label also produced dancefloor-oriented tracks."
+      },
+      {
+        "t": "Wikipedia: Intelligent dance music",
+        "u": "https://en.wikipedia.org/wiki/Intelligent_dance_music",
+        "q": "In 1992, Warp released Artificial Intelligence, the first album in the Artificial Intelligence series."
+      }
+    ]
   },
   {
     "id": "ambienttechno",
@@ -1026,7 +1086,24 @@
         "a": "Lady Gaga"
       }
     ],
-    "tempo": "110–128 BPM"
+    "tempo": "110–128 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electropop",
+        "u": "https://en.wikipedia.org/wiki/Electropop",
+        "q": "The genre was developed in the 1980s and saw a revival of popularity and influence in the late 2000s."
+      },
+      {
+        "t": "Wikipedia: Electropop",
+        "u": "https://en.wikipedia.org/wiki/Electropop",
+        "q": "Lady Gaga had major commercial success from 2008 with her debut album The Fame."
+      },
+      {
+        "t": "Wikipedia: Electropop",
+        "u": "https://en.wikipedia.org/wiki/Electropop",
+        "q": "Electropop has been described as a variant of synth-pop with emphasis on a hard electronic sound."
+      }
+    ]
   },
   {
     "id": "hauntology",
@@ -1134,7 +1211,19 @@
       }
     ],
     "tempo": "120–180 BPM",
-    "tempoNote": "Highly variable — maximalist songs jump tempo mid-track."
+    "tempoNote": "Highly variable — maximalist songs jump tempo mid-track.",
+    "sources": [
+      {
+        "t": "Wikipedia: Hyperpop",
+        "u": "https://en.wikipedia.org/wiki/Hyperpop",
+        "q": "It is characterised by an exaggerated or maximalist take on 21st century popular music tropes and typically integrates pop and avant-garde sensibilities while drawing on elements commonly found in electronic, rock, hip-hop, and dance music"
+      },
+      {
+        "t": "Wikipedia: Hyperpop",
+        "u": "https://en.wikipedia.org/wiki/Hyperpop",
+        "q": "a second wave of hyperpop following the original PC Music scene emerged in 2019, spearheaded by hyperpop duo 100 Gecs, whose viral hit \"Money Machine\" helped reinvent and popularize the genre."
+      }
+    ]
   },
   {
     "id": "electroclash",
@@ -1186,7 +1275,19 @@
         "a": "Felix da Housecat"
       }
     ],
-    "tempo": "120–135 BPM"
+    "tempo": "120–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electroclash",
+        "u": "https://en.wikipedia.org/wiki/Electroclash",
+        "q": "is a genre of popular music that fuses 1980s electro, new wave and synth-pop with 1990s techno, retro-style electropop and electronic dance music."
+      },
+      {
+        "t": "Wikipedia: Electroclash",
+        "u": "https://en.wikipedia.org/wiki/Electroclash",
+        "q": "This was followed by the hit \"Emerge\" by New York duo Fischerspooner, as well as the remake of Corey Hart's \"Sunglasses at Night\" by Canadian duo Tiga & Zyntherius, both released on Gigolo in 2001."
+      }
+    ]
   },
   {
     "id": "frenchtouch",
