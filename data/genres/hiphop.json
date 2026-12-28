@@ -57,7 +57,24 @@
       }
     ],
     "tempo": "80–100 BPM",
-    "tempoNote": "Era-dependent — boom bap sits here; trap-era production runs 130–170 in half-time."
+    "tempoNote": "Era-dependent — boom bap sits here; trap-era production runs 130–170 in half-time.",
+    "sources": [
+      {
+        "t": "Wikipedia: Rapper's Delight",
+        "u": "https://en.wikipedia.org/wiki/Rapper's_Delight",
+        "q": "\"Rapper's Delight\" is a 1979 rap song that serves as the debut single of American hip-hop trio the Sugarhill Gang"
+      },
+      {
+        "t": "Wikipedia: Rapper's Delight",
+        "u": "https://en.wikipedia.org/wiki/Rapper's_Delight",
+        "q": "\"Rapper's Delight\" is credited for introducing rap music to a wide audience, reaching the top 40 in the United States"
+      },
+      {
+        "t": "Wikipedia: Hip-hop",
+        "u": "https://en.wikipedia.org/wiki/Hip-hop",
+        "q": "The hip-hop genre and culture emerged from block parties in the Bronx, with influences from African-American, Afro-Caribbean, and Latino communities."
+      }
+    ]
   },
   {
     "id": "contempornb",
@@ -108,7 +125,24 @@
         "a": "Aaliyah"
       }
     ],
-    "tempo": "60–100 BPM"
+    "tempo": "60–100 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Contemporary R&B",
+        "u": "https://en.wikipedia.org/wiki/Contemporary_R&B",
+        "q": "is a popular music genre, originating from African American musicians in the early 1980s that combines rhythm and blues with elements of pop, funk, soul and hip-hop."
+      },
+      {
+        "t": "Wikipedia: What's the 411?",
+        "u": "https://en.wikipedia.org/wiki/What's_the_411%3F",
+        "q": "is the debut studio album by American R&B singer Mary J. Blige. It was released on July 28, 1992, by Uptown Records and MCA Records."
+      },
+      {
+        "t": "Wikipedia: What's the 411?",
+        "u": "https://en.wikipedia.org/wiki/What's_the_411%3F",
+        "q": "The resulting music covered hip hop soul, contemporary R&B, and new jack swing styles."
+      }
+    ]
   },
   {
     "id": "triphop",
@@ -167,7 +201,24 @@
         "a": "Tricky"
       }
     ],
-    "tempo": "60–90 BPM"
+    "tempo": "60–90 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Trip hop",
+        "u": "https://en.wikipedia.org/wiki/Trip_hop",
+        "q": "is a music genre defined as a psychedelic fusion of hip-hop and electronica with slow tempos and an atmospheric sound."
+      },
+      {
+        "t": "Wikipedia: Blue Lines",
+        "u": "https://en.wikipedia.org/wiki/Blue_Lines",
+        "q": "is the debut studio album by English electronic music group Massive Attack, released on 8 April 1991 by Wild Bunch and Virgin Records."
+      },
+      {
+        "t": "Wikipedia: Blue Lines",
+        "u": "https://en.wikipedia.org/wiki/Blue_Lines",
+        "q": "Generally regarded as the first \"trip hop\" album, Blue Lines blended elements of hip-hop (such as breakbeats, sampling, and rapping) with dub, soul, reggae, and electronic music."
+      }
+    ]
   },
   {
     "id": "altrnb",
@@ -639,7 +690,19 @@
       }
     ],
     "tempo": "130–170 BPM",
-    "tempoNote": "Felt at half-time, around 65–85 BPM."
+    "tempoNote": "Felt at half-time, around 65–85 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Trap music",
+        "u": "https://en.wikipedia.org/wiki/Trap_music",
+        "q": "It is characterized by drum beats with complex hi-hats, snare drums, and bass drums, some of which are tuned with a long decay to emit a bass frequency, originally from the Roland TR-808 drum machine."
+      },
+      {
+        "t": "Wikipedia: Trap music",
+        "u": "https://en.wikipedia.org/wiki/Trap_music",
+        "q": "I coined the term, it was my second album, Trap Muzik it dropped in 2003. After that, there was an entire new genre of music created."
+      }
+    ]
   },
   {
     "id": "cloudrap",

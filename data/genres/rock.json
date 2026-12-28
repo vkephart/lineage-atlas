@@ -48,7 +48,24 @@
         "a": "Elvis Presley"
       }
     ],
-    "tempo": "130–180 BPM"
+    "tempo": "130–180 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Rock and roll",
+        "u": "https://en.wikipedia.org/wiki/Rock_and_roll",
+        "q": "The beat is essentially a dance rhythm with an accentuated backbeat, almost always provided by a snare drum."
+      },
+      {
+        "t": "Wikipedia: Rock and roll",
+        "u": "https://en.wikipedia.org/wiki/Rock_and_roll",
+        "q": "It was the realization that relatively affluent white teenagers were listening to this music that led to the development of what was to be defined as rock and roll as a distinct genre."
+      },
+      {
+        "t": "Wikipedia: Rock and roll",
+        "u": "https://en.wikipedia.org/wiki/Rock_and_roll",
+        "q": "the genre did not acquire its name until 1954"
+      }
+    ]
   },
   {
     "id": "rockabilly",
@@ -113,6 +130,18 @@
       {
         "t": "Let's Have a Party",
         "a": "Wanda Jackson"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Rockabilly",
+        "u": "https://en.wikipedia.org/wiki/Rockabilly",
+        "q": "As a genre, it blends the sound of Western musical styles such as country with that of rhythm and blues, leading to what is considered \"classic\" rock and roll."
+      },
+      {
+        "t": "Wikipedia: Rockabilly",
+        "u": "https://en.wikipedia.org/wiki/Rockabilly",
+        "q": "Elvis Presley's \"That's All Right\" (1954), an early rockabilly song."
       }
     ]
   },
@@ -236,7 +265,19 @@
       }
     ],
     "tempo": "60–160 BPM",
-    "tempoNote": "Highly variable — suite-length pieces shift tempo and meter constantly."
+    "tempoNote": "Highly variable — suite-length pieces shift tempo and meter constantly.",
+    "sources": [
+      {
+        "t": "Wikipedia: Progressive rock",
+        "u": "https://en.wikipedia.org/wiki/Progressive_rock",
+        "q": "Progressive rock is often associated with long solos, extended pieces, fantastical lyrics"
+      },
+      {
+        "t": "Wikipedia: In the Court of the Crimson King",
+        "u": "https://en.wikipedia.org/wiki/In_the_Court_of_the_Crimson_King",
+        "q": "It was released on 10 October 1969 by Island Records. Often regarded as the first true progressive rock album, it combined rock music influences with elements of jazz, classical, and symphonic music"
+      }
+    ]
   },
   {
     "id": "garage",
@@ -286,7 +327,19 @@
         "a": "? & the Mysterians"
       }
     ],
-    "tempo": "120–160 BPM"
+    "tempo": "120–160 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Garage rock",
+        "u": "https://en.wikipedia.org/wiki/Garage_rock",
+        "q": "The style is frequently characterized by basic chord structures played on electric guitars and other instruments, often distorted through a fuzzbox, as well as sometimes unsophisticated or aggressive lyrics and delivery."
+      },
+      {
+        "t": "Wikipedia: Garage rock",
+        "u": "https://en.wikipedia.org/wiki/Garage_rock",
+        "q": "The Kingsmen's 1963 off-the-cuff version of \"Louie Louie\" became the de facto \"big bang\" for three-chord rock, starting as a regional hit in Seattle, then rising to No. 1 on the national charts and eventually becoming a major success overseas."
+      }
+    ]
   },
   {
     "id": "beat",
@@ -347,7 +400,19 @@
         "a": "The Zombies"
       }
     ],
-    "tempo": "110–160 BPM"
+    "tempo": "110–160 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Beat music",
+        "u": "https://en.wikipedia.org/wiki/Beat_music",
+        "q": "The genre melded influences from British and American rock and roll, rhythm and blues, skiffle, traditional pop, and 'Music Hall'."
+      },
+      {
+        "t": "Wikipedia: Beat music",
+        "u": "https://en.wikipedia.org/wiki/Beat_music",
+        "q": "It rose to mainstream popularity in the United Kingdom and Europe by 1963 before spreading to North America in 1964 with the British Invasion."
+      }
+    ]
   },
   {
     "id": "powerpop",
@@ -709,7 +774,19 @@
       }
     ],
     "tempo": "80–130 BPM",
-    "tempoNote": "Variable — extended jams drift across tempos."
+    "tempoNote": "Variable — extended jams drift across tempos.",
+    "sources": [
+      {
+        "t": "Wikipedia: Psychedelic rock",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+        "q": "The music incorporated new electronic sound effects and recording techniques, extended instrumental solos, and improvisation."
+      },
+      {
+        "t": "Wikipedia: Psychedelic rock",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+        "q": "As the countercultural scene developed in San Francisco, the terms acid rock and psychedelic rock were used in 1966 to describe the new drug-influenced music and were being widely used by 1967."
+      }
+    ]
   },
   {
     "id": "hardrock",
@@ -1000,7 +1077,19 @@
         "a": "Toto"
       }
     ],
-    "tempo": "90–115 BPM"
+    "tempo": "90–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Yacht rock",
+        "u": "https://en.wikipedia.org/wiki/Yacht_rock",
+        "q": "Drawing on sources such as smooth soul, smooth jazz, R&B, and disco, common stylistic traits include high-quality production, clean vocals, and a focus on light, catchy melodies."
+      },
+      {
+        "t": "Wikipedia: Yacht rock",
+        "u": "https://en.wikipedia.org/wiki/Yacht_rock",
+        "q": "The term yacht rock did not exist contemporaneously with the music the term describes, which was produced from 1975 to 1984."
+      }
+    ]
   },
   {
     "id": "grunge",
@@ -1165,7 +1254,14 @@
       }
     ],
     "tempo": "160–200 BPM",
-    "wellKnown": true
+    "wellKnown": true,
+    "sources": [
+      {
+        "t": "Wikipedia: Punk rock",
+        "u": "https://en.wikipedia.org/wiki/Punk_rock",
+        "q": "In April 1976, the Ramones' debut album was released by Sire Records; the first single was \"Blitzkrieg Bop\""
+      }
+    ]
   },
   {
     "id": "newwave",
@@ -1215,7 +1311,19 @@
         "a": "Devo"
       }
     ],
-    "tempo": "120–150 BPM"
+    "tempo": "120–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: New wave music",
+        "u": "https://en.wikipedia.org/wiki/New_wave_music",
+        "q": "is a broad music genre term, usually understood to encompass pop-oriented styles that emerged in the United States and United Kingdom in the mid- to late 1970s, adjacent to or inspired by punk rock."
+      },
+      {
+        "t": "Wikipedia: New wave music",
+        "u": "https://en.wikipedia.org/wiki/New_wave_music",
+        "q": "In late 1978 and 1979, new wave acts began to make chart appearances and receive airplay on rock stations and rock discos in the US."
+      }
+    ]
   },
   {
     "id": "noiserock",
@@ -1266,7 +1374,24 @@
       }
     ],
     "tempo": "100–150 BPM",
-    "tempoNote": "Variable — tempo is secondary to texture and noise."
+    "tempoNote": "Variable — tempo is secondary to texture and noise.",
+    "sources": [
+      {
+        "t": "Wikipedia: Noise rock",
+        "u": "https://en.wikipedia.org/wiki/Noise_rock",
+        "q": "Artists fuse rock music to noise, while utilizing extreme levels of guitar distortion and feedback, primarily through the use of electric guitars."
+      },
+      {
+        "t": "Wikipedia: Noise rock",
+        "u": "https://en.wikipedia.org/wiki/Noise_rock",
+        "q": "During the 1980s, Big Black, Sonic Youth and Swans were the leading figures of noise rock"
+      },
+      {
+        "t": "Wikipedia: Confusion Is Sex",
+        "u": "https://en.wikipedia.org/wiki/Confusion_Is_Sex",
+        "q": "is the debut studio album by American noise rock band Sonic Youth. It was released in 1983 by Neutral Records."
+      }
+    ]
   },
   {
     "id": "nowave",
@@ -1326,6 +1451,18 @@
         "t": "Helen Fordsdale",
         "a": "Mars"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: No wave",
+        "u": "https://en.wikipedia.org/wiki/No_wave",
+        "q": "No wave musicians took rock instrumentation and experimented with noise, dissonance, and atonality, as well as non-rock genres like free jazz, funk, and disco."
+      },
+      {
+        "t": "Wikipedia: No wave",
+        "u": "https://en.wikipedia.org/wiki/No_wave",
+        "q": "In 1978, Brian Eno produced the compilation album No New York, which became an important document of the scene."
+      }
     ]
   },
   {
@@ -1382,7 +1519,19 @@
       }
     ],
     "tempo": "90–140 BPM",
-    "tempoNote": "Wide range — an umbrella genre with no single tempo identity."
+    "tempoNote": "Wide range — an umbrella genre with no single tempo identity.",
+    "sources": [
+      {
+        "t": "Wikipedia: Alternative rock",
+        "u": "https://en.wikipedia.org/wiki/Alternative_rock",
+        "q": "is a category of rock music that evolved from the independent music underground of the 1970s."
+      },
+      {
+        "t": "Wikipedia: Alternative rock",
+        "u": "https://en.wikipedia.org/wiki/Alternative_rock",
+        "q": "R.E.M. was the most immediately successful; their debut album, Murmur (1983), entered the Top 40 and spawned a number of jangle pop followers."
+      }
+    ]
   },
   {
     "id": "indie",
@@ -1433,7 +1582,19 @@
       }
     ],
     "tempo": "100–140 BPM",
-    "tempoNote": "Variable across scenes and eras."
+    "tempoNote": "Variable across scenes and eras.",
+    "sources": [
+      {
+        "t": "Wikipedia: Indie rock",
+        "u": "https://en.wikipedia.org/wiki/Indie_rock",
+        "q": "Indie rock is a subgenre of rock music that originated in the United Kingdom, United States and New Zealand in the early to mid-1980s."
+      },
+      {
+        "t": "Wikipedia: Indie rock",
+        "u": "https://en.wikipedia.org/wiki/Indie_rock",
+        "q": "Although the term was originally used to describe rock music released through independent record labels, by the 1990s it became more widely associated with the music such bands produced."
+      }
+    ]
   },
   {
     "id": "spacerock",
@@ -1555,7 +1716,24 @@
       }
     ],
     "tempo": "60–140 BPM",
-    "tempoNote": "Highly variable — long builds move through several tempos in one piece."
+    "tempoNote": "Highly variable — long builds move through several tempos in one piece.",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-rock",
+        "u": "https://en.wikipedia.org/wiki/Post-rock",
+        "q": "Post-rock is a subgenre of experimental rock that emphasizes texture, atmosphere, and non-traditional song structures over conventional rock techniques."
+      },
+      {
+        "t": "Wikipedia: Post-rock",
+        "u": "https://en.wikipedia.org/wiki/Post-rock",
+        "q": "The term post-rock was coined by the English music journalist Simon Reynolds in a Melody Maker article in late 1993, which is the earliest instance of him using the term."
+      },
+      {
+        "t": "Wikipedia: Post-rock",
+        "u": "https://en.wikipedia.org/wiki/Post-rock",
+        "q": "He later employed it in a review of Bark Psychosis' 1994 album Hex, published in the March 1994 issue of Mojo."
+      }
+    ]
   },
   {
     "id": "gospelrock",
@@ -1693,7 +1871,19 @@
         "a": "Bad Brains"
       }
     ],
-    "tempo": "180–250 BPM"
+    "tempo": "180–250 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Hardcore punk",
+        "u": "https://en.wikipedia.org/wiki/Hardcore_punk",
+        "q": "It is generally faster, harder, and more aggressive than other forms of punk rock music."
+      },
+      {
+        "t": "Wikipedia: Hardcore punk",
+        "u": "https://en.wikipedia.org/wiki/Hardcore_punk",
+        "q": "Black Flag's tours in 1980 and 1981 brought them in contact with developing hardcore scenes in many parts of North America, and blazed trails that were followed by other touring bands."
+      }
+    ]
   },
   {
     "id": "posthardcore",
@@ -2162,7 +2352,24 @@
       }
     ],
     "tempo": "≈ 90–180 BPM",
-    "tempoNote": "Range is nearly meaningless — constant odd-meter and tempo changes define the genre."
+    "tempoNote": "Range is nearly meaningless — constant odd-meter and tempo changes define the genre.",
+    "sources": [
+      {
+        "t": "Wikipedia: Math rock",
+        "u": "https://en.wikipedia.org/wiki/Math_rock",
+        "q": "It is characterized by complex, atypical rhythmic structures (including irregular stopping and starting), counterpoint, odd time signatures, and extended chords."
+      },
+      {
+        "t": "Wikipedia: Math rock",
+        "u": "https://en.wikipedia.org/wiki/Math_rock",
+        "q": "Polvo, Don Caballero, Slint, Bitch Magnet, Bastro and Ruins are the genre's pioneers."
+      },
+      {
+        "t": "Wikipedia: For Respect",
+        "u": "https://en.wikipedia.org/wiki/For_Respect",
+        "q": "For Respect is the debut album by Don Caballero, a Pittsburgh-based band. For Respect was released on Touch and Go Records in 1993."
+      }
+    ]
   },
   {
     "id": "britpop",
@@ -2564,6 +2771,18 @@
         "t": "For What It’s Worth",
         "a": "Buffalo Springfield"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Folk rock",
+        "u": "https://en.wikipedia.org/wiki/Folk_rock",
+        "q": "Performers such as Bob Dylan and the Byrds—several of whose members had earlier played in folk ensembles—attempted to blend the sounds of rock with their pre-existing folk repertoire, adopting the use of electric instrumentation and drums in a way previously discouraged in the U.S. folk community."
+      },
+      {
+        "t": "Wikipedia: Folk rock",
+        "u": "https://en.wikipedia.org/wiki/Folk_rock",
+        "q": "The term \"folk rock\" was initially used in the U.S. music press in June 1965 to describe the Byrds' music."
+      }
     ]
   },
   {
@@ -2629,7 +2848,14 @@
         "a": "Yazoo"
       }
     ],
-    "tempo": "110–130 BPM"
+    "tempo": "110–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Synth-pop",
+        "u": "https://en.wikipedia.org/wiki/Synth-pop",
+        "q": "After the breakthrough of Gary Numan in the UK Singles Chart in 1979, large numbers of artists began to enjoy success with a synthesizer-based sound in the early 1980s."
+      }
+    ]
   },
   {
     "id": "madchester",
@@ -2685,7 +2911,24 @@
         "a": "The Charlatans"
       }
     ],
-    "tempo": "100–125 BPM"
+    "tempo": "100–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Madchester",
+        "u": "https://en.wikipedia.org/wiki/Madchester",
+        "q": "was a musical and cultural scene that emerged in the English city of Manchester during the late 1980s, closely associated with the indie dance movement."
+      },
+      {
+        "t": "Wikipedia: Madchester",
+        "u": "https://en.wikipedia.org/wiki/Madchester",
+        "q": "Indie dance (also referred to as indie rave) blended indie rock with elements of acid house, psychedelia, and 1960s pop."
+      },
+      {
+        "t": "Wikipedia: Madchester",
+        "u": "https://en.wikipedia.org/wiki/Madchester",
+        "q": "In October 1988, the Stone Roses released \"Elephant Stone\" as a single."
+      }
+    ]
   },
   {
     "id": "janglepop",
@@ -2740,7 +2983,19 @@
         "a": "Orange Juice"
       }
     ],
-    "tempo": "110–140 BPM"
+    "tempo": "110–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Jangle pop",
+        "u": "https://en.wikipedia.org/wiki/Jangle_pop",
+        "q": "The \"jangly\" guitar sound is characterized by its clean, shimmering and arpeggiated tone, often created using 12-string electric guitars."
+      },
+      {
+        "t": "Wikipedia: Jangle pop",
+        "u": "https://en.wikipedia.org/wiki/Jangle_pop",
+        "q": "Between 1983 and 1987, the description \"jangle pop\" was used to describe bands like R.E.M. and Let's Active as well as the Paisley Underground subgenre, which incorporated psychedelic influences."
+      }
+    ]
   },
   {
     "id": "indiepop",
@@ -2799,6 +3054,23 @@
       {
         "t": "Lloyd, I'm Ready to Be Heartbroken",
         "a": "Camera Obscura"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Indie pop",
+        "u": "https://en.wikipedia.org/wiki/Indie_pop",
+        "q": "is a music genre and subculture that combines guitar pop with a DIY ethic in opposition to the style and tone of mainstream pop music."
+      },
+      {
+        "t": "Wikipedia: C86",
+        "u": "https://en.wikipedia.org/wiki/C86",
+        "q": "is a cassette compilation released by the British music magazine NME in 1986, featuring new bands licensed from British independent record labels of the time."
+      },
+      {
+        "t": "Wikipedia: C86",
+        "u": "https://en.wikipedia.org/wiki/C86",
+        "q": "C86 quickly evolved into shorthand for a guitar-based music genre characterized by jangling guitars and melodic power pop song structures"
       }
     ]
   },
@@ -3128,7 +3400,19 @@
         "a": "The Zombies"
       }
     ],
-    "tempo": "90–125 BPM"
+    "tempo": "90–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Baroque pop",
+        "u": "https://en.wikipedia.org/wiki/Baroque_pop",
+        "q": "Harpsichords figure prominently, while oboes, French horns, and string quartets are also common."
+      },
+      {
+        "t": "Wikipedia: Baroque pop",
+        "u": "https://en.wikipedia.org/wiki/Baroque_pop",
+        "q": "inspired New York musician Michael Brown to form the Left Banke. Stanley considers the band's \"Walk Away Renée\" (1966) to be the first recognizable baroque pop single."
+      }
+    ]
   },
   {
     "id": "elecrock",
@@ -3282,6 +3566,18 @@
         "t": "Over and Over",
         "a": "Hot Chip"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Electronic music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_music",
+        "q": "The category \"indie electronic\" (or \"indietronica\") has been used to refer to a wave of groups with roots in independent rock who embraced electronic elements (such as synthesizers, samplers, drum machines, and computer programs)"
+      },
+      {
+        "t": "Wikipedia: Electronic music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_music",
+        "q": "The first wave of indie electronic artists began in the 1990s with acts such as Stereolab (who used vintage gear) and Disco Inferno (who embraced modern sampling technology), and the genre expanded in the 2000s as home recording and software synthesizers came into common use."
+      }
     ]
   },
   {
@@ -3344,7 +3640,24 @@
         "a": "LCD Soundsystem"
       }
     ],
-    "tempo": "115–128 BPM"
+    "tempo": "115–128 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: House of Jealous Lovers",
+        "u": "https://en.wikipedia.org/wiki/House_of_Jealous_Lovers",
+        "q": "It was released as the lead single from their second studio album, Echoes, in March 2002, through DFA Records in the US and Output Recordings in the UK."
+      },
+      {
+        "t": "Wikipedia: House of Jealous Lovers",
+        "u": "https://en.wikipedia.org/wiki/House_of_Jealous_Lovers",
+        "q": "Produced by James Murphy and Tim Goldsworthy of the DFA, the song was designed to market the band through dance music distributors."
+      },
+      {
+        "t": "Wikipedia: House of Jealous Lovers",
+        "u": "https://en.wikipedia.org/wiki/House_of_Jealous_Lovers",
+        "q": "Upon release, it became DFA's best-selling single and helped re-establish dance-punk."
+      }
+    ]
   },
   {
     "id": "grungegaze",
@@ -3501,7 +3814,29 @@
         "a": "beabadoobee"
       }
     ],
-    "tempo": "75–110 BPM"
+    "tempo": "75–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Lo-fi music (Bedroom pop)",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "Daniel Wray of The Guardian defined the term in 2020 as a genre of home-recorded music with a \"dreamy, introspective and intimate\" sound, and one which spans \"across indie, pop, R&B and emo\"."
+      },
+      {
+        "t": "Wikipedia: Pretty Girl (Clairo song)",
+        "u": "https://en.wikipedia.org/wiki/Pretty_Girl_(Clairo_song)",
+        "q": "its lo-fi GarageBand production, consisting of a drum machine and synths, ultimately led to the song being deemed bedroom pop."
+      },
+      {
+        "t": "Wikipedia: Lo-fi music (Bedroom pop)",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "Artists such as Clairo and Boy Pablo gained more recognition due to the virality of their DIY music videos on YouTube."
+      },
+      {
+        "t": "Wikipedia: Pretty Girl (Clairo song)",
+        "u": "https://en.wikipedia.org/wiki/Pretty_Girl_(Clairo_song)",
+        "q": "It was released as the second single from the EP on August 4, 2017."
+      }
+    ]
   },
   {
     "id": "altpop",
@@ -3626,7 +3961,24 @@
         "a": "Marlon Williams"
       }
     ],
-    "tempo": "60–110 BPM"
+    "tempo": "60–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Wicked Game",
+        "u": "https://en.wikipedia.org/wiki/Wicked_Game",
+        "q": "is a song by American musician Chris Isaak from his third album, Heart Shaped World (1989). It was produced by Erik Jacobsen and released as a single to little attention in July 1989 by Reprise Records"
+      },
+      {
+        "t": "Wikipedia: Wicked Game",
+        "u": "https://en.wikipedia.org/wiki/Wicked_Game",
+        "q": "described it as a \"laid-back C&W tinged song featuring Isaak's Orbison-esque vocals.\""
+      },
+      {
+        "t": "Trouser Press: Chris Isaak",
+        "u": "https://trouserpress.com/reviews/chris-isaak/",
+        "q": "The look of a sensitive young Elvis…moody, atmospheric tunes…sweet, brooding vocals…heaps of twangy guitar."
+      }
+    ]
   },
   {
     "id": "tradpop",
@@ -3866,7 +4218,19 @@
       }
     ],
     "tempo": "80–190 BPM",
-    "tempoNote": "Two speeds: Saints/Birdman punk tempo and the slow, dragging swamp lurch of the Scientists and Beasts."
+    "tempoNote": "Two speeds: Saints/Birdman punk tempo and the slow, dragging swamp lurch of the Scientists and Beasts.",
+    "sources": [
+      {
+        "t": "Wikipedia: Punk rock in Australia",
+        "u": "https://en.wikipedia.org/wiki/Punk_rock_in_Australia",
+        "q": "Australian musicians played and recorded some of the earliest punk rock, led by the Saints who released their first single in 1976."
+      },
+      {
+        "t": "Wikipedia: Punk rock in Australia",
+        "u": "https://en.wikipedia.org/wiki/Punk_rock_in_Australia",
+        "q": "Many of the pioneers, like the Saints, Sydney band Radio Birdman, and young Perth musician Kim Salmon, were highly influenced by proto-punk sounds from Detroit."
+      }
+    ]
   },
   {
     "id": "canterbury",
@@ -3940,7 +4304,19 @@
       }
     ],
     "tempo": "90–160 BPM",
-    "tempoNote": "Highly variable — pieces change tempo and meter several times within a suite."
+    "tempoNote": "Highly variable — pieces change tempo and meter several times within a suite.",
+    "sources": [
+      {
+        "t": "Wikipedia: Canterbury scene",
+        "u": "https://en.wikipedia.org/wiki/Canterbury_scene",
+        "q": "the term describes a loosely defined, improvisational style that blended elements of jazz, rock, and psychedelia."
+      },
+      {
+        "t": "Wikipedia: Canterbury scene",
+        "u": "https://en.wikipedia.org/wiki/Canterbury_scene",
+        "q": "is a musical scene that originated in the city of Canterbury, Kent, England during the late 1960s and early 1970s."
+      }
+    ]
   },
   {
     "id": "avantprog",
@@ -4077,6 +4453,18 @@
         "t": "I Am a Scientist",
         "a": "Guided by Voices"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Lo-fi music",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "is a music or production quality in which elements usually regarded as imperfections in the context of a recording or performance are present, sometimes as a deliberate stylistic choice."
+      },
+      {
+        "t": "Wikipedia: Lo-fi music",
+        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
+        "q": "Since 1968, R. Stevie Moore had been recording full-length albums on reel-to-reel tape in his parents' basement in Tennessee, but it was not until 1976's Phonography that any of his recordings were issued on a record label."
+      }
     ]
   },
   {
@@ -4140,7 +4528,19 @@
         "a": "John Maus"
       }
     ],
-    "tempo": "80–125 BPM"
+    "tempo": "80–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Hypnagogic pop",
+        "u": "https://en.wikipedia.org/wiki/Hypnagogic_pop",
+        "q": "that evokes cultural memory and nostalgia for the popular entertainment of the past (principally the 1980s and early 1990s)."
+      },
+      {
+        "t": "Wikipedia: The Doldrums (album)",
+        "u": "https://en.wikipedia.org/wiki/The_Doldrums_(album)",
+        "q": "On October 11, 2004, the album was released through Animal Collective's Paw Tracks label, where it received critical acclaim. The album has since been recognized for its influence on subsequent lo-fi acts, as well as a defining release of the hypnagogic pop movement."
+      }
+    ]
   },
   {
     "id": "chillwave",
@@ -4203,7 +4603,24 @@
         "a": "Toro y Moi"
       }
     ],
-    "tempo": "80–110 BPM"
+    "tempo": "80–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Chillwave",
+        "u": "https://en.wikipedia.org/wiki/Chillwave",
+        "q": "Common features include a faded or dreamy retro pop sound, escapist lyrics (frequent topics include the beach or summer), psychedelic or lo-fi aesthetics, mellow vocals, slow-to-moderate tempos, effects processing (especially reverb), and vintage synthesizers."
+      },
+      {
+        "t": "Wikipedia: Chillwave",
+        "u": "https://en.wikipedia.org/wiki/Chillwave",
+        "q": "The term was coined in 2009 by the satirical blog Hipster Runoff to lampoon microgenres and indie acts whose sounds resembled incidental music from 1980s VHS tapes."
+      },
+      {
+        "t": "Wikipedia: Chillwave",
+        "u": "https://en.wikipedia.org/wiki/Chillwave",
+        "q": "Washed Out's 2009 track \"Feel It All Around\" remains the best-known chillwave song."
+      }
+    ]
   },
   {
     "id": "surfrock",
@@ -4395,7 +4812,19 @@
       }
     ],
     "tempo": "80–125 BPM",
-    "tempoNote": "Mostly a loose mid-tempo; some singles, such as Sebadoh's ‘Rebound’, run to about 140."
+    "tempoNote": "Mostly a loose mid-tempo; some singles, such as Sebadoh's ‘Rebound’, run to about 140.",
+    "sources": [
+      {
+        "t": "Wikipedia: Slacker rock",
+        "u": "https://en.wikipedia.org/wiki/Slacker_rock",
+        "q": "Characterized by a rejection (or minimization) of technical proficiency and production quality, in favor of stripped down lo-fi aesthetics and an apathetic singing style, the style was originally associated with Generation X slacker culture."
+      },
+      {
+        "t": "Wikipedia: Slanted and Enchanted",
+        "u": "https://en.wikipedia.org/wiki/Slanted_and_Enchanted",
+        "q": "is the debut studio album by American indie rock band Pavement, released on April 20, 1992, by Matador Records."
+      }
+    ]
   },
   {
     "id": "newrave",

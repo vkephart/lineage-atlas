@@ -49,7 +49,19 @@
         "a": "Wire"
       }
     ],
-    "tempo": "110–150 BPM"
+    "tempo": "110–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-punk",
+        "u": "https://en.wikipedia.org/wiki/Post-punk",
+        "q": "Although post-punk aims to defy convention, many identifiable musical traits and patterns can still be found across the genre, such as melodic basslines, angular guitars, steady drumming, and spoken singing."
+      },
+      {
+        "t": "Wikipedia: Post-punk",
+        "u": "https://en.wikipedia.org/wiki/Post-punk",
+        "q": "Later that year, several key acts made releases which helped define British post-punk such as Magazine (\"Shot by Both Sides\", January 1978), Siouxsie and the Banshees (\"Hong Kong Garden\", August 1978), Public Image Ltd (\"Public Image\", October 1978)"
+      }
+    ]
   },
   {
     "id": "gothrock",
@@ -104,7 +116,19 @@
         "a": "The Cure"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Gothic rock",
+        "u": "https://en.wikipedia.org/wiki/Gothic_rock",
+        "q": "The style evolved through early post-punk bands such as Siouxsie and the Banshees, Joy Division, Bauhaus, and the Cure, who shifted their music toward darker gothic overtones through an emphasis on minor chords, reverb, dark arrangements, and melancholic melodies."
+      },
+      {
+        "t": "Wikipedia: Gothic rock",
+        "u": "https://en.wikipedia.org/wiki/Gothic_rock",
+        "q": "\"Bela Lugosi's Dead\", released in late 1979, was retrospectively considered to be the beginning of the gothic rock genre."
+      }
+    ]
   },
   {
     "id": "industrial",
@@ -156,7 +180,24 @@
         "a": "Nine Inch Nails"
       }
     ],
-    "tempo": "110–140 BPM"
+    "tempo": "110–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Industrial music",
+        "u": "https://en.wikipedia.org/wiki/Industrial_music",
+        "q": "Early industrial music made by groups such as Cabaret Voltaire and Throbbing Gristle, featured tape editing, stark percussion, vocal effects and loops which were distorted."
+      },
+      {
+        "t": "Wikipedia: The Second Annual Report",
+        "u": "https://en.wikipedia.org/wiki/The_Second_Annual_Report",
+        "q": "is the debut album by the English industrial music group Throbbing Gristle, released in November 1977 through Industrial Records."
+      },
+      {
+        "t": "Wikipedia: The Second Annual Report",
+        "u": "https://en.wikipedia.org/wiki/The_Second_Annual_Report",
+        "q": "The Second Annual Report is considered one of the first industrial albums."
+      }
+    ]
   },
   {
     "id": "dreampop",
@@ -207,7 +248,19 @@
         "a": "Galaxie 500"
       }
     ],
-    "tempo": "80–120 BPM"
+    "tempo": "80–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Dream pop",
+        "u": "https://en.wikipedia.org/wiki/Dream_pop",
+        "q": "Common characteristics include breathy vocals, dense productions, and effects such as reverb, echo, tremolo, and chorus."
+      },
+      {
+        "t": "Wikipedia: Dream pop",
+        "u": "https://en.wikipedia.org/wiki/Dream_pop",
+        "q": "The album's 1983 lead single, the Tim Buckley cover \"Song to the Siren\", was an influential work in the genre, and saw success in the UK Indie Chart, remaining there consistently for two years."
+      }
+    ]
   },
   {
     "id": "noisepop",
@@ -367,7 +420,19 @@
         "a": "Ride"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Shoegaze",
+        "u": "https://en.wikipedia.org/wiki/Shoegaze",
+        "q": "is a subgenre of indie and alternative rock characterised by ethereal soundscapes, obscured vocals, and extensive use of guitar effects and distortion."
+      },
+      {
+        "t": "Wikipedia: Shoegaze",
+        "u": "https://en.wikipedia.org/wiki/Shoegaze",
+        "q": "In 1988, after several stylistic and lineup changes, the group released their breakthrough third EP, You Made Me Realise, on Creation Records, which showcased frontman Kevin Shields' newfound approach to guitar playing, known as \"glide guitar\"."
+      }
+    ]
   },
   {
     "id": "neopsych",
@@ -646,7 +711,24 @@
         "a": "Fontaines D.C."
       }
     ],
-    "tempo": "110–150 BPM"
+    "tempo": "110–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Crank wave",
+        "u": "https://en.wikipedia.org/wiki/Crank_wave",
+        "q": "Crank wave (also known as the post-Brexit new wave or wonk) is a subgenre of post-punk that emerged in the mid-to late 2010s."
+      },
+      {
+        "t": "Wikipedia: Crank wave",
+        "u": "https://en.wikipedia.org/wiki/Crank_wave",
+        "q": "A prominent feature is a style of conscious lyricism, deadpan delivery and the use of sprechgesang vocals, which sit between singing and spoken word."
+      },
+      {
+        "t": "Wikipedia: Crank wave",
+        "u": "https://en.wikipedia.org/wiki/Crank_wave",
+        "q": "The genre gained its earliest mainstream crossover in 2018 through the releases of Idles' Joy as an Act of Resistance, Fontaines D.C.'s \"Chequeless Reckless/Boys in The Better Land\" and Shame's Songs of Praise."
+      }
+    ]
   },
   {
     "id": "artpop",
@@ -1030,7 +1112,19 @@
       }
     ],
     "tempo": "120–160 BPM",
-    "tempoNote": "Dancefloor-fast; 'Take Me Out' famously halves its tempo for the main riff."
+    "tempoNote": "Dancefloor-fast; 'Take Me Out' famously halves its tempo for the main riff.",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-punk revival",
+        "u": "https://en.wikipedia.org/wiki/Post-punk_revival",
+        "q": "The commercial breakthrough of the genre came with the release of the Strokes' Is This It in 2001"
+      },
+      {
+        "t": "Wikipedia: Post-punk revival",
+        "u": "https://en.wikipedia.org/wiki/Post-punk_revival",
+        "q": "It was characterised by a stripped-down and back-to-basics version of guitar rock inspired by indie rock, post-punk and garage rock."
+      }
+    ]
   },
   {
     "id": "windmill",
@@ -1281,7 +1375,19 @@
         "a": "Nitzer Ebb"
       }
     ],
-    "tempo": "110–135 BPM"
+    "tempo": "110–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electronic body music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+        "q": "It combines sequenced repetitive basslines, programmed disco rhythms, and mostly undistorted vocals and command-like shouts with confrontational or provocative themes."
+      },
+      {
+        "t": "Wikipedia: Electronic body music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+        "q": "In 1981, DAF from Germany employed the term \"Körpermusik\" (body music) to describe their danceable electronic punk sound."
+      }
+    ]
   },
   {
     "id": "futurepop",
