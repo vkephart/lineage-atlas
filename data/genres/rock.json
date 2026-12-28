@@ -764,7 +764,14 @@
         "a": "AC/DC"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Hard rock",
+        "u": "https://en.wikipedia.org/wiki/Hard_rock",
+        "q": "a distinct genre of hard rock was emerging with bands like Led Zeppelin, who mixed the music of early rock bands with a more hard-edged form of blues rock and acid rock on their first two albums"
+      }
+    ]
   },
   {
     "id": "southernrock",
@@ -4465,7 +4472,7 @@
     "role": "hybrid",
     "yOff": 520,
     "aka": "British Blues Boom · Blues-Rock",
-    "def": "Electric Chicago blues played by rock bands: faster, louder and more aggressive, with the solo stretched out until the guitarist leads the song. It is the step between Muddy Waters and hard rock, and it has never gone away as a guitarist's idiom.",
+    "def": "Electric Chicago blues played by rock bands: faster, louder and more aggressive, with the solo stretched out until the guitarist leads the song. It is the step between Muddy Waters and hard rock.",
     "traits": [
       {
         "k": "Rhythm / groove",
@@ -4567,7 +4574,7 @@
     "role": "revival",
     "yOff": 224,
     "aka": "UK Pub Rock · London Pub Rock",
-    "def": "British back-to-basics rock 'n' roll and R&B for small rooms: short songs, clipped overdriven guitar and no staging, set against progressive rock's expense and glam's flash. Dr. Feelgood of Canvey Island are its model; the circuit also held country-rock and funky soul bands.",
+    "def": "British back-to-basics rock 'n' roll and R&B for small rooms: simple songs, choppy overdriven guitar and no staging, set against progressive rock's expense and glam's flash. Dr. Feelgood of Canvey Island are its model; the circuit also held country-rock and funky soul bands.",
     "traits": [
       {
         "k": "Rhythm / groove",
@@ -4575,18 +4582,18 @@
       },
       {
         "k": "Texture / timbre",
-        "v": "Fuzzy, overdriven guitar, bass and drums with a harsh lead vocal, and little else."
+        "v": "Fuzzy, overdriven guitar and a whining lead vocal over bass and drums, in a deliberate 'back to mono' spirit."
       },
       {
         "k": "Production",
-        "v": "Cheap and quick, to catch the live sound; Stiff and Chiswick could break even on about 2,000 copies."
+        "v": "Cheap, to catch the live sound, for small independents such as Stiff and Chiswick; a pub-rock label could break even on about 2,000 copies."
       },
       {
         "k": "Scene / context",
-        "v": "London pubs from 1971, when Eggs over Easy broke the jazz-only policy of the Tally Ho in Kentish Town, then the Hope and Anchor and the Nashville; the rooms became punk's first circuit."
+        "v": "London pubs from 1971, when Eggs over Easy broke the jazz-only policy of the Tally Ho in Kentish Town, then the Hope and Anchor and the Nashville; the rooms became punk's first circuit. The style is dated here to Dr. Feelgood's first record in 1974; Ducks Deluxe had a single out in 1973, and Brinsley Schwarz's country-leaning albums are earlier."
       }
     ],
-    "why": "The bands wanted the 1960s R&B group back at arm's length from its audience, so everything that could not be played in a pub was left out.",
+    "why": "The bands wanted the 1960s R&B group back within arm's reach of its audience, so everything that could not be played in a pub was left out.",
     "artists": [
       "Dr. Feelgood",
       "Eddie and the Hot Rods",
