@@ -158,7 +158,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   years gets width for the genres in it, so 1897–1945 is narrow and 2000–2027 wide. The map cannot get wider to make
   room (a phone without a notch fits the whole map edge to edge at a scale where names are about 10px, `fitCalc`), so width
   for one stretch comes from another, and 1865–1897 keeps nearly all it had (0.08 of the width): with less, Ragtime
-  stands beside the antecedents' names and the Jazz lane label has nowhere to go far out. The de-overlap pass (`declutter`) costs a
+  stands beside the antecedents' names and the Jazz lane label has nowhere to go far out (Modern Classical, 1894, is the first genre of that row: at 1894 the label fits only with Ragtime seated at the top of it, `yOff` -150). The de-overlap pass (`declutter`) costs a
   sideways step by the years it stands for, so a genre is moved up or down before it is moved off its year, and lets
   it leave its family's row when the row is full around its date, by a capped distance past the row or past where it
   was authored (`SPILL`), but not upward from the first row: the desktop landing starts just above that row, and a
@@ -174,7 +174,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   further down than the others (`GROW` in `src/Atlas.tsx`; each row's lane is in `LANE`): a full row is what pushed
   genres off their years and into the rows next door, and no choice of seats fixes that. A row grows downward only,
   so its top, the line its `yOff` values are measured from, the rows above and the desktop landing stay where they
-  were; in those two rows `yOff` runs to about +700 (rock) and +680 (electronic) below that line. When a row fills
+  were; in those two rows `yOff` runs to about +700 (rock) and +710 (electronic) below that line. When a row fills
   up again, compare its lane height per genre with the other rows before trying seats, links or the time scale. On a
   phone emulator without a notch the whole-map fit is set by the map's width and there is height to spare. That is
   not the owner's phone: with its notch, and the home-screen app laying the page out 812pt tall, there are about

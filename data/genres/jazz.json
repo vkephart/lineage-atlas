@@ -5,7 +5,7 @@
     "fam": "jazz",
     "year": 1945,
     "role": "foundational",
-    "yOff": -130,
+    "yOff": -208,
     "def": "Jazz reclaimed as virtuoso art music — fast tempos, intricate heads and harmonically dense improvised solos over rapid chord changes.",
     "traits": [
       {
@@ -60,7 +60,7 @@
     "fam": "jazz",
     "year": 1949,
     "role": "branch",
-    "yOff": 60,
+    "yOff": -144,
     "def": "Bebop relaxed and refined — slower, lighter, with arranged textures, restrained tone and a more lyrical, spacious feel.",
     "traits": [
       {
@@ -110,7 +110,7 @@
     "fam": "jazz",
     "year": 1958,
     "role": "branch",
-    "yOff": -50,
+    "yOff": -102,
     "def": "Jazz built on scales and vamps instead of fast chord changes — fewer chords, more space and improvisation over modes.",
     "traits": [
       {
@@ -178,7 +178,7 @@
     "fam": "jazz",
     "year": 1960,
     "role": "branch",
-    "yOff": 120,
+    "yOff": 257,
     "def": "Jazz freed from fixed chords, meter and form — collective, often atonal improvisation prioritising energy and interaction.",
     "traits": [
       {
@@ -227,7 +227,7 @@
     "fam": "jazz",
     "year": 1965,
     "role": "branch",
-    "yOff": -115,
+    "yOff": -185,
     "def": "Modal and free jazz charged with devotional, Afrocentric and cosmic themes — hypnotic vamps, hand percussion and ecstatic build.",
     "traits": [
       {
@@ -283,7 +283,7 @@
     "fam2": "soul",
     "year": 1970,
     "role": "hybrid",
-    "yOff": 50,
+    "yOff": 140,
     "def": "Jazz harmony and improvisation locked to funk's syncopated groove and electric instrumentation.",
     "traits": [
       {
@@ -351,7 +351,7 @@
     "fam2": "rock",
     "year": 1969,
     "role": "branch",
-    "yOff": -40,
+    "yOff": 10,
     "def": "Jazz improvisation electrified and fused with rock and funk — amplified, virtuosic and rhythmically aggressive.",
     "traits": [
       {
@@ -539,9 +539,9 @@
     "name": "Ambient",
     "fam": "jazz",
     "fam2": "electronic",
-    "year": 1978,
+    "year": 1979,
     "role": "foundational",
-    "yOff": 40,
+    "yOff": 146,
     "def": "Music as atmosphere and tone-colour — slow, often beatless soundscapes designed to tint a space, as ignorable as they are interesting.",
     "traits": [
       {
@@ -671,7 +671,7 @@
     "id": "drone",
     "name": "Drone",
     "fam": "jazz",
-    "year": 1966,
+    "year": 1962,
     "role": "branch",
     "yOff": -60,
     "def": "Sustained, slowly-changing tones held for long durations — harmony frozen so the ear hears overtones, beating and timbre.",
@@ -725,6 +725,11 @@
         "t": "Wikipedia: Theatre of Eternal Music",
         "u": "https://en.wikipedia.org/wiki/The_Theatre_of_Eternal_Music",
         "q": "was an avant-garde musical group formed by American composer La Monte Young in New York City in 1962."
+      },
+      {
+        "t": "Wikipedia: La Monte Young",
+        "u": "https://en.wikipedia.org/wiki/La_Monte_Young",
+        "q": "In 1962, based on his dream chord, Young wrote The Second Dream of the High-Tension Line Stepdown Transformer."
       }
     ]
   },
@@ -794,7 +799,7 @@
     "fam": "jazz",
     "year": 1897,
     "role": "foundational",
-    "yOff": -40,
+    "yOff": -150,
     "def": "America's first written, syncopated popular music — jaunty, march-derived piano with a steady left hand under a 'ragged', off-beat right hand.",
     "traits": [
       {
@@ -837,10 +842,10 @@
     "id": "modernclassical",
     "name": "Modern Classical",
     "fam": "jazz",
-    "year": 1908,
+    "year": 1894,
     "role": "foundational",
-    "yOff": 90,
-    "def": "Early-20th-century art music breaking from tonality and Romantic form — impressionism, atonality and serialism that reframed what music could be.",
+    "yOff": 60,
+    "def": "Turn-of-the-century art music breaking from tonality and Romantic form — impressionism, atonality and serialism that reframed what music could be.",
     "traits": [
       {
         "k": "Harmony",
@@ -891,6 +896,16 @@
         "t": "Wikipedia: Atonality",
         "u": "https://en.wikipedia.org/wiki/Atonality",
         "q": "The twelve-tone technique was preceded by Schoenberg's freely atonal pieces of 1908 to 1923"
+      },
+      {
+        "t": "Wikipedia: Prélude à l'après-midi d'un faune",
+        "u": "https://en.wikipedia.org/wiki/Pr%C3%A9lude_%C3%A0_l'apr%C3%A8s-midi_d'un_faune",
+        "q": "It was composed in 1894 and first performed in Paris on 22 December 1894, conducted by Gustave Doret."
+      },
+      {
+        "t": "Wikipedia: Prélude à l'après-midi d'un faune",
+        "u": "https://en.wikipedia.org/wiki/Pr%C3%A9lude_%C3%A0_l'apr%C3%A8s-midi_d'un_faune",
+        "q": "Pierre Boulez considered the score to be the beginning of modern music, observing that \"the flute of the faun brought new breath to the art of music.\""
       }
     ]
   },
@@ -951,7 +966,7 @@
     "fam": "jazz",
     "year": 1919,
     "role": "branch",
-    "yOff": 150,
+    "yOff": 223,
     "def": "A virtuosic Harlem piano style extending ragtime — a leaping 'striding' left hand under dazzling improvised right-hand runs.",
     "traits": [
       {
@@ -1060,7 +1075,7 @@
     "fam": "jazz",
     "year": 1948,
     "role": "foundational",
-    "yOff": 145,
+    "yOff": 137,
     "def": "Post-war French studio practice composing directly with recorded sound — tape splicing, loops and manipulation treating any noise as musical material.",
     "traits": [
       {
@@ -1423,7 +1438,7 @@
     "id": "classical",
     "name": "Classical",
     "fam": "jazz",
-    "year": 1750,
+    "year": 1650,
     "role": "foundational",
     "yOff": 0,
     "def": "The European art-music tradition of the common-practice era — functional tonal harmony, notated form and the symphony orchestra — the deep well from which modern classical, minimalism and much of Western music theory flow.",
@@ -1486,7 +1501,7 @@
     "fam": "jazz",
     "year": 1933,
     "role": "foundational",
-    "yOff": 45,
+    "yOff": 54,
     "aka": "Soundtrack / Cinematic",
     "def": "Orchestral music composed to picture — leitmotif, cue-length form and mood-on-demand, from Steiner's Hollywood to Morricone's Rome; the late-Romantic orchestra's second life and a vast sampling quarry.",
     "traits": [
@@ -1716,7 +1731,7 @@
     "id": "experimental",
     "name": "Experimental",
     "fam": "jazz",
-    "year": 1955,
+    "year": 1952,
     "role": "foundational",
     "yOff": 190,
     "def": "Music built to test what music can be — chance operations, graphic scores, prepared instruments and noise admitted as material.",
@@ -1776,6 +1791,11 @@
         "t": "Wikipedia: Experimental music",
         "u": "https://en.wikipedia.org/wiki/Experimental_music",
         "q": "John Cage was also using the term as early as 1955."
+      },
+      {
+        "t": "Wikipedia: 4′33″",
+        "u": "https://en.wikipedia.org/wiki/4%E2%80%B233%E2%80%B3",
+        "q": "is a modernist composition by American experimental composer John Cage. It was composed in 1952 for any instrument or combination of instruments"
       }
     ]
   },
@@ -1786,7 +1806,7 @@
     "fam2": "electronic",
     "year": 1994,
     "role": "hybrid",
-    "yOff": 40,
+    "yOff": 229,
     "aka": "Clicks & Cuts",
     "def": "Music made from the sounds of digital failure: skipping CDs, clipping, buffer errors and line noise looped and arranged into rhythm or ambient texture.",
     "traits": [
@@ -1849,7 +1869,7 @@
     "fam2": "hiphop",
     "year": 1988,
     "role": "hybrid",
-    "yOff": 40,
+    "yOff": -23,
     "aka": "Sound Collage · Sample Collage",
     "def": "Music built wholly or mostly from other people’s recordings, left recognisable on purpose: records, broadcasts and adverts cut up, slowed, layered and reordered so that the borrowing is itself the subject. John Oswald named it in a 1985 essay and issued the Plunderphonics EP in 1988.",
     "traits": [

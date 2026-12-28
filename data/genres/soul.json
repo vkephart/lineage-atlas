@@ -123,7 +123,7 @@
     "fam": "soul",
     "year": 1928,
     "role": "foundational",
-    "yOff": -30,
+    "yOff": 0,
     "def": "The raw, rural Mississippi root of blues — solo voice and slide or fingerpicked guitar, bent notes and a haunted, percussive drive.",
     "traits": [
       {
@@ -954,7 +954,7 @@
     "name": "Doo-Wop",
     "fam": "soul",
     "fam2": "rock",
-    "year": 1952,
+    "year": 1948,
     "role": "branch",
     "yOff": 200,
     "def": "R&B vocal-group harmony from the street corners of New York, Philadelphia and Chicago: nonsense-syllable backing voices, a bass anchor and a falsetto lead over I–vi–IV–V changes.",
@@ -978,6 +978,7 @@
     ],
     "why": "It fixed the chord changes and the falsetto slow-dance ballad that Spector, Orbison and every retro-noir act since have reused.",
     "artists": [
+      "The Orioles",
       "The Platters",
       "The Penguins",
       "The Flamingos",
@@ -1017,6 +1018,11 @@
         "t": "Wikipedia: Doo-wop",
         "u": "https://en.wikipedia.org/wiki/Doo-wop",
         "q": "The Orioles helped develop the doo-wop sound with their hits \"It's Too Soon to Know\" (1948) and \"Crying in the Chapel\" (1953)."
+      },
+      {
+        "t": "Wikipedia: Doo-wop",
+        "u": "https://en.wikipedia.org/wiki/Doo-wop",
+        "q": "\"It's Too Soon to Know\", often cited as the first doo-wop song, went to number 1 on Billboard's \"Race Records\" chart"
       }
     ]
   },

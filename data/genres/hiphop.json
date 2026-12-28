@@ -102,19 +102,19 @@
     "why": "Gospel-rooted soul singing is set over hip-hop's programmed, sample-based beats rather than a live band.",
     "artists": [
       "Mary J. Blige",
-      "D Angelo",
+      "D'Angelo",
       "Aaliyah"
     ],
     "albums": [
       {
         "t": "Voodoo",
-        "a": "D Angelo"
+        "a": "D'Angelo"
       }
     ],
     "tracks": [
       {
         "t": "Untitled (How Does It Feel)",
-        "a": "D Angelo"
+        "a": "D'Angelo"
       },
       {
         "t": "Real Love",
@@ -149,9 +149,9 @@
     "name": "Trip-Hop",
     "fam": "hiphop",
     "fam2": "electronic",
-    "year": 1993,
+    "year": 1991,
     "role": "hybrid",
-    "yOff": -95,
+    "yOff": -57,
     "def": "Downtempo, cinematic fusion of hip-hop's sampled breaks, dub bass and space and moody jazz and soul textures — head-nod music for headphones.",
     "traits": [
       {
@@ -273,7 +273,7 @@
     "fam": "hiphop",
     "year": 1993,
     "role": "branch",
-    "yOff": 130,
+    "yOff": 186,
     "aka": "Screwed & Chopped / Slowed and Throwed",
     "def": "Houston's remix technique turned genre — records dragged down to a crawl, beats stopped and doubled back by hand, the whole mix smeared into a syrupy haze.",
     "traits": [
@@ -388,7 +388,7 @@
     "fam2": "electronic",
     "year": 2012,
     "role": "branch",
-    "yOff": -80,
+    "yOff": 26,
     "aka": "Memphis Phonk / Drift Phonk",
     "def": "Internet-born hip-hop rebuilt from 90s Memphis rap tapes — lo-fi cassette grit, slowed and chopped vocal samples and TR-808 cowbell, later sped up into drift phonk.",
     "traits": [
@@ -508,7 +508,7 @@
     "fam": "hiphop",
     "year": 1996,
     "role": "branch",
-    "yOff": 15,
+    "yOff": 36,
     "aka": "Beat Music · Beat Tapes · Instrumental Beats",
     "def": "Hip-hop beats released without a rapper: sample collages and drum programming made to stand as finished pieces, from DJ Shadow’s crate-dug suites to J Dilla’s off-grid loops and Nujabes’s jazz-piano warmth.",
     "traits": [

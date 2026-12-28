@@ -332,7 +332,7 @@
     "year": 1990,
     "role": "branch",
     "yOff": -60,
-    "def": "The harder, more mechanical and hypnotic European descendant of Detroit's sound — relentless, stripped and built for big rooms.",
+    "def": "The harder, more mechanical and hypnotic music that Detroit's second wave and Europe made of the first techno — relentless, stripped and built for big rooms.",
     "traits": [
       {
         "k": "Rhythm / groove",
@@ -370,7 +370,7 @@
       },
       {
         "t": "Never Grow Old",
-        "a": "Robert Hood"
+        "a": "Floorplan"
       },
       {
         "t": "Badger Bite",
@@ -383,6 +383,11 @@
         "t": "Wikipedia: Techno",
         "u": "https://en.wikipedia.org/wiki/Techno",
         "q": "German literature on techno's origins describes it as a style that emerged in 1990 and based on Chicago house but influenced by Detroit techno, Belgian new beat and electronic body music. This version of techno became established in Europe and the United States in the early 90s."
+      },
+      {
+        "t": "Wikipedia: Techno",
+        "u": "https://en.wikipedia.org/wiki/Techno",
+        "q": "A second wave of Detroit artists emerged from around 1990, including Carl Craig, Underground Resistance (Mike Banks, Jeff Mills and Robert Hood)"
       }
     ]
   },
@@ -390,9 +395,9 @@
     "id": "deephouse",
     "name": "Deep House",
     "fam": "electronic",
-    "year": 1988,
+    "year": 1986,
     "role": "branch",
-    "yOff": 50,
+    "yOff": 365,
     "def": "House's introspective, jazz- and soul-infused branch — warm chords, subdued tempos and a focus on mood over peak-time impact.",
     "traits": [
       {
@@ -428,7 +433,7 @@
       },
       {
         "t": "The Sun Can't Compare",
-        "a": "Larry Heard"
+        "a": "Larry Heard & Mr. White"
       },
       {
         "t": "Bar a Thym",
@@ -455,7 +460,7 @@
     "fam": "electronic",
     "year": 1992,
     "role": "branch",
-    "yOff": -115,
+    "yOff": -185,
     "def": "Hypnotic, melodic electronic dance built on arpeggiated synth lines and long, euphoric builds toward a drop.",
     "traits": [
       {
@@ -629,7 +634,7 @@
     "fam": "electronic",
     "year": 1993,
     "role": "branch",
-    "yOff": 290,
+    "yOff": 461,
     "def": "House built for the long journey — gradually evolving arrangements, layered builds and emotional, melodic peaks across extended tracks.",
     "traits": [
       {
@@ -719,7 +724,7 @@
     "fam": "electronic",
     "year": 1997,
     "role": "branch",
-    "yOff": -39,
+    "yOff": -180,
     "def": "UK garage's broken-beat mutation — a skipping, syncopated kick pattern that drops four-on-the-floor for a stuttering shuffle.",
     "traits": [
       {
@@ -765,7 +770,7 @@
     "fam2": "jazz",
     "year": 1992,
     "role": "hybrid",
-    "yOff": -45,
+    "yOff": 711,
     "def": "Intelligent electronica for home listening — complex, glitchy programming and abstract melody descended from techno but aimed at the head, not the floor.",
     "traits": [
       {
@@ -888,7 +893,7 @@
     "fam": "electronic",
     "year": 2014,
     "role": "hybrid",
-    "yOff": -110,
+    "yOff": -193,
     "def": "A contemporary, emotive strain of techno and house with cinematic, arpeggiated melody and long, hypnotic builds.",
     "traits": [
       {
@@ -922,8 +927,8 @@
         "a": "Stephan Bodzin"
       },
       {
-        "t": "Unity",
-        "a": "Tale of Us"
+        "t": "Astral",
+        "a": "Tale of Us & Mind Against"
       },
       {
         "t": "Solar Wind",
@@ -949,7 +954,7 @@
     "name": "Italo Disco",
     "fam": "electronic",
     "fam2": "soul",
-    "year": 1982,
+    "year": 1980,
     "role": "hybrid",
     "yOff": 160,
     "def": "Disco rebuilt in Italian studios on synthesizers and drum machines — arpeggiated octave basslines, big melodic choruses sung in accented English, and a cheap, glossy, futurist romance.",
@@ -1010,6 +1015,11 @@
         "t": "Wikipedia: Italo disco",
         "u": "https://en.wikipedia.org/wiki/Italo_disco",
         "q": "The origin of the genre's name is strongly tied to marketing efforts of the ZYX record label, which began licensing and marketing the music outside Italy in 1982."
+      },
+      {
+        "t": "Wikipedia: Kano (band)",
+        "u": "https://en.wikipedia.org/wiki/Kano_(band)",
+        "q": "Kano's debut single was the 1980 international hit \"I'm Ready\", combining elements of 1970s disco, funk and R&B while extensively using synthesizers and percussive handclaps as well as raw-processed and vocoderized vocals"
       }
     ]
   },
@@ -1017,7 +1027,7 @@
     "id": "synthwave",
     "name": "Synthwave",
     "fam": "electronic",
-    "year": 2010,
+    "year": 2006,
     "role": "branch",
     "yOff": 210,
     "def": "A retro-futurist revival of 80s film-score and synth-pop sounds — analog arpeggios, gated-reverb drums and neon nostalgia born on internet blogs.",
@@ -1078,6 +1088,16 @@
         "t": "Wikipedia: Nightcall (song)",
         "u": "https://en.wikipedia.org/wiki/Nightcall_(song)",
         "q": "is a song by French electro house artist Kavinsky, released as a single in 2010."
+      },
+      {
+        "t": "Wikipedia: Synthwave",
+        "u": "https://en.wikipedia.org/wiki/Synthwave",
+        "q": "Synthwave originates from the mid to late 2000s."
+      },
+      {
+        "t": "Wikipedia: Kavinsky",
+        "u": "https://en.wikipedia.org/wiki/Kavinsky",
+        "q": "Kavinsky went on to release three EPs on the Record Makers label: Teddy Boy in 2006, 1986 a year later, and Nightcall with Lovefoxxx of CSS in 2010."
       }
     ]
   },
@@ -1235,9 +1255,9 @@
     "name": "Hyperpop",
     "fam": "electronic",
     "fam2": "hiphop",
-    "year": 2019,
+    "year": 2013,
     "role": "hybrid",
-    "yOff": -45,
+    "yOff": 87,
     "def": "A maximalist, internet-native pop mutation — pitched-up vocals, distorted 808s and bubblegum melody pushed to glossy, overloaded extremes.",
     "traits": [
       {
@@ -1255,6 +1275,7 @@
     ],
     "why": "It fractures contemporary pop and R&B through IDM-grade sound design into a deliberately overloaded, digital-native maximalism.",
     "artists": [
+      "A. G. Cook",
       "100 gecs",
       "SOPHIE",
       "Charli XCX"
@@ -1287,6 +1308,16 @@
         "t": "Wikipedia: Hyperpop",
         "u": "https://en.wikipedia.org/wiki/Hyperpop",
         "q": "a second wave of hyperpop following the original PC Music scene emerged in 2019, spearheaded by hyperpop duo 100 Gecs, whose viral hit \"Money Machine\" helped reinvent and popularize the genre."
+      },
+      {
+        "t": "Wikipedia: Hyperpop",
+        "u": "https://en.wikipedia.org/wiki/Hyperpop",
+        "q": "The origins of hyperpop are primarily traced back to the output of English musician A. G. Cook's record label and art collective PC Music"
+      },
+      {
+        "t": "Wikipedia: PC Music",
+        "u": "https://en.wikipedia.org/wiki/PC_Music",
+        "q": "It was founded in 2013, uploading its first releases to SoundCloud that year."
       }
     ]
   },
@@ -1295,9 +1326,9 @@
     "name": "Electroclash",
     "fam": "electronic",
     "fam2": "rock",
-    "year": 2001,
+    "year": 1998,
     "role": "hybrid",
-    "yOff": 150,
+    "yOff": 421,
     "def": "Trashy analogue synths, deadpan vocals and fashion-world sleaze — new wave and electro revived as knowing, confrontational club music.",
     "traits": [
       {
@@ -1310,7 +1341,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "Berlin–New York club and fashion underground, c. 2001."
+        "v": "Berlin–New York club and fashion underground, late 1990s to early 2000s."
       }
     ],
     "why": "It weaponised 80s synth kitsch as attitude — proving revival could be a provocation, not nostalgia.",
@@ -1351,6 +1382,11 @@
         "t": "Wikipedia: Electroclash",
         "u": "https://en.wikipedia.org/wiki/Electroclash",
         "q": "This was followed by the hit \"Emerge\" by New York duo Fischerspooner, as well as the remake of Corey Hart's \"Sunglasses at Night\" by Canadian duo Tiga & Zyntherius, both released on Gigolo in 2001."
+      },
+      {
+        "t": "Wikipedia: Electroclash",
+        "u": "https://en.wikipedia.org/wiki/Electroclash",
+        "q": "Then in 1998, Gigolo released the songs \"1982\" and \"Frank Sinatra\" by French recording duo Miss Kittin & The Hacker, which were among the most successful early hits of the new genre."
       }
     ]
   },
@@ -1418,7 +1454,7 @@
     "year": 1992,
     "role": "branch",
     "yOff": 210,
-    "def": "Mid-90s European club-pop — a 130–150 BPM four-on-the-floor kick, rave synth stabs, a rapped male verse and a belted female chorus. House and hi-NRG rebuilt as radio song.",
+    "def": "Early-90s European club-pop — a 130–150 BPM four-on-the-floor kick, rave synth stabs, a rapped male verse and a belted female chorus. House and hi-NRG rebuilt as radio song.",
     "traits": [
       {
         "k": "Song structure",
@@ -1684,7 +1720,7 @@
     "fam": "electronic",
     "year": 2015,
     "role": "branch",
-    "yOff": 60,
+    "yOff": 210,
     "aka": "Organic House / Downtempo · Ethnic House · Playa Tech",
     "def": "A slow, meditative strain of deep house that sets a soft four-on-the-floor kick under hand drums, plucked and blown acoustic instruments and field recordings, favouring hypnotic, unhurried journeys over peak-time drops.",
     "traits": [
@@ -1750,7 +1786,7 @@
     "fam2": "hiphop",
     "year": 1982,
     "role": "hybrid",
-    "yOff": 290,
+    "yOff": 295,
     "aka": "Electro-Funk · Electro-Boogie",
     "def": "Drum-machine funk built on the Roland TR-808: syncopated, unswung machine beats, synthesizer bass and vocoder voices, pitched between Kraftwerk's sequencer precision and the breakbeat logic of early hip-hop.",
     "traits": [
@@ -1826,7 +1862,7 @@
     "fam": "electronic",
     "year": 1990,
     "role": "branch",
-    "yOff": -300,
+    "yOff": -310,
     "aka": "Hardcore · Rave · Oldskool",
     "def": "The UK rave sound of 1990–92: sped-up hip-hop breakbeats looped under house pianos, 'hoover' and stab synths, pitched-up vocal samples and sub-bass, running faster with every month.",
     "traits": [
@@ -1888,7 +1924,7 @@
     "fam2": "global",
     "year": 1992,
     "role": "hybrid",
-    "yOff": 90,
+    "yOff": 84,
     "aka": "Jungle Techno · Ragga Jungle · Hardcore Jungle",
     "def": "Chopped and re-sequenced breakbeats at 160 BPM and above over half-speed reggae sub-bass, with dancehall vocal samples and MCs; hardcore's breakbeat science with the rave euphoria stripped out.",
     "traits": [
@@ -2139,7 +2175,7 @@
     "fam": "electronic",
     "year": 1998,
     "role": "branch",
-    "yOff": 290,
+    "yOff": 463,
     "aka": "Minimal House · Click House",
     "def": "House rebuilt from very small sounds: clicks, pops, vocal slivers and sampled fragments sequenced into a soft, swinging 4/4, with deep house's warmth kept and its big gestures removed.",
     "traits": [
@@ -2367,7 +2403,7 @@
     "fam": "electronic",
     "year": 2009,
     "role": "branch",
-    "yOff": 70,
+    "yOff": -189,
     "aka": "UK Bass · Bass Music · Future Garage",
     "def": "The scattering of dubstep after 2009: producers keep its sub-bass and space but bring back garage swing, house tempos and chords, and pitched R&B vocal fragments, in tracks that range from club tools to near-songs.",
     "traits": [
@@ -2705,7 +2741,7 @@
     "fam": "electronic",
     "year": 2011,
     "role": "branch",
-    "yOff": -60,
+    "yOff": -65,
     "aka": "EDM · Festival EDM · Mainstage House",
     "def": "The mainstage sound of the 2010s EDM boom: a trance-sized breakdown and snare-roll build that drops into a booming, reverberant kick and a bare synth lead of a few notes, mixed to carry across a festival field.",
     "traits": [
@@ -2781,7 +2817,7 @@
     "fam": "electronic",
     "year": 2011,
     "role": "branch",
-    "yOff": 250,
+    "yOff": 463,
     "def": "Bass music turned bright and melodic: wide, detuned supersaw chords that swell and wobble in volume and filter, pitched vocal chops and glassy arpeggios over half-time drums borrowed from trap.",
     "traits": [
       {
@@ -2845,7 +2881,7 @@
     "fam": "electronic",
     "year": 2013,
     "role": "branch",
-    "yOff": 390,
+    "yOff": 591,
     "aka": "Trop House",
     "def": "Deep house slowed down and sweetened for daylight: a soft four-on-the-floor beat under marimba, steel-pan and pan-flute synth leads, saxophone or acoustic guitar, and wistful pop vocals.",
     "traits": [
@@ -2906,7 +2942,7 @@
     "fam2": "hiphop",
     "year": 2012,
     "role": "hybrid",
-    "yOff": -150,
+    "yOff": -360,
     "aka": "EDM Trap · Festival Trap · Trap Rave",
     "def": "Trap's drum language without the rapper: dance producers take the 808 sub, snares and hi-hat rolls, add brass stabs, pitched vocal chops and dubstep-style build-ups, and arrange it all around a festival drop.",
     "traits": [
@@ -3036,7 +3072,7 @@
     "fam": "electronic",
     "year": 2013,
     "role": "branch",
-    "yOff": 70,
+    "yOff": -85,
     "aka": "Bass House",
     "def": "House at club tempo built on a bouncing, metallic bassline that carries the hook, with garage-style organ stabs, chopped vocals and a drop that grooves where big room's hammers.",
     "traits": [
@@ -3278,7 +3314,7 @@
     "fam": "electronic",
     "year": 1987,
     "role": "branch",
-    "yOff": 200,
+    "yOff": 165,
     "def": "Belgian club music of 1987–89. It began as EBM and new wave singles played slowed down, then became tracks made at that pace: a thudding kick, a low sequenced bass riff, acid squelch and deadpan spoken or sampled hooks.",
     "traits": [
       {
@@ -3466,7 +3502,7 @@
     "fam2": "jazz",
     "year": 1998,
     "role": "hybrid",
-    "yOff": 656,
+    "yOff": -76,
     "aka": "Psychill · Psydub · Psychedelic Ambient",
     "def": "The slow side of the Goa and psytrance world: little or no dance beat, dub bass and long evolving pads, with the same squelching synths and sampled voices as the dance tracks and instruments borrowed from many traditions. It began as the chill-out track that closed a Goa trance album.",
     "traits": [
