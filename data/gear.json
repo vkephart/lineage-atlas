@@ -2886,8 +2886,13 @@
       },
       {
         "id": "punk",
-        "note": "Dee Dee Ramone of the Ramones defined punk bass on a white one, with simple lines at breakneck speed.",
+        "note": "Dee Dee Ramone of the Ramones played white ones for nearly his entire career. Fender credits him with defining punk bass on one, with simple lines at breakneck speed.",
         "sources": [
+          {
+            "t": "Premier Guitar: the gear of the original punks",
+            "u": "https://www.premierguitar.com/gear/maximum-energy-the-gear-of-the-original-punks",
+            "q": "Dee Dee played white Fender Precision basses with maple necks and black pickguards for nearly his entire career"
+          },
           {
             "t": "Premier Guitar: Dee Dee Ramone Precision Bass",
             "u": "https://www.premierguitar.com/fender-introduces-the-dee-dee-ramone-precision-bass",
@@ -5494,6 +5499,12 @@
             "t": "Performer: Sascha Konietzko",
             "u": "https://performermag.com/new-music-and-video/interviews-and-features/kmfdm-sascha-konietzko-hell-yeah-interview/",
             "q": "One of the things that's always accompanied me ever since the early days is the KORG MS-20."
+          },
+          {
+            "a": "Front Line Assembly",
+            "t": "Sound on Sound: Bill Leeb",
+            "u": "https://www.soundonsound.com/people/bill-leeb-front-line-assembly",
+            "q": "Korg MonoPoly Korg MS20 (x2) Korg MS50 Moog MicroMoog"
           }
         ],
         "elsewhere": 1
@@ -7418,7 +7429,7 @@
     "genres": [
       {
         "id": "noiserock",
-        "note": "Sonic Youth built the style's art-damaged side on them, along with tricks such as playing the guitar with drumsticks.",
+        "note": "Sonic Youth brought the style's art-damaged side into their music with them, and with tricks such as playing the guitar with drumsticks.",
         "sources": [
           {
             "t": "Wikipedia: Noise rock",
@@ -7748,12 +7759,6 @@
             "q": "We bought the first 12-bit Emax, and you can go down so low on it, the quality is like a photocopy."
           },
           {
-            "a": "Front Line Assembly",
-            "t": "Sound on Sound: Bill Leeb",
-            "u": "https://www.soundonsound.com/people/bill-leeb-front-line-assembly",
-            "q": "the Emax creates a weird, processed sound which almost sounds robotic"
-          },
-          {
             "a": "In the Nursery",
             "t": "Sound on Sound: In the Nursery",
             "u": "https://www.soundonsound.com/people/nursery-playing-live-europe",
@@ -7829,12 +7834,6 @@
             "t": "Wikipedia: The Downward Spiral",
             "u": "https://en.wikipedia.org/wiki/The_Downward_Spiral",
             "q": "Sequential Circuits Prophet VS keyboard, Eventide H3000 Harmonizer, Pro Tools"
-          },
-          {
-            "a": "Skinny Puppy",
-            "t": "Chaos Control, 1995: cEvin Key of Skinny Puppy",
-            "u": "https://www.chaoscontrol.com/cevin-key-download-1995/",
-            "q": "simmons v esq mks80 ams delay h3500 pcm41 piano guitar"
           }
         ],
         "elsewhere": 8
