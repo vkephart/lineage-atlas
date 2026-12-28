@@ -119,7 +119,19 @@
         "a": "Megadeth"
       }
     ],
-    "tempo": "160–220 BPM"
+    "tempo": "160–220 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Thrash metal",
+        "u": "https://en.wikipedia.org/wiki/Thrash_metal",
+        "q": "The rhythm guitar parts are played with heavy distortion, power chords and often palm muted to create a tighter and more precise sound."
+      },
+      {
+        "t": "Wikipedia: Thrash metal",
+        "u": "https://en.wikipedia.org/wiki/Thrash_metal",
+        "q": "By 1983, the term \"thrash metal\" had entered colloquial use as a way to denote the fusion of hardcore and metal."
+      }
+    ]
   },
   {
     "id": "glammetal",
@@ -171,7 +183,19 @@
         "a": "Mötley Crüe"
       }
     ],
-    "tempo": "110–140 BPM"
+    "tempo": "110–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Glam metal",
+        "u": "https://en.wikipedia.org/wiki/Glam_metal",
+        "q": "is a subgenre of heavy metal that features pop-influenced hooks and guitar riffs, upbeat rock anthems, and slow power ballads."
+      },
+      {
+        "t": "Wikipedia: Glam metal",
+        "u": "https://en.wikipedia.org/wiki/Glam_metal",
+        "q": "Glam metal broke out in 1983: Def Leppard released its third album Pyromania on January 20, and was the first glam metal album to reach top ten in the Billboard charts on March 12"
+      }
+    ]
   },
   {
     "id": "doom",
@@ -221,7 +245,19 @@
         "a": "Electric Wizard"
       }
     ],
-    "tempo": "40–80 BPM"
+    "tempo": "40–80 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Doom metal",
+        "u": "https://en.wikipedia.org/wiki/Doom_metal",
+        "q": "Doom metal is an extreme subgenre of heavy metal music that typically uses slower tempos, low-tuned guitars and a much \"thicker\" or \"heavier\" sound than other heavy metal genres."
+      },
+      {
+        "t": "Wikipedia: Doom metal",
+        "u": "https://en.wikipedia.org/wiki/Doom_metal",
+        "q": "During 1984, two American pioneers also released their debuts – Saint Vitus released their eponymous album and Trouble released Psalm 9."
+      }
+    ]
   },
   {
     "id": "desertrock",
@@ -357,7 +393,19 @@
         "a": "Crowbar"
       }
     ],
-    "tempo": "50–90 BPM"
+    "tempo": "50–90 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Sludge metal",
+        "u": "https://en.wikipedia.org/wiki/Sludge_metal",
+        "q": "The key element that differentiates sludge from other doom metal derived styles is its influence from hardcore punk, particularly the genre's use of high aggression and screamed vocals, though the genre can include sung vocals."
+      },
+      {
+        "t": "Wikipedia: Sludge metal",
+        "u": "https://en.wikipedia.org/wiki/Sludge_metal",
+        "q": "their second album Take as Needed for Pain (1993), inspired a multitude of bands to form or change sounds"
+      }
+    ]
   },
   {
     "id": "stonerrock",
@@ -418,7 +466,19 @@
         "a": "Monster Magnet"
       }
     ],
-    "tempo": "70–110 BPM"
+    "tempo": "70–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Stoner rock",
+        "u": "https://en.wikipedia.org/wiki/Stoner_rock",
+        "q": "Stoner rock is typically slow- to mid-tempo and features a heavily distorted, groove-laden bass-heavy sound, melodic vocals, and \"retro\" production."
+      },
+      {
+        "t": "Wikipedia: Stoner rock",
+        "u": "https://en.wikipedia.org/wiki/Stoner_rock",
+        "q": "In 1992, San Jose doom metal band Sleep released their album Sleep's Holy Mountain, and along with Kyuss were heralded by the heavy metal press as leaders of the emerging stoner scene."
+      }
+    ]
   },
   {
     "id": "death",
@@ -470,7 +530,19 @@
       }
     ],
     "tempo": "180–250 BPM",
-    "tempoNote": "Blast sections push higher; doom-death passages far lower."
+    "tempoNote": "Blast sections push higher; doom-death passages far lower.",
+    "sources": [
+      {
+        "t": "Wikipedia: Death metal",
+        "u": "https://en.wikipedia.org/wiki/Death_metal",
+        "q": "It typically employs heavily distorted and low-tuned guitars, played with techniques such as palm muting and tremolo picking; deep growling vocals; aggressive, powerful drumming, featuring double kick and blast beat techniques"
+      },
+      {
+        "t": "Wikipedia: Death metal",
+        "u": "https://en.wikipedia.org/wiki/Death_metal",
+        "q": "Death's 1987 debut release, Scream Bloody Gore, has been described by About.com's Chad Bowar as being the \"evolution from thrash metal to death metal\", and \"the first true death metal record\" by the San Francisco Chronicle."
+      }
+    ]
   },
   {
     "id": "black",
@@ -526,7 +598,19 @@
       }
     ],
     "tempo": "160–250 BPM",
-    "tempoNote": "Wide range — blast-beat fury beside slow atmospheric passages."
+    "tempoNote": "Wide range — blast-beat fury beside slow atmospheric passages.",
+    "sources": [
+      {
+        "t": "Wikipedia: Black metal",
+        "u": "https://en.wikipedia.org/wiki/Black_metal",
+        "q": "Common traits include fast tempos, a shrieking vocal style, heavily distorted guitars played with tremolo picking, raw (lo-fi) recording, unconventional song structures, and an emphasis on atmosphere."
+      },
+      {
+        "t": "Wikipedia: Black metal",
+        "u": "https://en.wikipedia.org/wiki/Black_metal",
+        "q": "During 1990–1993, a number of Norwegian artists began performing and releasing a new kind of black metal music; this included Mayhem, Darkthrone, Burzum, Immortal, Emperor, Satyricon, Enslaved, Thorns, and Gorgoroth."
+      }
+    ]
   },
   {
     "id": "postmetal",
@@ -577,7 +661,24 @@
         "a": "Cult of Luna"
       }
     ],
-    "tempo": "60–120 BPM"
+    "tempo": "60–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-metal",
+        "u": "https://en.wikipedia.org/wiki/Post-metal",
+        "q": "Songs are typically long, with loose and layered structures that discard the verse–chorus form in favor of crescendos and repeating themes."
+      },
+      {
+        "t": "Wikipedia: Post-metal",
+        "u": "https://en.wikipedia.org/wiki/Post-metal",
+        "q": "In particular, their 2002 album Oceanic – which showcased \"buzzing washes of multilayered sound that ebbed and flowed in intensity\", combining the \"barbed guitars\" and \"shouted vocals\" of post-hardcore with \"meandering, psychedelic progressions\" – has become regarded as a classic of the genre."
+      },
+      {
+        "t": "Wikipedia: Post-metal",
+        "u": "https://en.wikipedia.org/wiki/Post-metal",
+        "q": "In 1997, Turner co-founded Isis, a band which became central to an increasingly recognizable post-metal movement."
+      }
+    ]
   },
   {
     "id": "blackgaze",
@@ -629,7 +730,19 @@
         "a": "Lantlôs"
       }
     ],
-    "tempo": "140–200 BPM"
+    "tempo": "140–200 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Blackgaze",
+        "u": "https://en.wikipedia.org/wiki/Blackgaze",
+        "q": "According to Exclaim!, blackgaze \"marries the harsh, alien instrumentation of black metal with the mellower, dreamy soundscapes of shoegaze.\""
+      },
+      {
+        "t": "Wikipedia: Blackgaze",
+        "u": "https://en.wikipedia.org/wiki/Blackgaze",
+        "q": "Exclaim! described their second album Sunbather – the most critically acclaimed album of 2013 on Metacritic – as seminal to blackgaze."
+      }
+    ]
   },
   {
     "id": "progmetal",
@@ -682,7 +795,19 @@
       }
     ],
     "tempo": "80–200 BPM",
-    "tempoNote": "Highly variable — odd meters and multi-section suites defy a single tempo."
+    "tempoNote": "Highly variable — odd meters and multi-section suites defy a single tempo.",
+    "sources": [
+      {
+        "t": "Wikipedia: Progressive metal",
+        "u": "https://en.wikipedia.org/wiki/Progressive_metal",
+        "q": "The music typically showcases the extreme technical proficiency of the performers and usually uses unorthodox harmonies as well as complex rhythms with frequent meter changes and intense syncopation."
+      },
+      {
+        "t": "Wikipedia: Progressive metal",
+        "u": "https://en.wikipedia.org/wiki/Progressive_metal",
+        "q": "Although the genre emerged towards the late-1980s, it was not until the 1990s that progressive metal achieved widespread success."
+      }
+    ]
   },
   {
     "id": "metalcore",
@@ -738,7 +863,24 @@
       }
     ],
     "tempo": "120–180 BPM",
-    "tempoNote": "Half-time breakdowns make the felt tempo swing widely within one song."
+    "tempoNote": "Half-time breakdowns make the felt tempo swing widely within one song.",
+    "sources": [
+      {
+        "t": "Wikipedia: Metalcore",
+        "u": "https://en.wikipedia.org/wiki/Metalcore",
+        "q": "Metalcore typically has aggressive verses and melodic choruses, together with slow, intense passages called breakdowns."
+      },
+      {
+        "t": "Wikipedia: Metalcore",
+        "u": "https://en.wikipedia.org/wiki/Metalcore",
+        "q": "During the early 2000s, melodic metalcore bands such as Killswitch Engage, All That Remains, Trivium, As I Lay Dying, Atreyu, Bullet for My Valentine and Parkway Drive found mainstream popularity."
+      },
+      {
+        "t": "Wikipedia: Metalcore",
+        "u": "https://en.wikipedia.org/wiki/Metalcore",
+        "q": "Vocalists typically switch between clean vocals (melodic, emotional singing) and harsh vocals (including shouting and screaming)."
+      }
+    ]
   },
   {
     "id": "newmetalcore",
@@ -785,7 +927,24 @@
       }
     ],
     "tempo": "100–160 BPM",
-    "tempoNote": "Variable — genre-fluid songs shift tempo and feel section to section."
+    "tempoNote": "Variable — genre-fluid songs shift tempo and feel section to section.",
+    "sources": [
+      {
+        "t": "Wikipedia: Metalcore",
+        "u": "https://en.wikipedia.org/wiki/Metalcore",
+        "q": "Loathe's second album I Let It In and It Took Everything (2020) saw critical acclaim, and was consistently praised for expanding the scope of metalcore by incorporating elements of nu metal, shoegaze, emo, post-rock, progressive metal and industrial music."
+      },
+      {
+        "t": "Wikipedia: Spiritbox",
+        "u": "https://en.wikipedia.org/wiki/Spiritbox",
+        "q": "The band's style is rooted in metalcore and progressive metal, incorporates electronic elements and draws from a variety of influences, while LaPlante's singing is inspired by R&B."
+      },
+      {
+        "t": "Wikipedia: Spiritbox",
+        "u": "https://en.wikipedia.org/wiki/Spiritbox",
+        "q": "On July 3, 2020, Spiritbox released the single \"Holy Roller\", which achieved critical and commercial success, debuting at No. 25 on Billboard Hot Hard Rock Songs."
+      }
+    ]
   },
   {
     "id": "industrialmetal",
@@ -922,6 +1081,23 @@
         "a": "Megaherz"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Neue Deutsche Härte",
+        "u": "https://en.wikipedia.org/wiki/Neue_Deutsche_Härte",
+        "q": "NDH uses the basic setup of instruments for metal: electric guitar, bass guitar, drums and vocals, along with keyboard, synthesizers, samples and sometimes additional percussion."
+      },
+      {
+        "t": "Wikipedia: Neue Deutsche Härte",
+        "u": "https://en.wikipedia.org/wiki/Neue_Deutsche_Härte",
+        "q": "The vocals are dominantly presenting in deep, male and clean voice."
+      },
+      {
+        "t": "Wikipedia: Neue Deutsche Härte",
+        "u": "https://en.wikipedia.org/wiki/Neue_Deutsche_Härte",
+        "q": "The rudiments of the NDH style were established by Oomph! on their seminal second album, Sperm (1994), and by Rammstein with their first album Herzeleid (1995)."
+      }
+    ]
   }
 ]

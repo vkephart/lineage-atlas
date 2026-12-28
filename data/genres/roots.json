@@ -190,7 +190,19 @@
       }
     ],
     "tempo": "70–125 BPM",
-    "tempoNote": "Ballads to honky-tonk shuffles."
+    "tempoNote": "Ballads to honky-tonk shuffles.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gram Parsons",
+        "u": "https://en.wikipedia.org/wiki/Gram_Parsons",
+        "q": "He recorded with the Byrds, International Submarine Band and the Flying Burrito Brothers, popularizing what he called \"Cosmic American Music\", a hybrid of country, R&B, soul, folk, and rock."
+      },
+      {
+        "t": "Wikipedia: Gram Parsons",
+        "u": "https://en.wikipedia.org/wiki/Gram_Parsons",
+        "q": "Parsons and Kelley were given equal billing alongside McGuinn and Hillman on Sweetheart of the Rodeo (1968) and in press coverage."
+      }
+    ]
   },
   {
     "id": "americana",
@@ -299,7 +311,19 @@
         "a": "Uncle Dave Macon"
       }
     ],
-    "tempo": "90–140 BPM"
+    "tempo": "90–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Old-time music",
+        "u": "https://en.wikipedia.org/wiki/Old-time_music",
+        "q": "It is played on acoustic instruments, generally centering on a combination of fiddle (see old time fiddling) and plucked string instruments, most often the 5-string banjo without a resonator pan, guitar, and mandolin."
+      },
+      {
+        "t": "Wikipedia: Old-time music",
+        "u": "https://en.wikipedia.org/wiki/Old-time_music",
+        "q": "as a term to describe the music of white artists including Fiddlin' John Carson, who began recording in 1923."
+      }
+    ]
   },
   {
     "id": "bluegrass",
@@ -344,7 +368,24 @@
         "a": "The Stanley Brothers"
       }
     ],
-    "tempo": "130–180 BPM"
+    "tempo": "130–180 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Bluegrass music",
+        "u": "https://en.wikipedia.org/wiki/Bluegrass_music",
+        "q": "Unlike country, bluegrass is traditionally played exclusively on acoustic instruments such as the fiddle, mandolin, banjo, guitar, and upright bass."
+      },
+      {
+        "t": "Wikipedia: Bluegrass music",
+        "u": "https://en.wikipedia.org/wiki/Bluegrass_music",
+        "q": "Monroe's 1946 to 1948 band, which featured guitarist Lester Flatt, banjoist Earl Scruggs, fiddler Chubby Wise and bassist Howard Watts (also known as \"Cedric Rainwater\") – sometimes called \"the original bluegrass band\" – created the definitive sound and instrumental configuration"
+      },
+      {
+        "t": "Wikipedia: Bluegrass music",
+        "u": "https://en.wikipedia.org/wiki/Bluegrass_music",
+        "q": "Breakdowns are often characterized by rapid tempos and unusual instrumental dexterity, and sometimes by complex chord changes."
+      }
+    ]
   },
   {
     "id": "cosmiccountry",
@@ -392,7 +433,24 @@
       }
     ],
     "tempo": "70–120 BPM",
-    "tempoNote": "Variable across its country, soul and psych sources."
+    "tempoNote": "Variable across its country, soul and psych sources.",
+    "sources": [
+      {
+        "t": "Wikipedia: Sturgill Simpson",
+        "u": "https://en.wikipedia.org/wiki/Sturgill_Simpson",
+        "q": "Simpson's overall sound was described by Indiewire as \"a mesmerizing and sometimes bewildering mix of traditional country sounds, contemporary philosophy, and psychedelic recording-studio wizardry.\""
+      },
+      {
+        "t": "Wikipedia: Sturgill Simpson",
+        "u": "https://en.wikipedia.org/wiki/Sturgill_Simpson",
+        "q": "In 2014, Simpson released his second album, again produced by Dave Cobb, Metamodern Sounds in Country Music, to positive reviews."
+      },
+      {
+        "t": "The FADER: GEN F: Sturgill Simpson",
+        "u": "https://www.thefader.com/2014/05/12/gen-f-sturgill-simpson-the-cosmic-cowboy-of-the-digital-age",
+        "q": "The cosmic cowboy of the digital age, Sturgill Simpson, required just 11 months to release his first two albums, the old-fashioned High Top Mountain and its far-out follow-up, The Metamodern Sounds of Country Music."
+      }
+    ]
   },
   {
     "id": "countryrock",
@@ -615,7 +673,19 @@
       }
     ],
     "tempo": "90–120 BPM",
-    "tempoNote": "Loosely timed; solo performances push and pull with the phrase."
+    "tempoNote": "Loosely timed; solo performances push and pull with the phrase.",
+    "sources": [
+      {
+        "t": "Wikipedia: Freak folk",
+        "u": "https://en.wikipedia.org/wiki/Freak_folk",
+        "q": "It profiled Banhart as the most prominent of a group of artists which also included Joanna Newsom, Animal Collective, and Adem, and characterized their music as \"quiet, soothing and childlike\" and their lyrics as \"fantastic, surreal and free of the slightest trace of irony\""
+      },
+      {
+        "t": "Wikipedia: Devendra Banhart",
+        "u": "https://en.wikipedia.org/wiki/Devendra_Banhart",
+        "q": "Banhart and Gira compiled an album from Banhart's recordings, and in 2002, Oh Me Oh My, which was made up of short musical fragments, was published by Young God Records and received favorable reviews."
+      }
+    ]
   },
   {
     "id": "indiefolk",
@@ -764,7 +834,19 @@
       }
     ],
     "tempo": "80–140 BPM",
-    "tempoNote": "Often felt as a stomp at half the strumming speed."
+    "tempoNote": "Often felt as a stomp at half the strumming speed.",
+    "sources": [
+      {
+        "t": "CBC: Stomp-clap-hey: Why folk-pop music is having a comeback",
+        "u": "https://www.cbc.ca/lite/story/1.7424071",
+        "q": "songs begin slowly with minimal instrumentation, then build into an upbeat rhythm. They are often (but not always) punctuated by literal clapping and stomping"
+      },
+      {
+        "t": "Wikipedia: Sigh No More (Mumford & Sons album)",
+        "u": "https://en.wikipedia.org/wiki/Sigh_No_More_(Mumford_&_Sons_album)",
+        "q": "It was released on 2 October 2009 in the UK, and on 16 February 2010 in the United States and Canada."
+      }
+    ]
   },
   {
     "id": "psychfolk",
@@ -830,6 +912,23 @@
       }
     ],
     "tempo": "70–120 BPM",
-    "tempoNote": "Loosely timed; long pieces drift between sections."
+    "tempoNote": "Loosely timed; long pieces drift between sections.",
+    "sources": [
+      {
+        "t": "Wikipedia: Psychedelic folk",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_folk",
+        "q": "It retains the largely acoustic instrumentation of folk, but adds musical elements common to psychedelia."
+      },
+      {
+        "t": "Wikipedia: Psychedelic folk",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_folk",
+        "q": "Chanting, early music and various non-European folk music influences are often found in psych folk."
+      },
+      {
+        "t": "Wikipedia: Sunshine Superman (album)",
+        "u": "https://en.wikipedia.org/wiki/Sunshine_Superman_(album)",
+        "q": "The album featured Donovan's titular hit single, which was initially released in the US in July 1966."
+      }
+    ]
   }
 ]

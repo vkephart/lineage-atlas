@@ -53,7 +53,19 @@
       }
     ],
     "tempo": "60–120 BPM",
-    "tempoNote": "Highly variable — spans slow devotional ballads to uptempo shout numbers."
+    "tempoNote": "Highly variable — spans slow devotional ballads to uptempo shout numbers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gospel music",
+        "u": "https://en.wikipedia.org/wiki/Gospel_music",
+        "q": "Hymns and sacred songs were often performed in a call-and-response fashion, heavily influenced by ancestral African music."
+      },
+      {
+        "t": "Wikipedia: Gospel music",
+        "u": "https://en.wikipedia.org/wiki/Gospel_music",
+        "q": "The advent of radio in the 1920s greatly increased the audience for gospel music"
+      }
+    ]
   },
   {
     "id": "blues",
@@ -167,7 +179,24 @@
       }
     ],
     "tempo": "70–110 BPM",
-    "tempoNote": "Often loose or free of strict meter — treat as approximate."
+    "tempoNote": "Often loose or free of strict meter — treat as approximate.",
+    "sources": [
+      {
+        "t": "Wikipedia: Delta blues",
+        "u": "https://en.wikipedia.org/wiki/Delta_blues",
+        "q": "Guitar and harmonica are its dominant instruments; slide guitar is a hallmark of the style."
+      },
+      {
+        "t": "Wikipedia: Delta blues",
+        "u": "https://en.wikipedia.org/wiki/Delta_blues",
+        "q": "Vocal styles in Delta blues range from introspective and soulful to passionate and fiery."
+      },
+      {
+        "t": "Wikipedia: Delta blues",
+        "u": "https://en.wikipedia.org/wiki/Delta_blues",
+        "q": "According to Dixon and Godrich (1981), Tommy Johnson and Ishmon Bracey were recorded by Victor on that company's second field trip to Memphis, in 1928."
+      }
+    ]
   },
   {
     "id": "chicago",
@@ -217,7 +246,19 @@
         "a": "Little Walter"
       }
     ],
-    "tempo": "80–130 BPM"
+    "tempo": "80–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Chicago blues",
+        "u": "https://en.wikipedia.org/wiki/Chicago_blues",
+        "q": "Key features that distinguish Chicago blues from the earlier traditions, such as Delta blues, are the prominent use of electrified instruments (especially the electric guitar), and the use of electronic effects, such as distortion and overdrive."
+      },
+      {
+        "t": "Wikipedia: Chicago blues",
+        "u": "https://en.wikipedia.org/wiki/Chicago_blues",
+        "q": "He migrated to Chicago in 1943, joining the established Big Bill Broonzy, where they developed a distinct style of the Chicago blues, which hit its peak around the late 1940s and early 1950s."
+      }
+    ]
   },
   {
     "id": "rnb",
@@ -481,6 +522,18 @@
         "t": "Betcha by Golly, Wow",
         "a": "The Stylistics"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Philadelphia International Records",
+        "u": "https://en.wikipedia.org/wiki/Philadelphia_International_Records",
+        "q": "It was founded in 1971 by songwriting and production duo Kenneth Gamble and Leon Huff along with their longtime collaborator Thom Bell."
+      },
+      {
+        "t": "Wikipedia: Philadelphia soul",
+        "u": "https://en.wikipedia.org/wiki/Philadelphia_soul",
+        "q": "is a genre of late 1960s–1970s soul music characterized by funk influences and lush string and horn arrangements."
+      }
     ]
   },
   {
@@ -598,6 +651,18 @@
         "t": "Go Down Moses",
         "a": "Paul Robeson"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Spirituals",
+        "u": "https://en.wikipedia.org/wiki/Spirituals",
+        "q": "The musical practices that developed in the invisible church—especially call-and-response singing, ring shouts, and improvised spirituals—became essential foundations of African American sacred music."
+      },
+      {
+        "t": "Wikipedia: Spirituals",
+        "u": "https://en.wikipedia.org/wiki/Spirituals",
+        "q": "The first collection of Negro spirituals was published in 1867, two years after the war had ended."
+      }
     ]
   },
   {
@@ -643,7 +708,19 @@
         "a": "Albert Ammons"
       }
     ],
-    "tempo": "120–170 BPM"
+    "tempo": "120–170 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Boogie-woogie",
+        "u": "https://en.wikipedia.org/wiki/Boogie-woogie",
+        "q": "Boogie-woogie is characterized by a regular left-hand bass figure, which is transposed following the chord changes."
+      },
+      {
+        "t": "Wikipedia: Boogie-woogie",
+        "u": "https://en.wikipedia.org/wiki/Boogie-woogie",
+        "q": "The first boogie-woogie hit was \"Pinetop's Boogie Woogie\" by Pinetop Smith, recorded in 1928 and first released in 1929."
+      }
+    ]
   },
   {
     "id": "futurefunk",
@@ -696,7 +773,24 @@
         "a": "Macross 82-99"
       }
     ],
-    "tempo": "110–135 BPM"
+    "tempo": "110–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Vaporwave",
+        "u": "https://en.wikipedia.org/wiki/Vaporwave",
+        "q": "Musically, future funk is produced in the same sample-based manner as vaporwave, albeit with a more upbeat approach."
+      },
+      {
+        "t": "Wikipedia: Vaporwave",
+        "u": "https://en.wikipedia.org/wiki/Vaporwave",
+        "q": "Future funk is a French house-inspired offshoot that expands upon the disco and house elements of vaporwave."
+      },
+      {
+        "t": "Wikipedia: Macross 82-99",
+        "u": "https://en.wikipedia.org/wiki/Macross_82-99",
+        "q": "Macross 82-99's 2013 albums ネオ東京 (English: Neo Tokyo) and SAILORWAVE, along with musical cohort Saint Pepsi's Hit Vibes, are commonly cited as the origin point for the \"future funk\" subgenre of vaporwave"
+      }
+    ]
   },
   {
     "id": "psychsoul",
@@ -748,7 +842,24 @@
         "a": "Sly & the Family Stone"
       }
     ],
-    "tempo": "90–115 BPM"
+    "tempo": "90–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Cloud Nine (The Temptations song)",
+        "u": "https://en.wikipedia.org/wiki/Cloud_Nine_(The_Temptations_song)",
+        "q": "\"Cloud Nine\" was a marked departure from the standard Tempts sound: wah-wah guitars and a harder, driving beat propelled the record, as opposed to pianos and strings."
+      },
+      {
+        "t": "Wikipedia: Psychedelic soul",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_soul",
+        "q": "The Temptations and their producer Norman Whitfield moved from a relatively light vocal group into more hard-edged and topical material like \"Cloud Nine\" (1968), \"Runaway Child, Running Wild\" (1969), and \"Psychedelic Shack\" (1969)."
+      },
+      {
+        "t": "Wikipedia: Psychedelic soul",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_soul",
+        "q": "Psychedelic soul (originally called black rock or conflated with psychedelic funk) is a form of soul music which emerged in the United States in the late 1960s."
+      }
+    ]
   },
   {
     "id": "deepfunk",
@@ -799,7 +910,19 @@
         "a": "Marva Whitney"
       }
     ],
-    "tempo": "95–115 BPM"
+    "tempo": "95–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Deep funk",
+        "u": "https://en.wikipedia.org/wiki/Deep_funk",
+        "q": "is a subgenre of funk music which features a \"hard, lean\" sound and emphasis on groove, improvisation, and musicianship over traditional songwriting."
+      },
+      {
+        "t": "Wikipedia: Deep funk",
+        "u": "https://en.wikipedia.org/wiki/Deep_funk",
+        "q": "The focus of the scene is collecting and DJing rare funk 45s of the deep funk genre, most usually released originally by local funk groups and artists in the USA throughout the 1960s and 1970s"
+      }
+    ]
   },
   {
     "id": "psychfunk",
@@ -851,7 +974,19 @@
         "a": "Betty Davis"
       }
     ],
-    "tempo": "95–120 BPM"
+    "tempo": "95–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Psychedelic funk",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_funk",
+        "q": "Inspired by Jimi Hendrix and psychedelic culture, the psychedelic soul group Sly and the Family Stone borrowed techniques from psychedelic rock music, including wah pedals, fuzz boxes, echo chambers, and vocal distorters."
+      },
+      {
+        "t": "Wikipedia: Psychedelic funk",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_funk",
+        "q": "In 1970, Hendrix released the trio album Band of Gypsys, described as \"ground zero\" for psychedelic funk."
+      }
+    ]
   },
   {
     "id": "libraryfunk",
@@ -899,7 +1034,19 @@
       }
     ],
     "tempo": "90–125 BPM",
-    "tempoNote": "Variable — production cues span moods by design."
+    "tempoNote": "Variable — production cues span moods by design.",
+    "sources": [
+      {
+        "t": "The Shfl: Library Music",
+        "u": "https://theshfl.com/guide/Library-Music",
+        "q": "a particular time and place: European and British, the mid ’60s through sometime in the ’80s, leaning primarily towards the jazz-funk side of the soundtrack equation, and cut for labels like Music De Wolfe, KPM, and Editions Montparnasse 2000."
+      },
+      {
+        "t": "Eyeplug: KPM Library and the London Sound",
+        "u": "https://www.eyeplug.net/magazine/kpm-library-and-the-%E2%80%98london-sound%E2%80%99/",
+        "q": "Between 1968 and 1973 KPM explored a lot of popular music genres, from jazz to r&b, from soul to funk, from beat to psychedelia, as well as orchestral, latin jazz and electronics (moog and other synthetizers)."
+      }
+    ]
   },
   {
     "id": "cosmicdisco",
@@ -947,7 +1094,19 @@
         "why": "1979: a German synth instrumental that Baldelli played at 33 instead of 45 and has called very important for the Italian cosmic scene."
       }
     ],
-    "tempo": "90–110 BPM"
+    "tempo": "90–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Cosmic disco",
+        "u": "https://en.wikipedia.org/wiki/Cosmic_disco",
+        "q": "synthesizer-heavy and/or African-influenced dance music and methods of DJing that were originally developed and promoted by a small number of DJs in certain discothèques of Northern Italy from the late 1970s through the mid-1980s."
+      },
+      {
+        "t": "Wikipedia: Cosmic disco",
+        "u": "https://en.wikipedia.org/wiki/Cosmic_disco",
+        "q": "The Afro/cosmic mixing style is freeform in that it allows for short hip-hop style transforms as well as long, beat-matched segues; it sometimes incorporates added percussion and effects; and it permits major speed variations to force songs into a 90–110 BPM range."
+      }
+    ]
   },
   {
     "id": "doowop",
@@ -1165,6 +1324,18 @@
       }
     ],
     "tempo": "110–125 BPM",
-    "tempoNote": "Measured from recordings of 1997–2017; most sit between 116 and 124, and Poolside's daytime disco drops to about 104."
+    "tempoNote": "Measured from recordings of 1997–2017; most sit between 116 and 124, and Poolside's daytime disco drops to about 104.",
+    "sources": [
+      {
+        "t": "Wikipedia: Nu-disco",
+        "u": "https://en.wikipedia.org/wiki/Nu-disco",
+        "q": "The original scene is characterized as house music fused with disco elements (sometimes incorrectly referred to as disco house), and disco-influenced balearic music, also known as balearic beat revival or balearica."
+      },
+      {
+        "t": "Wikipedia: Nu-disco",
+        "u": "https://en.wikipedia.org/wiki/Nu-disco",
+        "q": "In the mid-1990s Nuphonic Records was the house label for British artists Idjut Boys, Faze Action, Raj Gupta and Crispin J Glover, which are considered to be the pioneers of nu-disco."
+      }
+    ]
   }
 ]

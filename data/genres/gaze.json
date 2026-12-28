@@ -310,7 +310,19 @@
         "a": "The Vaselines"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Noise pop",
+        "u": "https://en.wikipedia.org/wiki/Noise_pop",
+        "q": "Noise pop is characterized by a mixture of dissonant, abrasive noise and guitar feedback combined with pop-oriented songwriting."
+      },
+      {
+        "t": "Wikipedia: Noise pop",
+        "u": "https://en.wikipedia.org/wiki/Noise_pop",
+        "q": "Scottish band the Jesus and Mary Chain's 1985 debut, Psychocandy, is considered to be the earliest archetype for the noise pop genre"
+      }
+    ]
   },
   {
     "id": "ethereal",
@@ -360,7 +372,19 @@
         "a": "This Mortal Coil"
       }
     ],
-    "tempo": "70–110 BPM"
+    "tempo": "70–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Ethereal wave",
+        "u": "https://en.wikipedia.org/wiki/Ethereal_wave",
+        "q": "The defining characteristic of the style is the use of effects-laden guitar soundscapes, primarily based on minor key tonality (which unfolds a serious, dark and wistful atmosphere), frequently post-punk-oriented bass lines"
+      },
+      {
+        "t": "Wikipedia: Ethereal wave",
+        "u": "https://en.wikipedia.org/wiki/Ethereal_wave",
+        "q": "During this time, ethereal was not solidified as a genre on its own until the appearance of the Cocteau Twins and their widely cited early works Head over Heels and Treasure, which set the blueprint for a separate style in music."
+      }
+    ]
   },
   {
     "id": "shoegaze",
@@ -483,7 +507,24 @@
         "a": "The Flaming Lips"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Neo-psychedelia",
+        "u": "https://en.wikipedia.org/wiki/Neo-psychedelia",
+        "q": "Neo-psychedelia (or simply neo-psych) is a genre of psychedelic music that draws inspiration from the music production approaches and songwriting of 1960s psychedelia, either exploring emulations of the sounds of the era or applying its ethos to new styles of music."
+      },
+      {
+        "t": "Wikipedia: Neo-psychedelia",
+        "u": "https://en.wikipedia.org/wiki/Neo-psychedelia",
+        "q": "Artists such as the Soft Boys, Spacemen 3 and the Church merged post-punk and jangle pop with psychedelic rock, pop, acid and folk music."
+      },
+      {
+        "t": "Wikipedia: The Perfect Prescription",
+        "u": "https://en.wikipedia.org/wiki/The_Perfect_Prescription",
+        "q": "The Perfect Prescription is the second studio album by British neo-psychedelic band Spacemen 3, released in 1987."
+      }
+    ]
   },
   {
     "id": "nugaze",
@@ -539,7 +580,29 @@
         "a": "DIIV"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Nu gaze",
+        "u": "https://en.wikipedia.org/wiki/Nu_gaze",
+        "q": "Nu gaze (also typeset as nu-gaze and sometimes known as second-wave shoegaze) was an international shoegaze revival movement that took place during the 2000s."
+      },
+      {
+        "t": "Wikipedia: Nu gaze",
+        "u": "https://en.wikipedia.org/wiki/Nu_gaze",
+        "q": "Pitchfork described nu-gaze as a diverse spectrum of bands from around the world who incorporated both analog and digital production in their shoegaze-adjacent sound and approach."
+      },
+      {
+        "t": "Wikipedia: Silversun Pickups",
+        "u": "https://en.wikipedia.org/wiki/Silversun_Pickups",
+        "q": "Silversun Pickups' first two albums, Carnavas and Swoon, feature a shoegaze sound that employs multiple overdubs of heavy, distorted guitars"
+      },
+      {
+        "t": "Wikipedia: Silversun Pickups",
+        "u": "https://en.wikipedia.org/wiki/Silversun_Pickups",
+        "q": "On July 25, 2006, Silversun Pickups released their debut full-length album Carnavas."
+      }
+    ]
   },
   {
     "id": "slowcore",
@@ -600,7 +663,19 @@
         "a": "Acetone"
       }
     ],
-    "tempo": "40–80 BPM"
+    "tempo": "40–80 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Slowcore",
+        "u": "https://en.wikipedia.org/wiki/Slowcore",
+        "q": "Slowcore, also known as sadcore, is a subgenre of indie rock characterised by subdued tempos, minimalist instrumentation, and calm, sombre vocal performances."
+      },
+      {
+        "t": "Wikipedia: Slowcore",
+        "u": "https://en.wikipedia.org/wiki/Slowcore",
+        "q": "Codeine, having formed in 1989, released Frigid Stars LP in 1990, which incorporated \"tortured lyrics and tired vocal melodies\"."
+      }
+    ]
   },
   {
     "id": "coldwave",
@@ -654,7 +729,19 @@
         "a": "Trisomie 21"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Cold wave (music)",
+        "u": "https://en.wikipedia.org/wiki/Cold_wave_(music)",
+        "q": "The style is characterized by its detached lyrical tone, use of early electronic music instruments, as well as a minimalist approach and style."
+      },
+      {
+        "t": "Wikipedia: Cold wave (music)",
+        "u": "https://en.wikipedia.org/wiki/Cold_wave_(music)",
+        "q": "He also referenced KaS Product as a group that \"pushed cold wave to icier places in the early 1980s and ended up one of its preeminent voices.\""
+      }
+    ]
   },
   {
     "id": "newpostpunk",
@@ -785,7 +872,19 @@
       }
     ],
     "tempo": "80–130 BPM",
-    "tempoNote": "Song-by-song — the production concept outranks tempo."
+    "tempoNote": "Song-by-song — the production concept outranks tempo.",
+    "sources": [
+      {
+        "t": "Wikipedia: Art pop",
+        "u": "https://en.wikipedia.org/wiki/Art_pop",
+        "q": "The genre draws on pop art's integration of high and low culture, and emphasizes imagery, style, and gesture over personal expression."
+      },
+      {
+        "t": "Wikipedia: Art pop",
+        "u": "https://en.wikipedia.org/wiki/Art_pop",
+        "q": "The style would experience its \"golden age\" in the 1970s among glam rock artists such as David Bowie, 10cc, Roxy Music, and Sparks, who embraced theatricality and throwaway pop culture."
+      }
+    ]
   },
   {
     "id": "sprechgesang",
@@ -840,7 +939,19 @@
         "a": "Black Country, New Road"
       }
     ],
-    "tempo": "100–145 BPM"
+    "tempo": "100–145 BPM",
+    "sources": [
+      {
+        "t": "The Ringer: The Eternal Cool of Talk Singing",
+        "u": "https://www.theringer.com/music/2021/10/13/22723195/talk-singing-dry-cleaning-rock-black-country-new-roads",
+        "q": "The style seems to have particularly crystallized around a loosely defined scene of buzzy, politically charged, U.K. post-punk bands who tend to talk more than they sing, reciting lyrics in an alternately disaffected or tightly wound voice."
+      },
+      {
+        "t": "The Ringer: The Eternal Cool of Talk Singing",
+        "u": "https://www.theringer.com/music/2021/10/13/22723195/talk-singing-dry-cleaning-rock-black-country-new-roads",
+        "q": "You know the sort: bands like Dry Cleaning, Squid, Shame, Fontaines D.C., and Black Country, New Road, to name a few—all of whom have released highly memorable albums in 2020 or 2021."
+      }
+    ]
   },
   {
     "id": "zoomergaze",
@@ -886,7 +997,19 @@
         "a": "quannnic"
       }
     ],
-    "tempo": "80–130 BPM"
+    "tempo": "80–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Zoomergaze",
+        "u": "https://en.wikipedia.org/wiki/Zoomergaze",
+        "q": "The genre is a merger of shoegaze with internet music styles such as digicore and hyperpop."
+      },
+      {
+        "t": "Wikipedia: Zoomergaze",
+        "u": "https://en.wikipedia.org/wiki/Zoomergaze",
+        "q": "Jane Remover and Quannnic's albums Frailty (2021) and Kenopsia (2022) popularized the style, initiating a wave that included Aldn, d0llywood1, Jaydes and Twikipedia."
+      }
+    ]
   },
   {
     "id": "darkpostpunk",
@@ -937,7 +1060,19 @@
         "a": "Lebanon Hanover"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: She Past Away",
+        "u": "https://en.wikipedia.org/wiki/She_Past_Away",
+        "q": "The band is known for their dark wave musical style with post-punk roots and the gothic image of the band members."
+      },
+      {
+        "t": "Wikipedia: Molchat Doma",
+        "u": "https://en.wikipedia.org/wiki/Molchat_Doma",
+        "q": "Molchat Doma self-released its first album, S krysh nashikh domov (С крыш наших домов, 'From The Roofs of Our Houses') in 2017 and released its second album, Etazhi (Этажи, 'Floors') in 2018, through German independent label Detriti Records."
+      }
+    ]
   },
   {
     "id": "darkwave",
@@ -988,7 +1123,24 @@
         "a": "Diary of Dreams"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Dark wave",
+        "u": "https://en.wikipedia.org/wiki/Dark_wave",
+        "q": "In the English language, the term generally refers to a specific subgenre of gothic rock that emphasises the synthesiser use of new wave and ambient music and subverts usual rock instrumentation."
+      },
+      {
+        "t": "Wikipedia: Clan of Xymox",
+        "u": "https://en.wikipedia.org/wiki/Clan_of_Xymox",
+        "q": "are a Dutch rock band formed in 1983 best known as pioneers of dark wave music."
+      },
+      {
+        "t": "Wikipedia: Dark wave",
+        "u": "https://en.wikipedia.org/wiki/Dark_wave",
+        "q": "After the new wave and post-punk movements faded in the mid-1980s, dark wave was renewed as an underground movement by German bands"
+      }
+    ]
   },
   {
     "id": "witchhouse",
@@ -1046,7 +1198,19 @@
       }
     ],
     "tempo": "60–90 BPM",
-    "tempoNote": "Often a 120–140 trap pulse heard at half time."
+    "tempoNote": "Often a 120–140 trap pulse heard at half time.",
+    "sources": [
+      {
+        "t": "Wikipedia: Witch house (genre)",
+        "u": "https://en.wikipedia.org/wiki/Witch_house_(genre)",
+        "q": "Witch house is characterized by the use of hip-hop drum machines, noise atmospherics, creepy samples, dark synthpop-influenced lead melodies, dense reverb, and heavily altered, distorted, and sometimes pitched down & reverse vocals"
+      },
+      {
+        "t": "Wikipedia: Witch house (genre)",
+        "u": "https://en.wikipedia.org/wiki/Witch_house_(genre)",
+        "q": "In the late 2000s, witch house's stylistic sound and aesthetic was pioneered by Salem, who formed in 2006, in Traverse City, Michigan."
+      }
+    ]
   },
   {
     "id": "postpunkrevival",
@@ -1185,6 +1349,23 @@
         "t": "Sunglasses",
         "a": "Black Country, New Road"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Schlagenheim",
+        "u": "https://en.wikipedia.org/wiki/Schlagenheim",
+        "q": "Schlagenheim is a math rock, experimental rock, and noise rock record with additional elements and influences including post-punk, progressive rock, post-rock, speed metal, avant-garde jazz, no wave, krautrock, and screamo."
+      },
+      {
+        "t": "Wikipedia: Windmill scene",
+        "u": "https://en.wikipedia.org/wiki/Windmill_scene",
+        "q": "2018 also saw the emergence of a second-wave of Windmill bands, including Black Midi, Crewel Intentions, Drug Store Romeos and Sistertalk."
+      },
+      {
+        "t": "Wikipedia: Schlagenheim",
+        "u": "https://en.wikipedia.org/wiki/Schlagenheim",
+        "q": "Schlagenheim is the debut studio album by the English experimental rock band Black Midi, released on 21 June 2019 through Rough Trade Records."
+      }
     ]
   },
   {
@@ -1246,7 +1427,19 @@
         "a": "MJ Lenderman"
       }
     ],
-    "tempo": "80–130 BPM"
+    "tempo": "80–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Wednesday (American band)",
+        "u": "https://en.wikipedia.org/wiki/Wednesday_(American_band)",
+        "q": "The band's style has been described as a mixture of shoegaze, noise rock and alternative country, while their lyrical content has been praised for its storytelling about life in the American south."
+      },
+      {
+        "t": "Wikipedia: Wednesday (American band)",
+        "u": "https://en.wikipedia.org/wiki/Wednesday_(American_band)",
+        "q": "The band's second studio album, I Was Trying to Describe You to Someone, was released in 2020 to positive reviews, followed by Twin Plagues in 2021, which was the band's first album to feature Lenderman as a full contributing member."
+      }
+    ]
   },
   {
     "id": "psychrevival",
@@ -1311,7 +1504,24 @@
         "why": "From Lonerism (2012), written and produced by Kevin Parker."
       }
     ],
-    "tempo": "75–130 BPM"
+    "tempo": "75–130 BPM",
+    "sources": [
+      {
+        "t": "Texas Standard: Black Angels revive Austin's psychedelic origins",
+        "u": "https://texasstandard.org/stories/texas-music-history-black-angels-form-austin-tx/",
+        "q": "In May 2004, the psychedelic rock band the Black Angels formed in Austin."
+      },
+      {
+        "t": "Texas Standard: Black Angels revive Austin's psychedelic origins",
+        "u": "https://texasstandard.org/stories/texas-music-history-black-angels-form-austin-tx/",
+        "q": "More than a band, the Black Angels launched a revival, consciously building on psychedelic rock’s Austin origins. The Black Angels’ 2006 debut album “Passover” was a clarion call"
+      },
+      {
+        "t": "The Eagle: Black Angels herald return of psychedelia",
+        "u": "https://www.theeagleonline.com/article/2007/04/black-angels-herald-return-of-psychedelia",
+        "q": "hypnotic tracks grind along a throbbing groove laid on foundations of pounding drums, all laced with lyrics that beg to be listened to."
+      }
+    ]
   },
   {
     "id": "ebm",
@@ -1450,7 +1660,19 @@
         "a": "Covenant"
       }
     ],
-    "tempo": "125–140 BPM"
+    "tempo": "125–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Futurepop",
+        "u": "https://en.wikipedia.org/wiki/Futurepop",
+        "q": "Futurepop is mainly characterized by its \"technoid\" and \"dance-oriented\" pop music structures, catchy melodies, the \"pervasive use of trance beats\", and an absence of vocal modification."
+      },
+      {
+        "t": "Wikipedia: Futurepop",
+        "u": "https://en.wikipedia.org/wiki/Futurepop",
+        "q": "It developed in Western Europe as an outgrowth of both the EBM and electro-industrial music cultures and it began to emerge in the late 1990s with artists such as VNV Nation, Covenant, and Apoptygma Berzerk."
+      }
+    ]
   },
   {
     "id": "ebmrevival",
@@ -1512,7 +1734,24 @@
         "a": "Youth Code"
       }
     ],
-    "tempo": "120–140 BPM"
+    "tempo": "120–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Spetsnaz (band)",
+        "u": "https://en.wikipedia.org/wiki/Spetsnaz_(band)",
+        "q": "Inspired by pioneering artists such as Nitzer Ebb, Front 242, Die Krupps and DAF, Spetsnaz was formed as a reaction against Futurepop and to revive what Nilsson and Stålberg saw as \"old school\" EBM music."
+      },
+      {
+        "t": "The Gullbuy: Terence Fixmer – Muscle Machine (2001)",
+        "u": "https://gullbuy.com/buy/2001/11_6/fixmer.php",
+        "q": "Terence Fixmer is leading the way towards a new wave of EBM, and his debut album for Gigolo is going to knock your glasses off."
+      },
+      {
+        "t": "Wikipedia: Electronic body music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_body_music",
+        "q": "In the late 1990s and after the millennium, Belgian, Swedish and German artists such as Ionic Vision, Machine Command, Tyske Ludder, and Spetsnaz had reactivated the style."
+      }
+    ]
   },
   {
     "id": "electroindustrial",
@@ -1577,7 +1816,19 @@
       }
     ],
     "tempo": "90–140 BPM",
-    "tempoNote": "From Skinny Puppy's mid-tempo lurch to club tracks at techno pace."
+    "tempoNote": "From Skinny Puppy's mid-tempo lurch to club tracks at techno pace.",
+    "sources": [
+      {
+        "t": "Wikipedia: Electro-industrial",
+        "u": "https://en.wikipedia.org/wiki/Electro-industrial",
+        "q": "While EBM has a minimal structure and clean production, electro-industrial tends to have a grittier, complex and layered sound with a more experimental approach."
+      },
+      {
+        "t": "Wikipedia: Skinny Puppy",
+        "u": "https://en.wikipedia.org/wiki/Skinny_Puppy",
+        "q": "From their Nettwerk debut EP Remission in 1984 to their 1992 album Last Rights, Skinny Puppy developed into an influential band with a dedicated cult following, fusing elements of industrial, funk, noise, new wave, electro, and rock music and making innovative use of sampling."
+      }
+    ]
   },
   {
     "id": "aggrotech",
@@ -1640,7 +1891,24 @@
         "a": "Combichrist"
       }
     ],
-    "tempo": "125–150 BPM"
+    "tempo": "125–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electro-industrial",
+        "u": "https://en.wikipedia.org/wiki/Electro-industrial",
+        "q": "Aggrotech (also known as hellektro and aggrotek) is a derivative form of dark-electro with a strong influence from industrial hardcore (straight techno bassdrum from Roland TR-909 and oscillator sounds, especially Supersaw leads from Roland JP-8000) that first surfaced in the mid- to late-1990s."
+      },
+      {
+        "t": "Wikipedia: Electro-industrial",
+        "u": "https://en.wikipedia.org/wiki/Electro-industrial",
+        "q": "Aggrotech typically employs aggressive beats, prominent lead synth lines, and lyrics of a dark nature."
+      },
+      {
+        "t": "Wikipedia: Hocico",
+        "u": "https://en.wikipedia.org/wiki/Hocico",
+        "q": "In 1997 the band released their first full CD, Odio Bajo El Alma, on the label Opción Sónica with European distribution through Out Of Line."
+      }
+    ]
   },
   {
     "id": "dancepunk",
@@ -1706,7 +1974,19 @@
       }
     ],
     "tempo": "115–160 BPM",
-    "tempoNote": "Measured from recordings of 1978–83; most sit between 115 and 145, with Gang of Four's fastest, 'Damaged Goods' among them, near 160."
+    "tempoNote": "Measured from recordings of 1978–83; most sit between 115 and 145, with Gang of Four's fastest, 'Damaged Goods' among them, near 160.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dance-punk",
+        "u": "https://en.wikipedia.org/wiki/Dance-punk",
+        "q": "The genre, which began originally as disco-punk or punk funk, is characterized by the incorporation of the angularity and syncopation of funk and the upbeat, danceable rhythms of disco into post-punk, art punk and more general punk rock."
+      },
+      {
+        "t": "Wikipedia: Dance-punk",
+        "u": "https://en.wikipedia.org/wiki/Dance-punk",
+        "q": "Dance-punk is a subgenre of post-punk that emerged in the late 1970s, and is closely associated with the disco, post-disco and new wave movements."
+      }
+    ]
   },
   {
     "id": "indiedance",
@@ -1772,6 +2052,18 @@
       }
     ],
     "tempo": "110–126 BPM",
-    "tempoNote": "Measured from recordings of 2014–23; most cluster just below 120, and a few run faster or slower."
+    "tempoNote": "Measured from recordings of 2014–23; most cluster just below 120, and a few run faster or slower.",
+    "sources": [
+      {
+        "t": "Wikipedia: Red Axes",
+        "u": "https://en.wikipedia.org/wiki/Red_Axes",
+        "q": "the duo's eclectic sound range is influenced by many genres, including disco, house, garage rock, post punk, psychedelic rock and techno."
+      },
+      {
+        "t": "Wikipedia: Red Axes",
+        "u": "https://en.wikipedia.org/wiki/Red_Axes",
+        "q": "Red Axes' first full-length album, Ballad of the Ice, appeared under the I'm a Cliché label in 2014."
+      }
+    ]
   }
 ]
