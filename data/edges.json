@@ -4657,7 +4657,24 @@
     "to": "gothrock",
     "rel": "stylistic",
     "strength": 0.55,
-    "note": "'Release the Bats' and Junkyard fed the Batcave; Nick Cave went from the Birthday Party to the Bad Seeds."
+    "note": "Goth was already under way when the Birthday Party's single 'Release the Bats' (1981) gave its young scene an anthem; the Sisters of Mercy cited the band as an influence.",
+    "sources": [
+      {
+        "t": "Wikipedia: The Birthday Party (band)",
+        "u": "https://en.wikipedia.org/wiki/The_Birthday_Party_(band)",
+        "q": "Their 1981 single \"Release the Bats\" was particularly influential on the emerging gothic scene."
+      },
+      {
+        "t": "Wikipedia: Release the Bats",
+        "u": "https://en.wikipedia.org/wiki/Release_the_Bats",
+        "q": "became a mantra for the gothic generation as vampires, blood, and biting were so popular with the caped crowd."
+      },
+      {
+        "t": "Wikipedia: Gothic rock",
+        "u": "https://en.wikipedia.org/wiki/Gothic_rock",
+        "q": "The Sisters of Mercy, who cited influences such as Leonard Cohen, Gary Glitter, Motörhead, the Stooges, the Velvet Underground, the Birthday Party, Suicide, and the Fall, created a new, harder form of gothic rock."
+      }
+    ]
   },
   {
     "from": "ozpubpunk",
