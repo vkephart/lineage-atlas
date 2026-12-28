@@ -638,7 +638,7 @@
     "fam": "electronic",
     "year": 1993,
     "role": "branch",
-    "yOff": -300,
+    "yOff": -460,
     "def": "The pragmatic fusion of house's groove with techno's stripped, hypnotic precision — DJ-functional, percussive and minimal.",
     "traits": [
       {
@@ -707,7 +707,7 @@
     "id": "proghouse",
     "name": "Progressive House",
     "fam": "electronic",
-    "year": 1993,
+    "year": 1990,
     "role": "branch",
     "yOff": 461,
     "def": "House built for the long journey — gradually evolving arrangements, layered builds and emotional, melodic peaks across extended tracks.",
@@ -757,6 +757,11 @@
         "t": "Wikipedia: Progressive house",
         "u": "https://en.wikipedia.org/wiki/Progressive_house",
         "q": "The progressive house style emerged in the early 1990s. It initially developed in the United Kingdom as a natural progression of North American and European house music of the late 1980s."
+      },
+      {
+        "t": "Wikipedia: Progressive house",
+        "u": "https://en.wikipedia.org/wiki/Progressive_house",
+        "q": "According to American DJ/producer duo Gabriel & Dresden, Leftfield's October 1990 release \"Not Forgotten\" was possibly the first progressive house production."
       }
     ]
   },
@@ -979,6 +984,10 @@
       {
         "t": "Substrata",
         "a": "Biosphere"
+      },
+      {
+        "t": "Bytes",
+        "a": "The Black Dog"
       }
     ],
     "tracks": [
@@ -991,8 +1000,9 @@
         "a": "The Orb"
       },
       {
-        "t": "Bytes",
-        "a": "The Black Dog"
+        "t": "Object Orient",
+        "a": "The Black Dog",
+        "why": "Opens the album Bytes, where it is credited to Plaid."
       }
     ],
     "tempo": "100–130 BPM",
@@ -1007,6 +1017,11 @@
         "t": "Wikipedia: Ambient techno",
         "u": "https://en.wikipedia.org/wiki/Ambient_techno",
         "q": "The release of Warp's Artificial Intelligence compilation in 1992 helped to establish the genre and featured ambient techno pioneers such Aphex Twin, B12, Autechre, the Black Dog, Richie Hawtin, and the Orb's Alex Paterson."
+      },
+      {
+        "t": "Wikipedia: Bytes (album)",
+        "u": "https://en.wikipedia.org/wiki/Bytes_(album)",
+        "q": "Bytes is the debut studio album by the English electronic music group the Black Dog"
       }
     ]
   },
@@ -1152,7 +1167,7 @@
     "fam": "electronic",
     "year": 2006,
     "role": "branch",
-    "yOff": 210,
+    "yOff": 324,
     "def": "A retro-futurist revival of 80s film-score and synth-pop sounds — analog arpeggios, gated-reverb drums and neon nostalgia born on internet blogs.",
     "traits": [
       {
@@ -1308,7 +1323,7 @@
     "fam2": "jazz",
     "year": 2005,
     "role": "branch",
-    "yOff": 150,
+    "yOff": 195,
     "aka": "Haunted Pastoral / Ghost Box sound",
     "def": "Electronic music built from the ghosts of old media — library records, public-information films, radiophonic tape and crackle — evoking futures that never arrived. Its rural strain, the 'haunted pastoral', overlays eerie English folklore onto the countryside.",
     "traits": [
@@ -1518,7 +1533,7 @@
     "name": "French Touch",
     "fam": "electronic",
     "fam2": "soul",
-    "year": 1997,
+    "year": 1996,
     "role": "hybrid",
     "yOff": -200,
     "def": "Parisian house built from filtered disco loops — compressed, phase-swept samples turned into euphoric, endlessly cresting grooves.",
@@ -1540,7 +1555,8 @@
     "artists": [
       "Daft Punk",
       "Air",
-      "Cassius"
+      "Cassius",
+      "Motorbass"
     ],
     "albums": [
       {
@@ -1578,6 +1594,11 @@
         "t": "Wikipedia: French house",
         "u": "https://en.wikipedia.org/wiki/French_house",
         "q": "UK dance music and European DJs first recognized French house experiments in the mid-1990s with commercial success occurring in 1997."
+      },
+      {
+        "t": "Wikipedia: French house",
+        "u": "https://en.wikipedia.org/wiki/French_house",
+        "q": "The French duo Motorbass were among the first in France to produce house tracks largely based around samples and filtered loops and released their seminal album, Pansoul in 1996."
       }
     ]
   },
@@ -1654,7 +1675,7 @@
     "fam": "electronic",
     "year": 1999,
     "role": "branch",
-    "yOff": 240,
+    "yOff": 170,
     "aka": "Eurotrance",
     "def": "Eurodance sped up and fed through trance — supersaw leads, pitched-up female vocals and a hard, bouncy kick, the sound of 2000s European teen clubs and ringtone charts.",
     "traits": [
@@ -1821,12 +1842,14 @@
         "why": "A near-literal rework of Eiffel 65's 'Blue' — the revival's flagship."
       },
       {
-        "t": "Heart to Break",
-        "a": "Kim Petras"
+        "t": "Alone",
+        "a": "Kim Petras & Nicki Minaj",
+        "why": "Built on Alice Deejay's 'Better Off Alone' (1999)."
       },
       {
-        "t": "Hear Me Now",
-        "a": "Alok, Bruno Martini & Zeeba"
+        "t": "Baby Don't Hurt Me",
+        "a": "David Guetta, Anne-Marie & Coi Leray",
+        "why": "Rebuilt on Haddaway's 1993 hit 'What Is Love'."
       }
     ],
     "sources": [
@@ -1839,6 +1862,16 @@
         "t": "Wikipedia: I'm Good (Blue)",
         "u": "https://en.wikipedia.org/wiki/I'm_Good_(Blue)",
         "q": "In 2022, a snippet of the song garnered sudden popularity on the social media platform TikTok, prompting Guetta and Rexha to eventually finalise the song."
+      },
+      {
+        "t": "Wikipedia: Baby Don't Hurt Me",
+        "u": "https://en.wikipedia.org/wiki/Baby_Don't_Hurt_Me",
+        "q": "The song prominently interpolates Haddaway’s 1993 hit \"What Is Love\"."
+      },
+      {
+        "t": "Wikipedia: Alone (Kim Petras and Nicki Minaj song)",
+        "u": "https://en.wikipedia.org/wiki/Alone_(Kim_Petras_and_Nicki_Minaj_song)",
+        "q": "The song samples \"Better Off Alone\" (1999) by Alice Deejay."
       }
     ]
   },
@@ -2285,7 +2318,7 @@
     "fam2": "global",
     "year": 1993,
     "role": "hybrid",
-    "yOff": 270,
+    "yOff": 334,
     "def": "Techno reduced to a muted four-on-the-floor kick, sub-bass and one or two minor-chord stabs fed through tape delay, reverb and filters, so that echo, hiss and slow timbral change stand in for melody and arrangement.",
     "traits": [
       {
@@ -2440,7 +2473,7 @@
     "fam": "electronic",
     "year": 1998,
     "role": "branch",
-    "yOff": 463,
+    "yOff": 551,
     "aka": "Minimal House · Click House",
     "def": "House rebuilt from very small sounds: clicks, pops, vocal slivers and sampled fragments sequenced into a soft, swinging 4/4, with deep house's warmth kept and its big gestures removed.",
     "traits": [
@@ -3299,7 +3332,7 @@
     "fam2": "hiphop",
     "year": 2012,
     "role": "hybrid",
-    "yOff": -360,
+    "yOff": -440,
     "aka": "EDM Trap · Festival Trap · Trap Rave",
     "def": "Trap's drum language without the rapper: dance producers take the 808 sub, snares and hi-hat rolls, add brass stabs, pitched vocal chops and dubstep-style build-ups, and arrange it all around a festival drop.",
     "traits": [
@@ -3816,7 +3849,7 @@
     "fam": "electronic",
     "year": 1993,
     "role": "branch",
-    "yOff": 588,
+    "yOff": 582,
     "aka": "Goa · 604",
     "def": "Trance as it was made for the all-night beach parties of Goa, on record from 1993: long instrumental tracks in which layer on layer of acid-tinged, minor-key synth lines wind upward over a steady kick and a droning bass. Most of it was made in Britain, Israel and continental Europe for the DJs who played there.",
     "traits": [
@@ -3896,7 +3929,7 @@
     "fam": "electronic",
     "year": 1998,
     "role": "branch",
-    "yOff": 540,
+    "yOff": 669,
     "aka": "Psychedelic Trance · Psy-Trance",
     "def": "What Goa trance became in the late 1990s, away from Goa: the stacked melodies are cut back and the weight moves to a short, hard kick and a bassline that fills the three sixteenth notes after it, with synthetic effects that never stop mutating on top. It has since divided into full-on, progressive, dark and forest styles.",
     "traits": [
@@ -3972,7 +4005,7 @@
     "fam2": "jazz",
     "year": 1998,
     "role": "hybrid",
-    "yOff": -76,
+    "yOff": 43,
     "aka": "Psychill · Psydub · Psychedelic Ambient",
     "def": "The slow side of the Goa and psytrance world: little or no dance beat, dub bass and long evolving pads, with the same squelching synths and sampled voices as the dance tracks and instruments borrowed from many traditions. It began as the chill-out track that closed a Goa trance album.",
     "traits": [

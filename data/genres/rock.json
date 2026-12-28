@@ -437,7 +437,7 @@
     "fam": "rock",
     "year": 1972,
     "role": "branch",
-    "yOff": 476,
+    "yOff": 486,
     "def": "The 1964–66 beat-group sound kept alive and amplified — chiming guitars, Beatlesque harmony and three-minute hooks played with hard-rock muscle. Pete Townshend coined the term in 1967; Badfinger, Raspberries and Big Star made it a genre in the early 70s.",
     "traits": [
       {
@@ -939,7 +939,7 @@
     "fam2": "roots",
     "year": 1971,
     "role": "hybrid",
-    "yOff": 345,
+    "yOff": 359,
     "def": "Blues rock played with Southern country phrasing and jam-band stamina — harmonised twin lead guitars, slide, boogie shuffles and solos stretched to fill a live set.",
     "traits": [
       {
@@ -1011,7 +1011,7 @@
     "fam2": "roots",
     "year": 1978,
     "role": "hybrid",
-    "yOff": 46,
+    "yOff": -222,
     "def": "Straightforward American bar-band rock about working-class life — big open chords, Telecaster and organ, and plain-spoken narratives of small towns, factories and the road, peaking on FM radio from the late 70s through the 80s.",
     "traits": [
       {
@@ -1084,7 +1084,7 @@
     "fam": "rock",
     "year": 1975,
     "role": "branch",
-    "yOff": 440,
+    "yOff": 495,
     "def": "Rock engineered for the stadium — huge choruses, power ballads and radio-polished production designed for twenty thousand voices singing along.",
     "traits": [
       {
@@ -1213,9 +1213,9 @@
     "id": "grunge",
     "name": "Grunge",
     "fam": "rock",
-    "year": 1990,
+    "year": 1988,
     "role": "branch",
-    "yOff": -100,
+    "yOff": 556,
     "def": "Seattle's collision of punk, metal and 70s riff rock — fuzz-caked, loud-quiet dynamics and throat-torn vocals that dragged the underground onto MTV.",
     "traits": [
       {
@@ -1282,6 +1282,11 @@
         "t": "Wikipedia: Grunge",
         "u": "https://en.wikipedia.org/wiki/Grunge",
         "q": "Grunge is generally characterized by a sludgy electric guitar sound with a thick middle register and rolled-off treble tone and a high level of distortion and fuzz"
+      },
+      {
+        "t": "Wikipedia: Superfuzz Bigmuff",
+        "u": "https://en.wikipedia.org/wiki/Superfuzz_Bigmuff",
+        "q": "It was released in October 1988, through record label Sub Pop."
       }
     ]
   },
@@ -1291,7 +1296,7 @@
     "fam": "rock",
     "year": 1969,
     "role": "branch",
-    "yOff": 476,
+    "yOff": 496,
     "def": "The raw, confrontational garage-and-art-rock bands who prefigured punk — minimal chords, nihilist attitude and abrasive energy.",
     "traits": [
       {
@@ -1547,7 +1552,7 @@
     "fam2": "jazz",
     "year": 1978,
     "role": "hybrid",
-    "yOff": 370,
+    "yOff": 500,
     "def": "A short-lived downtown New York scene that rejected rock's grammar outright — atonal slide guitar, free-jazz skronk, broken funk and deliberate amateurism.",
     "traits": [
       {
@@ -2296,7 +2301,7 @@
     "fam": "rock",
     "year": 1988,
     "role": "branch",
-    "yOff": 50,
+    "yOff": 315,
     "aka": "Melodic Hardcore · Epi-Fat Sound",
     "def": "Southern California hardcore given melody — the skate beat's double-time drive under sung leads and stacked harmonies, built around Epitaph and Fat Wreck Chords and taken mainstream by The Offspring's Smash in 1994.",
     "traits": [
@@ -2811,9 +2816,9 @@
     "id": "midwestemo",
     "name": "Midwest Emo",
     "fam": "rock",
-    "year": 1999,
+    "year": 1994,
     "role": "branch",
-    "yOff": 50,
+    "yOff": -61,
     "def": "Emo relaxed into Midwest basements — twinkly, tapped arpeggios, loose math-inflected meters and conversational confession at porch-light volume.",
     "traits": [
       {
@@ -2876,6 +2881,11 @@
         "t": "Wikipedia: Midwest emo",
         "u": "https://en.wikipedia.org/wiki/Midwest_emo",
         "q": "One distinct technique of their music was the use of \"twinkly\" guitar, an element which has led to genre label \"twinkle emo\" or \"twinkle daddies\"."
+      },
+      {
+        "t": "Wikipedia: Midwest emo",
+        "u": "https://en.wikipedia.org/wiki/Midwest_emo",
+        "q": "By 1994, the Midwest emo scene had begun to gain significant attention, largely due to their influence, inspiring the sounds of Braid, Cap'n Jazz, Joan of Arc and the Promise Ring."
       }
     ]
   },
@@ -2884,7 +2894,7 @@
     "name": "Mathcore",
     "fam": "rock",
     "fam2": "metal",
-    "year": 2000,
+    "year": 1999,
     "role": "hybrid",
     "yOff": -100,
     "def": "Math rock's metric chaos detonated at hardcore intensity — atonal riffs, whiplash meter changes and screamed vocals in constant free-fall.",
@@ -3516,7 +3526,7 @@
     "id": "heavypsych",
     "name": "Heavy Psych",
     "fam": "rock",
-    "year": 1970,
+    "year": 1968,
     "role": "branch",
     "yOff": -414,
     "def": "Acid rock pushed to physical extremes — overdriven amp stacks, slow riffs and rhythm sections that traded finesse for sheer weight; the missing link to metal and stoner rock.",
@@ -3578,6 +3588,11 @@
         "t": "Wikipedia: Acid rock",
         "u": "https://en.wikipedia.org/wiki/Acid_rock",
         "q": "Other acid rock groups such as Blue Cheer, Iron Butterfly, and Vanilla Fudge are examples of early heavy metal, or proto-metal, creating stripped-downed, loud, intense, and \"fuzzy\" acid rock or hard rock."
+      },
+      {
+        "t": "Wikipedia: Acid rock",
+        "u": "https://en.wikipedia.org/wiki/Acid_rock",
+        "q": "Both Iron Butterfly's 1968 album In-A-Gadda-Da-Vida and Blue Cheer's 1968 album Vincebus Eruptum have been described as influential in the transition of acid rock into heavy metal."
       }
     ]
   },
@@ -3586,7 +3601,7 @@
     "name": "Funk Rock",
     "fam": "rock",
     "fam2": "soul",
-    "year": 1972,
+    "year": 1970,
     "role": "hybrid",
     "yOff": 726,
     "def": "Rock riffing welded to funk's rhythm section — syncopated bass and drums under distorted guitar, from Band of Gypsys to the alternative era.",
@@ -3642,6 +3657,11 @@
         "t": "Wikipedia: Funk rock",
         "u": "https://en.wikipedia.org/wiki/Funk_rock",
         "q": "Funk rock's earliest incarnation on record was heard in the late 1960s through the mid-1970s by acts such as Sly and the Family Stone, Parliament-Funkadelic"
+      },
+      {
+        "t": "Wikipedia: Band of Gypsys",
+        "u": "https://en.wikipedia.org/wiki/Band_of_Gypsys",
+        "q": "It was recorded on January 1, 1970, at the Fillmore East in New York City with R&B musicians Billy Cox on bass and Buddy Miles on drums"
       }
     ]
   },
@@ -3651,7 +3671,7 @@
     "fam": "rock",
     "year": 1972,
     "role": "branch",
-    "yOff": -33,
+    "yOff": 153,
     "def": "Rock treated as fine art — conceptual albums, theatrical personae and avant-garde technique imported from the art school into the stage show.",
     "traits": [
       {
@@ -3865,7 +3885,7 @@
     "fam2": "electronic",
     "year": 1968,
     "role": "branch",
-    "yOff": 584,
+    "yOff": 647,
     "def": "Rock built around oscillators, early synthesizers and tape electronics rather than guitar alone — an umbrella that runs from 1968 experiments to today's synth-driven bands.",
     "traits": [
       {
@@ -4137,7 +4157,7 @@
     "name": "Grunge Gaze",
     "fam": "rock",
     "fam2": "gaze",
-    "year": 2016,
+    "year": 2013,
     "role": "rising",
     "yOff": 150,
     "def": "90s alt-rock heaviness dissolved into shoegaze wash — detuned Seattle riffs under dreamy, reverb-smeared vocals. A 2010s wave that became a defining 2020s frontier.",
@@ -4159,7 +4179,8 @@
     "artists": [
       "Nothing",
       "Narrow Head",
-      "Teenage Wrist"
+      "Teenage Wrist",
+      "Cloakroom"
     ],
     "albums": [
       {
@@ -4194,6 +4215,11 @@
         "t": "Wikipedia: Grungegaze",
         "u": "https://en.wikipedia.org/wiki/Grungegaze",
         "q": "Nothing pivoted into the genre on their 2014 split album Whirr / Nothing, continued on their second album Tired of Tomorrow (2016), with the tracks \"Vertigo Flowers\" and \"Curse of the Sun\"."
+      },
+      {
+        "t": "Wikipedia: Grungegaze",
+        "u": "https://en.wikipedia.org/wiki/Grungegaze",
+        "q": "Cloakroom's Infinity (2013) was one of the earliest grungegaze releases"
       }
     ]
   },
@@ -4345,7 +4371,7 @@
     "name": "Alternative Pop",
     "fam": "rock",
     "fam2": "electronic",
-    "year": 2013,
+    "year": 2011,
     "role": "hybrid",
     "yOff": -262,
     "aka": "Dark Pop / Noir Pop",
@@ -4405,6 +4431,11 @@
         "t": "Wikipedia: Alternative pop",
         "u": "https://en.wikipedia.org/wiki/Alternative_pop",
         "q": "New Zealand alt-pop singer Lorde achieved global success in 2013 and 2014, topping charts and winning awards."
+      },
+      {
+        "t": "Wikipedia: Born to Die",
+        "u": "https://en.wikipedia.org/wiki/Born_to_Die",
+        "q": "Before the album's release, Del Rey had attracted attention with her 2011 singles \"Video Games\" and \"Born to Die\", which contrasted contemporary electronic/dance music with a cinematic sound accompanied by dramatic strings."
       }
     ]
   },
@@ -4576,9 +4607,9 @@
     "name": "Nu-Yacht Rock",
     "fam": "rock",
     "fam2": "soul",
-    "year": 2018,
+    "year": 2015,
     "role": "revival",
-    "yOff": -250,
+    "yOff": 465,
     "def": "Yacht rock’s studio perfectionism revived sincerely — smooth Rhodes changes, immaculate session playing and West Coast gloss for the streaming era.",
     "traits": [
       {
@@ -4632,6 +4663,11 @@
         "t": "Wikipedia: Young Gun Silver Fox",
         "u": "https://en.wikipedia.org/wiki/Young_Gun_Silver_Fox",
         "q": "In 2018, the duo released their second studio album AM Waves to critical acclaim, with Glide Magazine calling it \"the best yacht rock LP of the last 35 years.\""
+      },
+      {
+        "t": "Wikipedia: Young Gun Silver Fox",
+        "u": "https://en.wikipedia.org/wiki/Young_Gun_Silver_Fox",
+        "q": "They soon released their 2015 debut studio album West End Coast, whose name refers to the duo's studio in the West End of London combined with their influences from the West Coast of the United States."
       }
     ]
   },
@@ -4639,7 +4675,7 @@
     "id": "softrock",
     "name": "Soft Rock",
     "fam": "rock",
-    "year": 1971,
+    "year": 1970,
     "role": "branch",
     "yOff": 170,
     "def": "The mellow, melodic mainstream of early-70s rock — acoustic guitars and electric piano, smooth lead vocals and layered harmony, produced for AM radio and the living room rather than the arena.",
@@ -5604,7 +5640,7 @@
     "fam": "rock",
     "year": 1974,
     "role": "revival",
-    "yOff": 224,
+    "yOff": 226,
     "aka": "UK Pub Rock · London Pub Rock",
     "def": "British back-to-basics rock 'n' roll and R&B for small rooms: simple songs, choppy overdriven guitar and no staging, set against progressive rock's expense and glam's flash. Dr. Feelgood of Canvey Island are its model; the circuit also held country-rock and funky soul bands.",
     "traits": [

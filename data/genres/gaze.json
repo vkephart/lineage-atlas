@@ -69,7 +69,7 @@
     "fam": "gaze",
     "year": 1979,
     "role": "branch",
-    "yOff": 48,
+    "yOff": 189,
     "def": "Post-punk's gloom made theatre — tribal drums, chorused bass, cavernous reverb and baritone drama in black lace.",
     "traits": [
       {
@@ -463,9 +463,9 @@
     "name": "Neo-Psychedelia",
     "fam": "gaze",
     "fam2": "rock",
-    "year": 1987,
+    "year": 1980,
     "role": "hybrid",
-    "yOff": 110,
+    "yOff": -318,
     "def": "A modern reworking of 60s psychedelia's drones, fuzz and studio haze through post-punk and indie sensibilities.",
     "traits": [
       {
@@ -483,11 +483,16 @@
     ],
     "why": "It reapplies 60s psychedelic studio textures — drones, fuzz, phasing — within a post-punk and indie framework.",
     "artists": [
+      "The Soft Boys",
       "The Jesus and Mary Chain",
       "Spacemen 3",
       "The Flaming Lips"
     ],
     "albums": [
+      {
+        "t": "Underwater Moonlight",
+        "a": "The Soft Boys"
+      },
       {
         "t": "The Perfect Prescription",
         "a": "Spacemen 3"
@@ -523,6 +528,16 @@
         "t": "Wikipedia: The Perfect Prescription",
         "u": "https://en.wikipedia.org/wiki/The_Perfect_Prescription",
         "q": "The Perfect Prescription is the second studio album by British neo-psychedelic band Spacemen 3, released in 1987."
+      },
+      {
+        "t": "Wikipedia: Underwater Moonlight",
+        "u": "https://en.wikipedia.org/wiki/Underwater_Moonlight",
+        "q": "is the second studio album by English rock band the Soft Boys, released in June 1980 by record label Armageddon."
+      },
+      {
+        "t": "Wikipedia: Underwater Moonlight",
+        "u": "https://en.wikipedia.org/wiki/Underwater_Moonlight",
+        "q": "has retrospectively been viewed as a psychedelic classic, influential on the development of the neo-psychedelia music genre"
       }
     ]
   },
@@ -530,11 +545,11 @@
     "id": "nugaze",
     "name": "Nu-Gaze",
     "fam": "gaze",
-    "year": 2006,
+    "year": 2001,
     "role": "revival",
-    "yOff": 91,
+    "yOff": 265,
     "aka": "Second-Wave Shoegaze",
-    "def": "The second shoegaze wave — mid-2000s bands reviving the wall of sound with alt-rock scale and electronic gloss, a decade after the first wave burned out. Also called 'second-wave shoegaze'.",
+    "def": "The second shoegaze wave — 2000s bands reviving the wall of sound with alt-rock scale and electronic gloss, years after the first wave burned out. Also called 'second-wave shoegaze'.",
     "traits": [
       {
         "k": "Texture / timbre",
@@ -553,7 +568,8 @@
     "artists": [
       "Silversun Pickups",
       "M83",
-      "A Place to Bury Strangers"
+      "A Place to Bury Strangers",
+      "My Vitriol"
     ],
     "albums": [
       {
@@ -601,6 +617,16 @@
         "t": "Wikipedia: Silversun Pickups",
         "u": "https://en.wikipedia.org/wiki/Silversun_Pickups",
         "q": "On July 25, 2006, Silversun Pickups released their debut full-length album Carnavas."
+      },
+      {
+        "t": "Wikipedia: Nu gaze",
+        "u": "https://en.wikipedia.org/wiki/Nu_gaze",
+        "q": "Nu gaze began around 2000, with England's My Vitriol, Sweden's the Radio Dept. and France's M83."
+      },
+      {
+        "t": "Wikipedia: Finelines",
+        "u": "https://en.wikipedia.org/wiki/Finelines",
+        "q": "is the debut studio album by the British rock band My Vitriol. It was released on 5 March 2001 through Infectious Records."
       }
     ]
   },
@@ -611,7 +637,7 @@
     "fam2": "rock",
     "year": 1990,
     "role": "branch",
-    "yOff": 160,
+    "yOff": 46,
     "aka": "Sadcore",
     "def": "Indie rock slowed to a crawl and stripped bare — hushed vocals, clean guitar and glacial tempos that leave silence as part of the arrangement. The quiet refusal of grunge's loudness.",
     "traits": [
@@ -683,7 +709,7 @@
     "fam": "gaze",
     "year": 1980,
     "role": "branch",
-    "yOff": 76,
+    "yOff": 26,
     "def": "The French cousin of post-punk — cheap synths, drum machines and detached, minor-key vocals delivering an icy, minimal chill.",
     "traits": [
       {
@@ -1015,9 +1041,9 @@
     "id": "darkpostpunk",
     "name": "Dark Post-Punk",
     "fam": "gaze",
-    "year": 2016,
+    "year": 2012,
     "role": "revival",
-    "yOff": -250,
+    "yOff": -235,
     "def": "The coldwave and goth strain of post-punk revived for a global generation — icy drum machines, chorused bass and grey-concrete melancholy.",
     "traits": [
       {
@@ -1071,6 +1097,11 @@
         "t": "Wikipedia: Molchat Doma",
         "u": "https://en.wikipedia.org/wiki/Molchat_Doma",
         "q": "Molchat Doma self-released its first album, S krysh nashikh domov (С крыш наших домов, 'From The Roofs of Our Houses') in 2017 and released its second album, Etazhi (Этажи, 'Floors') in 2018, through German independent label Detriti Records."
+      },
+      {
+        "t": "Wikipedia: She Past Away",
+        "u": "https://en.wikipedia.org/wiki/She_Past_Away",
+        "q": "They released their first album, Belirdi Gece, in 2012 with Fabrika Records, the Athens-based record company that had been working with other new dark wave acts such as Lebanon Hanover."
       }
     ]
   },
@@ -1078,7 +1109,7 @@
     "id": "darkwave",
     "name": "Darkwave",
     "fam": "gaze",
-    "year": 1988,
+    "year": 1985,
     "role": "branch",
     "yOff": -90,
     "def": "Goth’s atmosphere carried onto synthesizers — minor-key electronic melancholy between gothic rock, synth pop and ethereal wave.",
@@ -1139,6 +1170,11 @@
         "t": "Wikipedia: Dark wave",
         "u": "https://en.wikipedia.org/wiki/Dark_wave",
         "q": "After the new wave and post-punk movements faded in the mid-1980s, dark wave was renewed as an underground movement by German bands"
+      },
+      {
+        "t": "Wikipedia: Clan of Xymox (album)",
+        "u": "https://en.wikipedia.org/wiki/Clan_of_Xymox_(album)",
+        "q": "is the debut studio album by Dutch dark wave band Clan of Xymox. It was released by 4AD on 1 July 1985."
       }
     ]
   },
@@ -1375,7 +1411,7 @@
     "fam2": "roots",
     "year": 2021,
     "role": "rising",
-    "yOff": -235,
+    "yOff": -245,
     "aka": "Country-Gaze · Alt-Country Shoegaze",
     "def": "Southern alt-country songwriting played at shoegaze and 90s noise-rock volume — lap steel and twang bending into walls of fuzz, with plain-spoken small-town detail on top.",
     "traits": [
@@ -1681,7 +1717,7 @@
     "fam2": "electronic",
     "year": 2001,
     "role": "revival",
-    "yOff": -9,
+    "yOff": 26,
     "aka": "Old-School EBM · Anhalt EBM · Techno Body Music",
     "def": "EBM played again as it stood in the 1980s: one analogue bass sequence, a hard drum pattern and shouted vocals. It came back two ways, as old-school bands in Sweden and eastern Germany and as techno producers building club tracks on EBM's bassline.",
     "traits": [
@@ -1760,7 +1796,7 @@
     "fam2": "electronic",
     "year": 1984,
     "role": "branch",
-    "yOff": 33,
+    "yOff": 216,
     "aka": "Dark Electro",
     "def": "Industrial dance music made dense and dark: stacked sequencers, film and news samples and distorted or processed vocals over drum-machine beats. Where EBM is spare and clean, this is layered and murky.",
     "traits": [
@@ -1837,7 +1873,7 @@
     "fam2": "electronic",
     "year": 1997,
     "role": "branch",
-    "yOff": 22,
+    "yOff": -17,
     "aka": "Hellektro · Harsh EBM",
     "def": "Electro-industrial pushed to club extremes: a hard four-on-the-floor kick, trance-style synth leads and screamed vocals distorted until they are close to noise.",
     "traits": [
