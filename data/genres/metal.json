@@ -128,7 +128,7 @@
     "fam2": "rock",
     "year": 1983,
     "role": "branch",
-    "yOff": -10,
+    "yOff": -230,
     "def": "Metal teased, lacquered and aimed at MTV — pop hooks and power ballads under hard rock riffs, delivered with Sunset Strip spectacle.",
     "traits": [
       {
@@ -366,7 +366,7 @@
     "fam2": "rock",
     "year": 1991,
     "role": "branch",
-    "yOff": 145,
+    "yOff": 21,
     "def": "Huge, fuzzy, Sabbath-derived riffs slowed to a heavy-lidded groove. It surfaced in several places at once around 1991–92 (Monster Magnet in New Jersey, Sleep in San Jose, Kyuss in the desert) and was only named later in the decade.",
     "traits": [
       {
@@ -638,7 +638,7 @@
     "fam2": "rock",
     "year": 1990,
     "role": "hybrid",
-    "yOff": 40,
+    "yOff": -249,
     "def": "Prog rock's odd meters and suite forms fused with metal's weight — virtuosic, conceptual and rhythmically labyrinthine.",
     "traits": [
       {
@@ -691,7 +691,7 @@
     "fam2": "rock",
     "year": 2002,
     "role": "hybrid",
-    "yOff": -60,
+    "yOff": -77,
     "def": "Hardcore punk's breakdowns welded to melodic metal riffing — scream-and-sing dynamics built around the mosh-part drop.",
     "traits": [
       {
@@ -746,7 +746,7 @@
     "fam": "metal",
     "year": 2020,
     "role": "revival",
-    "yOff": 30,
+    "yOff": -10,
     "def": "The 2020s metal resurgence — metalcore re-armed with pop-grade production, deathcore extremity and genre-fluid features, filling arenas again.",
     "traits": [
       {

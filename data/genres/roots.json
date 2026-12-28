@@ -5,7 +5,7 @@
     "fam": "roots",
     "year": 1958,
     "role": "foundational",
-    "yOff": -40,
+    "yOff": -64,
     "def": "Acoustic song rooted in traditional and topical material — voice, guitar and storytelling foregrounded over production.",
     "traits": [
       {
@@ -29,13 +29,13 @@
     ],
     "albums": [
       {
-        "t": "The Freewheelin Bob Dylan",
+        "t": "The Freewheelin' Bob Dylan",
         "a": "Bob Dylan"
       }
     ],
     "tracks": [
       {
-        "t": "A Hard Rains a-Gonna Fall",
+        "t": "A Hard Rain's a-Gonna Fall",
         "a": "Bob Dylan"
       },
       {
@@ -199,7 +199,7 @@
     "fam2": "rock",
     "year": 1996,
     "role": "hybrid",
-    "yOff": -5,
+    "yOff": 113,
     "def": "A modern blend of folk, country, blues and rock — roots instrumentation and songwriting filtered through indie sensibility.",
     "traits": [
       {
@@ -353,7 +353,7 @@
     "fam2": "rock",
     "year": 2014,
     "role": "branch",
-    "yOff": 60,
+    "yOff": 25,
     "def": "A psychedelic, genre-blurring update of country and Americana — pedal steel and traditional song filtered through synths, soul and an outsider, cosmic sensibility.",
     "traits": [
       {
@@ -558,7 +558,7 @@
     "fam2": "rock",
     "year": 2002,
     "role": "revival",
-    "yOff": 60,
+    "yOff": -64,
     "aka": "New Weird America",
     "def": "A 2000s revival of late-1960s psychedelic folk: fingerpicked acoustic guitar or harp under quavering, idiosyncratic voices and surreal, childlike lyrics, at first recorded on four-track tape. Devendra Banhart and Joanna Newsom are its best-known names; Animal Collective took it toward psychedelic pop.",
     "traits": [
@@ -624,7 +624,7 @@
     "fam2": "rock",
     "year": 1993,
     "role": "hybrid",
-    "yOff": -110,
+    "yOff": -21,
     "aka": "Alternative Folk",
     "def": "Folk songwriting and acoustic instruments taken up by indie rock musicians: hushed, close voices over fingerpicked guitar on the early records, widening in the 2000s to banjo, brass, strings and stacked harmonies. Will Oldham and Elliott Smith laid the ground in the 1990s; Sufjan Stevens, Iron & Wine, Bon Iver and Fleet Foxes made it one of indie’s main currents.",
     "traits": [

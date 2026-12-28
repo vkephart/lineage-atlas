@@ -4846,8 +4846,9 @@
     "singersongwriter"
   ],
   "Dinosaur Jr.": [
-    "alternative",
     "noiserock",
+    "indie",
+    "alternative",
     "slackerrock"
   ],
   "Liquid Liquid": [
@@ -5416,5 +5417,16 @@
   "Joe Strummer": [
     "punk",
     "pubrock"
+  ],
+  "Slint": [
+    "mathrock",
+    "postrock"
+  ],
+  "Floorplan": [
+    "techno",
+    "house"
+  ],
+  "Mr. White": [
+    "deephouse"
   ]
 }

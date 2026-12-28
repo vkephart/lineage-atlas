@@ -74,7 +74,7 @@
     "fam2": "roots",
     "year": 1954,
     "role": "hybrid",
-    "yOff": 30,
+    "yOff": 40,
     "def": "Southern rock 'n' roll built from hillbilly country and R&B — slapback echo, slapped upright bass, twangy electric lead and hiccupping vocals, cut largely at Sam Phillips' Sun Records in Memphis.",
     "traits": [
       {
@@ -151,7 +151,7 @@
     "fam": "rock",
     "year": 1980,
     "role": "branch",
-    "yOff": 0,
+    "yOff": 442,
     "def": "Rockabilly rebuilt with punk speed and B-movie horror — slapped double bass, reverb-drenched guitar and lyrics about monsters, zombies and the grave.",
     "traits": [
       {
@@ -211,9 +211,9 @@
     "id": "progrock",
     "name": "Progressive Rock",
     "fam": "rock",
-    "year": 1971,
+    "year": 1969,
     "role": "branch",
-    "yOff": 40,
+    "yOff": 100,
     "def": "Rock scaled to classical ambition — suite-length compositions, odd meters, virtuoso playing and concept albums as complete statements.",
     "traits": [
       {
@@ -347,7 +347,7 @@
     "fam": "rock",
     "year": 1963,
     "role": "branch",
-    "yOff": 150,
+    "yOff": 220,
     "def": "The self-contained British guitar group — rock 'n' roll, skiffle and R&B compressed into two guitars, bass, drums and shared harmony. Merseybeat swept Britain in 1963; in February 1964 the Beatles took it to America and reset pop.",
     "traits": [
       {
@@ -857,7 +857,7 @@
     "fam2": "roots",
     "year": 1971,
     "role": "hybrid",
-    "yOff": 598,
+    "yOff": 345,
     "def": "Blues rock played with Southern country phrasing and jam-band stamina — harmonised twin lead guitars, slide, boogie shuffles and solos stretched to fill a live set.",
     "traits": [
       {
@@ -917,7 +917,7 @@
     "fam2": "roots",
     "year": 1978,
     "role": "hybrid",
-    "yOff": -240,
+    "yOff": 46,
     "def": "Straightforward American bar-band rock about working-class life — big open chords, Telecaster and organ, and plain-spoken narratives of small towns, factories and the road, peaking on FM radio from the late 70s through the 80s.",
     "traits": [
       {
@@ -978,7 +978,7 @@
     "fam": "rock",
     "year": 1975,
     "role": "branch",
-    "yOff": 755,
+    "yOff": 440,
     "def": "Rock engineered for the stadium — huge choruses, power ballads and radio-polished production designed for twenty thousand voices singing along.",
     "traits": [
       {
@@ -1030,7 +1030,7 @@
     "fam2": "soul",
     "year": 1976,
     "role": "hybrid",
-    "yOff": -170,
+    "yOff": -93,
     "def": "The smooth West Coast studio sound — session-perfect soft rock gliding on jazz chords, R&B grooves and immaculate late-70s production.",
     "traits": [
       {
@@ -1156,7 +1156,7 @@
     "fam": "rock",
     "year": 1969,
     "role": "branch",
-    "yOff": 125,
+    "yOff": 476,
     "def": "The raw, confrontational garage-and-art-rock bands who prefigured punk — minimal chords, nihilist attitude and abrasive energy.",
     "traits": [
       {
@@ -1329,7 +1329,7 @@
     "id": "noiserock",
     "name": "Noise Rock",
     "fam": "rock",
-    "year": 1984,
+    "year": 1983,
     "role": "branch",
     "yOff": 50,
     "def": "Abrasive, dissonant guitar rock that weaponises feedback, atonality and distortion as the music itself.",
@@ -1400,7 +1400,7 @@
     "fam2": "jazz",
     "year": 1978,
     "role": "hybrid",
-    "yOff": 265,
+    "yOff": 370,
     "def": "A short-lived downtown New York scene that rejected rock's grammar outright — atonal slide guitar, free-jazz skronk, broken funk and deliberate amateurism.",
     "traits": [
       {
@@ -1469,9 +1469,9 @@
     "id": "alternative",
     "name": "Alternative Rock",
     "fam": "rock",
-    "year": 1986,
+    "year": 1983,
     "role": "branch",
-    "yOff": -170,
+    "yOff": -230,
     "def": "The umbrella for guitar bands working outside the mainstream — college radio, indie labels and a broad church of post-punk descendants.",
     "traits": [
       {
@@ -1537,9 +1537,9 @@
     "id": "indie",
     "name": "Indie Rock",
     "fam": "rock",
-    "year": 1991,
+    "year": 1985,
     "role": "branch",
-    "yOff": 40,
+    "yOff": 476,
     "def": "Guitar pop defined by independent-label ethos — melodic, unpolished and personal rather than arena-scaled.",
     "traits": [
       {
@@ -1557,6 +1557,7 @@
     ],
     "why": "It foregrounds songcraft and a deliberately modest, hand-made production over commercial sheen.",
     "artists": [
+      "Dinosaur Jr.",
       "Yo La Tengo",
       "Superchunk",
       "Guided by Voices"
@@ -1593,6 +1594,11 @@
         "t": "Wikipedia: Indie rock",
         "u": "https://en.wikipedia.org/wiki/Indie_rock",
         "q": "Although the term was originally used to describe rock music released through independent record labels, by the 1990s it became more widely associated with the music such bands produced."
+      },
+      {
+        "t": "Wikipedia: Indie rock",
+        "u": "https://en.wikipedia.org/wiki/Indie_rock",
+        "q": "The genre solidified itself during the mid–1980s with NME's C86 cassette in the United Kingdom and the underground success of Sonic Youth, Dinosaur Jr. and Unrest in the United States."
       }
     ]
   },
@@ -1603,7 +1609,7 @@
     "fam2": "jazz",
     "year": 1970,
     "role": "branch",
-    "yOff": -270,
+    "yOff": -290,
     "def": "Hypnotic, effects-drenched rock built on repetition, drone and the imagery of flight — Hawkwind's amplified free-festival pulse in 1970, revived in the late 80s by Spacemen 3 and Loop as the bridge into shoegaze.",
     "traits": [
       {
@@ -2302,9 +2308,9 @@
     "id": "mathrock",
     "name": "Math Rock",
     "fam": "rock",
-    "year": 1995,
+    "year": 1991,
     "role": "branch",
-    "yOff": -35,
+    "yOff": 126,
     "def": "Rock's rhythm section as puzzle box — odd meters, stop-start riffs and tapped, interlocking guitar figures played with surgical precision.",
     "traits": [
       {
@@ -2326,6 +2332,7 @@
     ],
     "why": "It treats the riff as an engineering problem — meters shift constantly and precision itself becomes the expressive point.",
     "artists": [
+      "Slint",
       "Don Caballero",
       "Shellac",
       "Hella"
@@ -2368,6 +2375,16 @@
         "t": "Wikipedia: For Respect",
         "u": "https://en.wikipedia.org/wiki/For_Respect",
         "q": "For Respect is the debut album by Don Caballero, a Pittsburgh-based band. For Respect was released on Touch and Go Records in 1993."
+      },
+      {
+        "t": "Wikipedia: Spiderland",
+        "u": "https://en.wikipedia.org/wiki/Spiderland",
+        "q": "It was released by Touch and Go Records on March 27, 1991."
+      },
+      {
+        "t": "Wikipedia: Spiderland",
+        "u": "https://en.wikipedia.org/wiki/Spiderland",
+        "q": "Spiderland is widely regarded as foundational to the 1990s post-rock and math rock movements"
       }
     ]
   },
@@ -2377,7 +2394,7 @@
     "fam": "rock",
     "year": 1993,
     "role": "branch",
-    "yOff": -60,
+    "yOff": -294,
     "def": "Mid-90s British guitar pop reclaiming the Kinks–Beatles–Smiths songbook — big hooks, unhidden regional accents and wry English character studies, sold as the national answer to grunge.",
     "traits": [
       {
@@ -2605,7 +2622,7 @@
     "fam": "rock",
     "year": 2013,
     "role": "branch",
-    "yOff": 115,
+    "yOff": 34,
     "def": "A 2010s generation raised on Midwest emo brings it back — twinkly guitars, group-shout climaxes and sprawling, sincere songwriting for the DIY-streaming era.",
     "traits": [
       {
@@ -2720,7 +2737,7 @@
     "fam2": "roots",
     "year": 1965,
     "role": "hybrid",
-    "yOff": -60,
+    "yOff": -38,
     "def": "Folk repertoire and songwriting played by an electric rock band — chiming twelve-string guitar, close harmony and traditional or topical lyrics over drums and bass.",
     "traits": [
       {
@@ -3003,7 +3020,7 @@
     "fam": "rock",
     "year": 1986,
     "role": "branch",
-    "yOff": -60,
+    "yOff": -81,
     "aka": "C86 / Twee Pop",
     "def": "Melodic guitar pop made on a DIY footing — jangling guitars, a love of 60s pop and deliberately unpolished playing, set against mainstream pop's gloss. Named as a genre by NME's C86 tape in 1986, with roots in Glasgow's Postcard Records (1979) and the Television Personalities.",
     "traits": [
@@ -3080,7 +3097,7 @@
     "fam": "rock",
     "year": 1967,
     "role": "branch",
-    "yOff": 96,
+    "yOff": 377,
     "def": "The heavier, jam-based end of first-wave psychedelia — garage psych, San Francisco ballroom rock and psychedelic blues-rock built on extended improvisation and volume.",
     "traits": [
       {
@@ -3132,7 +3149,7 @@
     "fam": "rock",
     "year": 1970,
     "role": "branch",
-    "yOff": -324,
+    "yOff": -414,
     "def": "Acid rock pushed to physical extremes — overdriven amp stacks, slow riffs and rhythm sections that traded finesse for sheer weight; the missing link to metal and stoner rock.",
     "traits": [
       {
@@ -3296,7 +3313,7 @@
     "fam": "rock",
     "year": 1971,
     "role": "branch",
-    "yOff": 320,
+    "yOff": 635,
     "def": "Early-70s British rock in glitter and platform boots — stomping rock 'n' roll beats, big terrace-chant choruses and androgynous, theatrical personae built for Top of the Pops.",
     "traits": [
       {
@@ -3353,7 +3370,7 @@
     "fam": "rock",
     "year": 1966,
     "role": "branch",
-    "yOff": -270,
+    "yOff": -300,
     "def": "Mid-60s pop ornamented with the conservatory — harpsichords, string quartets, horns and counterpoint wrapped around melancholy songcraft.",
     "traits": [
       {
@@ -3421,7 +3438,7 @@
     "fam2": "electronic",
     "year": 1968,
     "role": "branch",
-    "yOff": 70,
+    "yOff": 584,
     "def": "Rock built around oscillators, early synthesizers and tape electronics rather than guitar alone — an umbrella that runs from 1968 experiments to today's synth-driven bands.",
     "traits": [
       {
@@ -3472,7 +3489,7 @@
     "fam2": "gaze",
     "year": 1989,
     "role": "hybrid",
-    "yOff": -255,
+    "yOff": -101,
     "def": "Industrial's machine noise and samples welded to rock songwriting — distorted guitars, drum programming and aggressive vocals.",
     "traits": [
       {
@@ -3523,7 +3540,7 @@
     "fam2": "electronic",
     "year": 1997,
     "role": "hybrid",
-    "yOff": -245,
+    "yOff": -298,
     "aka": "Indie Electronic",
     "def": "Indie songwriting framed by laptop production, glitchy beats and warm synths — bedroom electronics with a band's sensibility.",
     "traits": [
@@ -3845,7 +3862,7 @@
     "fam2": "electronic",
     "year": 2013,
     "role": "hybrid",
-    "yOff": -200,
+    "yOff": -262,
     "aka": "Dark Pop / Noir Pop",
     "def": "Mainstream pop turned dark and downbeat — minimal, bass-heavy production, close whispered vocals and melancholic, world-weary lyrics.",
     "traits": [
@@ -3901,7 +3918,7 @@
     "fam2": "roots",
     "year": 1989,
     "role": "hybrid",
-    "yOff": -330,
+    "yOff": -360,
     "aka": "Retro-Noir Pop",
     "def": "Early-60s ballad pop replayed as film noir. Roy Orbison's operatic croon, Spector echo and girl-group chord changes are set to songs about death, longing and haunted romance, sung by a reverb-soaked baritone over twangy guitar.",
     "traits": [
@@ -4098,7 +4115,7 @@
     "fam": "rock",
     "year": 1971,
     "role": "branch",
-    "yOff": -300,
+    "yOff": 170,
     "def": "The mellow, melodic mainstream of early-70s rock — acoustic guitars and electric piano, smooth lead vocals and layered harmony, produced for AM radio and the living room rather than the arena.",
     "traits": [
       {
@@ -4161,7 +4178,7 @@
     "fam": "rock",
     "year": 1976,
     "role": "branch",
-    "yOff": 230,
+    "yOff": 369,
     "def": "The Australian line that ran Detroit proto-punk through the beer-barn circuit — the Saints and Radio Birdman in 1976–77, then a blues-rotted swamp strain (the Scientists, the Birthday Party, Beasts of Bourbon) that persists in the Drones, Tropical Fuck Storm and Amyl and the Sniffers.",
     "traits": [
       {
@@ -4325,7 +4342,7 @@
     "fam2": "jazz",
     "year": 1978,
     "role": "hybrid",
-    "yOff": -300,
+    "yOff": 629,
     "aka": "RIO · Avant-Rock",
     "def": "Progressive rock's dissonant, politically engaged wing — through-composed chamber-rock pieces drawing on free jazz, Stravinsky and musique concrète, organised around Henry Cow's 1978 Rock in Opposition festival of bands the industry would not release.",
     "traits": [

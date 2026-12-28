@@ -173,7 +173,7 @@
     "fam2": "soul",
     "year": 1954,
     "role": "foundational",
-    "yOff": -50,
+    "yOff": -23,
     "def": "West African dance music marrying Akan melody and rhythm with jazz-band horns and guitars — buoyant, urbane and guitar-and-horn-led.",
     "traits": [
       {
@@ -218,7 +218,7 @@
     "fam": "global",
     "year": 1962,
     "role": "foundational",
-    "yOff": 130,
+    "yOff": 106,
     "def": "Jamaica's first home-grown pop — a skipping off-beat guitar 'chop', walking bass and jubilant horns fusing American R&B with mento and calypso.",
     "traits": [
       {
@@ -365,7 +365,7 @@
     "fam2": "rock",
     "year": 1979,
     "role": "hybrid",
-    "yOff": 60,
+    "yOff": 11,
     "aka": "Ska Revival",
     "def": "First-wave Jamaican ska played at punk tempo and volume by Coventry bands on their own label — deliberately racially mixed line-ups making the fusion itself an anti-racist statement.",
     "traits": [
@@ -486,9 +486,9 @@
     "name": "City Pop",
     "fam": "global",
     "fam2": "soul",
-    "year": 1978,
+    "year": 1975,
     "role": "branch",
-    "yOff": 130,
+    "yOff": 221,
     "def": "Japan's boom-era studio pop — disco, funk, AOR and jazz fusion polished into glossy, urbane songs about neon nights and coastal drives.",
     "traits": [
       {
@@ -546,6 +546,11 @@
         "t": "Wikipedia: City pop",
         "u": "https://en.wikipedia.org/wiki/City_pop",
         "q": "came to include a range of styles—including funk, disco, R&B, AOR, soft rock, and boogie—that were associated with Japan's nascent economic boom and leisure class."
+      },
+      {
+        "t": "Wikipedia: City pop",
+        "u": "https://en.wikipedia.org/wiki/City_pop",
+        "q": "Sugar Babe's 1975 album Songs [ja] is said to be a pioneer of city pop"
       }
     ]
   },
@@ -555,7 +560,7 @@
     "fam": "global",
     "year": 2001,
     "role": "branch",
-    "yOff": 0,
+    "yOff": 198,
     "def": "Tuareg guitar music of the Sahara — hypnotic, pentatonic assouf grooves born in exile camps, electrified and carried worldwide by Tinariwen.",
     "traits": [
       {
@@ -815,7 +820,7 @@
     "fam2": "rock",
     "year": 1971,
     "role": "hybrid",
-    "yOff": -170,
+    "yOff": -290,
     "def": "Turkish folk melodies and the electric saz run through fuzz and psychedelic rock — protest-era songcraft in odd Anatolian meters.",
     "traits": [
       {
@@ -1024,7 +1029,7 @@
     "fam2": "rock",
     "year": 1966,
     "role": "hybrid",
-    "yOff": -55,
+    "yOff": -49,
     "def": "Psychedelia across Latin America — from Peruvian garage fuzz to Brazil's Tropicália — folding local rhythms, protest and pop art into the psychedelic template.",
     "traits": [
       {
@@ -1227,7 +1232,7 @@
     "fam2": "hiphop",
     "year": 2022,
     "role": "hybrid",
-    "yOff": -335,
+    "yOff": -225,
     "aka": "Phonk Brasileiro",
     "def": "Funk mandelão and automotivo rhythms and vocals fused with drift phonk's cowbell leads and nocturnal production — short, distorted and aggressive.",
     "traits": [
@@ -1590,7 +1595,7 @@
     "fam2": "hiphop",
     "year": 1992,
     "role": "hybrid",
-    "yOff": -265,
+    "yOff": -65,
     "aka": "Korean Pop · Idol Pop",
     "def": "South Korea's idol pop — songs assembled from hip-hop, R&B and dance-pop parts, with rap verses, belted bridges and abrupt changes of style written for groups and their choreography.",
     "traits": [
@@ -2157,7 +2162,7 @@
     "fam": "global",
     "year": 1955,
     "role": "foundational",
-    "yOff": 130,
+    "yOff": 106,
     "aka": "Bomba Puertorriqueña · Baile de Bomba",
     "def": "Puerto Rico's oldest Afro-Caribbean music: barrel drums, one maraca and a pair of sticks under a lead singer answered by a chorus, played for a dancer who steps into the circle alone. The dancer's moves are the score, and the lead drummer has to mark each one as it happens.",
     "traits": [
@@ -2370,7 +2375,7 @@
     "fam2": "rock",
     "year": 1962,
     "role": "hybrid",
-    "yOff": 30,
+    "yOff": -20,
     "aka": "Yéyé · French 60s Pop",
     "def": "French teen pop of the 1960s: rock and roll and beat-group rhythm under short, catchy French-language songs, most often fronted by young women.",
     "traits": [

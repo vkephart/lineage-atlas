@@ -67,9 +67,9 @@
     "id": "gothrock",
     "name": "Gothic Rock",
     "fam": "gaze",
-    "year": 1982,
+    "year": 1979,
     "role": "branch",
-    "yOff": -50,
+    "yOff": 48,
     "def": "Post-punk's gloom made theatre — tribal drums, chorused bass, cavernous reverb and baritone drama in black lace.",
     "traits": [
       {
@@ -268,7 +268,7 @@
     "fam": "gaze",
     "year": 1985,
     "role": "branch",
-    "yOff": -20,
+    "yOff": -296,
     "def": "Sweet pop melodies buried under squalls of feedback and distortion — sugar and noise in equal, deliberate measure.",
     "traits": [
       {
@@ -318,7 +318,7 @@
     "fam": "gaze",
     "year": 1984,
     "role": "branch",
-    "yOff": -110,
+    "yOff": -173,
     "def": "The gothic-adjacent, cathedral-reverb wing of dream pop — wordless, operatic vocals over shimmering, melancholic guitar and synth.",
     "traits": [
       {
@@ -491,7 +491,7 @@
     "fam": "gaze",
     "year": 2006,
     "role": "revival",
-    "yOff": -30,
+    "yOff": 91,
     "aka": "Second-Wave Shoegaze",
     "def": "The second shoegaze wave — mid-2000s bands reviving the wall of sound with alt-rock scale and electronic gloss, a decade after the first wave burned out. Also called 'second-wave shoegaze'.",
     "traits": [
@@ -737,7 +737,7 @@
     "fam2": "rock",
     "year": 1975,
     "role": "hybrid",
-    "yOff": -45,
+    "yOff": -71,
     "def": "Pop songcraft as a canvas for high-concept art — auteur voices, surreal imagery and production experiment inside the three-minute song.",
     "traits": [
       {
@@ -793,7 +793,7 @@
     "fam": "gaze",
     "year": 2020,
     "role": "branch",
-    "yOff": 75,
+    "yOff": 26,
     "def": "Deadpan spoken-sung delivery over wiry post-punk — Schoenberg’s speech-song reborn as the defining voice of 2020s art rock.",
     "traits": [
       {
@@ -894,7 +894,7 @@
     "fam": "gaze",
     "year": 2016,
     "role": "revival",
-    "yOff": -160,
+    "yOff": -250,
     "def": "The coldwave and goth strain of post-punk revived for a global generation — icy drum machines, chorused bass and grey-concrete melancholy.",
     "traits": [
       {
@@ -945,7 +945,7 @@
     "fam": "gaze",
     "year": 1988,
     "role": "branch",
-    "yOff": -170,
+    "yOff": -90,
     "def": "Goth’s atmosphere carried onto synthesizers — minor-key electronic melancholy between gothic rock, synth pop and ethereal wave.",
     "traits": [
       {
@@ -1053,7 +1053,7 @@
     "name": "2000s Post-Punk Revival",
     "fam": "gaze",
     "fam2": "rock",
-    "year": 2002,
+    "year": 2001,
     "role": "revival",
     "yOff": -100,
     "aka": "Garage-Rock Revival · Indie Sleaze",
@@ -1459,7 +1459,7 @@
     "fam2": "electronic",
     "year": 2001,
     "role": "revival",
-    "yOff": 24,
+    "yOff": -9,
     "aka": "Old-School EBM · Anhalt EBM · Techno Body Music",
     "def": "EBM played again as it stood in the 1980s: one analogue bass sequence, a hard drum pattern and shouted vocals. It came back two ways, as old-school bands in Sweden and eastern Germany and as techno producers building club tracks on EBM's bassline.",
     "traits": [
@@ -1521,7 +1521,7 @@
     "fam2": "electronic",
     "year": 1984,
     "role": "branch",
-    "yOff": 212,
+    "yOff": 33,
     "aka": "Dark Electro",
     "def": "Industrial dance music made dense and dark: stacked sequencers, film and news samples and distorted or processed vocals over drum-machine beats. Where EBM is spare and clean, this is layered and murky.",
     "traits": [
