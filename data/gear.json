@@ -4536,6 +4536,38 @@
             "q": "Gated reverb was prominently used for the snare drum by Japanese electronic music band Yellow Magic Orchestra (YMO) for the synth-pop songs"
           }
         ]
+      },
+      {
+        "id": "synthwave",
+        "note": "Taken over from 1980s records, it is a very prominent effect on the drums.",
+        "sources": [
+          {
+            "t": "Producer Hive: synthwave",
+            "u": "https://producerhive.com/ask-the-hive/synthwave-subgenres-guide/",
+            "q": "Another very prominent effect used on drums in the 80s and now in Synthwave is gated reverb."
+          },
+          {
+            "t": "Attack: synthwave drums",
+            "u": "https://www.attackmagazine.com/technique/beat-dissected/synthwave-drums/",
+            "q": "Valhalla's VintageVerb set to a non-linear patch for a gated 80s style"
+          }
+        ]
+      },
+      {
+        "id": "house",
+        "note": "A common trick in the dance music of the 1980s, above all on classic house records.",
+        "sources": [
+          {
+            "t": "Attack: big 80s drums",
+            "u": "https://www.attackmagazine.com/technique/tutorials/how-to-get-big-80s-drums/",
+            "q": "This was a common trick in dance music in the '80s, especially in classic house records."
+          },
+          {
+            "t": "Attack: big 80s drums",
+            "u": "https://www.attackmagazine.com/technique/tutorials/how-to-get-big-80s-drums/",
+            "q": "Even classic Chicago house made use of the effect, although in a much more experimental way."
+          }
+        ]
       }
     ]
   },
@@ -4769,6 +4801,28 @@
             "t": "Wikipedia: King Tubby",
             "u": "https://en.wikipedia.org/wiki/King_Tubby",
             "q": "Tubby \"played\" the mixing desk like an instrument, bringing instruments and vocals in and out of the mix to create an entirely new genre known as dub music"
+          }
+        ]
+      },
+      {
+        "id": "techno",
+        "note": "Most techno producers of the 1990s got their distortion, on drums above all, by overloading the desk itself.",
+        "sources": [
+          {
+            "t": "Attack: In The Red, Mixer Distorted '90s Techno Drums",
+            "u": "https://www.attackmagazine.com/technique/tutorials/in-the-red-mixer-distorted-90s-techno-drums/",
+            "q": "For most techno producers of the '90s, distortion was achieved with the mixer itself"
+          }
+        ]
+      },
+      {
+        "id": "jungle",
+        "note": "An early Mackie desk, together with a hardware sampler, is recommended for the jungle tone.",
+        "sources": [
+          {
+            "t": "MusicRadar: 8 ways to make better drum 'n' bass tracks",
+            "u": "https://musicradar.com/tuition/tech/8-ways-to-make-better-drum-n-bass-tracks-621107",
+            "q": "(plus a pre-VLZ Mackie mixing desk) for that unmistakably junglist tone"
           }
         ]
       }
@@ -8023,7 +8077,50 @@
         "q": "the H3000 UltraHarmonizer released in the late 1980s"
       }
     ],
-    "genres": [],
+    "genres": [
+      {
+        "id": "jungle",
+        "note": "Goldie used one to bend breakbeats out of pitch without changing their speed, reportedly on Metal Heads' \"Terminator\". Many similar sounds followed, made with samplers.",
+        "sources": [
+          {
+            "t": "TRENCH: Goldie on time-stretching",
+            "u": "https://trenchtrenchtrench.com/news/heritage-goldie-breaks-down-how-he-established-his-sound-with-time-stretching-2012",
+            "q": "to create those snakey, spiralling breakbeats it ushered in a whole new era of jungle and drum & bass"
+          },
+          {
+            "t": "MusicRadar: time-stretch tracks",
+            "u": "https://musicradar.com/news/time-stretch-tracks",
+            "q": "the way in which the pitch creeps up has all the hallmarks of the classic Eventide H3000 Ultra Harmonizer effect, which is what we understand was used"
+          },
+          {
+            "t": "MusicRadar: time-stretch tracks",
+            "u": "https://musicradar.com/news/time-stretch-tracks",
+            "q": "it spawned many similar sounds that used sampler time-stretch algorithms rather than pitch-shifting"
+          }
+        ]
+      },
+      {
+        "id": "drumandbass",
+        "note": "The pitch-bent breakbeats that Goldie made with it are credited with opening a new era of jungle and drum & bass. It also helped him shape Timeless.",
+        "sources": [
+          {
+            "t": "TRENCH: Goldie on time-stretching",
+            "u": "https://trenchtrenchtrench.com/news/heritage-goldie-breaks-down-how-he-established-his-sound-with-time-stretching-2012",
+            "q": "to create those snakey, spiralling breakbeats it ushered in a whole new era of jungle and drum & bass"
+          },
+          {
+            "t": "TRENCH: Goldie on time-stretching",
+            "u": "https://trenchtrenchtrench.com/news/heritage-goldie-breaks-down-how-he-established-his-sound-with-time-stretching-2012",
+            "q": "once Goldie got his hands on the H3 Harmonizer"
+          },
+          {
+            "t": "MusicRadar: the effects that changed music",
+            "u": "https://www.musicradar.com/news/tech/the-effects-that-changed-music-451562",
+            "q": "Goldie will use it to help him sculpt Timeless"
+          }
+        ]
+      }
+    ],
     "used": [
       {
         "id": "industrial",
@@ -8569,6 +8666,232 @@
             "t": "Premier Guitar: Forgotten Heroes, Bruce Langhorne",
             "u": "https://www.premierguitar.com/forgotten-heroes-bruce-langhorne",
             "q": "his decision to place a pickup on his Martin acoustic and plug in to a Fender Twin"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dmx1580",
+    "name": "AMS DMX 15-80",
+    "aka": "AMS digital delay · DMX 15-80S",
+    "kind": "Studio gear",
+    "when": "1978 on",
+    "def": "A digital delay in a studio rack, the first controlled by a microprocessor. Later versions could also shift pitch and capture loops.",
+    "sources": [
+      {
+        "t": "Wikipedia: Advanced Music Systems",
+        "u": "https://en.wikipedia.org/wiki/Advanced_Music_Systems",
+        "q": "In 1978, AMS introduced the world's first microprocessor controlled, 15-bit digital delay line, the AMS DMX 15-80"
+      },
+      {
+        "t": "Wikipedia: Advanced Music Systems",
+        "u": "https://en.wikipedia.org/wiki/Advanced_Music_Systems",
+        "q": "By 1979, the DMX 15-80 was augmented with pitch changing capabilities"
+      }
+    ],
+    "genres": [
+      {
+        "id": "postpunk",
+        "note": "Producer Martin Hannett put very short delays from it on Joy Division's snare drum. The sound he made for them is credited with defining the genre.",
+        "sources": [
+          {
+            "t": "Happy Mag: Unknown Pleasures",
+            "u": "https://happymag.tv/engineering-the-sound-joy-divisions-unknown-pleasures/",
+            "q": "Probably one of the most famous pieces of gear from the Unknown Pleasures sessions was the now immortalised AMS 15-80 digital delay unit."
+          },
+          {
+            "t": "Happy Mag: Unknown Pleasures",
+            "u": "https://happymag.tv/engineering-the-sound-joy-divisions-unknown-pleasures/",
+            "q": "was the one who engineered the iconic industrial sound that came to not only define another punk band emerging from Manchester but an entire genre"
+          },
+          {
+            "t": "Vintage King: Unknown Pleasures",
+            "u": "https://vintageking.com/blogs/making-of/joy-divisions-unknown-pleasures",
+            "q": "he used to send the snare track to the AMS with an incredibly short delay time"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "platereverb",
+    "name": "EMT 140 plate reverb",
+    "aka": "plate reverb · echo plate",
+    "kind": "Studio gear",
+    "when": "1957 on",
+    "def": "A thin sheet of metal, about one metre by two, hung on springs in a wooden case. The music makes it vibrate, and the vibrations are picked up as a dense reverb.",
+    "sources": [
+      {
+        "t": "Mix: EMT 140",
+        "u": "https://www.mixonline.com/technology/1957-emt-model-140-plate-reverb-383592",
+        "q": "The metal plate was suspended by springs from a rigid metal frame enclosed in a heavy wooden case"
+      },
+      {
+        "t": "Mix: EMT 140",
+        "u": "https://www.mixonline.com/technology/1957-emt-model-140-plate-reverb-383592",
+        "q": "The results hardly sounded like a cathedral but were thick and diffuse, and well-suited to vocals and drums"
+      }
+    ],
+    "genres": [
+      {
+        "id": "country",
+        "note": "The rich, bright echo that engineer Bill Porter got from the plate at RCA Studio B, by tightening its springs and keeping it cold, was a hallmark of the Nashville sound.",
+        "sources": [
+          {
+            "t": "Mixdown: the Nashville sound",
+            "u": "https://mixdownmag.com.au/features/musicology-the-history-of-the-nashville-sound/",
+            "q": "Another hallmark of the Nashville sound that added to its commercial appeal was the richness and brightness achieved thanks to Porter's creation of a dedicated echo chamber. He took a utility room that contained a reverb plate"
+          },
+          {
+            "t": "Mixdown: the Nashville sound",
+            "u": "https://mixdownmag.com.au/features/musicology-the-history-of-the-nashville-sound/",
+            "q": "tightened the ten springs to an unusual degree in order to increase the audio signal being sent to the plate"
+          },
+          {
+            "t": "Wikipedia: RCA Studio B",
+            "u": "https://en.wikipedia.org/wiki/RCA_Studio_B",
+            "q": "keeping the plates chilled in the air conditioned room to brighten their sound"
+          },
+          {
+            "t": "Scotty Moore: Studio B",
+            "u": "https://scottymoore.net/studio_b.html",
+            "q": "Bill preferred to use a German-made EMT 140 echo plate. It was paramount to his sound."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "djmixer",
+    "name": "DJ mixer",
+    "aka": "crossfader · Bozak · UREI 1620",
+    "kind": "Instrument",
+    "when": "1970s on",
+    "def": "A small mixer that blends the sound of two or more record players or cuts between them. The sliding crossfader, on sale from 1977, made the cuts quick.",
+    "sources": [
+      {
+        "t": "Wikipedia: DJ mixer",
+        "u": "https://en.wikipedia.org/wiki/DJ_mixer",
+        "q": "A DJ mixer is a type of audio mixing console used by disc jockeys (DJs) to control and manipulate multiple audio signals"
+      },
+      {
+        "t": "Red Bull Music Academy: The Evolution of DJ Mixers",
+        "u": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers",
+        "q": "The first commercially available console with a crossfader was the Citronic SMP101, released to the British market in 1977"
+      }
+    ],
+    "genres": [
+      {
+        "id": "disco",
+        "note": "Running one record into the next without a break became the norm through New York's disco DJs.",
+        "sources": [
+          {
+            "t": "Wikipedia: DJ mixer",
+            "u": "https://en.wikipedia.org/wiki/DJ_mixer",
+            "q": "In disco clubs, DJs would use mixers to transition seamlessly from one song to another"
+          },
+          {
+            "t": "Red Bull Music Academy: The Evolution of DJ Mixers",
+            "u": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers",
+            "q": "gradually became the dancefloor norm through New York disco DJs such as Walter Gibbons, Nicky Siano and Larry Levan"
+          }
+        ]
+      },
+      {
+        "id": "hiphop",
+        "note": "Hip-hop DJs play records like an instrument with it. Mixers built for them have a sturdy crossfader with space around it, for cutting, scratching and chopping.",
+        "sources": [
+          {
+            "t": "Wikipedia: DJ mixer",
+            "u": "https://en.wikipedia.org/wiki/DJ_mixer",
+            "q": "Hip hop DJs and turntablists use the DJ mixer to play record players like a musical instrument and create new sounds"
+          },
+          {
+            "t": "Red Bull Music Academy: The Evolution of DJ Mixers",
+            "u": "https://daily.redbullmusicacademy.com/2019/06/evolution-of-dj-mixers",
+            "q": "a focus on durability and space around the crossfader to enable the cutting, scratching and chopping that defined hip-hop DJing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drumtrigger",
+    "name": "Drum triggers",
+    "aka": "triggered drums · drum replacement",
+    "kind": "Studio gear",
+    "when": "widespread from about 1990",
+    "def": "A sensor on a drum, or a noise gate on its microphone, that sets off a sampled or electronic sound with every hit.",
+    "sources": [
+      {
+        "t": "Wikipedia: Trigger (drums)",
+        "u": "https://en.wikipedia.org/wiki/Trigger_(drums)",
+        "q": "a trigger is an electronic transducer that can be attached to a drum, cymbal or other instrument to enable it to control an electronic drum unit"
+      },
+      {
+        "t": "Wikipedia: Trigger (drums)",
+        "u": "https://en.wikipedia.org/wiki/Trigger_(drums)",
+        "q": "Drum triggers gained great attention in the beginning of the 1990s"
+      },
+      {
+        "t": "Tape Op: Scott Burns",
+        "u": "https://tapeop.com/interviews/173/scott-burns",
+        "q": "So, we would use Cakewalk software with MIDI and noise gates to trigger drums"
+      }
+    ],
+    "genres": [
+      {
+        "id": "death",
+        "note": "Triggered samples helped the drums cut through the guitars and growls of early death metal records. Producer Scott Burns made much use of them in Tampa.",
+        "sources": [
+          {
+            "t": "Gear Gods: Drum Samples Are Real Metal",
+            "u": "https://geargods.net/editorials/drum-samples-are-real-metal",
+            "q": "Triggering samples helped drum tracks cut through the grimey sludge of guitars and guttural gurgles in early death metal recordings"
+          },
+          {
+            "t": "Tape Op: Scott Burns",
+            "u": "https://tapeop.com/interviews/173/scott-burns",
+            "q": "bringing a new level of definition and impact through drum triggering and tight, close mic'd guitars"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "recordinghorn",
+    "name": "Acoustic recording horn",
+    "aka": "recording horn · acoustic recording",
+    "kind": "Studio gear",
+    "when": "1870s to 1920s",
+    "def": "A large horn that musicians played into before there were studio microphones. The sound itself drove the needle that cut the record.",
+    "sources": [
+      {
+        "t": "Wikipedia: Phonograph record",
+        "u": "https://en.wikipedia.org/wiki/Phonograph_record",
+        "q": "sound was collected by a horn and piped to a diaphragm, which vibrated the cutting stylus"
+      },
+      {
+        "t": "Wikipedia: Phonograph record",
+        "u": "https://en.wikipedia.org/wiki/Phonograph_record",
+        "q": "recorded the first electrical discs during the spring of 1925"
+      }
+    ],
+    "genres": [
+      {
+        "id": "noladixie",
+        "note": "It caught brass and woodwind better than piano, guitar or string bass, which suited bands led by cornet, trumpet and clarinet.",
+        "sources": [
+          {
+            "t": "National Jazz Archive: How the 78 rpm record helped popularise jazz",
+            "u": "https://nationaljazzarchive.org.uk/posts/articles/2021/11/how-the-78-rpm-record-helped-popularise-jazz",
+            "q": "Limitations in acoustic recording technology meant that quieter instruments such as piano, guitar and string bass could not easily be recorded"
+          },
+          {
+            "t": "National Jazz Archive: How the 78 rpm record helped popularise jazz",
+            "u": "https://nationaljazzarchive.org.uk/posts/articles/2021/11/how-the-78-rpm-record-helped-popularise-jazz",
+            "q": "Brass and woodwind were preferred, which suited the cornet, trumpet and clarinet-led sounds of New Orleans jazz"
           }
         ]
       }
