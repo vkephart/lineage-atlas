@@ -574,11 +574,23 @@
     "note": "Soul supplies the horn voicings, organ and rhythm-section feel the rock bands play in."
   },
   {
-    "from": "hardrock",
+    "from": "bluesrock",
     "to": "gospelrock",
     "rel": "stylistic",
     "strength": 0.4,
-    "note": "Electric blues rock provides the instrumentation the gospel grammar is played on."
+    "note": "Blues rock is the band the gospel voices join: on Beggars Banquet (1968) the Rolling Stones returned to it, and closed with 'Salt of the Earth' and the Watts Street Gospel Choir.",
+    "sources": [
+      {
+        "t": "Wikipedia: Beggars Banquet",
+        "u": "https://en.wikipedia.org/wiki/Beggars_Banquet",
+        "q": "a return to the blues rock sound that had marked early Stones recordings dominate the record"
+      },
+      {
+        "t": "Wikipedia: Salt of the Earth",
+        "u": "https://en.wikipedia.org/wiki/Salt_of_the_Earth_(song)",
+        "q": "Featuring on the song are the Los Angeles Watts Street Gospel Choir and a piano performance by Nicky Hopkins."
+      }
+    ]
   },
   {
     "from": "gospelrock",
