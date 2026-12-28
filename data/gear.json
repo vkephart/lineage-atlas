@@ -6994,52 +6994,5 @@
         "elsewhere": 1
       }
     ]
-  },
-  {
-    "id": "dynacomp",
-    "name": "MXR Dyna Comp",
-    "aka": "compressor pedal",
-    "kind": "Pedal",
-    "when": "1970s",
-    "def": "A compressor pedal: it evens out the volume of a guitar and lets notes ring longer. It was the first of its kind to be taken up by many professional players.",
-    "sources": [
-      {
-        "t": "Guitar World: MXR Dyna Comp",
-        "u": "https://www.guitarworld.com/features/mxr-dyna-comp-compressor-pedal",
-        "q": "it was certainly the first to be embraced by a wide variety of professional players"
-      },
-      {
-        "t": "Guitar World: MXR Dyna Comp",
-        "u": "https://www.guitarworld.com/features/mxr-dyna-comp-compressor-pedal",
-        "q": "the string is reduced to the same general volume level as the initial note"
-      }
-    ],
-    "genres": [],
-    "used": [
-      {
-        "id": "newwave",
-        "by": [
-          {
-            "a": "The Police",
-            "t": "Guitar World: Andy Summers on Walking on the Moon",
-            "u": "https://www.guitarworld.com/gear/tonal-recall-the-police-andy-summers",
-            "q": "two classic stomp boxes: an MXR Dyna Comp and an Electro-Harmonix Electric Mistress"
-          },
-          {
-            "a": "Blondie",
-            "t": "Guitar Player: Frank Infante of Blondie",
-            "u": "https://www.guitarplayer.com/guitarists/blondie-s-frank-infante-on-robert-fripp-joan-jett-iggy-pop",
-            "q": "A Roland Chorus Echo and an MXR M102 Dyna Comp compressor completed his sonic arsenal."
-          },
-          {
-            "a": "Talking Heads",
-            "t": "Mixdown: Talking Heads' Speaking in Tongues",
-            "u": "https://mixdownmag.com.au/features/rig-rundown-talking-heads-speaking-in-tongues/",
-            "q": "a Boss BF-2 Flanger, a MXR Distortion + and a MXR Dyna Comp Compressor M102"
-          }
-        ],
-        "elsewhere": 2
-      }
-    ]
   }
 ]
