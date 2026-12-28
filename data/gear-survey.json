@@ -1026,7 +1026,7 @@
     "elsewhere": {
       "of": 96,
       "what": "other experimental, progressive and rock acts of 1968 to 1979",
-      "how": "52 bands interviewed by It's Psychedelic Baby Magazine and 44 well-known acts from their Wikipedia album pages. Matches were found by script and read. The count for the Farfisa is the widest one, with bands that had one only briefly. It depends on the kind of page: on the album pages alone it is 4 of 10 krautrock acts against 3 of 44, but in the interviews 1 of 8 against 8 of 52.",
+      "how": "52 bands interviewed by It's Psychedelic Baby Magazine and 44 well-known acts from their Wikipedia album pages. Matches were found by script and read. The count for the Farfisa is the widest one: it includes three bands that had one only briefly or are not sure of it, and Pink Floyd, whose organ is known but not named on the pages read. It depends on the kind of page: on the album pages alone it is 4 of 10 krautrock acts against 3 of 44, but in the interviews 1 of 8 against 12 of 52.",
       "artists": [
         "England",
         "Gracious",
@@ -1255,7 +1255,9 @@
         "Eat Static",
         "Banco de Gaia",
         "Calibre",
-        "Mixmaster Morris"
+        "Mixmaster Morris",
+        "Finitribe",
+        "Herbert"
       ]
     }
   },
@@ -1286,7 +1288,7 @@
     "elsewhere": {
       "of": 75,
       "what": "other groups of the 1960s",
-      "how": "One shared group for garage rock and folk rock, read from the same guitar magazines, Wikipedia album pages and interviews on Psychedelic Baby and Garage Hangover. Matches were found by script and read. The acts here have about three pages each; those of the genre have between one and five. Seven of them are little-known American bands of 1967 to 1970. Among such bands the Vox Super Beatle was nearly as common outside the genre (3 of 7) as in it (5 of 11); among better-known acts it is 4 of 10 against 4 of 68.",
+      "how": "One shared group for garage rock and folk rock, read from the same guitar magazines, Wikipedia album pages and interviews on Psychedelic Baby and Garage Hangover. Matches were found by script and read. The acts here have about three pages each; those of the genre have between one and nine. Seven of them are little-known North American bands of 1967 to 1970. Among such bands the Vox Super Beatle was nearly as common outside the genre (3 of 7) as in it (5 of 11); among better-known acts it is 4 of 10 against 4 of 68.",
       "artists": [
         "The Beatles",
         "The Rolling Stones",
@@ -1371,7 +1373,8 @@
         "Velvet Underground",
         "The Pretty Things",
         "Creedence Clearwater Revival",
-        "The Guess Who"
+        "The Guess Who",
+        "The Rascals"
       ]
     }
   },
@@ -1399,7 +1402,7 @@
     "elsewhere": {
       "of": 75,
       "what": "other groups of the 1960s",
-      "how": "One shared group for garage rock and folk rock, read from the same guitar magazines, Wikipedia album pages and interviews on Psychedelic Baby and Garage Hangover. Matches were found by script and read. The acts here have about three pages each; those of the genre have between one and five. Folk instruments were counted from album credits on both sides, and some of them are on only one song of an album. Guest musicians are not counted.",
+      "how": "One shared group for garage rock and folk rock, read from the same guitar magazines, Wikipedia album pages and interviews on Psychedelic Baby and Garage Hangover. Matches were found by script and read. The acts here have about three pages each; those of the genre have between one and nine. Folk instruments were counted mostly from album credits, and some of them are on only one song of an album. Guest musicians are not counted.",
       "artists": [
         "The Beatles",
         "The Rolling Stones",
@@ -1484,7 +1487,8 @@
         "Jethro Tull",
         "Jefferson Airplane",
         "Moby Grape",
-        "Fleetwood Mac (Peter Green)"
+        "Fleetwood Mac (Peter Green)",
+        "The Rascals"
       ]
     }
   }

@@ -4845,7 +4845,7 @@
       },
       {
         "id": "ambient",
-        "note": "Brian Eno made Music for Airports by layering loops of keyboards and voices at differing lengths. His looping of two tape machines became popular through ambient music.",
+        "note": "Brian Eno made Music for Airports by layering loops of keyboards and voices at differing lengths. Looping sound between two tape machines, a method from the 1960s, became popular through his ambient music.",
         "sources": [
           {
             "t": "Wikipedia: Ambient 1: Music for Airports",
@@ -6684,7 +6684,7 @@
             "q": "I returned from guitar to keyboards (Farfisa organ, as a Hammond with Leslie speakers would have been unattainable)"
           }
         ],
-        "elsewhere": 15
+        "elsewhere": 16
       }
     ]
   },
@@ -8085,7 +8085,7 @@
     "genres": [
       {
         "id": "krautrock",
-        "note": "Harmonia's Elka Drummer One was used by a number of German bands of the time. Can played an Ace Tone Rhythm Ace alongside their drummer on \"Peking O\".",
+        "note": "The Elka Drummer One, played by Harmonia, was used by a number of German bands of the time. Can played an Ace Tone Rhythm Ace alongside their drummer on \"Peking O\".",
         "sources": [
           {
             "t": "MATRIXSYNTH: The Drum Machine That Shaped Krautrock",
@@ -8140,7 +8140,7 @@
             "a": "Autechre",
             "t": "Sound on Sound: Autechre",
             "u": "https://www.soundonsound.com/people/autechre",
-            "q": "In 1988 a friend in Rochdale let us use his studio, where we began using an Atari and Cubase and Creator, and machines like the Roland R8 [drum machine] and Casio FZ1 [sampler]."
+            "q": "Autechre's hardware samplers include the likes of the Ensoniq ESR and EPS, Kurzweil K2500, Emu E-Synth, and Casio samplers like the FZ1, FZ10"
           },
           {
             "a": "LFO",
@@ -8161,7 +8161,7 @@
             "q": "My first sampler was a FZ-1. I later got a S950."
           }
         ],
-        "elsewhere": 5
+        "elsewhere": 6
       }
     ]
   },
@@ -8187,7 +8187,7 @@
     "genres": [
       {
         "id": "idm",
-        "note": "With Max/MSP, one of the tools for treating sound in the experimental ways that other dance music rarely needs. Richard Devine builds his own small applications in it.",
+        "note": "With Max/MSP, one of the tools for treating sound in the experimental ways that other dance music rarely needs. Richard Devine sometimes builds small applications of his own in it.",
         "sources": [
           {
             "t": "eContact! 14.4: Ben Ramsay on acousmatic music and IDM",
@@ -8283,7 +8283,7 @@
     "genres": [
       {
         "id": "trance",
-        "note": "One of a few synthesizers that Sound on Sound called \"infamous for trance sounds\". It plays the chords on Fragma's \"Toca's Miracle\".",
+        "note": "Producer Darren Tate named it among the synthesizers \"infamous for trance sounds\". It plays some of the chords on Fragma's \"Toca's Miracle\".",
         "sources": [
           {
             "t": "Sound on Sound: Secrets of House & Trance",
@@ -8541,7 +8541,7 @@
     "name": "Martin acoustic guitar",
     "aka": "Martin flat-top · dreadnought · D-28 · D-18",
     "kind": "Guitar",
-    "when": "1833 on",
+    "when": "1920s on (maker since 1833)",
     "def": "A steel-string acoustic guitar from an American maker founded in 1833. Its large dreadnought body dates from 1916.",
     "sources": [
       {
