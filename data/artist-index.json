@@ -170,6 +170,7 @@
   ],
   "The Rolling Stones": [
     "rocknroll",
+    "bluesrock",
     "hardrock",
     "blues"
   ],
@@ -300,6 +301,7 @@
   "Fleetwood Mac": [
     "softrock",
     "yachtrock",
+    "bluesrock",
     "blues"
   ],
   "Eagles": [
@@ -350,6 +352,7 @@
   ],
   "The Allman Brothers Band": [
     "southernrock",
+    "bluesrock",
     "blues"
   ],
   "Lynyrd Skynyrd": [
@@ -357,6 +360,7 @@
   ],
   "ZZ Top": [
     "southernrock",
+    "bluesrock",
     "hardrock"
   ],
   "The Marshall Tucker Band": [
@@ -373,6 +377,7 @@
   ],
   "Cream": [
     "acidrock",
+    "bluesrock",
     "blues",
     "hardrock"
   ],
@@ -718,6 +723,7 @@
   ],
   "The White Stripes": [
     "garage",
+    "bluesrock",
     "blues"
   ],
   "Arctic Monkeys": [
@@ -5227,5 +5233,186 @@
   ],
   "Spanglish Fly": [
     "latinboogaloo"
+  ],
+  "The Paul Butterfield Blues Band": [
+    "bluesrock"
+  ],
+  "Paul Butterfield": [
+    "bluesrock"
+  ],
+  "Mike Bloomfield": [
+    "bluesrock"
+  ],
+  "John Mayall & the Bluesbreakers": [
+    "bluesrock"
+  ],
+  "John Mayall": [
+    "bluesrock"
+  ],
+  "Canned Heat": [
+    "bluesrock"
+  ],
+  "Stevie Ray Vaughan": [
+    "bluesrock"
+  ],
+  "Ten Years After": [
+    "bluesrock"
+  ],
+  "Savoy Brown": [
+    "bluesrock"
+  ],
+  "Chicken Shack": [
+    "bluesrock"
+  ],
+  "Rory Gallagher": [
+    "bluesrock"
+  ],
+  "Johnny Winter": [
+    "bluesrock"
+  ],
+  "George Thorogood": [
+    "bluesrock"
+  ],
+  "The Fabulous Thunderbirds": [
+    "bluesrock"
+  ],
+  "Gary Moore": [
+    "bluesrock"
+  ],
+  "Joe Bonamassa": [
+    "bluesrock"
+  ],
+  "Gary Clark Jr.": [
+    "bluesrock"
+  ],
+  "Robin Trower": [
+    "bluesrock"
+  ],
+  "Jeff Healey": [
+    "bluesrock"
+  ],
+  "Bonnie Raitt": [
+    "bluesrock"
+  ],
+  "Lonnie Mack": [
+    "bluesrock"
+  ],
+  "Susan Tedeschi": [
+    "bluesrock"
+  ],
+  "Dr. Feelgood": [
+    "pubrock"
+  ],
+  "Wilko Johnson": [
+    "pubrock"
+  ],
+  "Eddie and the Hot Rods": [
+    "pubrock"
+  ],
+  "Ducks Deluxe": [
+    "pubrock"
+  ],
+  "Kilburn and the High Roads": [
+    "pubrock"
+  ],
+  "The Count Bishops": [
+    "pubrock"
+  ],
+  "Eggs over Easy": [
+    "pubrock"
+  ],
+  "The 101ers": [
+    "pubrock"
+  ],
+  "Chilli Willi and the Red Hot Peppers": [
+    "pubrock"
+  ],
+  "Roogalator": [
+    "pubrock"
+  ],
+  "The Inmates": [
+    "pubrock"
+  ],
+  "Bees Make Honey": [
+    "pubrock"
+  ],
+  "Cold Chisel": [
+    "hardrock"
+  ],
+  "Rose Tattoo": [
+    "hardrock"
+  ],
+  "The Yardbirds": [
+    "bluesrock",
+    "beat",
+    "psych"
+  ],
+  "The Animals": [
+    "beat",
+    "bluesrock"
+  ],
+  "The Black Keys": [
+    "bluesrock",
+    "garage"
+  ],
+  "Jeff Beck": [
+    "bluesrock",
+    "hardrock"
+  ],
+  "Eric Clapton": [
+    "bluesrock",
+    "acidrock"
+  ],
+  "Peter Green": [
+    "bluesrock"
+  ],
+  "Free": [
+    "hardrock",
+    "bluesrock"
+  ],
+  "Bad Company": [
+    "hardrock",
+    "bluesrock"
+  ],
+  "Humble Pie": [
+    "hardrock",
+    "bluesrock"
+  ],
+  "Foghat": [
+    "bluesrock",
+    "hardrock"
+  ],
+  "Status Quo": [
+    "hardrock",
+    "bluesrock"
+  ],
+  "Brinsley Schwarz": [
+    "pubrock",
+    "countryrock"
+  ],
+  "Nick Lowe": [
+    "newwave",
+    "pubrock",
+    "powerpop"
+  ],
+  "Ian Dury": [
+    "newwave",
+    "pubrock"
+  ],
+  "Ian Dury and the Blockheads": [
+    "newwave",
+    "pubrock"
+  ],
+  "Elvis Costello": [
+    "newwave",
+    "pubrock"
+  ],
+  "Graham Parker": [
+    "pubrock",
+    "newwave"
+  ],
+  "Joe Strummer": [
+    "punk",
+    "pubrock"
   ]
 }
