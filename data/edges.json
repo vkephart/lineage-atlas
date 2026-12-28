@@ -371,13 +371,6 @@
     "note": "Garage bands supplied the raw fuzz and attitude."
   },
   {
-    "from": "chicago",
-    "to": "acidrock",
-    "rel": "stylistic",
-    "strength": 0.6,
-    "note": "Electric blues forms underpin the psychedelic blues-rock jam."
-  },
-  {
     "from": "acidrock",
     "to": "heavypsych",
     "rel": "origin",
@@ -3568,13 +3561,6 @@
     "rel": "stylistic",
     "strength": 0.5,
     "note": "Americana inherits its roots-rock band sound and blue-collar narrative frame."
-  },
-  {
-    "from": "chicago",
-    "to": "hardrock",
-    "rel": "origin",
-    "strength": 0.7,
-    "note": "British blues rock amplifies electric Chicago blues to arena scale."
   },
   {
     "from": "psych",
@@ -7865,6 +7851,224 @@
         "t": "Wikipedia: The Black Dog",
         "u": "https://en.wikipedia.org/wiki/The_Black_Dog_(band)",
         "q": "pioneering figures of techno's ruminative \"home-listening\" aesthetic in the early 1990s"
+      }
+    ]
+  },
+  {
+    "from": "chicago",
+    "to": "bluesrock",
+    "rel": "origin",
+    "strength": 0.9,
+    "note": "Blues rock began as rock bands' covers of electric Chicago blues, the songs of Muddy Waters and Willie Dixon played faster and harder.",
+    "sources": [
+      {
+        "t": "Wikipedia: Blues rock",
+        "u": "https://en.wikipedia.org/wiki/Blues_rock",
+        "q": "They typically recreated electric Chicago blues songs, like those by Willie Dixon, Muddy Waters, and Jimmy Reed, at faster tempos and with a more aggressive sound common to rock."
+      }
+    ]
+  },
+  {
+    "from": "rocknroll",
+    "to": "bluesrock",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "Rock 'n' roll lent the blues-rock band its loud amplification and its idea of the small combo.",
+    "sources": [
+      {
+        "t": "Wikipedia: Blues rock",
+        "u": "https://en.wikipedia.org/wiki/Blues_rock",
+        "q": "the idea of an instrumental combo and loud amplification from rock & roll"
+      }
+    ]
+  },
+  {
+    "from": "beat",
+    "to": "bluesrock",
+    "rel": "stylistic",
+    "strength": 0.5,
+    "note": "The R&B wing of the British Invasion, the Rolling Stones, the Yardbirds and the Animals, put blues songs into the pop charts and made blues rock popular in the UK.",
+    "sources": [
+      {
+        "t": "Wikipedia: Blues rock",
+        "u": "https://en.wikipedia.org/wiki/Blues_rock",
+        "q": "the style was popularized by groups such as the Rolling Stones, the Yardbirds, and the Animals, who put several blues songs into the pop charts"
+      },
+      {
+        "t": "Wikipedia: British blues",
+        "u": "https://en.wikipedia.org/wiki/British_blues",
+        "q": "joined the British Invasion of the American record charts as leaders of a second wave of R&B orientated bands"
+      }
+    ]
+  },
+  {
+    "from": "bluesrock",
+    "to": "hardrock",
+    "rel": "origin",
+    "strength": 0.85,
+    "note": "Led Zeppelin's first two albums (1969) fused heavy blues with amplified rock; loud British blues rock became the foundation of hard rock.",
+    "sources": [
+      {
+        "t": "Wikipedia: British blues",
+        "u": "https://en.wikipedia.org/wiki/British_blues",
+        "q": "Some played a loud version of blues rock that became the foundation for hard rock and heavy metal."
+      },
+      {
+        "t": "Wikipedia: Hard rock",
+        "u": "https://en.wikipedia.org/wiki/Hard_rock",
+        "q": "a more hard-edged form of blues rock and acid rock on their first two albums"
+      }
+    ]
+  },
+  {
+    "from": "bluesrock",
+    "to": "acidrock",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "The Butterfield band's 13-minute 'East-West' (1966), with its long solos and raga influence, was a model for acid rock's jams.",
+    "sources": [
+      {
+        "t": "Wikipedia: The Paul Butterfield Blues Band",
+        "u": "https://en.wikipedia.org/wiki/The_Paul_Butterfield_Blues_Band",
+        "q": "the root from which the acid rock tradition emerged"
+      },
+      {
+        "t": "Wikipedia: Acid rock",
+        "u": "https://en.wikipedia.org/wiki/Acid_rock",
+        "q": "are also credited with spawning the harder acid rock sound"
+      }
+    ]
+  },
+  {
+    "from": "bluesrock",
+    "to": "southernrock",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "In the early 1970s blues rock widened into Southern rock with the Allman Brothers Band, ZZ Top and Lynyrd Skynyrd.",
+    "sources": [
+      {
+        "t": "Wikipedia: Blues rock",
+        "u": "https://en.wikipedia.org/wiki/Blues_rock",
+        "q": "Blues rock grew to include Southern rock bands, like the Allman Brothers Band, ZZ Top and Lynyrd Skynyrd"
+      }
+    ]
+  },
+  {
+    "from": "rocknroll",
+    "to": "pubrock",
+    "rel": "revival",
+    "strength": 0.7,
+    "note": "Pub rock went back to early rock 'n' roll and R&B in deliberate reaction to progressive rock and glam.",
+    "sources": [
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "pub rock harked back to early rock and roll and R&B"
+      },
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "pub rock was a reaction against the expensively-recorded and produced progressive rock and flashy glam rock scenes at the time"
+      }
+    ]
+  },
+  {
+    "from": "rnb",
+    "to": "pubrock",
+    "rel": "stylistic",
+    "strength": 0.55,
+    "note": "Dr. Feelgood's sound was R&B with rock 'n' roll: their first album covers John Lee Hooker and Larry Williams, and Wilko Johnson's guitar was influenced by Bo Diddley.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dr. Feelgood",
+        "u": "https://en.wikipedia.org/wiki/Dr._Feelgood_(band)",
+        "q": "Their original and distinctively British R&B and rock'n'roll sound was centred on Wilko Johnson's choppy guitar style."
+      },
+      {
+        "t": "Wikipedia: Wilko Johnson",
+        "u": "https://en.wikipedia.org/wiki/Wilko_Johnson",
+        "q": "His Bo Diddley-influenced style formed the essential driving force behind Dr. Feelgood during their initial years"
+      },
+      {
+        "t": "Wikipedia: Down by the Jetty",
+        "u": "https://en.wikipedia.org/wiki/Down_by_the_Jetty",
+        "q": "appear alongside covers material like \"Bonie Moronie\" and \"Tequila\""
+      }
+    ]
+  },
+  {
+    "from": "bluesrock",
+    "to": "pubrock",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "Dr. Feelgood, Ducks Deluxe and Kilburn and the High Roads played simple R&B in the line of the Rolling Stones and the Yardbirds.",
+    "sources": [
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "played simple, \"back to mono\" rhythm and blues in the tradition of white British groups like the Rolling Stones and the Yardbirds"
+      }
+    ]
+  },
+  {
+    "from": "countryrock",
+    "to": "pubrock",
+    "rel": "stylistic",
+    "strength": 0.35,
+    "note": "The American country-rock band Eggs over Easy opened the circuit at the Tally Ho in 1971; Brinsley Schwarz, who followed them there, sounded rather like The Band.",
+    "sources": [
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "American country-rock band Eggs over Easy were the precursors of the movement when they broke the jazz-only policy of the \"Tally Ho\" pub in Kentish Town, in May 1971."
+      },
+      {
+        "t": "Wikipedia: Brinsley Schwarz",
+        "u": "https://en.wikipedia.org/wiki/Brinsley_Schwarz",
+        "q": "They sounded rather like The Band, with Schwarz's guitar work influenced greatly by Robbie Robertson's."
+      }
+    ]
+  },
+  {
+    "from": "pubrock",
+    "to": "punk",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Pub rock gave British punk its venues, its independent labels and Wilko Johnson's attack; Joe Strummer came to the Clash from the 101ers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "punk also inherited the energy of pub rock guitar heroes like Dr. Feelgood's Wilko Johnson, his violence and mean attitude"
+      },
+      {
+        "t": "Wikipedia: Punk rock",
+        "u": "https://en.wikipedia.org/wiki/Punk_rock",
+        "q": "contributed to the emergence of punk rock by developing a network of small venues, such as pubs, where non-mainstream bands could play"
+      },
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "Some artists were able to make the transition by jumping ship to new outfits, notably Joe Strummer, Ian Dury and Elvis Costello."
+      }
+    ]
+  },
+  {
+    "from": "pubrock",
+    "to": "newwave",
+    "rel": "stylistic",
+    "strength": 0.6,
+    "note": "Nick Lowe and Ian Dury went from pub-rock bands to new wave hits, and Elvis Costello's My Aim Is True (1977), which Lowe produced, mixes the two.",
+    "sources": [
+      {
+        "t": "Wikipedia: New wave music",
+        "u": "https://en.wikipedia.org/wiki/New_wave_music",
+        "q": "British pub rock scene became another source of many of the most-commercially-successful new wave acts, such as Ian Dury and Nick Lowe"
+      },
+      {
+        "t": "Wikipedia: My Aim Is True",
+        "u": "https://en.wikipedia.org/wiki/My_Aim_Is_True",
+        "q": "is influenced by various genres, from punk, new wave and British pub rock to elements of 1950s rock and roll, R&B and rockabilly"
       }
     ]
   }

@@ -355,7 +355,7 @@
     "fam": "rock",
     "year": 1972,
     "role": "branch",
-    "yOff": 115,
+    "yOff": 476,
     "def": "The 1964–66 beat-group sound kept alive and amplified — chiming guitars, Beatlesque harmony and three-minute hooks played with hard-rock muscle. Pete Townshend coined the term in 1967; Badfinger, Raspberries and Big Star made it a genre in the early 70s.",
     "traits": [
       {
@@ -718,7 +718,7 @@
     "year": 1968,
     "role": "branch",
     "yOff": -30,
-    "def": "Electric blues turned up to arena scale — riff-led, swaggering rock built on power chords, virtuoso leads and a heavy backbeat.",
+    "def": "Blues rock made heavier and scaled to the arena — riff-led, swaggering rock built on power chords, virtuoso leads and a hard backbeat.",
     "traits": [
       {
         "k": "Texture / timbre",
@@ -737,7 +737,7 @@
         "v": "Riff-verse-chorus with a guitar-solo centrepiece."
       }
     ],
-    "why": "It weaponises the electric blues riff — louder, heavier and hook-first, the bridge between blues and metal.",
+    "why": "It turns the blues-rock riff into the song's hook — louder and heavier, the bridge between blues rock and metal.",
     "artists": [
       "Led Zeppelin",
       "Deep Purple",
@@ -764,7 +764,14 @@
         "a": "AC/DC"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Hard rock",
+        "u": "https://en.wikipedia.org/wiki/Hard_rock",
+        "q": "a distinct genre of hard rock was emerging with bands like Led Zeppelin, who mixed the music of early rock bands with a more hard-edged form of blues rock and acid rock on their first two albums"
+      }
+    ]
   },
   {
     "id": "southernrock",
@@ -1166,7 +1173,7 @@
     "fam": "rock",
     "year": 1978,
     "role": "branch",
-    "yOff": 190,
+    "yOff": 240,
     "def": "Punk's energy made melodic and modern — synths, angular pop hooks and art-school style for the radio.",
     "traits": [
       {
@@ -2906,7 +2913,7 @@
     "fam2": "soul",
     "year": 1972,
     "role": "hybrid",
-    "yOff": 215,
+    "yOff": 726,
     "def": "Rock riffing welded to funk's rhythm section — syncopated bass and drums under distorted guitar, from Band of Gypsys to the alternative era.",
     "traits": [
       {
@@ -4455,5 +4462,215 @@
     ],
     "tempo": "120–165 BPM",
     "tempoNote": "Measured from recordings of 2005–08: Klaxons and Late of the Pier sit at about 142–167, the disco-leaning New Young Pony Club at 122–137."
+  },
+  {
+    "id": "bluesrock",
+    "name": "Blues Rock",
+    "fam": "rock",
+    "fam2": "soul",
+    "year": 1965,
+    "role": "hybrid",
+    "yOff": 520,
+    "aka": "British Blues Boom · Blues-Rock",
+    "def": "Electric Chicago blues played by rock bands: faster, louder and more aggressive, with the solo stretched out until the guitarist leads the song. It is the step between Muddy Waters and hard rock.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Often a straight eighth-note rock beat where the blues would swing in triplets, as in Cream's 'Crossroads'; shuffles and boogie jams alongside."
+      },
+      {
+        "k": "Harmony",
+        "v": "Twelve-bar and other I–IV–V blues forms, with blues-scale string bends over the top."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Overdriven lead guitar over bass and drums, often with harmonica or organ; Eric Clapton's Les Paul through a Marshall on Blues Breakers set the tone."
+      },
+      {
+        "k": "Scene / context",
+        "v": "Two scenes at once: Paul Butterfield's band in Chicago, with a rhythm section hired from Howlin' Wolf, and the London clubs of the Yardbirds and John Mayall. Stevie Ray Vaughan pulled it back towards the blues in the 1980s."
+      }
+    ],
+    "why": "Rock groups took Chicago blues songs and brought rock volume, a straighter beat and long improvised solos to them.",
+    "artists": [
+      "The Paul Butterfield Blues Band",
+      "The Yardbirds",
+      "John Mayall & the Bluesbreakers",
+      "Canned Heat",
+      "Stevie Ray Vaughan"
+    ],
+    "albums": [
+      {
+        "t": "The Paul Butterfield Blues Band",
+        "a": "The Paul Butterfield Blues Band"
+      },
+      {
+        "t": "Blues Breakers with Eric Clapton",
+        "a": "John Mayall & the Bluesbreakers"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Born in Chicago",
+        "a": "The Paul Butterfield Blues Band",
+        "why": "Opens the band's 1965 debut, one of the first US albums to bring blues to a mostly white rock audience."
+      },
+      {
+        "t": "I'm a Man",
+        "a": "The Yardbirds",
+        "why": "Bo Diddley's song with the band's 'rave-up': the tempo doubles, and harmonica and Jeff Beck's guitar race to a climax."
+      },
+      {
+        "t": "Pride and Joy",
+        "a": "Stevie Ray Vaughan & Double Trouble",
+        "why": "A Texas shuffle in twelve bars; his debut single, from 1983."
+      }
+    ],
+    "tempo": "100–160 BPM",
+    "tempoNote": "Measured from recordings, not a published range. Slow blues falls well below it: 'Texas Flood' is near 60.",
+    "sources": [
+      {
+        "t": "Wikipedia: The Paul Butterfield Blues Band (album)",
+        "u": "https://en.wikipedia.org/wiki/The_Paul_Butterfield_Blues_Band_(album)",
+        "q": "self-titled debut album by the American blues rock band of the same name, released in 1965 on Elektra Records"
+      },
+      {
+        "t": "Wikipedia: Blues rock",
+        "u": "https://en.wikipedia.org/wiki/Blues_rock",
+        "q": "They typically recreated electric Chicago blues songs, like those by Willie Dixon, Muddy Waters, and Jimmy Reed, at faster tempos and with a more aggressive sound common to rock."
+      },
+      {
+        "t": "Wikipedia: Blues rock",
+        "u": "https://en.wikipedia.org/wiki/Blues_rock",
+        "q": "One notable difference is the frequent use of a straight eighth-note or rock rhythm instead of triplets usually found in blues."
+      },
+      {
+        "t": "Wikipedia: Blues Breakers with Eric Clapton",
+        "u": "https://en.wikipedia.org/wiki/Blues_Breakers_with_Eric_Clapton",
+        "q": "it pioneered a guitar-dominated blues-rock sound"
+      },
+      {
+        "t": "Wikipedia: The Yardbirds",
+        "u": "https://en.wikipedia.org/wiki/The_Yardbirds",
+        "q": "where the tempo shifted to double time and Relf's harmonica and Beck's scratching guitar raced to a climax"
+      },
+      {
+        "t": "Wikipedia: Born in Chicago",
+        "u": "https://en.wikipedia.org/wiki/Born_in_Chicago",
+        "q": "one of the first in the U.S. to present blues material to a predominantly white rock audience"
+      },
+      {
+        "t": "Wikipedia: Pride and Joy",
+        "u": "https://en.wikipedia.org/wiki/Pride_and_Joy_(Stevie_Ray_Vaughan_song)",
+        "q": "\"Pride and Joy\" was released as Vaughan's debut single"
+      }
+    ]
+  },
+  {
+    "id": "pubrock",
+    "name": "Pub Rock",
+    "fam": "rock",
+    "year": 1974,
+    "role": "revival",
+    "yOff": 224,
+    "aka": "UK Pub Rock · London Pub Rock",
+    "def": "British back-to-basics rock 'n' roll and R&B for small rooms: simple songs, choppy overdriven guitar and no staging, set against progressive rock's expense and glam's flash. Dr. Feelgood of Canvey Island are its model; the circuit also held country-rock and funky soul bands.",
+    "traits": [
+      {
+        "k": "Rhythm / groove",
+        "v": "Driving R&B and rock 'n' roll backbeats kept tight; Wilko Johnson chops rhythm and lead at once, without a plectrum."
+      },
+      {
+        "k": "Texture / timbre",
+        "v": "Fuzzy, overdriven guitar and a whining lead vocal over bass and drums, in a deliberate 'back to mono' spirit."
+      },
+      {
+        "k": "Production",
+        "v": "Cheap, to catch the live sound, for small independents such as Stiff and Chiswick; a pub-rock label could break even on about 2,000 copies."
+      },
+      {
+        "k": "Scene / context",
+        "v": "London pubs from 1971, when Eggs over Easy broke the jazz-only policy of the Tally Ho in Kentish Town, then the Hope and Anchor and the Nashville; the rooms became punk's first circuit. The style is dated here to Dr. Feelgood's first record in 1974; Ducks Deluxe had a single out in 1973, and Brinsley Schwarz's country-leaning albums are earlier."
+      }
+    ],
+    "why": "The bands wanted the 1960s R&B group back within arm's reach of its audience, so everything that could not be played in a pub was left out.",
+    "artists": [
+      "Dr. Feelgood",
+      "Eddie and the Hot Rods",
+      "Ducks Deluxe",
+      "Brinsley Schwarz",
+      "Kilburn and the High Roads"
+    ],
+    "albums": [
+      {
+        "t": "Down by the Jetty",
+        "a": "Dr. Feelgood"
+      },
+      {
+        "t": "Stupidity",
+        "a": "Dr. Feelgood"
+      }
+    ],
+    "tracks": [
+      {
+        "t": "Roxette",
+        "a": "Dr. Feelgood",
+        "why": "The band's debut single, November 1974, written by Wilko Johnson."
+      },
+      {
+        "t": "Coast to Coast",
+        "a": "Ducks Deluxe",
+        "why": "Their first single, from 1973, by one of the harder-driving bands on the circuit."
+      },
+      {
+        "t": "Teenage Depression",
+        "a": "Eddie and the Hot Rods",
+        "why": "A UK Top 40 single in 1976, the year the Sex Pistols opened for them at the Marquee."
+      }
+    ],
+    "tempo": "120–180 BPM",
+    "tempoNote": "Measured from recordings, not a published range: 'Roxette' sits at the slow end, 'Teenage Depression' at the fast end.",
+    "sources": [
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "In 1974, pub rock was the hottest scene in London."
+      },
+      {
+        "t": "Wikipedia: Roxette",
+        "u": "https://en.wikipedia.org/wiki/Roxette_(song)",
+        "q": "debut single by the band Dr. Feelgood released in 1974, from their 1975 debut album Down by the Jetty"
+      },
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "pub rock was a reaction against the expensively-recorded and produced progressive rock and flashy glam rock scenes at the time"
+      },
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "played simple, \"back to mono\" rhythm and blues in the tradition of white British groups like the Rolling Stones and the Yardbirds, with fuzzy overdriven guitars and whiny vocals"
+      },
+      {
+        "t": "Wikipedia: Pub rock (United Kingdom)",
+        "u": "https://en.wikipedia.org/wiki/Pub_rock_(United_Kingdom)",
+        "q": "pub rock labels could break even with as few as 2,000 records"
+      },
+      {
+        "t": "Wikipedia: Wilko Johnson",
+        "u": "https://en.wikipedia.org/wiki/Wilko_Johnson",
+        "q": "This enabled him to play rhythm guitar and riffs or solos at the same time creating a highly percussive guitar sound."
+      },
+      {
+        "t": "Wikipedia: Ducks Deluxe",
+        "u": "https://en.wikipedia.org/wiki/Ducks_Deluxe",
+        "q": "In 1973, the band signed to RCA and released their first single, \"Coast to Coast\""
+      },
+      {
+        "t": "Wikipedia: Teenage Depression",
+        "u": "https://en.wikipedia.org/wiki/Teenage_Depression_(album)",
+        "q": "The album's title track reached number 35 on the UK Singles Chart"
+      }
+    ]
   }
 ]
