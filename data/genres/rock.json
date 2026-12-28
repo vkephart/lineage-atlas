@@ -1087,7 +1087,7 @@
       {
         "t": "Wikipedia: Yacht rock",
         "u": "https://en.wikipedia.org/wiki/Yacht_rock",
-        "q": "is a broad music style and aesthetic commonly associated with soft rock, one of the most commercially successful genres from the mid-1970s to the mid-1980s."
+        "q": "The term yacht rock did not exist contemporaneously with the music the term describes, which was produced from 1975 to 1984."
       }
     ]
   },
@@ -1385,6 +1385,11 @@
         "t": "Wikipedia: Noise rock",
         "u": "https://en.wikipedia.org/wiki/Noise_rock",
         "q": "During the 1980s, Big Black, Sonic Youth and Swans were the leading figures of noise rock"
+      },
+      {
+        "t": "Wikipedia: Confusion Is Sex",
+        "u": "https://en.wikipedia.org/wiki/Confusion_Is_Sex",
+        "q": "is the debut studio album by American noise rock band Sonic Youth. It was released in 1983 by Neutral Records."
       }
     ]
   },
@@ -1717,6 +1722,11 @@
         "t": "Wikipedia: Post-rock",
         "u": "https://en.wikipedia.org/wiki/Post-rock",
         "q": "Post-rock is a subgenre of experimental rock that emphasizes texture, atmosphere, and non-traditional song structures over conventional rock techniques."
+      },
+      {
+        "t": "Wikipedia: Post-rock",
+        "u": "https://en.wikipedia.org/wiki/Post-rock",
+        "q": "The term post-rock was coined by the English music journalist Simon Reynolds in a Melody Maker article in late 1993, which is the earliest instance of him using the term."
       },
       {
         "t": "Wikipedia: Post-rock",
@@ -2911,7 +2921,7 @@
       {
         "t": "Wikipedia: Madchester",
         "u": "https://en.wikipedia.org/wiki/Madchester",
-        "q": "blended indie rock with elements of acid house, psychedelia, and 1960s pop."
+        "q": "Indie dance (also referred to as indie rave) blended indie rock with elements of acid house, psychedelia, and 1960s pop."
       },
       {
         "t": "Wikipedia: Madchester",
@@ -3400,7 +3410,7 @@
       {
         "t": "Wikipedia: Baroque pop",
         "u": "https://en.wikipedia.org/wiki/Baroque_pop",
-        "q": "Stanley considers the band's \"Walk Away Renée\" (1966) to be the first recognizable baroque pop single."
+        "q": "inspired New York musician Michael Brown to form the Left Banke. Stanley considers the band's \"Walk Away Renée\" (1966) to be the first recognizable baroque pop single."
       }
     ]
   },
@@ -3807,19 +3817,24 @@
     "tempo": "75–110 BPM",
     "sources": [
       {
-        "t": "Wikipedia: Lo-fi music",
+        "t": "Wikipedia: Lo-fi music (Bedroom pop)",
         "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
         "q": "Daniel Wray of The Guardian defined the term in 2020 as a genre of home-recorded music with a \"dreamy, introspective and intimate\" sound, and one which spans \"across indie, pop, R&B and emo\"."
       },
       {
-        "t": "Wikipedia: Lo-fi music",
-        "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
-        "q": "By the 2010s, journalists would apply the term to any music with a \"fuzzy\" production quality."
+        "t": "Wikipedia: Pretty Girl (Clairo song)",
+        "u": "https://en.wikipedia.org/wiki/Pretty_Girl_(Clairo_song)",
+        "q": "its lo-fi GarageBand production, consisting of a drum machine and synths, ultimately led to the song being deemed bedroom pop."
       },
       {
-        "t": "Wikipedia: Lo-fi music",
+        "t": "Wikipedia: Lo-fi music (Bedroom pop)",
         "u": "https://en.wikipedia.org/wiki/Lo-fi_music",
         "q": "Artists such as Clairo and Boy Pablo gained more recognition due to the virality of their DIY music videos on YouTube."
+      },
+      {
+        "t": "Wikipedia: Pretty Girl (Clairo song)",
+        "u": "https://en.wikipedia.org/wiki/Pretty_Girl_(Clairo_song)",
+        "q": "It was released as the second single from the EP on August 4, 2017."
       }
     ]
   },
@@ -4299,7 +4314,7 @@
       {
         "t": "Wikipedia: Canterbury scene",
         "u": "https://en.wikipedia.org/wiki/Canterbury_scene",
-        "q": "After the band broke up in 1967, its members soon went on to play together in numerous bands (e.g. Soft Machine, Caravan, Gong, Hatfield and the North, Egg, and National Health)"
+        "q": "is a musical scene that originated in the city of Canterbury, Kent, England during the late 1960s and early 1970s."
       }
     ]
   },
