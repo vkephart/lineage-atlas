@@ -1945,6 +1945,17 @@
             "q": "They used primarily offset guitars because at the time they were unpopular enough to offer a new image"
           }
         ]
+      },
+      {
+        "id": "noiserock",
+        "note": "Thurston Moore and Lee Ranaldo of Sonic Youth did much to bring it back into use in the style.",
+        "sources": [
+          {
+            "t": "Guitar.com: the gear of grunge",
+            "u": "https://guitar.com/features/best-grunge-bands-gear-players-guitars/",
+            "q": "Thurston Moore and Lee Ranaldo also did much for the rehabilitation of the Fender Jazzmaster in noise rock"
+          }
+        ]
       }
     ],
     "used": [
@@ -2066,6 +2077,22 @@
             "t": "Wikipedia: Grunge",
             "u": "https://en.wikipedia.org/wiki/Grunge",
             "q": "Grunge guitarists like Kurt Cobain often used \"offset\" guitars like the Fender Jaguar, Jazzmaster, or Mustang"
+          }
+        ]
+      },
+      {
+        "id": "indie",
+        "note": "Vintage ones grew popular with indie rock bands in the 1980s and 1990s. Players were drawn to the sounds its bridge makes possible.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Jaguar",
+            "u": "https://en.wikipedia.org/wiki/Fender_Jaguar",
+            "q": "more so during the alternative rock, shoegazing and indie rock movements of the 1980s and 1990s"
+          },
+          {
+            "t": "Wikipedia: Fender Jaguar",
+            "u": "https://en.wikipedia.org/wiki/Fender_Jaguar",
+            "q": "One of the reasons why the Jaguar was used by indie rock artists is the sonic possibilities offered by the bridge construction."
           }
         ]
       }
@@ -2418,6 +2445,17 @@
             "t": "Wikipedia: Electric blues",
             "u": "https://en.wikipedia.org/wiki/Electric_blues",
             "q": "became something of a classic combination for British blues (and later rock) guitarists"
+          }
+        ]
+      },
+      {
+        "id": "punk",
+        "note": "The Les Paul Custom Steve Jones played was the basis of the Sex Pistols' sound, and a template for the sound of punk.",
+        "sources": [
+          {
+            "t": "Premier Guitar: the gear of the original punks",
+            "u": "https://www.premierguitar.com/gear/maximum-energy-the-gear-of-the-original-punks",
+            "q": "that Les Paul would become the basis of the Sex Pistols sound. In the process, it also became a template for punk sound"
           }
         ]
       }
@@ -2845,6 +2883,17 @@
             "q": "Surf music was one of the first genres to universally adopt the electric bass, particularly the Fender Precision Bass"
           }
         ]
+      },
+      {
+        "id": "punk",
+        "note": "Dee Dee Ramone of the Ramones defined punk bass on a white one, with simple lines at breakneck speed.",
+        "sources": [
+          {
+            "t": "Premier Guitar: Dee Dee Ramone Precision Bass",
+            "u": "https://www.premierguitar.com/fender-introduces-the-dee-dee-ramone-precision-bass",
+            "q": "On a white Fender Precision Bass slung impossibly low, he defined punk bass with simple but breakneck bass lines"
+          }
+        ]
       }
     ]
   },
@@ -3050,6 +3099,38 @@
             "t": "Mixdown: Slayer's Reign in Blood",
             "u": "https://mixdownmag.com.au/features/gear-rundown-slayers-reign-in-blood/",
             "q": "Both Hanneman and King used identical Marshall JCM800 2203 heads to achieve the gnarly thrash tone heard across Reign In Blood"
+          }
+        ]
+      },
+      {
+        "id": "punk",
+        "note": "Probably the punk amplifier brand, in Guitar World's words. Johnny Ramone bought three in 1976 and ran them all at once.",
+        "sources": [
+          {
+            "t": "Guitar World: punk's most iconic guitars and amps",
+            "u": "https://www.guitarworld.com/gear/punk-rock-most-iconic-guitars-and-the-amps-and-effects-behind-the-tone",
+            "q": "Historically, this is probably the punk amp brand."
+          },
+          {
+            "t": "Guitar World: punk's most iconic guitars and amps",
+            "u": "https://www.guitarworld.com/gear/punk-rock-most-iconic-guitars-and-the-amps-and-effects-behind-the-tone",
+            "q": "Johnny Ramone bought three in 1976, along with six 4x12 cabinets, all of which he ran simultaneously"
+          }
+        ]
+      },
+      {
+        "id": "hardcore",
+        "note": "Todd Youth calls the JMP the classic amplifier for hardcore. Minor Threat and other bands of the early 1980s leaned on the JCM800.",
+        "sources": [
+          {
+            "t": "Premier Guitar: Todd Youth and Nick Oliveri",
+            "u": "https://www.premierguitar.com/artists/bloodclots-todd-youth-and-nick-oliveri",
+            "q": "A 100-watt master volume JMP, which is the classic amp for hardcore"
+          },
+          {
+            "t": "Guitar World: punk's most iconic guitars and amps",
+            "u": "https://www.guitarworld.com/gear/punk-rock-most-iconic-guitars-and-the-amps-and-effects-behind-the-tone",
+            "q": "Minor Threat and their early 80s contemporaries leaned hard on the JCM800"
           }
         ]
       }
@@ -3384,7 +3465,24 @@
         "q": "choosing a clean transistor sound because valves \"are too sweet\""
       }
     ],
-    "genres": [],
+    "genres": [
+      {
+        "id": "punk",
+        "note": "Bruce Watson of Big Country calls HH amplifiers the \"sound of punk rock\". They were cheap, and British punk bands took them up.",
+        "sources": [
+          {
+            "t": "Guitar World: Bruce Watson of Big Country",
+            "u": "https://www.guitarworld.com/artists/guitarists/bruce-watson-big-country-gear-tour",
+            "q": "For players of a certain vintage, prepare for a Proustian rush at the very mention of an HH amp. As Watson says, they were the \"sound of punk rock\"."
+          },
+          {
+            "t": "Guitar World: Daniel Ash interview",
+            "u": "https://www.guitarworld.com/features/bauhaus-daniel-ash-drink-the-new-wine",
+            "q": "all the punk bands [in the UK] had HH gear – because it was cheap"
+          }
+        ]
+      }
+    ],
     "used": [
       {
         "id": "postpunk",
@@ -4150,6 +4248,22 @@
             "q": "a digital delay because we wanted that guitar sound like Cocteau Twins"
           }
         ]
+      },
+      {
+        "id": "postrock",
+        "note": "One of the effects that turn guitars into texture and atmosphere. Players joke that delay and reverb are all a post-rock band needs.",
+        "sources": [
+          {
+            "t": "Wikipedia: Post-rock",
+            "u": "https://en.wikipedia.org/wiki/Post-rock",
+            "q": "effects like delay and distortion, EBows, and looping, sometimes processing guitars to the point of becoming unrecognizable"
+          },
+          {
+            "t": "MusicRadar: Post-rock roundtable",
+            "u": "https://www.musicradar.com/news/guitars/post-rock-roundtable-3-bands-5-guitarists-1-interview-611072",
+            "q": "There is a bit of a joke that you just have to have a delay and a reverb and you can be in a post-rock band."
+          }
+        ]
       }
     ]
   },
@@ -4176,6 +4290,17 @@
             "t": "Wikipedia: Math rock",
             "u": "https://en.wikipedia.org/wiki/Math_rock",
             "q": "Math rock guitarists make use of tapping techniques and loop pedals to build on these rhythms"
+          }
+        ]
+      },
+      {
+        "id": "postrock",
+        "note": "Looping is one of the ways its guitarists shape timbre, for texture and atmosphere more than for riffs.",
+        "sources": [
+          {
+            "t": "Wikipedia: Post-rock",
+            "u": "https://en.wikipedia.org/wiki/Post-rock",
+            "q": "Artists manipulate timbre through alternate tunings, effects like delay and distortion, EBows, and looping"
           }
         ]
       }
@@ -4647,6 +4772,17 @@
             "t": "Wikipedia: Portastudio",
             "u": "https://en.wikipedia.org/wiki/Portastudio",
             "q": "Beginning in the 1990s, cassette-based Portastudios experienced new popularity for lo-fi recording"
+          }
+        ]
+      },
+      {
+        "id": "indie",
+        "note": "Sebadoh helped pioneer a lo-fi style of indie rock recorded on four-track cassette machines.",
+        "sources": [
+          {
+            "t": "Wikipedia: Sebadoh",
+            "u": "https://en.wikipedia.org/wiki/Sebadoh",
+            "q": "helped pioneer a lo-fi style of indie rock characterized by low-fidelity recording techniques that employed four-track cassette tape machines"
           }
         ]
       }
@@ -5311,6 +5447,56 @@
             "q": "Artists made use of affordable, portable synthesizers such as the Korg MS-20"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "industrial",
+        "by": [
+          {
+            "a": "Front 242",
+            "t": "Music Technology, Jun 1989 (mu:zines): Front 242",
+            "u": "https://www.muzines.co.uk/articles/front-line/93",
+            "q": "From the early days we have things like the Roland System 100 Modular system, Korg MS20s"
+          },
+          {
+            "a": "Die Krupps",
+            "t": "Sound on Sound, Nov 1992 (mu:zines): Die Krupps",
+            "u": "https://www.muzines.co.uk/articles/metallurgy/9544",
+            "q": "ARP Odyssey, Sequential Circuits Pro 1, MiniMoog, or a Korg MS20"
+          },
+          {
+            "a": "Severed Heads",
+            "t": "Electronic Soundmaker, Jun 1985 (mu:zines): Severed Heads",
+            "u": "https://www.muzines.co.uk/articles/talking-heads/3843",
+            "q": "and the MS20 — a beautiful, beautiful instrument... cheap, grunty"
+          },
+          {
+            "a": "Einstürzende Neubauten",
+            "t": "Sound on Sound: Einstürzende Neubauten",
+            "u": "https://www.soundonsound.com/techniques/einsturzende-neubauten",
+            "q": "In the early days we used the Korg MS20 a lot, and it's still one of my favourite electronic instruments."
+          },
+          {
+            "a": "Foetus",
+            "t": "Tape Op: JG Thirlwell",
+            "u": "https://tapeop.com/interviews/141/music-jg-thirlwell",
+            "q": "somewhere along the way I also got a Korg MS-20"
+          },
+          {
+            "a": "Skinny Puppy",
+            "t": "Side-Line: cEvin Key of Skinny Puppy",
+            "u": "https://side-line.com/?p=6085",
+            "q": "ElectroComp Eml 101, Korg SQ-10, Korg MS-20, Korg MS-10"
+          },
+          {
+            "a": "KMFDM",
+            "t": "Performer: Sascha Konietzko",
+            "u": "https://performermag.com/new-music-and-video/interviews-and-features/kmfdm-sascha-konietzko-hell-yeah-interview/",
+            "q": "One of the things that's always accompanied me ever since the early days is the KORG MS-20."
+          }
+        ],
+        "elsewhere": 1
       }
     ]
   },
@@ -6684,6 +6870,36 @@
           }
         ],
         "elsewhere": 0
+      },
+      {
+        "id": "industrial",
+        "by": [
+          {
+            "a": "Chris & Cosey",
+            "t": "Electronics & Music Maker, Sep 1984 (mu:zines): Chris & Cosey",
+            "u": "https://www.muzines.co.uk/articles/the-creative-technology-institute/7977",
+            "q": "The main synth is a Roland System 100M, which I've had since TG days."
+          },
+          {
+            "a": "Front 242",
+            "t": "Music Technology, Jun 1989 (mu:zines): Front 242",
+            "u": "https://www.muzines.co.uk/articles/front-line/93",
+            "q": "From the early days we have things like the Roland System 100 Modular system"
+          },
+          {
+            "a": "Meat Beat Manifesto",
+            "t": "Music Technology, May 1993 (mu:zines): Meat Beat Manifesto",
+            "u": "https://www.muzines.co.uk/articles/message-in-a-sample/5510",
+            "q": "We'll go straight to the Jupiter 8 or the 100M system."
+          },
+          {
+            "a": "Skinny Puppy",
+            "t": "Side-Line: cEvin Key of Skinny Puppy",
+            "u": "https://side-line.com/?p=6085",
+            "q": "Sequential Circuits Pro One, Roland System 100m, ElectroComp Eml 101"
+          }
+        ],
+        "elsewhere": 5
       }
     ]
   },
@@ -6992,6 +7208,636 @@
           }
         ],
         "elsewhere": 1
+      }
+    ]
+  },
+  {
+    "id": "ampegsvt",
+    "name": "Ampeg SVT",
+    "aka": "SVT · bass amp · 8x10",
+    "kind": "Amplifier",
+    "when": "1969",
+    "def": "A 300-watt valve head for bass guitar, usually set on one or two large cabinets of eight ten-inch speakers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Ampeg SVT",
+        "u": "https://en.wikipedia.org/wiki/Ampeg_SVT",
+        "q": "is a bass guitar amplifier designed by Bill Hughes and Roger Cox for Ampeg and introduced in 1969"
+      },
+      {
+        "t": "Wikipedia: Ampeg SVT",
+        "u": "https://en.wikipedia.org/wiki/Ampeg_SVT",
+        "q": "Ampeg recommended that it be used with a pair of sealed 8x10\" speaker enclosures"
+      }
+    ],
+    "genres": [
+      {
+        "id": "punk",
+        "note": "Dee Dee Ramone's classic rig was a pair of SVTs, one on each side of the drums. It helped give the Ramones the prototypical punk sound.",
+        "sources": [
+          {
+            "t": "Premier Guitar: the gear of the original punks",
+            "u": "https://www.premierguitar.com/gear/maximum-energy-the-gear-of-the-original-punks",
+            "q": "the classic Ramones bass rig was two Ampeg SVT heads running two Ampeg 8x10 cabs, one on either side of the drum riser. This gear enabled the Ramones to create the prototypical punk sound: rough, raw, brutal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lespauljunior",
+    "name": "Gibson Les Paul Junior",
+    "aka": "LP Junior · P-90",
+    "kind": "Guitar",
+    "when": "1954",
+    "def": "The affordable, entry-level Les Paul: a flat mahogany body, one P-90 pickup, one volume knob and one tone knob.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gibson Les Paul Junior",
+        "u": "https://en.wikipedia.org/wiki/Gibson_Les_Paul_Junior",
+        "q": "is a solid-body electric guitar introduced in 1954 as an affordable, entry-level Les Paul"
+      },
+      {
+        "t": "Wikipedia: Gibson Les Paul Junior",
+        "u": "https://en.wikipedia.org/wiki/Gibson_Les_Paul_Junior",
+        "q": "no binding, no carved top, one pickup, and just one volume and tone knob"
+      }
+    ],
+    "genres": [
+      {
+        "id": "punk",
+        "note": "Mick Jones's defined the early sound of The Clash. The one-pickup model became a punk icon.",
+        "sources": [
+          {
+            "t": "Mixdown: The Clash's London Calling",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-the-clashs-london-calling/",
+            "q": "While Jones’ bashing of a P90-equipped Les Paul Jr. defined the early sound of The Clash"
+          },
+          {
+            "t": "Louder: the Gibson Les Paul Junior",
+            "u": "https://www.loudersound.com/features/the-guitars-that-built-rock-the-gibson-les-paul-junior",
+            "q": "The guitar that would become a punk icon, aka the single-pickup Gibson Les Paul Junior"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gibsonsg",
+    "name": "Gibson SG",
+    "aka": "SG",
+    "kind": "Guitar",
+    "when": "1961",
+    "def": "A solid-body electric guitar with a thin mahogany body and two horns, which make the highest frets easy to reach. SG stands for \"solid guitar\".",
+    "sources": [
+      {
+        "t": "Wikipedia: Gibson SG",
+        "u": "https://en.wikipedia.org/wiki/Gibson_SG",
+        "q": "is a solid-body electric guitar model introduced by Gibson in 1961"
+      },
+      {
+        "t": "Wikipedia: Gibson SG",
+        "u": "https://en.wikipedia.org/wiki/Gibson_SG",
+        "q": "was given a double cutaway body that is thinner and more contoured than the Les Paul"
+      }
+    ],
+    "genres": [
+      {
+        "id": "punk",
+        "note": "Brian James's SG is on the first two records by The Damned. Guitar World credits it with defining the sound of early UK punk.",
+        "sources": [
+          {
+            "t": "Guitar World: Brian James's Gibson SG",
+            "u": "https://www.guitarworld.com/artists/guitarists/the-damned-brian-james-gibson-sg-sale",
+            "q": "Brian James’ iconic Gibson SG, the guitar that defined the sound of early UK punk"
+          },
+          {
+            "t": "Guitar World: Brian James's Gibson SG",
+            "u": "https://www.guitarworld.com/artists/guitarists/the-damned-brian-james-gibson-sg-sale",
+            "q": "The 1964 SG soundtracked the Damned's first two records"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peaveymarkiv",
+    "name": "Peavey Mark IV",
+    "aka": "MKIV · Mark 4 · bass amp",
+    "kind": "Amplifier",
+    "when": "1981",
+    "def": "A powerful head for bass guitar from an American maker, giving about 300 watts.",
+    "sources": [
+      {
+        "t": "Wikipedia: Peavey Electronics",
+        "u": "https://en.wikipedia.org/wiki/Peavey_Electronics",
+        "q": "The MKIV Bass Amp head unit, introduced in 1981, offers a range of functions"
+      },
+      {
+        "t": "Wikipedia: Peavey Electronics",
+        "u": "https://en.wikipedia.org/wiki/Peavey_Electronics",
+        "q": "is capable of around 300/350 watts RMS safely into 2 ohms"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hardcore",
+        "note": "Bad Brains' Darryl Jenifer had one. Nick Oliveri's bass tracks for Bloodclot were run through an old one for a vintage crossover hardcore sound.",
+        "sources": [
+          {
+            "t": "Premier Guitar: Todd Youth and Nick Oliveri",
+            "u": "https://www.premierguitar.com/artists/bloodclots-todd-youth-and-nick-oliveri",
+            "q": "all of Oliveri’s bass tracks were reamped through an old Peavey Mark IV to achieve a more authentic vintage crossover hardcore sound."
+          },
+          {
+            "t": "Premier Guitar: Todd Youth and Nick Oliveri",
+            "u": "https://www.premierguitar.com/artists/bloodclots-todd-youth-and-nick-oliveri",
+            "q": "I had the Mark IV because I couldn’t afford an Ampeg at the time"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aluminiumneck",
+    "name": "Aluminium-neck guitar",
+    "aka": "aluminum-neck guitar · Travis Bean · Kramer",
+    "kind": "Guitar",
+    "when": "1970s on",
+    "def": "An electric guitar whose neck is machined from aluminium in place of wood. Travis Bean and Kramer made them in the 1970s.",
+    "sources": [
+      {
+        "t": "Wikipedia: Travis Bean",
+        "u": "https://en.wikipedia.org/wiki/Travis_Bean",
+        "q": "which made high-end electric guitars and basses featuring machined aluminum necks"
+      },
+      {
+        "t": "Wikipedia: Travis Bean",
+        "u": "https://en.wikipedia.org/wiki/Travis_Bean",
+        "q": "The first series of Kramer guitars were redesigned aluminum-necked instruments"
+      }
+    ],
+    "genres": [
+      {
+        "id": "noiserock",
+        "note": "Its angular, clanking character is part of the signature sounds of Steve Albini and of Duane Denison of The Jesus Lizard.",
+        "sources": [
+          {
+            "t": "Guitar.com: Klang Guitars DC review",
+            "u": "https://guitar.com/reviews/electric-guitar/the-big-review-klang-guitars-dc/",
+            "q": "the signature sounds of Steve Albini and Duane Denison, both players who leaned into aluminium’s angular, clanking character"
+          },
+          {
+            "t": "Guitar.com: Klang Guitars DC review",
+            "u": "https://guitar.com/reviews/electric-guitar/the-big-review-klang-guitars-dc/",
+            "q": "In 2026 the aluminium universe most often sounds like noise rock and doom metal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "alttunings",
+    "name": "Alternate tunings",
+    "aka": "open tuning · alternative tuning",
+    "kind": "Technique",
+    "when": "traditional",
+    "def": "Tuning a guitar's open strings to other notes than the standard ones, for deeper or ringing sounds and new chord shapes.",
+    "sources": [
+      {
+        "t": "Wikipedia: Guitar tunings",
+        "u": "https://en.wikipedia.org/wiki/Guitar_tunings",
+        "q": "refers to any open string note arrangement other than standard tuning"
+      },
+      {
+        "t": "Wikipedia: Guitar tunings",
+        "u": "https://en.wikipedia.org/wiki/Guitar_tunings",
+        "q": "These offer different kinds of deep or ringing sounds, chord voicings, and fingerings on the guitar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "noiserock",
+        "note": "Sonic Youth built the style's art-damaged side on them, along with tricks such as playing the guitar with drumsticks.",
+        "sources": [
+          {
+            "t": "Wikipedia: Noise rock",
+            "u": "https://en.wikipedia.org/wiki/Noise_rock",
+            "q": "by including the use of alternate tunings and unconventional prepared guitar techniques, such as playing guitar with drumsticks"
+          }
+        ]
+      },
+      {
+        "id": "indie",
+        "note": "Guitar Player counts them among the tropes of indie rock. Stephen Malkmus of Pavement explored variations of open D and open G on \"Slanted and Enchanted\".",
+        "sources": [
+          {
+            "t": "Guitar Player: Mary Timony",
+            "u": "https://guitarplayer.com/players/mary-timony-untame-the-tiger",
+            "q": "when Timony embraces indie-rock tropes, like a predilection for Fender Jazzmasters and alternate tunings, it’s by choice, not default"
+          },
+          {
+            "t": "Wikipedia: Slanted and Enchanted",
+            "u": "https://en.wikipedia.org/wiki/Slanted_and_Enchanted",
+            "q": "Malkmus began to explore alternate guitar tunings, including different variations of Open D and Open G"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rv3",
+    "name": "Boss RV-3",
+    "aka": "digital reverb/delay",
+    "kind": "Pedal",
+    "when": "1994",
+    "def": "A pedal that gives digital reverb, delay, or both at once. Boss no longer makes it.",
+    "sources": [
+      {
+        "t": "Guitar.com: Boss RV-3",
+        "u": "https://guitar.com/products/boss-rv-3-digital-reverb-delay-pedal/",
+        "q": "delivers studio-quality delay, reverb, or both in a compact unit"
+      },
+      {
+        "t": "ModularGrid: Boss RV-3",
+        "u": "https://modulargrid.net/p/boss-rv-3",
+        "q": "The RV-3 was sold from March 1994 to August 2002"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "postrock",
+        "by": [
+          {
+            "a": "Explosions in the Sky",
+            "t": "Guitar.com: The Genius of Explosions in the Sky",
+            "u": "https://guitar.com/reviews/album/the-genius-of-explosions-in-the-sky-the-earth-is-not-a-cold-dead-place/",
+            "q": "all three guitarists swear by the now-discontinued Boss RV-3, which they stockpile in case of breakages"
+          },
+          {
+            "a": "Mono",
+            "t": "MusicRadar: Rig tour, Taka Goto",
+            "u": "https://www.musicradar.com/news/rig-tour-monos-takaakira-taka-goto",
+            "q": "I use the Boss RV-3 in reverb + delay mode."
+          },
+          {
+            "a": "Tortoise",
+            "t": "Premier Guitar: Tortoise",
+            "u": "https://www.premierguitar.com/artists/tortoises-jeff-parker-and-doug-mccombs-slow-n-steady",
+            "q": "Boss RV-3 Digital Reverb/Delay Crowther Hotcake Distortion"
+          },
+          {
+            "a": "Mogwai",
+            "t": "Mémoire Online: post-rock gear lists, 2009",
+            "u": "https://www.memoireonline.com/12/09/2923/m_Le-post-rock-et-sa-sous-estimation-au-cinema17.html",
+            "q": "BOSS NS-2 Noise Suppressor BOSS RV-3 Digital Reverb/Delay"
+          },
+          {
+            "a": "Isis",
+            "t": "Mémoire Online: post-rock gear lists, 2009",
+            "u": "https://www.memoireonline.com/12/09/2923/m_Le-post-rock-et-sa-sous-estimation-au-cinema17.html",
+            "q": "Not too sure of the chain. Boss TU-2 Boss RV-3"
+          },
+          {
+            "a": "Sigur Rós",
+            "t": "Mémoire Online: post-rock gear lists, 2009",
+            "u": "https://www.memoireonline.com/12/09/2923/m_Le-post-rock-et-sa-sous-estimation-au-cinema17.html",
+            "q": "boss dd-20 digital delay boss rs-1000 boss rv-3 pedal"
+          }
+        ],
+        "elsewhere": 2
+      }
+    ]
+  },
+  {
+    "id": "dl4",
+    "name": "Line 6 DL4",
+    "aka": "Delay Modeler · delay · looper",
+    "kind": "Pedal",
+    "when": "1999",
+    "def": "A digital delay pedal that imitates 16 older delay units, tape echoes among them. It can also loop a phrase.",
+    "sources": [
+      {
+        "t": "Wikipedia: Line 6 DL4",
+        "u": "https://en.wikipedia.org/wiki/Line_6_DL4",
+        "q": "introduced in 1999, is a digital delay pedal"
+      },
+      {
+        "t": "Wikipedia: Line 6 DL4",
+        "u": "https://en.wikipedia.org/wiki/Line_6_DL4",
+        "q": "features models of 16 vintage delay effects"
+      },
+      {
+        "t": "Premier Guitar: Red Hot Chili Peppers",
+        "u": "https://www.premierguitar.com/rig-rundown-red-hot-chili-peppers-josh-klinghoffer",
+        "q": "used as a looper and phrase sampler between songs"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "postrock",
+        "by": [
+          {
+            "a": "Explosions in the Sky",
+            "t": "Guitar.com: The Genius of Explosions in the Sky",
+            "u": "https://guitar.com/reviews/album/the-genius-of-explosions-in-the-sky-the-earth-is-not-a-cold-dead-place/",
+            "q": "The venerable Line 6 DL4 and the unheralded Ibanez DE7 are their delay pedals of choice."
+          },
+          {
+            "a": "Pelican",
+            "t": "Guitar World: Laurent Lebec",
+            "u": "https://www.guitarworld.com/uncategorized/pelicans-laurent-lebec-guitar-world-interview",
+            "q": "Boss RV-5 Digital Reverb and a Line 6 DL-4 Delay Modeler"
+          },
+          {
+            "a": "Godspeed You! Black Emperor",
+            "t": "Mémoire Online: post-rock gear lists, 2009",
+            "u": "https://www.memoireonline.com/12/09/2923/m_Le-post-rock-et-sa-sous-estimation-au-cinema17.html",
+            "q": "Mutron Phaser II * Line 6 DL4 Delay Modeler"
+          },
+          {
+            "a": "Isis",
+            "t": "Mémoire Online: post-rock gear lists, 2009",
+            "u": "https://www.memoireonline.com/12/09/2923/m_Le-post-rock-et-sa-sous-estimation-au-cinema17.html",
+            "q": "Boss PH-3 Boss DD-6 Line 6 DL-4"
+          },
+          {
+            "a": "Caspian",
+            "t": "Premier Guitar: Caspian",
+            "u": "https://www.premierguitar.com/artists/caspians-philip-jamieson-and-calvin-joss-sonic-sculptors",
+            "q": "Strymon El Capistan dTape Echo Line 6 DL4 delay modeler"
+          }
+        ],
+        "elsewhere": 2
+      }
+    ]
+  },
+  {
+    "id": "sampler",
+    "name": "Sampler",
+    "aka": "digital sampler · sampling",
+    "kind": "Sampler",
+    "when": "1970s on",
+    "def": "An electronic instrument that records pieces of sound and plays them back. This entry covers samplers in general; some models have their own.",
+    "sources": [
+      {
+        "t": "Wikipedia: Sampler (musical instrument)",
+        "u": "https://en.wikipedia.org/wiki/Sampler_(musical_instrument)",
+        "q": "is an electronic musical instrument that records and plays back samples"
+      },
+      {
+        "t": "Wikipedia: Sampler (musical instrument)",
+        "u": "https://en.wikipedia.org/wiki/Sampler_(musical_instrument)",
+        "q": "The first commercially available sampling synthesizer was the Computer Music Melodian by Harry Mendell (1976)"
+      }
+    ],
+    "genres": [
+      {
+        "id": "postrock",
+        "note": "Samplers came within reach in the late 1980s. Post-rock bands used sampling to restructure their pieces, on the model of electronic music.",
+        "sources": [
+          {
+            "t": "Wikipedia: Post-rock",
+            "u": "https://en.wikipedia.org/wiki/Post-rock",
+            "q": "With the increasing accessibility of samplers in the late 1980s, bands drew inspiration from contemporary electronica and experimental electronic music to restructure their compositions with sampling."
+          }
+        ]
+      },
+      {
+        "id": "industrial",
+        "note": "The genre grew with new technology, first synthesizers and then samplers. Skinny Puppy made innovative use of sampling.",
+        "sources": [
+          {
+            "t": "MusicRadar: The beginner's guide to industrial",
+            "u": "https://www.musicradar.com/news/the-beginners-guide-to-industrial",
+            "q": "directly linked with the emergence of new technology – most obviously synths and then samplers, but also tape technology and effects"
+          },
+          {
+            "t": "Wikipedia: Skinny Puppy",
+            "u": "https://en.wikipedia.org/wiki/Skinny_Puppy",
+            "q": "fusing elements of industrial, funk, noise, new wave, electro, and rock music and making innovative use of sampling"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ebow",
+    "name": "EBow",
+    "aka": "E-Bow · electronic bow",
+    "kind": "Effect",
+    "when": "1976",
+    "def": "A hand-held device that keeps a guitar string vibrating with a magnetic field, without touching it, so a note can last as long as the player likes.",
+    "sources": [
+      {
+        "t": "Wikipedia: EBow",
+        "u": "https://en.wikipedia.org/wiki/EBow",
+        "q": "It was invented by the American guitarist Greg Heet in 1969 and introduced in 1976"
+      },
+      {
+        "t": "Wikipedia: EBow",
+        "u": "https://en.wikipedia.org/wiki/EBow",
+        "q": "magnetic feedback circuit to vibrate strings without touching them"
+      }
+    ],
+    "genres": [
+      {
+        "id": "postrock",
+        "note": "One of the ways its guitarists shape timbre. Georg Hólm of Sigur Rós uses one on his bass.",
+        "sources": [
+          {
+            "t": "Wikipedia: Post-rock",
+            "u": "https://en.wikipedia.org/wiki/Post-rock",
+            "q": "Artists manipulate timbre through alternate tunings, effects like delay and distortion, EBows, and looping"
+          },
+          {
+            "t": "Mixdown: the story of the EBow",
+            "u": "https://mixdownmag.com.au/features/the-story-of-the-ebow-in-7-tracks/",
+            "q": "the band's Georg Hólm uses an EBow on his bass guitar"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scrapmetal",
+    "name": "Scrap metal percussion",
+    "aka": "metal percussion · found objects",
+    "kind": "Technique",
+    "when": "1980s on",
+    "def": "Striking metal objects that were never meant as instruments, from scrapyard finds to building tools, in place of drums or beside them.",
+    "sources": [
+      {
+        "t": "Wikipedia: Found object (music)",
+        "u": "https://en.wikipedia.org/wiki/Found_object_(music)",
+        "q": "especially metallic sounds that are the result of hitting or belabouring solid metal objects and surfaces"
+      },
+      {
+        "t": "Wikipedia: Einstürzende Neubauten",
+        "u": "https://en.wikipedia.org/wiki/Einst%C3%BCrzende_Neubauten",
+        "q": "custom-built instruments, predominantly made out of scrap metal and building tools"
+      }
+    ],
+    "genres": [
+      {
+        "id": "industrial",
+        "note": "Einstürzende Neubauten mixed metal percussion with guitars. Test Dept, SPK and others made an industrial \"metal music\" from metal crashing against metal.",
+        "sources": [
+          {
+            "t": "Wikipedia: Industrial music",
+            "u": "https://en.wikipedia.org/wiki/Industrial_music",
+            "q": "In Germany, Einstürzende Neubauten mixed metal percussion, guitars, and unconventional instruments"
+          },
+          {
+            "t": "Wikipedia: Industrial music",
+            "u": "https://en.wikipedia.org/wiki/Industrial_music",
+            "q": "Other groups who practiced a form of industrial \"metal music\" (that is, produced by the sounds of metal crashing against metal) include Test Dept"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emax",
+    "name": "E-mu Emax",
+    "aka": "Emax II",
+    "kind": "Sampler",
+    "when": "1986",
+    "def": "A line of samplers sold as a cheaper version of the Emulator II. The Emax II replaced it in 1989.",
+    "sources": [
+      {
+        "t": "Wikipedia: E-mu Emax",
+        "u": "https://en.wikipedia.org/wiki/E-mu_Emax",
+        "q": "was released in 1986, as a low cost version of the Emulator II"
+      },
+      {
+        "t": "Wikipedia: E-mu Emax",
+        "u": "https://en.wikipedia.org/wiki/E-mu_Emax",
+        "q": "The Emax was replaced in Fall 1989 by the Emax II and Emax II Turbo"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "industrial",
+        "by": [
+          {
+            "a": "Cabaret Voltaire",
+            "t": "Music Technology, Jun 1992 (mu:zines): Cabaret Voltaire",
+            "u": "https://www.muzines.co.uk/articles/non-stop-electronic-cabaret/2321",
+            "q": "We keep the Emax just for vocals, really."
+          },
+          {
+            "a": "Nine Inch Nails",
+            "t": "Synth History: Trent Reznor",
+            "u": "https://synthhistory.com/post/interview-with-trent-reznor",
+            "q": "Anyway, I got an Emax and that was Pretty Hate Machine."
+          },
+          {
+            "a": "Die Krupps",
+            "t": "Sound on Sound, Nov 1992 (mu:zines): Die Krupps",
+            "u": "https://www.muzines.co.uk/articles/metallurgy/9544",
+            "q": "Sampling facilities are present in the form of the keyboard version of Emu's Emax II"
+          },
+          {
+            "a": "Meat Beat Manifesto",
+            "t": "Music Technology, May 1993 (mu:zines): Meat Beat Manifesto",
+            "u": "https://www.muzines.co.uk/articles/message-in-a-sample/5510",
+            "q": "We bought the first 12-bit Emax, and you can go down so low on it, the quality is like a photocopy."
+          },
+          {
+            "a": "Front Line Assembly",
+            "t": "Sound on Sound: Bill Leeb",
+            "u": "https://www.soundonsound.com/people/bill-leeb-front-line-assembly",
+            "q": "the Emax creates a weird, processed sound which almost sounds robotic"
+          },
+          {
+            "a": "In the Nursery",
+            "t": "Sound on Sound: In the Nursery",
+            "u": "https://www.soundonsound.com/people/nursery-playing-live-europe",
+            "q": "the other feeds the Akai S3000 and Emax keyboard sampler"
+          },
+          {
+            "a": "Skinny Puppy",
+            "t": "Skinny Puppy interview (fan archive)",
+            "u": "https://skinnypuppy.eu/wywiady_txt/mondo_an.php",
+            "q": "an Emu Systems Emax keyboard,"
+          },
+          {
+            "a": "KMFDM",
+            "t": "MusicRadar: The beginner's guide to industrial",
+            "u": "https://www.musicradar.com/news/the-beginners-guide-to-industrial",
+            "q": "something like the Emax - used extensively by Trent Reznor and KMFDM - is more affordable"
+          }
+        ],
+        "elsewhere": 7
+      }
+    ]
+  },
+  {
+    "id": "harmonizer",
+    "name": "Eventide Harmonizer",
+    "aka": "H910 · H949 · H3000 · pitch shifter",
+    "kind": "Studio gear",
+    "when": "1975",
+    "def": "A studio unit that shifts the pitch of a sound as it is played, with delay and feedback. The H3000 of the late 1980s followed the first model, the H910.",
+    "sources": [
+      {
+        "t": "Wikipedia: Eventide, Inc",
+        "u": "https://en.wikipedia.org/wiki/Eventide,_Inc",
+        "q": "was released in 1975, offering pitch shifting"
+      },
+      {
+        "t": "Wikipedia: Eventide, Inc",
+        "u": "https://en.wikipedia.org/wiki/Eventide,_Inc",
+        "q": "the H3000 UltraHarmonizer released in the late 1980s"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "industrial",
+        "by": [
+          {
+            "a": "Chris & Cosey",
+            "t": "Electronic Soundmaker, Jun 1984 (mu:zines): Chris & Cosey",
+            "u": "https://www.muzines.co.uk/articles/record-talkback/3342",
+            "q": "plus an Eventide Harmoniser, Korg and Boss digital delay units"
+          },
+          {
+            "a": "Cabaret Voltaire",
+            "t": "International Musician, Apr 1986 (mu:zines): Cabaret Voltaire",
+            "u": "https://www.muzines.co.uk/articles/pa-column/5158",
+            "q": "an Eventide H910 Harmonizer is sometimes used on vocals with a severe downward pitch change of 0.86"
+          },
+          {
+            "a": "Ministry",
+            "t": "Sound on Sound, Feb 1993 (mu:zines): Ministry",
+            "u": "https://www.muzines.co.uk/articles/ministry-of-sound-ideas/10503",
+            "q": "Vocals are treated with an Eventide 3000 Harmonizer"
+          },
+          {
+            "a": "Nitzer Ebb",
+            "t": "Sound on Sound, Jul 1992 (mu:zines): Nitzer Ebb",
+            "u": "https://www.muzines.co.uk/articles/road-warriors/9448",
+            "q": "The guitar parts were put through either a rack-mounted Zoom 9030 or an Eventide H3000 Harmonizer"
+          },
+          {
+            "a": "Nine Inch Nails",
+            "t": "Wikipedia: The Downward Spiral",
+            "u": "https://en.wikipedia.org/wiki/The_Downward_Spiral",
+            "q": "Sequential Circuits Prophet VS keyboard, Eventide H3000 Harmonizer, Pro Tools"
+          },
+          {
+            "a": "Skinny Puppy",
+            "t": "Chaos Control, 1995: cEvin Key of Skinny Puppy",
+            "u": "https://www.chaoscontrol.com/cevin-key-download-1995/",
+            "q": "simmons v esq mks80 ams delay h3500 pcm41 piano guitar"
+          }
+        ],
+        "elsewhere": 8
       }
     ]
   }

@@ -97,7 +97,7 @@ npm run build        # validate + typecheck + production build into dist/
 `src/data/types.ts`), `when` (free text), `def`, `sources`, and `genres`, a list of `{id, note, sources}`. List a genre only
 where a page says the gear shaped its sound, not that someone once used it. Never put gear in `data/edges.json`: link count
 sets a genre's disc size, name rank and seat, so it would move the map. `node scripts/check-sources.mjs tr808` checks one.
-Famous gear is missing where its pages only list users: the SM57, the U47, the SG. Add it when a page ties it to a genre's sound.
+Famous gear is missing where its pages only list users: the SM57, the U47. Add it when a page ties it to a genre's sound.
 
 **Often used gear** (`used` on a gear record) is the second list, for gear that many of a genre's artists play but no page says
 shaped its sound. It is a count: `{id, elsewhere, by}`, where `by` names each artist with a source and either the passage (`q`)
