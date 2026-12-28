@@ -965,32 +965,6 @@
           }
         ]
       }
-    ],
-    "used": [
-      {
-        "id": "postpunk",
-        "by": [
-          {
-            "a": "The Chameleons",
-            "t": "Guitar World: Mark Burgess of The Chameleons",
-            "u": "https://www.guitarworld.com/artists/bands/the-chameleons-mark-burgess-where-are-you",
-            "q": "Once Dave [Fielding] got his Roland Space Echo, it changed the vibe of what we were doing"
-          },
-          {
-            "a": "Public Image Ltd",
-            "t": "E&MM, May 1982 (mu:zines): Fact File",
-            "u": "https://www.muzines.co.uk/articles/fact-file/4289",
-            "q": "Roland Rack including Space Echo, Phaser"
-          },
-          {
-            "a": "Simple Minds",
-            "t": "Guitar World: Charlie Burchill interview",
-            "u": "https://www.guitarworld.com/artists/guitarists/simple-minds-once-upon-a-time",
-            "q": "I had three 555 Space Echoes and a CE-1 chorus pedal"
-          }
-        ],
-        "elsewhere": 2
-      }
     ]
   },
   {
@@ -3076,7 +3050,7 @@
             "q": "I also bought an H/H combo with built-in flanger"
           }
         ],
-        "elsewhere": 2
+        "elsewhere": 3
       }
     ]
   },
@@ -5367,10 +5341,10 @@
             "q": "We started with a Dr Rhythm drum machine, we got one as soon as they came out"
           },
           {
-            "a": "Public Image Ltd",
-            "t": "E&MM, May 1982 (mu:zines): Fact File",
-            "u": "https://www.muzines.co.uk/articles/fact-file/4289",
-            "q": "Roland CR68; Boss DR55; \"probably getting a Roland TR606\""
+            "a": "Siouxsie and the Banshees",
+            "t": "Making Music, May 1986 (mu:zines): Siouxsie and the Banshees",
+            "u": "https://www.muzines.co.uk/articles/banshee-banter/4833",
+            "q": "We used a Dr Rhythm, on 'Red Light'"
           },
           {
             "a": "The Sisters of Mercy",

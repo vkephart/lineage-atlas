@@ -188,9 +188,9 @@
       "Pere Ubu"
     ],
     "elsewhere": {
-      "of": 61,
+      "of": 59,
       "what": "other acts in 1980s magazines",
-      "how": "Guitar acts interviewed about their gear in British music magazines of 1982 to 1987 (mu:zines archive), each match read. Acts that Wikipedia also lists as post-punk are left out. The post-punk side also draws on later interviews, which favours it a little.",
+      "how": "Guitar acts interviewed about their gear in British music magazines of 1982 to 1987 (mu:zines archive), each match read. Acts that Wikipedia also lists as post-punk, on their own pages or in its list of post-punk bands, are left out. The post-punk side also draws on later interviews, which favours it a little.",
       "artists": [
         "Adrian Belew",
         "Andy Summers",
@@ -207,7 +207,6 @@
         "Gary Moore",
         "Girlschool",
         "Green on Red",
-        "Hüsker Dü",
         "Iron Maiden",
         "It Bites",
         "Joan Jett",
@@ -251,13 +250,13 @@
         "The Triffids",
         "The Woodentops",
         "Tom Petty",
-        "Van Halen",
-        "Violent Femmes"
+        "Van Halen"
       ],
       "leftOut": [
         "Aztec Camera",
         "Big Audio Dynamite",
         "Fashion",
+        "Hüsker Dü",
         "Midge Ure",
         "R.E.M.",
         "Sigue Sigue Sputnik",
@@ -267,6 +266,7 @@
         "The Icicle Works",
         "The Scientists",
         "The Stranglers",
+        "Violent Femmes",
         "XTC"
       ]
     }

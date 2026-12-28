@@ -109,9 +109,10 @@ To survey a genre: gather interviews and rig pages for its artists (Guitar.com, 
 Attack, MusicTech), drop artists with fewer than two pieces named, and compare with artists of the same years where you can
 (1990s shoegaze against today's rigs made every rack unit look special). A script may find candidates but not entries: in the
 December 2026 pilot about a quarter of its matches were wrong (sidebar links, someone else's guitar), so read every one. New Post-Punk's comparison
-side was counted by script and not read; shoegaze's was. Check the comparison group for acts of the genre itself (13 of the 74 first gathered
+side was counted by script and not read; shoegaze's was. Check the comparison group for acts of the genre itself (15 of the 74 first gathered
 for post-punk were) and leave them out. For the 1980s, mu:zines (muzines.co.uk) has players describing their gear at the time: its terms allow short
-credited quotes but not crawling it. For bands still playing, count the gear of the period, not today's pedalboard.
+credited quotes but not crawling it. One magazine page can cover several players, so check whose section a passage is in (`check-sources`
+cannot), and search for model numbers too: "555" is a Roland tape echo. For bands still playing, count the gear of the period, not today's pedalboard.
 Equipboard refuses automated visits; do not work around that.
 
 For a batch of several genres, write one additions JSON (see the header comment in
