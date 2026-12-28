@@ -52,7 +52,19 @@
       }
     ],
     "tempo": "180–300 BPM",
-    "tempoNote": "Very wide — ballads sit far below the famous up-tempo burners."
+    "tempoNote": "Very wide — ballads sit far below the famous up-tempo burners.",
+    "sources": [
+      {
+        "t": "Wikipedia: Bebop",
+        "u": "https://en.wikipedia.org/wiki/Bebop",
+        "q": "It is characterized by a fast tempo, complex chord progressions—with rapid chord changes, changes of key, angular melodies and substitute chords, along with virtuosic improvisation based on a combination of harmonic structure, scales, and occasional references to the melody."
+      },
+      {
+        "t": "Wikipedia: Bebop",
+        "u": "https://en.wikipedia.org/wiki/Bebop",
+        "q": "On November 26, 1945, Parker recorded first session as a leader for Savoy, with Miles Davis and Gillespie on trumpet, Hakim/Thornton and Gillespie on piano, Curley Russell on bass and Max Roach on drums"
+      }
+    ]
   },
   {
     "id": "cool",
@@ -102,7 +114,19 @@
         "a": "Gerry Mulligan"
       }
     ],
-    "tempo": "100–160 BPM"
+    "tempo": "100–160 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Cool jazz",
+        "u": "https://en.wikipedia.org/wiki/Cool_jazz",
+        "q": "It is characterized by relaxed tempos and a lighter tone than that used in the fast and complex bebop style."
+      },
+      {
+        "t": "Wikipedia: Birth of the Cool",
+        "u": "https://en.wikipedia.org/wiki/Birth_of_the_Cool",
+        "q": "It compiles twelve tracks recorded by Davis's nonet for the label over the course of three sessions during 1949 and 1950."
+      }
+    ]
   },
   {
     "id": "modal",
@@ -219,6 +243,18 @@
         "t": "Enter Evening",
         "a": "Cecil Taylor"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Free jazz",
+        "u": "https://en.wikipedia.org/wiki/Free_jazz",
+        "q": "Free jazz (also known as free form jazz) is a style of avant-garde jazz or an experimental approach to jazz improvisation that developed in the late 1950s and early 1960s, when musicians attempted to change or break down jazz conventions, such as regular tempos, tones, and chord changes."
+      },
+      {
+        "t": "Wikipedia: Free jazz",
+        "u": "https://en.wikipedia.org/wiki/Free_jazz",
+        "q": "Albums released during Coleman's tenure on the label, such as The Shape of Jazz to Come (1959) and Change of the Century (1960), marked a radical step beyond his more conventional early work."
+      }
     ]
   },
   {
@@ -274,7 +310,19 @@
       }
     ],
     "tempo": "60–140 BPM",
-    "tempoNote": "Highly variable — devotional vamps range from meditative to ecstatic."
+    "tempoNote": "Highly variable — devotional vamps range from meditative to ecstatic.",
+    "sources": [
+      {
+        "t": "Wikipedia: Spiritual jazz",
+        "u": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+        "q": "Spiritual jazz does not follow a strictly defined musical style but generally features elements of free jazz, avant-garde jazz and modal jazz with influences from Asian and African music."
+      },
+      {
+        "t": "Wikipedia: Spiritual jazz",
+        "u": "https://en.wikipedia.org/wiki/Spiritual_jazz",
+        "q": "John Coltrane's 1965 album A Love Supreme is generally considered the genesis of spiritual jazz though Coltrane can be heard developing the sound on the song \"Spiritual\" recorded four years earlier."
+      }
+    ]
   },
   {
     "id": "jazzfunk",
@@ -462,6 +510,23 @@
       {
         "t": "Yellow Fields",
         "a": "Eberhard Weber"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Eberhard Weber",
+        "u": "https://en.wikipedia.org/wiki/Eberhard_Weber",
+        "q": "Weber's compositions blend chamber jazz, European classical music, minimalism and ambient music, and are regarded as characteristic examples of the ECM Records sound."
+      },
+      {
+        "t": "Wikipedia: The Köln Concert",
+        "u": "https://en.wikipedia.org/wiki/The_Köln_Concert",
+        "q": "The Köln Concert is a live solo double album by pianist Keith Jarrett recorded at the Opera House in Köln (Cologne), West Germany, on 24 January 1975 and released on ECM Records later that year."
+      },
+      {
+        "t": "Wikipedia: ECM Records",
+        "u": "https://en.wikipedia.org/wiki/ECM_Records",
+        "q": "ECM's motto is \"the most beautiful sound next to silence\", taken from a 1971 review of ECM releases in Coda, a Canadian jazz magazine."
       }
     ]
   },
@@ -791,6 +856,18 @@
         "t": "Black Star",
         "a": "Lustmord"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Dark ambient",
+        "u": "https://en.wikipedia.org/wiki/Dark_ambient",
+        "q": "It is characterized by ominous, dark drones, discordant overtones and a gloomy, monumental or catacomb-inspired atmosphere."
+      },
+      {
+        "t": "Wikipedia: Dark ambient",
+        "u": "https://en.wikipedia.org/wiki/Dark_ambient",
+        "q": "Dark ambient (originally known as ambient industrial) is a subgenre of ambient and post-industrial music, that originally emerged in the mid-1980s."
+      }
     ]
   },
   {
@@ -836,7 +913,19 @@
         "a": "James Scott"
       }
     ],
-    "tempo": "90–120 BPM"
+    "tempo": "90–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Ragtime",
+        "u": "https://en.wikipedia.org/wiki/Ragtime",
+        "q": "Ragtime, also spelled rag-time or rag time, is a musical style noted for its syncopated or \"ragged\" rhythm."
+      },
+      {
+        "t": "Wikipedia: Ragtime",
+        "u": "https://en.wikipedia.org/wiki/Ragtime",
+        "q": "The emergence of mature ragtime is usually dated to 1897, the year in which several important early rags were published."
+      }
+    ]
   },
   {
     "id": "modernclassical",
@@ -958,7 +1047,24 @@
       }
     ],
     "tempo": "140–200 BPM",
-    "tempoNote": "Wide range — slow drags to hot stomps."
+    "tempoNote": "Wide range — slow drags to hot stomps.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dixieland",
+        "u": "https://en.wikipedia.org/wiki/Dixieland",
+        "q": "The definitive Dixieland sound is created when one instrument (usually the trumpet) plays the melody or a recognizable paraphrase or variation on it, and the other instruments of the \"front line\" improvise around that melody."
+      },
+      {
+        "t": "Wikipedia: Original Dixieland Jass Band",
+        "u": "https://en.wikipedia.org/wiki/Original_Dixieland_Jass_Band",
+        "q": "The Original Dixieland Jass Band, later Original Dixieland Jazz Band (ODJB), was a Dixieland jazz band that made many of the earliest jazz recordings in 1917."
+      },
+      {
+        "t": "Wikipedia: Dixieland",
+        "u": "https://en.wikipedia.org/wiki/Dixieland",
+        "q": "Dixieland jazz, also referred to as traditional jazz, hot jazz, or simply Dixieland, is a style of jazz based on the music that developed in New Orleans at the start of the 20th century."
+      }
+    ]
   },
   {
     "id": "stride",
@@ -1004,7 +1110,24 @@
       }
     ],
     "tempo": "140–250 BPM",
-    "tempoNote": "Wide range — show-piece tempos vary with the player."
+    "tempoNote": "Wide range — show-piece tempos vary with the player.",
+    "sources": [
+      {
+        "t": "Wikipedia: Stride (music)",
+        "u": "https://en.wikipedia.org/wiki/Stride_(music)",
+        "q": "The left hand characteristically plays a four-beat pulse with a single bass note (or an octave, major seventh, minor seventh or major tenth interval) on the first and third beats, and a chord on the second and fourth beats."
+      },
+      {
+        "t": "Wikipedia: Stride (music)",
+        "u": "https://en.wikipedia.org/wiki/Stride_(music)",
+        "q": "James P. Johnson (1894–1955), known as the \"Father of Stride\", created this style of jazz piano along with fellow pianists Willie \"The Lion\" Smith (1893–1973), Thomas \"Fats\" Waller (1904–1943) and Luckey Roberts (1887–1968)."
+      },
+      {
+        "t": "Wikipedia: Carolina Shout",
+        "u": "https://en.wikipedia.org/wiki/Carolina_Shout",
+        "q": "\"Carolina Shout\", composed around 1918, is a technically challenging piano writing that became a test-piece for contemporary pianists: Duke Ellington and Fats Waller learned it note for note from the QRS Records piano roll Johnson recorded earlier than the phonograph"
+      }
+    ]
   },
   {
     "id": "swing",
@@ -1247,6 +1370,23 @@
         "t": "Hymn to the Muse",
         "a": "Mesomedes of Crete"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Music of ancient Greece",
+        "u": "https://en.wikipedia.org/wiki/Music_of_ancient_Greece",
+        "q": "we can say with some caution that the ancient Greeks, at least before Plato, heard primarily monophonic music; that is, music built on single melodies based on a system of modes/scales"
+      },
+      {
+        "t": "Wikipedia: Music of ancient Greece",
+        "u": "https://en.wikipedia.org/wiki/Music_of_ancient_Greece",
+        "q": "It may be that the actual sounds of the music heard at rituals, games, dramas, etc. underwent a change after the traumatic fall of Athens in 404 BC at the end of the first Peloponnesian War."
+      },
+      {
+        "t": "Wikipedia: Music of ancient Greece",
+        "u": "https://en.wikipedia.org/wiki/Music_of_ancient_Greece",
+        "q": "The names for the various modes derived from the names of Greek tribes and peoples, the temperament and emotions of which were said to be characterized by the unique sound of each mode."
+      }
     ]
   },
   {
@@ -1306,6 +1446,18 @@
         "t": "Veni Creator Spiritus",
         "a": "Anonymous (Gregorian)"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Plainsong",
+        "u": "https://en.wikipedia.org/wiki/Plainsong",
+        "q": "The monophonic chants of plainsong have a non-metric rhythm, which is generally considered freer than the metered rhythms of later Western music."
+      },
+      {
+        "t": "Wikipedia: Plainsong",
+        "u": "https://en.wikipedia.org/wiki/Plainsong",
+        "q": "Plainsong was the exclusive form of the Western Christian church music until the ninth century and the introduction of polyphony."
+      }
     ]
   },
   {
@@ -1359,6 +1511,18 @@
       {
         "t": "Ave Maria … Virgo Serena",
         "a": "Josquin des Prez"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Renaissance music",
+        "u": "https://en.wikipedia.org/wiki/Renaissance_music",
+        "q": "These interweaving melodic lines, a style called polyphony, is one of the defining features of Renaissance music."
+      },
+      {
+        "t": "Wikipedia: Renaissance music",
+        "u": "https://en.wikipedia.org/wiki/Renaissance_music",
+        "q": "the fluid style which culminated in the second half of the sixteenth century in the work of composers such as Giovanni Pierluigi da Palestrina, Orlande de Lassus, Thomas Tallis, William Byrd"
       }
     ]
   },
@@ -1554,6 +1718,18 @@
         "t": "Man with a Harmonica",
         "a": "Ennio Morricone"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Film score",
+        "u": "https://en.wikipedia.org/wiki/Film_score",
+        "q": "A film score is original music specifically written to accompany a film or a television program."
+      },
+      {
+        "t": "Wikipedia: Film score",
+        "u": "https://en.wikipedia.org/wiki/Film_score",
+        "q": "A landmark event in music synchronization with the action in film was achieved in the score composed by Max Steiner for David O. Selznick's 1933 King Kong."
+      }
     ]
   },
   {
@@ -1672,7 +1848,19 @@
       }
     ],
     "tempo": "90–140 BPM",
-    "tempoNote": "Variable — broken-beat club cuts beside meditative modal vamps."
+    "tempoNote": "Variable — broken-beat club cuts beside meditative modal vamps.",
+    "sources": [
+      {
+        "t": "Rolling Stone: Jazz’s New British Invasion",
+        "u": "https://www.rollingstone.com/music/music-features/jazzs-new-british-invasion-202852/",
+        "q": "London’s sound is less a riff on classic African-American jazz than a polyglot party music of the city’s minorities – with calypso and dub, grime and Afrobeat as much its building blocks as Coltrane’s “Giant Steps.”"
+      },
+      {
+        "t": "Barbican: The British Jazz Explosion",
+        "u": "https://sites.barbican.org.uk/britishjazz/",
+        "q": "If you had to pinpoint the moment it became clear that something dramatically new was afoot in British jazz music, it would be hard not to pick the release of Binker and Moses’ Dem Ones in May 2015."
+      }
+    ]
   },
   {
     "id": "jazzrock",
@@ -1725,7 +1913,19 @@
       }
     ],
     "tempo": "100–150 BPM",
-    "tempoNote": "Variable — horn-chart pop to odd-meter workouts."
+    "tempoNote": "Variable — horn-chart pop to odd-meter workouts.",
+    "sources": [
+      {
+        "t": "Wikipedia: Blood, Sweat & Tears",
+        "u": "https://en.wikipedia.org/wiki/Blood,_Sweat_&_Tears",
+        "q": "Blood, Sweat & Tears (also known as \"BS&T\") is an American jazz rock music group founded in New York City in 1967, noted for combining a brass section with rock band instrumentation."
+      },
+      {
+        "t": "Wikipedia: Blood, Sweat & Tears",
+        "u": "https://en.wikipedia.org/wiki/Blood,_Sweat_&_Tears",
+        "q": "At Columbia, the group connected with producer John Simon and quickly released the album Child Is Father to the Man in February 1968."
+      }
+    ]
   },
   {
     "id": "experimental",
@@ -1860,6 +2060,18 @@
         "a": "Ryoji Ikeda",
         "why": "Sine tones and clicks at the edge of hearing, from '+/-' (1996)."
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Glitch (music)",
+        "u": "https://en.wikipedia.org/wiki/Glitch_(music)",
+        "q": "The genre takes its sounds from malfunctions in recording equipment and digital electronics, and its practitioners work from a philosophical position that treats errors and failures as compositional material rather than problems to be corrected."
+      },
+      {
+        "t": "Wikipedia: Glitch (music)",
+        "u": "https://en.wikipedia.org/wiki/Glitch_(music)",
+        "q": "The following year, Oval's Systemisch (1994) became one of the genre's first landmark records, using sound taken from deliberately damaged CDs to combine an experimental glitch aesthetic with a more accessible sensibility."
+      }
     ]
   },
   {
@@ -1922,6 +2134,18 @@
         "t": "Frontier Psychiatrist",
         "a": "The Avalanches",
         "why": "A Wayne and Shuster comedy routine, film dialogue and orchestral stabs cut into a pop single (2000)."
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Plunderphonics",
+        "u": "https://en.wikipedia.org/wiki/Plunderphonics",
+        "q": "Plunderphonics is a music genre in which tracks are constructed by sampling recognizable musical works."
+      },
+      {
+        "t": "Wikipedia: Plunderphonics",
+        "u": "https://en.wikipedia.org/wiki/Plunderphonics",
+        "q": "In 1988 he distributed copies of the Plunderphonics EP to the press and to radio stations."
       }
     ]
   }

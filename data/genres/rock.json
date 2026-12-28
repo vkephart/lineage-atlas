@@ -205,6 +205,23 @@
         "t": "Zombie Dance",
         "a": "The Cramps"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Psychobilly",
+        "u": "https://en.wikipedia.org/wiki/Psychobilly",
+        "q": "takes the traditional countrified rock style known as rockabilly, ramp[ing] up its speed to a sweaty pace, and combin[ing] it with punk rock and imagery lifted from horror films and late-night sci-fi schlock,... [creating a] gritty honky tonk punk rock."
+      },
+      {
+        "t": "Wikipedia: Psychobilly",
+        "u": "https://en.wikipedia.org/wiki/Psychobilly",
+        "q": "About.com calls The Meteors \"the first true psychobilly band\", noting their blend of the \"themes of horror, punk and rockabilly\"."
+      },
+      {
+        "t": "Wikipedia: Psychobilly",
+        "u": "https://en.wikipedia.org/wiki/Psychobilly",
+        "q": "The music gained popularity in Europe in the early 1980s, with the UK band The Meteors, but remained underground in the United States until the late 1990s."
+      }
     ]
   },
   {
@@ -476,7 +493,19 @@
         "a": "Todd Rundgren"
       }
     ],
-    "tempo": "120–160 BPM"
+    "tempo": "120–160 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Power pop",
+        "u": "https://en.wikipedia.org/wiki/Power_pop",
+        "q": "It typically incorporates melodic hooks, vocal harmonies, an energetic performance, and cheerful-sounding music underpinned by a sense of yearning, longing, despair, or self-empowerment."
+      },
+      {
+        "t": "Wikipedia: Power pop",
+        "u": "https://en.wikipedia.org/wiki/Power_pop",
+        "q": "According to Magnet's Andrew Earles, 1972 was \"year zero\" for power pop."
+      }
+    ]
   },
   {
     "id": "skinnytie",
@@ -542,7 +571,19 @@
         "a": "The Romantics"
       }
     ],
-    "tempo": "140–175 BPM"
+    "tempo": "140–175 BPM",
+    "sources": [
+      {
+        "t": "Rock and Roll Globe: The Records at 40",
+        "u": "https://rockandrollglobe.com/new-wave/the-records-at-40/",
+        "q": "Kicked off by the mid-70s big three of Big Star, the Raspberries and Cheap Trick, power pop was a peppy arm of the New Wave, taking punk not necessarily as revolution, but as another topping on the ice cream sundae of youth"
+      },
+      {
+        "t": "Rock and Roll Globe: The Records at 40",
+        "u": "https://rockandrollglobe.com/new-wave/the-records-at-40/",
+        "q": "teenage, four-lane highway, top-down, summer fun attitude that is (was?) distinctly American, and gear-shifted perfectly into the brief “skinny tie” power pop trend of 1978-82."
+      }
+    ]
   },
   {
     "id": "powerpoprevival",
@@ -603,7 +644,24 @@
         "a": "Weezer"
       }
     ],
-    "tempo": "100–150 BPM"
+    "tempo": "100–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Power pop",
+        "u": "https://en.wikipedia.org/wiki/Power_pop",
+        "q": "In 1991, the Los Angeles Times's Chris Willman identified Jellyfish, the Posies, and Redd Kross as the leaders of a \"new wave of rambunctious Power Pop bands"
+      },
+      {
+        "t": "Wikipedia: Bandwagonesque",
+        "u": "https://en.wikipedia.org/wiki/Bandwagonesque",
+        "q": "The liner notes to the 2009 Big Star box set Keep an Eye on the Sky said that Bandwagonesque was \"an album so in thrall to Chilton, Bell, and company that some critics had taken to calling it 'Big Star's 4th.'\""
+      },
+      {
+        "t": "Wikipedia: Bandwagonesque",
+        "u": "https://en.wikipedia.org/wiki/Bandwagonesque",
+        "q": "Bandwagonesque is the third studio album by the Scottish alternative rock band Teenage Fanclub, released in November 1991 by Creation Records."
+      }
+    ]
   },
   {
     "id": "sunshinepop",
@@ -664,7 +722,19 @@
         "a": "The Free Design"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Sunshine pop",
+        "u": "https://en.wikipedia.org/wiki/Sunshine_pop",
+        "q": "Its studio-centric sound was primarily rooted in folk rock and easy listening, typically featuring rich harmony vocals and progressive elements, while lyrics combined idyllic imagery with a subtle awareness of societal change, melancholic undertones, and countercultural themes."
+      },
+      {
+        "t": "Wikipedia: Sunshine pop",
+        "u": "https://en.wikipedia.org/wiki/Sunshine_pop",
+        "q": "Following the breakthrough of the Mamas & the Papas and the Association in 1966, numerous soft pop acts emerged, including the Cyrkle, Harpers Bizarre, Spanky & Our Gang, and the 5th Dimension."
+      }
+    ]
   },
   {
     "id": "bubblegum",
@@ -719,7 +789,19 @@
         "a": "Tommy Roe"
       }
     ],
-    "tempo": "105–130 BPM"
+    "tempo": "105–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Bubblegum pop",
+        "u": "https://en.wikipedia.org/wiki/Bubblegum_pop",
+        "q": "Cooper and Smay characterize bubblegum pop as being made by \"faceless bands\" assembled by an outside producer, with music written by external songwriters and producers, performed by teenagers and marketed towards pre-teens"
+      },
+      {
+        "t": "Wikipedia: Bubblegum pop",
+        "u": "https://en.wikipedia.org/wiki/Bubblegum_pop",
+        "q": "Bubblegum is generally traced to the success of the 1968 songs \"Simon Says\" by the 1910 Fruitgum Company and \"Yummy Yummy Yummy\" by the Ohio Express."
+      }
+    ]
   },
   {
     "id": "psych",
@@ -908,6 +990,18 @@
         "t": "Statesboro Blues",
         "a": "The Allman Brothers Band"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Southern rock",
+        "u": "https://en.wikipedia.org/wiki/Southern_rock",
+        "q": "The blues rock sound of Allman Brothers Band incorporated long jams informed by jazz and also drew from native elements of country and folk."
+      },
+      {
+        "t": "Wikipedia: At Fillmore East",
+        "u": "https://en.wikipedia.org/wiki/At_Fillmore_East",
+        "q": "It was recorded over the course of three nights in March 1971 (only two nights were used for the album) and features the band performing extended jam versions of songs such as \"Whipping Post\", \"You Don't Love Me\" and \"In Memory of Elizabeth Reed\"."
+      }
     ]
   },
   {
@@ -970,6 +1064,18 @@
         "t": "American Girl",
         "a": "Tom Petty and the Heartbreakers"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Heartland rock",
+        "u": "https://en.wikipedia.org/wiki/Heartland_rock",
+        "q": "Heartland rock is a genre of rock music characterized by a straightforward, often roots musical style, often with a focus on blue-collar workers, and a conviction that rock music has a social or communal purpose beyond just entertainment."
+      },
+      {
+        "t": "Wikipedia: Heartland rock",
+        "u": "https://en.wikipedia.org/wiki/Heartland_rock",
+        "q": "In 1978, Springsteen returned with Darkness on the Edge of Town, which reached the top ten in the US"
+      }
     ]
   },
   {
@@ -1021,7 +1127,19 @@
         "a": "Boston"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Arena rock",
+        "u": "https://en.wikipedia.org/wiki/Arena_rock",
+        "q": "The highly produced music, including both upbeat, dramatic songs and slower power ballads, features strong emphasis on melody and frequently employs anthemic choruses."
+      },
+      {
+        "t": "Wikipedia: Arena rock",
+        "u": "https://en.wikipedia.org/wiki/Arena_rock",
+        "q": "is a style of rock music that became mainstream in the 1970s. It typically involves radio-friendly rock music that was designed to be played for large audiences."
+      }
+    ]
   },
   {
     "id": "yachtrock",
@@ -1148,7 +1266,24 @@
         "a": "Nirvana"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Grunge",
+        "u": "https://en.wikipedia.org/wiki/Grunge",
+        "q": "Grunge fuses elements of punk rock and heavy metal, and features the distorted electric guitar sound used in both genres, as well as bass guitar, drums, and vocals."
+      },
+      {
+        "t": "Wikipedia: Grunge",
+        "u": "https://en.wikipedia.org/wiki/Grunge",
+        "q": "In the early 1990s, Nirvana's signature \"stop-start\" song format and alternating between soft and loud sections became a genre convention."
+      },
+      {
+        "t": "Wikipedia: Grunge",
+        "u": "https://en.wikipedia.org/wiki/Grunge",
+        "q": "Grunge is generally characterized by a sludgy electric guitar sound with a thick middle register and rolled-off treble tone and a high level of distortion and fuzz"
+      }
+    ]
   },
   {
     "id": "protopunk",
@@ -1202,7 +1337,19 @@
         "a": "MC5"
       }
     ],
-    "tempo": "120–160 BPM"
+    "tempo": "120–160 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Proto-punk",
+        "u": "https://en.wikipedia.org/wiki/Proto-punk",
+        "q": "By the late 1960s, Detroit bands the Stooges and MC5 had taken the influence of garage groups to form a distinct prototypical punk sound."
+      },
+      {
+        "t": "Wikipedia: Proto-punk",
+        "u": "https://en.wikipedia.org/wiki/Proto-punk",
+        "q": "In August 1969, the Stooges, from Ann Arbor, premiered with a self-titled album, produced by John Cale, formerly of the Velvet Underground."
+      }
+    ]
   },
   {
     "id": "punk",
@@ -1666,7 +1813,19 @@
         "a": "Loop"
       }
     ],
-    "tempo": "100–130 BPM"
+    "tempo": "100–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Space rock",
+        "u": "https://en.wikipedia.org/wiki/Space_rock",
+        "q": "Space rock is a music genre characterized by loose and lengthy song structures centered on instrumental textures that typically produce a hypnotic, otherworldly sound."
+      },
+      {
+        "t": "Wikipedia: Hawkwind (album)",
+        "u": "https://en.wikipedia.org/wiki/Hawkwind_(album)",
+        "q": "Hawkwind is the debut album by Hawkwind, released on Liberty Records on 1970, and later reissued on Sunset Records. The album is one of the first examples of the space rock genre."
+      }
+    ]
   },
   {
     "id": "postrock",
@@ -1827,6 +1986,23 @@
         "t": "3D Country",
         "a": "Geese"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: You Can't Always Get What You Want",
+        "u": "https://en.wikipedia.org/wiki/You_Can't_Always_Get_What_You_Want",
+        "q": "I'd also had this idea of having a choir, probably a gospel choir, on the track, but there wasn't one around at that point."
+      },
+      {
+        "t": "Wikipedia: You Can't Always Get What You Want",
+        "u": "https://en.wikipedia.org/wiki/You_Can't_Always_Get_What_You_Want",
+        "q": "\"You Can't Always Get What You Want\" was recorded on 16 and 17 November 1968 at Olympic Sound Studios in London."
+      },
+      {
+        "t": "Wikipedia: Salt of the Earth (Rolling Stones song)",
+        "u": "https://en.wikipedia.org/wiki/Salt_of_the_Earth_(Rolling_Stones_song)",
+        "q": "It starts as a tinkling acoustic composition before shifting into an almost gospel-like intensity."
+      }
     ]
   },
   {
@@ -1949,7 +2125,24 @@
         "a": "At the Drive-In"
       }
     ],
-    "tempo": "120–180 BPM"
+    "tempo": "120–180 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-hardcore",
+        "u": "https://en.wikipedia.org/wiki/Post-hardcore",
+        "q": "These newer bands, termed post-hardcore, often found complex and dynamic ways of blowing off steam that generally went outside the strict hardcore realm of 'loud fast rules'."
+      },
+      {
+        "t": "Wikipedia: Fugazi",
+        "u": "https://en.wikipedia.org/wiki/Fugazi",
+        "q": "In June 1988 the band recorded its debut EP Fugazi with producer Ted Niceley and producer/engineer Don Zientara (who became a longtime collaborator), and shortly afterward embarked on an arduous tour of Europe."
+      },
+      {
+        "t": "Wikipedia: Fugazi",
+        "u": "https://en.wikipedia.org/wiki/Fugazi",
+        "q": "Fugazi (/fuˈɡɑːzi/; foo-GAH-zee) is an American post-hardcore band formed in Washington, D.C., in 1986."
+      }
+    ]
   },
   {
     "id": "emocore",
@@ -2010,7 +2203,19 @@
         "a": "Embrace"
       }
     ],
-    "tempo": "140–200 BPM"
+    "tempo": "140–200 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Rites of Spring",
+        "u": "https://en.wikipedia.org/wiki/Rites_of_Spring",
+        "q": "Though rooted in the loud-and-fast style of hardcore punk, Rites of Spring is to be among the first bands who played music in the emotional hardcore genre, or what is now commonly and retrospectively called emo-core, a precursor of screamo."
+      },
+      {
+        "t": "Wikipedia: Rites of Spring",
+        "u": "https://en.wikipedia.org/wiki/Rites_of_Spring",
+        "q": "Along with Embrace and Beefeater, they were one of the mainstay acts of the 1985 Revolution Summer movement which took place within the Washington, D.C. hardcore punk scene."
+      }
+    ]
   },
   {
     "id": "skapunk",
@@ -2070,6 +2275,18 @@
       {
         "t": "Date Rape",
         "a": "Sublime"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Ska punk",
+        "u": "https://en.wikipedia.org/wiki/Ska_punk",
+        "q": "Ska punk tends to feature brass instruments, especially horns such as trumpets, trombones and woodwind instruments like saxophones, making the genre distinct from other forms of punk rock."
+      },
+      {
+        "t": "Wikipedia: Energy (Operation Ivy album)",
+        "u": "https://en.wikipedia.org/wiki/Energy_(Operation_Ivy_album)",
+        "q": "Energy is the only studio album by the American ska punk band Operation Ivy. It was released on vinyl and cassette in May 1989 through Lookout!"
       }
     ]
   },
@@ -2136,6 +2353,18 @@
         "t": "The Kids Aren’t Alright",
         "a": "The Offspring"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Skate punk",
+        "u": "https://en.wikipedia.org/wiki/Skate_punk",
+        "q": "Since then, it has predominately featured fast tempos, lead guitar playing (including guitar riffs and guitar solos), fast drumming, and singing (sometimes including vocal harmonies)."
+      },
+      {
+        "t": "Wikipedia: Skate punk",
+        "u": "https://en.wikipedia.org/wiki/Skate_punk",
+        "q": "Skate punk band Bad Religion started the more melodic style of skate punk in 1988 with the band's influential album Suffer."
+      }
     ]
   },
   {
@@ -2196,6 +2425,18 @@
         "t": "Misery Business",
         "a": "Paramore"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Pop-punk",
+        "u": "https://en.wikipedia.org/wiki/Pop-punk",
+        "q": "It is defined by its fast-paced, energetic tempos, and emphasis on classic pop songcraft, as well as adolescent and anti-suburbia themes."
+      },
+      {
+        "t": "Wikipedia: Pop-punk",
+        "u": "https://en.wikipedia.org/wiki/Pop-punk",
+        "q": "In the wake of Nirvana and grunge breaking through in the early 1990s, California's Green Day and Bad Religion were both signed to major labels in 1993, and by 1994, pop-punk was quickly growing in mainstream popularity, soon before grunge's popularity began to decline."
+      }
     ]
   },
   {
@@ -2251,7 +2492,19 @@
         "a": "Jawbreaker"
       }
     ],
-    "tempo": "100–160 BPM"
+    "tempo": "100–160 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Emo",
+        "u": "https://en.wikipedia.org/wiki/Emo",
+        "q": "Emo (/ˈiːmoʊ/ EE-moh) is a genre of rock music that combines musical characteristics of hardcore punk with emotional, often confessional lyrics."
+      },
+      {
+        "t": "Wikipedia: Emo",
+        "u": "https://en.wikipedia.org/wiki/Emo",
+        "q": "In 1994, the same year that Jawbreaker's 24 Hour Revenge Therapy and Sunny Day Real Estate's Diary were released, punk rock bands Green Day and the Offspring broke into the mainstream with diamond album Dookie and multi-platinum album Smash, respectively."
+      }
+    ]
   },
   {
     "id": "screamo",
@@ -2307,7 +2560,19 @@
       }
     ],
     "tempo": "140–220 BPM",
-    "tempoNote": "Highly variable — sudden stops and free-falling tempo shifts are the point."
+    "tempoNote": "Highly variable — sudden stops and free-falling tempo shifts are the point.",
+    "sources": [
+      {
+        "t": "Wikipedia: Screamo",
+        "u": "https://en.wikipedia.org/wiki/Screamo",
+        "q": "Screamo is strongly influenced by hardcore punk and characterized by the use of screamed vocals."
+      },
+      {
+        "t": "Wikipedia: Screamo",
+        "u": "https://en.wikipedia.org/wiki/Screamo",
+        "q": "One of the most influential bands to come from the New York City screamo scene was Saetia, who formed in 1997 and created a sound influenced by math rock, jazz and Midwest emo."
+      }
+    ]
   },
   {
     "id": "mathrock",
@@ -2453,6 +2718,18 @@
         "t": "Alright",
         "a": "Supergrass"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Britpop",
+        "u": "https://en.wikipedia.org/wiki/Britpop",
+        "q": "Musically, it produced bright, catchy alternative rock that drew heavily on the traditions of 1960s guitar-based British pop/rock, with lyrics that emphasised national identity and offered commentary on British culture and society."
+      },
+      {
+        "t": "Wikipedia: Britpop",
+        "u": "https://en.wikipedia.org/wiki/Britpop",
+        "q": "The period of Britpop's popularity is generally considered to have lasted from 1993 to 1997, with its peak years between 1995 and 1996."
+      }
     ]
   },
   {
@@ -2511,6 +2788,23 @@
         "t": "Knights",
         "a": "Minus the Bear"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Minus the Bear",
+        "u": "https://en.wikipedia.org/wiki/Minus_the_Bear",
+        "q": "Their sound has been described as \"Pele-esque guitar-taps and electronics with sophisticated time signature composition.\""
+      },
+      {
+        "t": "Wikipedia: Foals (band)",
+        "u": "https://en.wikipedia.org/wiki/Foals_(band)",
+        "q": "Philippakis described this period as 'the music was almost a premeditated mix of blending techno and minimalism [and] we'd set ourselves these rules, like 'only staccato rhythms', and 'guitars must be played really high'."
+      },
+      {
+        "t": "Wikipedia: Foals (band)",
+        "u": "https://en.wikipedia.org/wiki/Foals_(band)",
+        "q": "Jack Bevan, Lina Simon and Yannis Philippakis were originally in cult math rock band the Edmund Fitzgerald. The group disbanded, claiming that things had become \"too serious\" and that they wanted to have more \"fun making their music\"."
+      }
     ]
   },
   {
@@ -2566,7 +2860,24 @@
         "a": "The Promise Ring"
       }
     ],
-    "tempo": "90–140 BPM"
+    "tempo": "90–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Midwest emo",
+        "u": "https://en.wikipedia.org/wiki/Midwest_emo",
+        "q": "Employing unconventional vocal stylings, distinct guitar riffs and arpeggiated melodies, Midwest emo bands shifted away from the genre's hardcore punk roots and drew on indie rock and math rock approaches."
+      },
+      {
+        "t": "Wikipedia: Midwest emo",
+        "u": "https://en.wikipedia.org/wiki/Midwest_emo",
+        "q": "American Football were one of the most defining bands of the late 1990s Midwest emo scene"
+      },
+      {
+        "t": "Wikipedia: Midwest emo",
+        "u": "https://en.wikipedia.org/wiki/Midwest_emo",
+        "q": "One distinct technique of their music was the use of \"twinkly\" guitar, an element which has led to genre label \"twinkle emo\" or \"twinkle daddies\"."
+      }
+    ]
   },
   {
     "id": "mathcore",
@@ -2619,7 +2930,19 @@
       }
     ],
     "tempo": "≈ 150–280 BPM",
-    "tempoNote": "Range is nearly meaningless — whiplash meter and tempo chaos is the genre."
+    "tempoNote": "Range is nearly meaningless — whiplash meter and tempo chaos is the genre.",
+    "sources": [
+      {
+        "t": "Wikipedia: Mathcore",
+        "u": "https://en.wikipedia.org/wiki/Mathcore",
+        "q": "Mathcore typically features irregular time signatures, polymeters, syncopations and tempo changes, while retaining the intensity of hardcore."
+      },
+      {
+        "t": "Wikipedia: Calculating Infinity",
+        "u": "https://en.wikipedia.org/wiki/Calculating_Infinity",
+        "q": "Calculating Infinity was released on September 28, 1999, with Relapse Records issuing it on CD and Hydra Head Records releasing a vinyl edition."
+      }
+    ]
   },
   {
     "id": "emorevival",
@@ -2670,7 +2993,24 @@
         "a": "Foxing"
       }
     ],
-    "tempo": "100–150 BPM"
+    "tempo": "100–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Whenever, If Ever",
+        "u": "https://en.wikipedia.org/wiki/Whenever,_If_Ever",
+        "q": "Whenever, If Ever is held in high esteem within emo music, especially in its fourth wave, where it's regarded as one of its \"most crucial documents\"."
+      },
+      {
+        "t": "Wikipedia: Emo revival",
+        "u": "https://en.wikipedia.org/wiki/Emo_revival",
+        "q": "By 2013, the emo revival had become a dominant force in underground music."
+      },
+      {
+        "t": "Wikipedia: Emo revival",
+        "u": "https://en.wikipedia.org/wiki/Emo_revival",
+        "q": "While third-wave emo was reaching its commercial peak in the mid-to late 2000s by embracing the sounds of mainstream radio music, fourth-wave emo's forerunners began taking influence from the second-wave Midwest emo scene."
+      }
+    ]
   },
   {
     "id": "desertpunk",
@@ -2732,6 +3072,18 @@
         "t": "Bag of Glue",
         "a": "Throw Rag",
         "why": "Sean Wheeler, Mutual Hatred’s singer in the early 1980s, still fronting a desert punk band a generation later."
+      }
+    ],
+    "sources": [
+      {
+        "t": "Soundwave Music Media: Artist Report: Mario Lalli",
+        "u": "https://www.soundwavemusicmedia.net/stories-1/all-stories/3023955_artist-report-mario-lalli",
+        "q": "As a teenager in the early 1980s, Lalli gravitated toward punk and hard rock. But there was a problem: there weren’t many clubs in the desert willing to host loud, experimental bands. So instead of waiting for someone to give them permission, Lalli and his friends made their own scene."
+      },
+      {
+        "t": "Soundwave Music Media: Artist Report: Mario Lalli",
+        "u": "https://www.soundwavemusicmedia.net/stories-1/all-stories/3023955_artist-report-mario-lalli",
+        "q": "One of Lalli’s early bands was Across the River, formed in the mid-1980s. They mixed punk attitude with thick, heavy riffs and desert atmosphere."
       }
     ]
   },
@@ -3146,7 +3498,19 @@
       }
     ],
     "tempo": "100–140 BPM",
-    "tempoNote": "Variable — extended jams speed up and dissolve."
+    "tempoNote": "Variable — extended jams speed up and dissolve.",
+    "sources": [
+      {
+        "t": "Wikipedia: Acid rock",
+        "u": "https://en.wikipedia.org/wiki/Acid_rock",
+        "q": "Named after lysergic acid diethylamide (LSD), the style is generally defined by heavy, distorted guitars, wah-wah and fuzztone pedals, while often containing lyrics with drug references and long improvised jams."
+      },
+      {
+        "t": "Wikipedia: Acid rock",
+        "u": "https://en.wikipedia.org/wiki/Acid_rock",
+        "q": "By July 1967, Time magazine wrote, \"From jukeboxes and transistors across the nation pulses the turned-on sound of acid-rock groups: the Jefferson Airplane, the Doors, Moby Grape\"."
+      }
+    ]
   },
   {
     "id": "heavypsych",
@@ -3198,7 +3562,24 @@
       }
     ],
     "tempo": "90–140 BPM",
-    "tempoNote": "Wide range — dragging sludge to overdriven freakouts."
+    "tempoNote": "Wide range — dragging sludge to overdriven freakouts.",
+    "sources": [
+      {
+        "t": "Wikipedia: Acid rock",
+        "u": "https://en.wikipedia.org/wiki/Acid_rock",
+        "q": "Compared to other forms of psychedelic rock, acid rock features a harder, louder, heavier, or rawer sound."
+      },
+      {
+        "t": "Wikipedia: Kingdom Come (Sir Lord Baltimore album)",
+        "u": "https://en.wikipedia.org/wiki/Kingdom_Come_(Sir_Lord_Baltimore_album)",
+        "q": "Kingdom Come is the debut studio album by American heavy metal band Sir Lord Baltimore, released on Mercury Records in 1970. It was one of the earliest heavy metal albums and is considered an important influence on the genre."
+      },
+      {
+        "t": "Wikipedia: Acid rock",
+        "u": "https://en.wikipedia.org/wiki/Acid_rock",
+        "q": "Other acid rock groups such as Blue Cheer, Iron Butterfly, and Vanilla Fudge are examples of early heavy metal, or proto-metal, creating stripped-downed, loud, intense, and \"fuzzy\" acid rock or hard rock."
+      }
+    ]
   },
   {
     "id": "funkrock",
@@ -3250,7 +3631,19 @@
         "a": "Red Hot Chili Peppers"
       }
     ],
-    "tempo": "95–125 BPM"
+    "tempo": "95–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Band of Gypsys",
+        "u": "https://en.wikipedia.org/wiki/Band_of_Gypsys",
+        "q": "The album mixes funk and R&B elements with Hendrix's psychedelic rock guitar and wah-wah pedal-based jamming, an approach which later became the basis of funk rock."
+      },
+      {
+        "t": "Wikipedia: Funk rock",
+        "u": "https://en.wikipedia.org/wiki/Funk_rock",
+        "q": "Funk rock's earliest incarnation on record was heard in the late 1960s through the mid-1970s by acts such as Sly and the Family Stone, Parliament-Funkadelic"
+      }
+    ]
   },
   {
     "id": "artrock",
@@ -3310,7 +3703,24 @@
       }
     ],
     "tempo": "95–140 BPM",
-    "tempoNote": "Variable — theatrical ballads to motorik drive."
+    "tempoNote": "Variable — theatrical ballads to motorik drive.",
+    "sources": [
+      {
+        "t": "Wikipedia: Art rock",
+        "u": "https://en.wikipedia.org/wiki/Art_rock",
+        "q": "Critics have defined art rock as a \"rejection\" of rock music intended solely for the purpose of popular entertainment or dancing."
+      },
+      {
+        "t": "Wikipedia: Art rock",
+        "u": "https://en.wikipedia.org/wiki/Art_rock",
+        "q": "English band Roxy Music have been credited as \"art rock pioneers\"."
+      },
+      {
+        "t": "Wikipedia: Virginia Plain",
+        "u": "https://en.wikipedia.org/wiki/Virginia_Plain",
+        "q": "\"Virginia Plain\" is a song by the English rock band Roxy Music, released as their debut single in August 1972."
+      }
+    ]
   },
   {
     "id": "glamrock",
@@ -3367,7 +3777,19 @@
         "a": "Sweet"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Glam rock",
+        "u": "https://en.wikipedia.org/wiki/Glam_rock",
+        "q": "Glam rock (also known as glitter rock) is a subgenre of rock music that developed in the United Kingdom in the early 1970s and was primarily defined by the hairstyles, makeup, and flamboyant clothing of its musicians, particularly platform shoes and glitter."
+      },
+      {
+        "t": "Wikipedia: Glam rock",
+        "u": "https://en.wikipedia.org/wiki/Glam_rock",
+        "q": "T. Rex's 1971 album Electric Warrior received critical acclaim as a pioneering glam rock album."
+      }
+    ]
   },
   {
     "id": "baroquepop",
@@ -3485,6 +3907,23 @@
         "t": "Ghost Rider",
         "a": "Suicide"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Electronic rock",
+        "u": "https://en.wikipedia.org/wiki/Electronic_rock",
+        "q": "is a music genre that involves a combination of rock music and electronic music, featuring instruments typically found within both genres."
+      },
+      {
+        "t": "Wikipedia: Silver Apples (album)",
+        "u": "https://en.wikipedia.org/wiki/Silver_Apples_(album)",
+        "q": "It has been critically acknowledged as a pioneering fusion of rock and electronic music."
+      },
+      {
+        "t": "Wikipedia: Electronic rock",
+        "u": "https://en.wikipedia.org/wiki/Electronic_rock",
+        "q": "It originates from the late 1960s when rock bands began incorporating electronic instrumentation into their music."
+      }
     ]
   },
   {
@@ -3535,6 +3974,18 @@
       {
         "t": "Closer",
         "a": "Nine Inch Nails"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Industrial rock",
+        "u": "https://en.wikipedia.org/wiki/Industrial_rock",
+        "q": "Industrial rock bands are characterized by harsh, abrasive sounds, blending distorted, aggressive guitar riffs with electronic textures and experimental production techniques."
+      },
+      {
+        "t": "Wikipedia: Pretty Hate Machine",
+        "u": "https://en.wikipedia.org/wiki/Pretty_Hate_Machine",
+        "q": "Pretty Hate Machine is the debut studio album by the American industrial rock band Nine Inch Nails, released by TVT Records on October 20, 1989."
       }
     ]
   },
@@ -3732,7 +4183,19 @@
         "a": "Teenage Wrist"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Grungegaze",
+        "u": "https://en.wikipedia.org/wiki/Grungegaze",
+        "q": "Grungegaze makes use of simple, heavy guitar riffs, thick guitar tones, hazey production and dynamics where verses are soft and choruses are loud."
+      },
+      {
+        "t": "Wikipedia: Grungegaze",
+        "u": "https://en.wikipedia.org/wiki/Grungegaze",
+        "q": "Nothing pivoted into the genre on their 2014 split album Whirr / Nothing, continued on their second album Tired of Tomorrow (2016), with the tracks \"Vertigo Flowers\" and \"Curse of the Sun\"."
+      }
+    ]
   },
   {
     "id": "ambientpostrock",
@@ -3785,7 +4248,24 @@
       }
     ],
     "tempo": "60–110 BPM",
-    "tempoNote": "Often rubato — swells matter more than the grid."
+    "tempoNote": "Often rubato — swells matter more than the grid.",
+    "sources": [
+      {
+        "t": "Wikipedia: Hammock (band)",
+        "u": "https://en.wikipedia.org/wiki/Hammock_(band)",
+        "q": "Hammock is an American ambient post-rock band formed in Nashville, Tennessee, in 2003."
+      },
+      {
+        "t": "Wikipedia: Hammock (band)",
+        "u": "https://en.wikipedia.org/wiki/Hammock_(band)",
+        "q": "The duo debuted in 2005 with the critically acclaimed album Kenotic, which established their signature expansive sound."
+      },
+      {
+        "t": "Wikipedia: Hammock (band)",
+        "u": "https://en.wikipedia.org/wiki/Hammock_(band)",
+        "q": "soundscapes that blend elements of shoegaze, electronic music, and neoclassical"
+      }
+    ]
   },
   {
     "id": "bedroompop",
@@ -3913,6 +4393,18 @@
       {
         "t": "Bury a Friend",
         "a": "Billie Eilish"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Alternative pop",
+        "u": "https://en.wikipedia.org/wiki/Alternative_pop",
+        "q": "Many artists rely on synthesizers, drum machines, sparse basslines, and intimate or understated vocal delivery rather than traditional powerhouse pop vocals."
+      },
+      {
+        "t": "Wikipedia: Alternative pop",
+        "u": "https://en.wikipedia.org/wiki/Alternative_pop",
+        "q": "New Zealand alt-pop singer Lorde achieved global success in 2013 and 2014, topping charts and winning awards."
       }
     ]
   },
@@ -4060,7 +4552,24 @@
       }
     ],
     "tempo": "60–130 BPM",
-    "tempoNote": "Wide range — slow ballads to swinging up-tempo numbers."
+    "tempoNote": "Wide range — slow ballads to swinging up-tempo numbers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Traditional pop",
+        "u": "https://en.wikipedia.org/wiki/Traditional_pop",
+        "q": "Two notable innovations were the addition of string sections and orchestral arrangements and more emphasis on the vocal performance."
+      },
+      {
+        "t": "Wikipedia: Traditional pop",
+        "u": "https://en.wikipedia.org/wiki/Traditional_pop",
+        "q": "The addition of lush strings can be heard in much of the popular music throughout the 1940s and 1950s."
+      },
+      {
+        "t": "Wikipedia: Traditional pop",
+        "u": "https://en.wikipedia.org/wiki/Traditional_pop",
+        "q": "The swing era made stars of many popular singers including the young Frank Sinatra, Dinah Shore, Jo Stafford, Perry Como, Peggy Lee, Patti Page, David Whitfield, and Bing Crosby."
+      }
+    ]
   },
   {
     "id": "nuyacht",
@@ -4112,7 +4621,19 @@
         "a": "Drugdealer"
       }
     ],
-    "tempo": "88–115 BPM"
+    "tempo": "88–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Young Gun Silver Fox",
+        "u": "https://en.wikipedia.org/wiki/Young_Gun_Silver_Fox",
+        "q": "Their former record label Wax Poetics described their music as a \"modern re-imagining of the classic West Coast AOR studio sound of the mid- to late '70s.\""
+      },
+      {
+        "t": "Wikipedia: Young Gun Silver Fox",
+        "u": "https://en.wikipedia.org/wiki/Young_Gun_Silver_Fox",
+        "q": "In 2018, the duo released their second studio album AM Waves to critical acclaim, with Glide Magazine calling it \"the best yacht rock LP of the last 35 years.\""
+      }
+    ]
   },
   {
     "id": "softrock",
@@ -4174,7 +4695,19 @@
       }
     ],
     "tempo": "70–120 BPM",
-    "tempoNote": "Unhurried ballads and easy mid-tempo — 'Dreams' sits around 120 but feels slower."
+    "tempoNote": "Unhurried ballads and easy mid-tempo — 'Dreams' sits around 120 but feels slower.",
+    "sources": [
+      {
+        "t": "Wikipedia: Soft rock",
+        "u": "https://en.wikipedia.org/wiki/Soft_rock",
+        "q": "is a form of rock music that originated in the late 1960s in the United States and the United Kingdom which smoothed over the edges of singer-songwriter and pop rock, relying on simple, melodic songs with big, lush productions."
+      },
+      {
+        "t": "Wikipedia: Soft rock",
+        "u": "https://en.wikipedia.org/wiki/Soft_rock",
+        "q": "The Carpenters' hit version of \"(They Long to Be) Close to You\" was released in the summer of 1970, followed by Bread's \"Make It with You\", both early examples of a softer sound that was coming to dominate the charts."
+      }
+    ]
   },
   {
     "id": "ozpubpunk",
@@ -4410,7 +4943,19 @@
       }
     ],
     "tempo": "60–180 BPM",
-    "tempoNote": "Wide range — through-composed pieces change tempo constantly; tempo is rarely a defining feature."
+    "tempoNote": "Wide range — through-composed pieces change tempo constantly; tempo is rarely a defining feature.",
+    "sources": [
+      {
+        "t": "Wikipedia: Rock in Opposition",
+        "u": "https://en.wikipedia.org/wiki/Rock_in_Opposition",
+        "q": "It was initiated by English avant-prog group Henry Cow in March 1978 when they invited four mainland European groups to come to London and perform in a festival called \"Rock in Opposition\"."
+      },
+      {
+        "t": "Wikipedia: Univers Zero",
+        "u": "https://en.wikipedia.org/wiki/Univers_Zero",
+        "q": "The band is known for its dark style of progressive rock, heavily influenced by 20th-century chamber music."
+      }
+    ]
   },
   {
     "id": "lofi",
@@ -4706,7 +5251,19 @@
         "why": "A B-side built around a drum break that reached number two in the US in 1963."
       }
     ],
-    "tempo": "140–180 BPM"
+    "tempo": "140–180 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Surf music",
+        "u": "https://en.wikipedia.org/wiki/Surf_music",
+        "q": "The first is instrumental surf, distinguished by reverb-heavy electric guitars played to evoke the sound of crashing waves, largely pioneered by Dick Dale and His Del-Tones."
+      },
+      {
+        "t": "Wikipedia: Surf music",
+        "u": "https://en.wikipedia.org/wiki/Surf_music",
+        "q": "His performances at the Rendezvous Ballroom in Balboa, California, during the summer of 1961, and his regional hit \"Let's Go Trippin'\" later that year, launched the surf music craze, which he followed up with hits like \"Misirlou\" (1962)."
+      }
+    ]
   },
   {
     "id": "heavypsychrevival",
@@ -4768,6 +5325,18 @@
       {
         "t": "Frustrating Sound",
         "a": "Radio Moscow"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Get Ready to Rock: Witchcraft",
+        "u": "https://getreadytorock.com/reviews/witchcraft.htm",
+        "q": "This is an album that is influenced by the roots of heavy metal, when Hendrix was twisting the blues into the kind of dark, doomy, riff heavy rock that Black Sabbath eventually made their name with."
+      },
+      {
+        "t": "The Obelisk: Graveyard, Graveyard",
+        "u": "https://theobelisk.net/obelisk/?p=92128",
+        "q": "Even though it came out three years later, Graveyard‘s 2007 self-titled debut was the album that showed retro heavy didn’t just belong to Witchcraft."
       }
     ]
   },
@@ -4912,7 +5481,19 @@
       }
     ],
     "tempo": "120–165 BPM",
-    "tempoNote": "Measured from recordings of 2005–08: Klaxons and Late of the Pier sit at about 142–167, the disco-leaning New Young Pony Club at 122–137."
+    "tempoNote": "Measured from recordings of 2005–08: Klaxons and Late of the Pier sit at about 142–167, the disco-leaning New Young Pony Club at 122–137.",
+    "sources": [
+      {
+        "t": "Wikipedia: New rave",
+        "u": "https://en.wikipedia.org/wiki/New_rave",
+        "q": "Characterized by fast-paced electronica-influenced indie music that drew influences from 1980s Madchester and rave scenes."
+      },
+      {
+        "t": "Wikipedia: New rave",
+        "u": "https://en.wikipedia.org/wiki/New_rave",
+        "q": "NME later further popularised the term throughout 2006 and 2007, though later claiming in mid-2008 that \"New Rave is over\"."
+      }
+    ]
   },
   {
     "id": "bluesrock",

@@ -115,7 +115,19 @@
         "a": "Tony Allen"
       }
     ],
-    "tempo": "100–130 BPM"
+    "tempo": "100–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Afrobeat",
+        "u": "https://en.wikipedia.org/wiki/Afrobeat",
+        "q": "Afrobeat (also known as Afrofunk) is a West African music genre, fusing influences from Yoruba and Ghanaian (such as highlife) music with American funk, jazz, and soul influences."
+      },
+      {
+        "t": "Wikipedia: Afrobeat",
+        "u": "https://en.wikipedia.org/wiki/Afrobeat",
+        "q": "The band maintained a five-year residency at the Afrika Shrine from 1970 to 1975 while Afrobeat thrived among Nigerian youth."
+      }
+    ]
   },
   {
     "id": "hindustani",
@@ -164,6 +176,18 @@
         "t": "Raga Megh",
         "a": "Nikhil Banerjee"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Hindustani classical music",
+        "u": "https://en.wikipedia.org/wiki/Hindustani_classical_music",
+        "q": "The performance is set to a melodic pattern called a raga characterized in part by specific ascent (aroha) and descent (avaroha) sequences, \"king\" (vadi) and \"queen\" (samavadi) notes and characteristic phrases (pakad)."
+      },
+      {
+        "t": "Wikipedia: Hindustani classical music",
+        "u": "https://en.wikipedia.org/wiki/Hindustani_classical_music",
+        "q": "The first star was Gauhar Jan, whose career was born out of Fred Gaisberg's first recordings of Indian music in 1902."
+      }
     ]
   },
   {
@@ -210,7 +234,19 @@
         "a": "Nana Ampadu"
       }
     ],
-    "tempo": "100–130 BPM"
+    "tempo": "100–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Highlife",
+        "u": "https://en.wikipedia.org/wiki/Highlife",
+        "q": "Highlife is characterized by jazzy horns and guitars which lead the band and its use of the two-finger plucking guitar style that is typical of African music."
+      },
+      {
+        "t": "Wikipedia: Highlife",
+        "u": "https://en.wikipedia.org/wiki/Highlife",
+        "q": "In the post-war period, larger dance orchestras began to be replaced by smaller professional dance bands, typified by the success of E.T. Mensah and the Tempos."
+      }
+    ]
   },
   {
     "id": "ska",
@@ -255,7 +291,19 @@
         "a": "Desmond Dekker"
       }
     ],
-    "tempo": "110–140 BPM"
+    "tempo": "110–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Ska",
+        "u": "https://en.wikipedia.org/wiki/Ska",
+        "q": "Ska is characterized by a walking bass line accented with rhythms on the off beat."
+      },
+      {
+        "t": "Wikipedia: Ska",
+        "u": "https://en.wikipedia.org/wiki/Ska",
+        "q": "The ska sound coincided with the celebratory feelings surrounding Jamaica's independence from the UK in 1962"
+      }
+    ]
   },
   {
     "id": "reggae",
@@ -305,7 +353,19 @@
         "a": "Toots & the Maytals"
       }
     ],
-    "tempo": "60–90 BPM"
+    "tempo": "60–90 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Reggae",
+        "u": "https://en.wikipedia.org/wiki/Reggae",
+        "q": "Reggae is distinguished by a slower tempo than ska or rocksteady, a strong emphasis on the downbeat in the drum and bass, and short, staccato guitar or piano chords on the offbeat."
+      },
+      {
+        "t": "Wikipedia: Reggae",
+        "u": "https://en.wikipedia.org/wiki/Reggae",
+        "q": "Early 1968 was when the first bona fide reggae records were released: \"Nanny Goat\" by Larry Marshall and \"No More Heartaches\" by the Beltones."
+      }
+    ]
   },
   {
     "id": "burundi",
@@ -355,6 +415,18 @@
       {
         "t": "The Jungle Line",
         "a": "Joni Mitchell"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Burundi Black",
+        "u": "https://en.wikipedia.org/wiki/Burundi_Black",
+        "q": "The recording was made in 1967 by anthropologists Michel Vuylsteke and Charles Duvelle, and was released on the album Musique du Burundi on the French Ocora label in 1968"
+      },
+      {
+        "t": "Wikipedia: The Royal Drummers of Burundi",
+        "u": "https://en.wikipedia.org/wiki/The_Royal_Drummers_of_Burundi",
+        "q": "In addition to the central drum, called Inkiranya, there are Amashako drums which provide a continuous beat, and Ibishikiso drums, which follow the rhythm established by the Inkiranya."
       }
     ]
   },
@@ -417,6 +489,18 @@
         "t": "Mirror in the Bathroom",
         "a": "The Beat"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Two-tone (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Two-tone_(music_genre)",
+        "q": "Two-tone, or 2 tone, also known as ska revival, is a genre of British popular music of the late 1970s and early 1980s that fused traditional Jamaican ska, rocksteady, and reggae music with elements of punk rock and new wave music."
+      },
+      {
+        "t": "Wikipedia: Two-tone (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Two-tone_(music_genre)",
+        "q": "Its name derives from 2 Tone Records, a record label founded in 1979 by Jerry Dammers of the Specials, and references a desire to transcend and defuse racial tensions in Thatcher-era Britain"
+      }
     ]
   },
   {
@@ -478,6 +562,23 @@
       {
         "t": "La canzone di Marinella",
         "a": "Fabrizio De André"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Nel blu, dipinto di blu",
+        "u": "https://en.wikipedia.org/wiki/Nel_blu,_dipinto_di_blu",
+        "q": "The song is a ballad in a dramatic chanson style, in which Modugno describes the feeling he has when with his lover; a feeling that resembles flying."
+      },
+      {
+        "t": "Wikipedia: Nel blu, dipinto di blu",
+        "u": "https://en.wikipedia.org/wiki/Nel_blu,_dipinto_di_blu",
+        "q": "Whilst Dorelli's performance had a lesser impact on the audience, Modugno's is now considered to be the event that changed the history of Italian music."
+      },
+      {
+        "t": "Wikipedia: Nel blu, dipinto di blu",
+        "u": "https://en.wikipedia.org/wiki/Nel_blu,_dipinto_di_blu",
+        "q": "After being admitted to the final, held at the Sanremo Casino on 1 February 1958, the song was performed again, winning the Festival, beating the song \"L'edera\" by Nilla Pizzi and Tonina Torrielli, which came in second place."
       }
     ]
   },
@@ -607,7 +708,19 @@
         "a": "Bombino"
       }
     ],
-    "tempo": "80–120 BPM"
+    "tempo": "80–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Tinariwen",
+        "u": "https://en.wikipedia.org/wiki/Tinariwen",
+        "q": "Considered pioneers of desert blues, the group's guitar-driven style combines traditional Tuareg and African music blended with Western rock music."
+      },
+      {
+        "t": "Wikipedia: Tinariwen",
+        "u": "https://en.wikipedia.org/wiki/Tinariwen",
+        "q": "Their debut full-length album, The Radio Tisdas Sessions, was recorded by Justin Adams and Jean-Paul Romann at the radio station of the same name in Kidal, Mali (the only Tamashek-speaking station in the region) and released in 2001."
+      }
+    ]
   },
   {
     "id": "amapiano",
@@ -663,7 +776,24 @@
         "a": "Kabza De Small"
       }
     ],
-    "tempo": "110–118 BPM"
+    "tempo": "110–118 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Amapiano",
+        "u": "https://en.wikipedia.org/wiki/Amapiano",
+        "q": "It is a hybrid of kwaito, deep house, gqom, jazz, soul, and lounge music characterised by synths and wide, percussive basslines."
+      },
+      {
+        "t": "Wikipedia: Amapiano",
+        "u": "https://en.wikipedia.org/wiki/Amapiano",
+        "q": "A popular element of the genre is the use of the log drum (an electronic version of the West African originating log drum), a wide percussive bassline, which was popularised in amapiano music by several producers."
+      },
+      {
+        "t": "Wikipedia: Kabza De Small",
+        "u": "https://en.wikipedia.org/wiki/Kabza_De_Small",
+        "q": "released his first album Avenue Sound in 2016 under Bestbyfar Records."
+      }
+    ]
   },
   {
     "id": "afrobeats",
@@ -712,7 +842,19 @@
         "a": "Burna Boy"
       }
     ],
-    "tempo": "98–110 BPM"
+    "tempo": "98–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Afrobeats",
+        "u": "https://en.wikipedia.org/wiki/Afrobeats",
+        "q": "is an umbrella term to describe popular music from West Africa and the diaspora that initially developed in Nigeria, Ghana, and the UK in the 2000s and 2010s."
+      },
+      {
+        "t": "Wikipedia: Afrobeats",
+        "u": "https://en.wikipedia.org/wiki/Afrobeats",
+        "q": "Genres such as hiplife, jùjú music, highlife, azonto music, and Naija beats, among others, were amalgamated under the \"Afrobeats\" umbrella."
+      }
+    ]
   },
   {
     "id": "afrofunk",
@@ -759,7 +901,19 @@
         "a": "Orlando Julius"
       }
     ],
-    "tempo": "100–125 BPM"
+    "tempo": "100–125 BPM",
+    "sources": [
+      {
+        "t": "Afropop Worldwide: RESPECT: Orlando Julius",
+        "u": "https://afropop.org/articles/respect-orlando-julius",
+        "q": "relying on a mix of African-American funk, soul, r&b, local highlife and traditional rhythms. His 1966 album Super Afro Soul (reissued on vinyl in 2000 by Strut Records) made him a household name in Nigeria."
+      },
+      {
+        "t": "Wikipedia: Soul Makossa",
+        "u": "https://en.wikipedia.org/wiki/Soul_Makossa",
+        "q": "is a song by Cameroonian saxophonist and songwriter Manu Dibango, released as a single in 1972."
+      }
+    ]
   },
   {
     "id": "ethiojazz",
@@ -811,7 +965,19 @@
         "a": "Wallias Band"
       }
     ],
-    "tempo": "80–110 BPM"
+    "tempo": "80–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Ethio-jazz",
+        "u": "https://en.wikipedia.org/wiki/Ethio-jazz",
+        "q": "Ethiopian jazz, also referred to as Ethio-jazz, is a blend of traditional Ethiopian music with jazz, combining the pentatonic scale-based melodies of Amharic music with the 12-tone scale and instrumentation of western music."
+      },
+      {
+        "t": "Wikipedia: Mulatu Astatke",
+        "u": "https://en.wikipedia.org/wiki/Mulatu_Astatke",
+        "q": "Mulatu returned to Addis Ababa in 1969 and brought his new sound, which he called Ethio-jazz, back to his homeland while continuing to work in the U.S."
+      }
+    ]
   },
   {
     "id": "anatolian",
@@ -863,7 +1029,19 @@
         "a": "Barış Manço"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Barış Manço",
+        "u": "https://en.wikipedia.org/wiki/Barış_Manço",
+        "q": "In his early career he and his different bands contributed to the Turkish rock movement by combining traditional Turkish folk music with rock influences, which is still one of the main characteristics of many of modern Turkish pop music."
+      },
+      {
+        "t": "Wikipedia: Anatolian rock",
+        "u": "https://en.wikipedia.org/wiki/Anatolian_rock",
+        "q": "From 1968 to about 1975, psychedelic rock became popular in Turkey, notably the work of Koray, regarded as a \"hugely influential figure on the Istanbul music scene\"."
+      }
+    ]
   },
   {
     "id": "zamrock",
@@ -915,7 +1093,24 @@
         "a": "Paul Ngozi"
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "The Appendix: We're a Zambian Band",
+        "u": "https://theappendix.net/issues/2014/7/were-a-zambian-band",
+        "q": "Some of these bands just imitated their Western idols, but the best of them mixed the pop sensibilities of the Beatles, the fuzz guitars of Cream, and indigenous kalindula rhythms, creating something distinctly Zambian."
+      },
+      {
+        "t": "Wikipedia: Zamrock",
+        "u": "https://en.wikipedia.org/wiki/Zamrock",
+        "q": "Zamrock is a music genre and scene that emerged in Zambia during the early 1970s."
+      },
+      {
+        "t": "The Appendix: We're a Zambian Band",
+        "u": "https://theappendix.net/issues/2014/7/were-a-zambian-band",
+        "q": "The original cover of the Witch’s first LP, Introduction, released in 1972."
+      }
+    ]
   },
   {
     "id": "afrorock",
@@ -967,7 +1162,19 @@
         "a": "Assagai"
       }
     ],
-    "tempo": "100–130 BPM"
+    "tempo": "100–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Afro rock",
+        "u": "https://en.wikipedia.org/wiki/Afro_rock",
+        "q": "Afro rock is a rock music genre that fuses Western rock instrumentation with traditional African musical elements, which emerged in the late 1960s and early 1970s."
+      },
+      {
+        "t": "Wikipedia: Osibisa (album)",
+        "u": "https://en.wikipedia.org/wiki/Osibisa_(album)",
+        "q": "Osibisa is the self-titled debut album by British afro rock band Osibisa, released in June 1971 by MCA."
+      }
+    ]
   },
   {
     "id": "japanesepsych",
@@ -1020,7 +1227,19 @@
       }
     ],
     "tempo": "70–150 BPM",
-    "tempoNote": "Highly variable — meditative drones to full-blast freakouts."
+    "tempoNote": "Highly variable — meditative drones to full-blast freakouts.",
+    "sources": [
+      {
+        "t": "Wikipedia: Flower Travellin' Band",
+        "u": "https://en.wikipedia.org/wiki/Flower_Travellin'_Band",
+        "q": "They were connected to Japan's counterculture movement and noted for their mixture of early heavy metal with psychedelic and progressive rock."
+      },
+      {
+        "t": "Wikipedia: Japanese rock",
+        "u": "https://en.wikipedia.org/wiki/Japanese_rock",
+        "q": "They moved to Canada and published their first album of original material, Satori which was released in April 1971 and is now considered a progenitor of heavy metal music and, together with Kirikyogen, doom metal."
+      }
+    ]
   },
   {
     "id": "latinpsych",
@@ -1072,7 +1291,19 @@
         "a": "La Revolución de Emiliano Zapata"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Psychedelic rock in Latin America",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_rock_in_Latin_America",
+        "q": "Tropicália combined the popular and the avant-garde, and fused traditional Brazilian culture with foreign influences, including contemporary developments in British and American psychedelic music"
+      },
+      {
+        "t": "Wikipedia: Psychedelic rock in Latin America",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_rock_in_Latin_America",
+        "q": "The Brazilian psychedelic rock group Os Mutantes formed in 1966, although little known outside Brazil at the time (due to the fact that they recorded in Portuguese), they have since accrued a substantial international cult following."
+      }
+    ]
   },
   {
     "id": "bossanova",
@@ -1125,7 +1356,19 @@
       }
     ],
     "tempo": "120–140 BPM",
-    "tempoNote": "Counted in 2 — feels far slower than the number."
+    "tempoNote": "Counted in 2 — feels far slower than the number.",
+    "sources": [
+      {
+        "t": "Wikipedia: Bossa nova",
+        "u": "https://en.wikipedia.org/wiki/Bossa_nova",
+        "q": "It is mainly characterized by a calm syncopated rhythm with chords and fingerstyle mimicking the beat of a samba groove, as if it were a simplification and stylization on the guitar of the rhythm produced by a samba school band."
+      },
+      {
+        "t": "Wikipedia: Bossa nova",
+        "u": "https://en.wikipedia.org/wiki/Bossa_nova",
+        "q": "Its first appearance was on the album Canção do Amor Demais, in which the singer Elizeth Cardoso recorded two compositions by the duo Antônio Carlos \"Tom\" Jobim and Vinicius de Moraes, \"Outra Vez\" and \"Chega de Saudade\", which were accompanied by João Gilberto's guitar."
+      }
+    ]
   },
   {
     "id": "bailefunk",
@@ -1172,7 +1415,19 @@
         "a": "Anitta"
       }
     ],
-    "tempo": "125–135 BPM"
+    "tempo": "125–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Funk carioca",
+        "u": "https://en.wikipedia.org/wiki/Funk_carioca",
+        "q": "From the mid-1990s onwards, the genre progressively gained popularity, becoming a mainstream phenomenon in Brazil by the mid-2010s."
+      },
+      {
+        "t": "Wikipedia: Funk carioca",
+        "u": "https://en.wikipedia.org/wiki/Funk_carioca",
+        "q": "Nowadays, funk carioca rhythms are mostly based on tamborzão rhythms instead of the older drum machine loops."
+      }
+    ]
   },
   {
     "id": "mandelao",
@@ -1222,6 +1477,18 @@
       {
         "t": "Beat Automotivo",
         "a": "DJ Henrique de Ferraz"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Splice: Brazilian Funk vs. Phonk",
+        "u": "https://splice.com/blog/brazilian-funk-vs-phonk/",
+        "q": "Minimalist, bass-driven productions with repetitive lyrics and raw energy, crafted for powerful sound systems"
+      },
+      {
+        "t": "Splice: Brazilian Funk vs. Phonk",
+        "u": "https://splice.com/blog/brazilian-funk-vs-phonk/",
+        "q": "São Paulo (emerged in the mid-2010s, popularized by DJ GBR’s “Ritmo dos Fluxos” in 2016; became widespread by 2020)"
       }
     ]
   },
@@ -1273,6 +1540,13 @@
       {
         "t": "Passo Bem Solto",
         "a": "ATLXS"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Brazilian phonk",
+        "u": "https://en.wikipedia.org/wiki/Brazilian_phonk",
+        "q": "Since early 2023, Funk automotivo has become misnomered as \"Brazilian phonk\", which combines elements of funk automotivo with drift phonk's signature 808 cowbells, and was created by the Norwegian producer William Rød, known as Slowboy."
       }
     ]
   },
@@ -1338,7 +1612,24 @@
         "why": "A deejay-and-singer duo over a Sly & Robbie riddim; the early-1990s crossover template."
       }
     ],
-    "tempo": "85–110 BPM"
+    "tempo": "85–110 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Dancehall",
+        "u": "https://en.wikipedia.org/wiki/Dancehall",
+        "q": "Initially, dancehall was a more sparse version of reggae than the roots style, which had dominated much of the 1970s."
+      },
+      {
+        "t": "Wikipedia: Dancehall",
+        "u": "https://en.wikipedia.org/wiki/Dancehall",
+        "q": "Dancehall music, also called ragga, is a style of Jamaican popular music that had its genesis in the political turbulence of the late 1970s and became Jamaica's dominant music in the 1980s and '90s."
+      },
+      {
+        "t": "Wikipedia: Dancehall",
+        "u": "https://en.wikipedia.org/wiki/Dancehall",
+        "q": "In the early days of dancehall, the prerecorded rhythm tracks (bass guitar and drums) or \"dub\" that the deejay would rap or \"toast\" over came from earlier reggae songs from the 1960s and 1970s."
+      }
+    ]
   },
   {
     "id": "son",
@@ -1396,7 +1687,24 @@
         "a": "Buena Vista Social Club"
       }
     ],
-    "tempo": "80–125 BPM"
+    "tempo": "80–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Son cubano",
+        "u": "https://en.wikipedia.org/wiki/Son_cubano",
+        "q": "Among its fundamental Hispanic components are the vocal style, lyrical metre and the primacy of the tres, derived from the Spanish guitar."
+      },
+      {
+        "t": "Wikipedia: Son cubano",
+        "u": "https://en.wikipedia.org/wiki/Son_cubano",
+        "q": "On the other hand, its characteristic clave rhythm, call and response structure and percussion section (bongo, maracas, etc.) are all rooted in traditions of Bantu origin."
+      },
+      {
+        "t": "Wikipedia: Son cubano",
+        "u": "https://en.wikipedia.org/wiki/Son_cubano",
+        "q": "Subsequently, the RCA Victor contracted Godínez in 1918 to organize a group and record several songs."
+      }
+    ]
   },
   {
     "id": "norteno",
@@ -1460,7 +1768,24 @@
       }
     ],
     "tempo": "100–160 BPM",
-    "tempoNote": "Polka and corrido tempos; waltz-time rancheras run slower."
+    "tempoNote": "Polka and corrido tempos; waltz-time rancheras run slower.",
+    "sources": [
+      {
+        "t": "Wikipedia: Norteño (music)",
+        "u": "https://en.wikipedia.org/wiki/Norteño_(music)",
+        "q": "The accordion and the bajo sexto are traditional norteño's most characteristic instruments."
+      },
+      {
+        "t": "Wikipedia: Narciso Martínez",
+        "u": "https://en.wikipedia.org/wiki/Narciso_Martínez",
+        "q": "He began recording in 1935 (or 1936) and is the father of conjunto music."
+      },
+      {
+        "t": "Wikipedia: Norteño (music)",
+        "u": "https://en.wikipedia.org/wiki/Norteño_(music)",
+        "q": "The music is most often based on duple and triple metre and its lyrics often deal with socially relevant topics, although there are also many norteño love songs."
+      }
+    ]
   },
   {
     "id": "salsa",
@@ -1523,7 +1848,24 @@
       }
     ],
     "tempo": "160–220 BPM",
-    "tempoNote": "Counted at the dancers' pulse; track databases often list half these figures."
+    "tempoNote": "Counted at the dancers' pulse; track databases often list half these figures.",
+    "sources": [
+      {
+        "t": "Wikipedia: Salsa music",
+        "u": "https://en.wikipedia.org/wiki/Salsa_music",
+        "q": "In the 1960s, Eddie Palmieri decided to replace the violins with two trombones for a heavier sound."
+      },
+      {
+        "t": "Wikipedia: Salsa music",
+        "u": "https://en.wikipedia.org/wiki/Salsa_music",
+        "q": "Most songs considered as salsa are primarily based on son montuno and son cubano, with elements of cha-cha-chá, bolero, rumba, mambo, jazz, R&B, bomba, plena, merengue (Pambiche) and pachanga as well as other music styles from Latin American countries traditions."
+      },
+      {
+        "t": "Wikipedia: Salsa music",
+        "u": "https://en.wikipedia.org/wiki/Salsa_music",
+        "q": "During the late 1960s, the Dominican musician Johnny Pacheco and Italian-American businessman Jerry Masucci founded the recording company Fania Records."
+      }
+    ]
   },
   {
     "id": "reggaeton",
@@ -1586,7 +1928,19 @@
         "a": "Tego Calderón"
       }
     ],
-    "tempo": "85–100 BPM"
+    "tempo": "85–100 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Reggaeton",
+        "u": "https://en.wikipedia.org/wiki/Reggaeton",
+        "q": "It evolved from dancehall, with elements of hip hop, Latin American, and Caribbean music."
+      },
+      {
+        "t": "Wikipedia: Reggaeton",
+        "u": "https://en.wikipedia.org/wiki/Reggaeton",
+        "q": "The most popular cassettes in the early 1990s were DJ Negro's The Noise I and II and DJ Playero's 37 and 38."
+      }
+    ]
   },
   {
     "id": "kpop",
@@ -1650,7 +2004,24 @@
       }
     ],
     "tempo": "95–130 BPM",
-    "tempoNote": "A production system more than a tempo; ballads and half-time trap tracks sit outside the range."
+    "tempoNote": "A production system more than a tempo; ballads and half-time trap tracks sit outside the range.",
+    "sources": [
+      {
+        "t": "Wikipedia: K-pop",
+        "u": "https://en.wikipedia.org/wiki/K-pop",
+        "q": "K-pop can trace its origins to \"rap dance\", a fusion of hip-hop, techno and rock popularized by the group Seo Taiji and Boys, whose experimentation helped to modernize South Korea's contemporary music scene in the early 1990s."
+      },
+      {
+        "t": "Wikipedia: K-pop",
+        "u": "https://en.wikipedia.org/wiki/K-pop",
+        "q": "In 1992, the emergence of Seo Taiji and Boys marked a revolutionary moment in the history of K-pop."
+      },
+      {
+        "t": "Wikipedia: K-pop",
+        "u": "https://en.wikipedia.org/wiki/K-pop",
+        "q": "Songs typically consist of one or a mixture of pop, rock, hip-hop, R&B, and electronic music genres."
+      }
+    ]
   },
   {
     "id": "afrohouse",
@@ -1713,7 +2084,19 @@
         "a": "Adam Port, Stryv, Keinemusik, Orso & Malachiii"
       }
     ],
-    "tempo": "118–125 BPM"
+    "tempo": "118–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Afro house",
+        "u": "https://en.wikipedia.org/wiki/Afro_house",
+        "q": "This musical style fuses elements of traditional house with South African rhythms and sounds, incorporating instruments such as the saxophone, piano and synthesizers, as well as vocals in various African languages."
+      },
+      {
+        "t": "Wikipedia: Afro house",
+        "u": "https://en.wikipedia.org/wiki/Afro_house",
+        "q": "In 2005, South African Grammy-award-winning artist, Black Coffee released his debut self-titled album Black Coffee."
+      }
+    ]
   },
   {
     "id": "threestep",
@@ -1771,7 +2154,24 @@
         "a": "JAZZWRLD, Thukuthela, MaWhoo & GL_Ceejay"
       }
     ],
-    "tempo": "113–120 BPM"
+    "tempo": "113–120 BPM",
+    "sources": [
+      {
+        "t": "Beatportal: Where Did That Kick Go? An Introduction to 3Step",
+        "u": "https://www.beatportal.com/articles/807844-where-did-that-kick-go-an-introduction-to-3step",
+        "q": "3Step is defined by its rhythm: three kicks in a 4/4 measure. This disruption creates space for experimentation and play, resulting in a free-flowing, jazz-like approach to arrangement."
+      },
+      {
+        "t": "Beatportal: Where Did That Kick Go? An Introduction to 3Step",
+        "u": "https://www.beatportal.com/articles/807844-where-did-that-kick-go-an-introduction-to-3step",
+        "q": "The genre’s breakthrough moment came in December 2022 with the release of Thakzin’s “Magnificent Dance” on Sondela Records."
+      },
+      {
+        "t": "Mixmag: The Mix 076: Thakzin",
+        "u": "https://mixmag.net/feature/the-mix-076-thakzin-3-step-south-africa-dj-interview-gods-window",
+        "q": "the melancholy and soulful harmonies of deep house, the guttural drums of gqom, and the crunching energy of amapiano"
+      }
+    ]
   },
   {
     "id": "corridostumbados",
@@ -1836,7 +2236,19 @@
       }
     ],
     "tempo": "110–155 BPM",
-    "tempoNote": "Much of the repertoire is in waltz time, so the pulse reads faster than it feels."
+    "tempoNote": "Much of the repertoire is in waltz time, so the pulse reads faster than it feels.",
+    "sources": [
+      {
+        "t": "Wikipedia: Corridos tumbados",
+        "u": "https://en.wikipedia.org/wiki/Corridos_tumbados",
+        "q": "is a subgenre of regional Mexican music, specifically of a corrido, with musical elements of a narcocorrido and rap music."
+      },
+      {
+        "t": "Wikipedia: Corridos tumbados",
+        "u": "https://en.wikipedia.org/wiki/Corridos_tumbados",
+        "q": "The genre name was first popularized by Natanael Cano, who released his 2019 breakout album titled Corridos Tumbados, effectively branding the hybrid style and giving the genre its namesake."
+      }
+    ]
   },
   {
     "id": "moombahton",
@@ -1897,7 +2309,19 @@
         "why": "2015: the rhythm as a worldwide pop hit."
       }
     ],
-    "tempo": "100–112 BPM"
+    "tempo": "100–112 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Moombahton",
+        "u": "https://en.wikipedia.org/wiki/Moombahton",
+        "q": "Musically, moombahton mixes the rhythmic origins of Dutch house or house music, the slow tempo of reggaeton, usually between 100-110bpm, accompanied by bouncy percussions from reggaeton."
+      },
+      {
+        "t": "Wikipedia: Moombahton",
+        "u": "https://en.wikipedia.org/wiki/Moombahton",
+        "q": "Between late 2009 and early 2010, Nada worked on a five track extended play of moombahton that was released in March 2010, with the support of the DJ Ayres and the DJ Tittsworth at T&A Records."
+      }
+    ]
   },
   {
     "id": "flamenco",
@@ -1963,7 +2387,24 @@
       }
     ],
     "tempo": "60–240 BPM",
-    "tempoNote": "A slow soleá and a fast bulería share one twelve-beat cycle at several times the speed; tonás and free fandangos have no fixed pulse."
+    "tempoNote": "A slow soleá and a fast bulería share one twelve-beat cycle at several times the speed; tonás and free fandangos have no fixed pulse.",
+    "sources": [
+      {
+        "t": "Wikipedia: Flamenco",
+        "u": "https://en.wikipedia.org/wiki/Flamenco",
+        "q": "The musical identity of a palo may depend on several features at once, including rhythmic cycle, mode, chord progression, stanzaic form, geographic origin and performance convention."
+      },
+      {
+        "t": "Wikipedia: Flamenco",
+        "u": "https://en.wikipedia.org/wiki/Flamenco",
+        "q": "Its forms combine song, guitar, dance, compás, modal and tonal harmony, falsetas, handclaps, footwork, melodic ornamentation and improvisatory variation."
+      },
+      {
+        "t": "Wikipedia: Flamenco",
+        "u": "https://en.wikipedia.org/wiki/Flamenco",
+        "q": "In 1881 Silverio Franconetti opened the first flamenco singer café in Seville."
+      }
+    ]
   },
   {
     "id": "nuevoflamenco",
@@ -2029,7 +2470,24 @@
       }
     ],
     "tempo": "95–130 BPM",
-    "tempoNote": "For the rumbas and tangos that carry most of the repertoire; its bulerías run far faster."
+    "tempoNote": "For the rumbas and tangos that carry most of the repertoire; its bulerías run far faster.",
+    "sources": [
+      {
+        "t": "Wikipedia: New flamenco",
+        "u": "https://en.wikipedia.org/wiki/New_flamenco",
+        "q": "It combines flamenco guitar virtuosity and traditional flamenco music with musical fusion (with genres like jazz, blues, rock, rumba, and years later reggaeton, hip hop, or electronic music)."
+      },
+      {
+        "t": "Wikipedia: Paco de Lucía",
+        "u": "https://en.wikipedia.org/wiki/Paco_de_Lucía",
+        "q": "\"Entre dos aguas\", a rumba featuring bongos with an electric bass, means \"Between two waters\", referring to his home town of Algeciras, where the Mediterranean meets the Atlantic."
+      },
+      {
+        "t": "Wikipedia: Lole y Manuel",
+        "u": "https://en.wikipedia.org/wiki/Lole_y_Manuel",
+        "q": "Nuevo Día (1975), was released without promotion and ultimately became a critical and commercial success."
+      }
+    ]
   },
   {
     "id": "flamencourbano",
@@ -2094,7 +2552,19 @@
         "why": "A rapper's break-up song handed to two flamenco voices."
       }
     ],
-    "tempo": "85–125 BPM"
+    "tempo": "85–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: El mal querer",
+        "u": "https://en.wikipedia.org/wiki/El_mal_querer",
+        "q": "The album received universal critical acclaim for its experimental production—the use of flamenco elements mixed with pop and urbano music—Rosalía's vocals, and accompanying visuals."
+      },
+      {
+        "t": "Wikipedia: El mal querer",
+        "u": "https://en.wikipedia.org/wiki/El_mal_querer",
+        "q": "It was released on 2 November 2018 by Columbia Records."
+      }
+    ]
   },
   {
     "id": "electrocorridos",
@@ -2154,7 +2624,19 @@
         "why": "2022: an early try, with EDM and house under the tumbado voice."
       }
     ],
-    "tempo": "120–140 BPM"
+    "tempo": "120–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Harley Quinn (song)",
+        "u": "https://en.wikipedia.org/wiki/Harley_Quinn_(song)",
+        "q": "Produced by Marshmello, with co-production handled by Jesús Ortíz Paz, Miguel Armenta, Ángel Tumbado, and Munk, the song blends regional Mexican music, corridos tumbados in particular, with house music and electronic dance music."
+      },
+      {
+        "t": "Wikipedia: Harley Quinn (song)",
+        "u": "https://en.wikipedia.org/wiki/Harley_Quinn_(song)",
+        "q": "It was released on December 14, 2023 through Sony Music Latin and Street Mob, serving as the third single and fifteenth track on the formers' album Pa Las Baby's y Belikeada (2023)."
+      }
+    ]
   },
   {
     "id": "bomba",
@@ -2219,7 +2701,24 @@
       }
     ],
     "tempo": "90–160 BPM",
-    "tempoNote": "The two-beat rhythms: sicá about 90–110, holandés and seis corrido about 115–140, and Hermanos Ayala's Loíza recordings reach about 160. Yubá is in 6/8: its six-stroke cycle comes round about 50–85 times a minute."
+    "tempoNote": "The two-beat rhythms: sicá about 90–110, holandés and seis corrido about 115–140, and Hermanos Ayala's Loíza recordings reach about 160. Yubá is in 6/8: its six-stroke cycle comes round about 50–85 times a minute.",
+    "sources": [
+      {
+        "t": "Wikipedia: Bomba (Puerto Rico)",
+        "u": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
+        "q": "is a secular, recreational style of music, characterized by a dynamic dialog between the primo (lead drummer)—who plays the subidor (high drum)—and lead dancer."
+      },
+      {
+        "t": "Wikipedia: Bomba (Puerto Rico)",
+        "u": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
+        "q": "A major shift occurred in the 1940s and 1950s, when artists such as Rafael Cortijo and Ismael Rivera popularized bomba internationally by introducing it to other parts of the Americas and beyond."
+      },
+      {
+        "t": "Wikipedia: Rafael Cortijo",
+        "u": "https://en.wikipedia.org/wiki/Rafael_Cortijo",
+        "q": "Ismael Rivera, then the lead singer of Lito Peña's Orquesta Panamericana, joined Cortijo's orchestra known as Cortijo y su Combo in 1955."
+      }
+    ]
   },
   {
     "id": "plena",
@@ -2284,7 +2783,24 @@
       }
     ],
     "tempo": "105–140 BPM",
-    "tempoNote": "Most recordings sit around 105–135; some by Los Pleneros de la Cresta are slower, in the 90s."
+    "tempoNote": "Most recordings sit around 105–135; some by Los Pleneros de la Cresta are slower, in the 90s.",
+    "sources": [
+      {
+        "t": "Wikipedia: Plena",
+        "u": "https://en.wikipedia.org/wiki/Plena",
+        "q": "Plena was often called the periodico cantado or \"sung newspaper\" for the lower classes because it spread messages among people."
+      },
+      {
+        "t": "Wikipedia: Plena",
+        "u": "https://en.wikipedia.org/wiki/Plena",
+        "q": "The music's beat and rhythm are usually played using hand drums called panderetas, also known as panderos."
+      },
+      {
+        "t": "Excavated Shellac: Canario y su Grupo – La Rumba en el Cacique",
+        "u": "https://excavatedshellac.com/2017/09/17/canario-y-su-grupo-la-rumba-en-el-cacique/",
+        "q": "Canario launched his lengthy and successful tenure with the Victor company in April of 1929, where he would solidify his reputation as one of the great Puerto Rican bandleaders."
+      }
+    ]
   },
   {
     "id": "chanson",
@@ -2426,7 +2942,19 @@
       }
     ],
     "tempo": "100–170 BPM",
-    "tempoNote": "Slow ballads in triplet time, such as 'Tous les garçons et les filles', sit nearer 70–80."
+    "tempoNote": "Slow ballads in triplet time, such as 'Tous les garçons et les filles', sit nearer 70–80.",
+    "sources": [
+      {
+        "t": "Wikipedia: Yé-yé",
+        "u": "https://en.wikipedia.org/wiki/Yé-yé",
+        "q": "Yé-yé was a particular form of counterculture that derived most of its inspiration from British and American rock and roll. Additional stylistic elements of yé-yé song composition include baroque, exotica, pop, jazz and the French chanson."
+      },
+      {
+        "t": "Wikipedia: Yé-yé",
+        "u": "https://en.wikipedia.org/wiki/Yé-yé",
+        "q": "Françoise Hardy performed on Mireille Hartuch's Le Petit Conservatoire de la chanson television show in February 1962 (a year before The Beatles recorded \"She Loves You\"), singing \"La fille avec toi\", which began with \"Yeah yeah yeah yeah\"."
+      }
+    ]
   },
   {
     "id": "nouvellechanson",
@@ -2492,7 +3020,19 @@
       }
     ],
     "tempo": "70–140 BPM",
-    "tempoNote": "Many songs can be counted at half or double speed."
+    "tempoNote": "Many songs can be counted at half or double speed.",
+    "sources": [
+      {
+        "t": "Wikipedia: Nouvelle chanson",
+        "u": "https://en.wikipedia.org/wiki/Nouvelle_chanson",
+        "q": "This genre takes inspiration from such forefathers of French Chanson the 1950s-1970s as Jacques Brel, Georges Brassens or Barbara, albeit in a more soft-pop music style."
+      },
+      {
+        "t": "Wikipedia: Nouvelle chanson",
+        "u": "https://en.wikipedia.org/wiki/Nouvelle_chanson",
+        "q": "derived from the French expression nouvelle scène française, sometimes anglicized as New Chanson, is a musical genre of Chanson which emerged in France in the 1990s and developed in the 2000s."
+      }
+    ]
   },
   {
     "id": "latinboogaloo",
@@ -2558,6 +3098,18 @@
       }
     ],
     "tempo": "90–140 BPM",
-    "tempoNote": "The best-known records sit around 120–140; slower ones such as 'Lookie Lookie' and 'At the Party' are about 90–110."
+    "tempoNote": "The best-known records sit around 120–140; slower ones such as 'Lookie Lookie' and 'At the Party' are about 90–110.",
+    "sources": [
+      {
+        "t": "Wikipedia: Boogaloo",
+        "u": "https://en.wikipedia.org/wiki/Boogaloo",
+        "q": "The style was a fusion of popular African American jazz, rhythm and blues (R&B) and soul music with mambo and son montuno, with songs in both English and Spanish."
+      },
+      {
+        "t": "Wikipedia: Boogaloo",
+        "u": "https://en.wikipedia.org/wiki/Boogaloo",
+        "q": "The biggest boogaloo hit of the 1960s was \"Bang Bang\" by the Joe Cuba Sextet, which sold over one million copies in 1966."
+      }
+    ]
   }
 ]

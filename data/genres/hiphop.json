@@ -265,7 +265,24 @@
         "a": "The Weeknd"
       }
     ],
-    "tempo": "60–100 BPM"
+    "tempo": "60–100 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: House of Balloons",
+        "u": "https://en.wikipedia.org/wiki/House_of_Balloons",
+        "q": "House of Balloons is an alternative R&B record that incorporates elements of dream pop, electro, rock, pop, and other genres."
+      },
+      {
+        "t": "Wikipedia: House of Balloons",
+        "u": "https://en.wikipedia.org/wiki/House_of_Balloons",
+        "q": "House of Balloons is also cited as altering the R&B genre, with its darker production, lyricism, and vocals contrasting with the more-upbeat tone of late-2000s-decade R&B."
+      },
+      {
+        "t": "Wikipedia: House of Balloons",
+        "u": "https://en.wikipedia.org/wiki/House_of_Balloons",
+        "q": "It was self-released free of charge on March 21, 2011, through his own record label, XO."
+      }
+    ]
   },
   {
     "id": "screwed",
@@ -322,7 +339,19 @@
       }
     ],
     "tempo": "50–70 BPM",
-    "tempoNote": "Whatever the source record was, at roughly 60–70% speed."
+    "tempoNote": "Whatever the source record was, at roughly 60–70% speed.",
+    "sources": [
+      {
+        "t": "Wikipedia: Chopped and screwed",
+        "u": "https://en.wikipedia.org/wiki/Chopped_and_screwed",
+        "q": "The screwed technique involves slowing the tempo of a song down to 60 and 70 quarter-note beats per minute and applying techniques such as skipping beats, record scratching, stop-time and affecting portions of the original composition to create a \"chopped-up\" variant of the material."
+      },
+      {
+        "t": "Wikipedia: Chopped and screwed",
+        "u": "https://en.wikipedia.org/wiki/Chopped_and_screwed",
+        "q": "It was pioneered by DJ Screw, and became a staple in the Houston hip-hop scene in the 1990s."
+      }
+    ]
   },
   {
     "id": "miamibass",
@@ -379,7 +408,24 @@
         "a": "DJ Magic Mike"
       }
     ],
-    "tempo": "125–140 BPM"
+    "tempo": "125–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Miami bass",
+        "u": "https://en.wikipedia.org/wiki/Miami_bass",
+        "q": "The use of drums from the Roland TR-808, sustained kick drum, heavy bass, raised dance tempos, and frequently sexually explicit lyrical content differentiate it from other hip-hop subgenres."
+      },
+      {
+        "t": "Wikipedia: Miami bass",
+        "u": "https://en.wikipedia.org/wiki/Miami_bass",
+        "q": "MC ADE's \"Bass Rock Express\", with music and beats produced by Amos Larkins, is often credited as being the first Miami bass record to gain underground popularity on an international scale."
+      },
+      {
+        "t": "Wikipedia: Miami bass",
+        "u": "https://en.wikipedia.org/wiki/Miami_bass",
+        "q": "The single \"Throw The D\" by the group 2 Live Crew in 1986 gave a permanent blueprint to how future Miami bass songs were written and produced."
+      }
+    ]
   },
   {
     "id": "phonk",
@@ -434,6 +480,18 @@
       {
         "t": "Phonky Town",
         "a": "PlayaPhonk"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Phonk",
+        "u": "https://en.wikipedia.org/wiki/Phonk",
+        "q": "The genre is characterized by its use of Memphis rap-inspired vocals, chopped and screwed production techniques, and samples from early 1990s hip-hop, often incorporating elements from jazz and funk."
+      },
+      {
+        "t": "Wikipedia: Phonk",
+        "u": "https://en.wikipedia.org/wiki/Phonk",
+        "q": "The term \"phonk\" was originally coined and popularized by American rapper SpaceGhostPurrp, who released tracks such as \"Pheel tha Phonk\", \"Bringin' tha Phonk\", and \"Keep Bringin' tha Phonk\" and his 2012 debut album Mysterious Phonk: Chronicles of SpaceGhostPurrp."
       }
     ]
   },
@@ -500,7 +558,24 @@
         "why": "A he-said-she-said argument over a brutal stop-start beat; his debut single."
       }
     ],
-    "tempo": "136–142 BPM"
+    "tempo": "136–142 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Grime music",
+        "u": "https://en.wikipedia.org/wiki/Grime_music",
+        "q": "The style is typified by rapid, syncopated breakbeats, generally around 140 beats per minute, and often features an aggressive or jagged electronic sound."
+      },
+      {
+        "t": "Wikipedia: Grime music",
+        "u": "https://en.wikipedia.org/wiki/Grime_music",
+        "q": "The first definitive grime release is often debated. Some will credit Pay As U Go's \"Know We\" or So Solid Crew's \"Dilemma\" (both were released in 2000)"
+      },
+      {
+        "t": "Wikipedia: Grime music",
+        "u": "https://en.wikipedia.org/wiki/Grime_music",
+        "q": "\"Eskimo\" by Wiley (produced in Christmas 1999 or early 2000, but released in 2002) and \"Pulse X\" by Youngstar (released in 2002), a member of Musical Mobb, are also often considered to be contenders."
+      }
+    ]
   },
   {
     "id": "insthiphop",
@@ -562,7 +637,19 @@
         "why": "From the Samurai Champloo soundtrack (2004), the anime-and-beats pairing lo-fi hip-hop later took as its whole identity."
       }
     ],
-    "tempo": "80–100 BPM"
+    "tempo": "80–100 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Endtroducing.....",
+        "u": "https://en.wikipedia.org/wiki/Endtroducing.....",
+        "q": "is the debut studio album by American music producer DJ Shadow, released on September 16, 1996, by Mo' Wax. It is an instrumental hip hop work composed almost entirely of samples from vinyl records."
+      },
+      {
+        "t": "Wikipedia: Endtroducing.....",
+        "u": "https://en.wikipedia.org/wiki/Endtroducing.....",
+        "q": "It was a driving force in the development of instrumental hip hop music, inspiring numerous DJs and producers to create sample-based works."
+      }
+    ]
   },
   {
     "id": "lofihiphop",
@@ -625,7 +712,19 @@
         "why": "A rapped verse over a loop of beabadoobee’s ‘Coffee’ that reached No. 23 on the Hot 100 in 2020: lo-fi beats and bedroom pop in one hit."
       }
     ],
-    "tempo": "70–90 BPM"
+    "tempo": "70–90 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Lofi hip-hop",
+        "u": "https://en.wikipedia.org/wiki/Lofi_hip-hop",
+        "q": "According to Phillip Sherburne of Pitchfork, the genre is characterized by \"poky tempos, cloying piano or guitar melodies, ersatz vinyl hiss, and other signifiers of inoffensive chill.\""
+      },
+      {
+        "t": "Wikipedia: Lofi hip-hop",
+        "u": "https://en.wikipedia.org/wiki/Lofi_hip-hop",
+        "q": "In 2015, a form of downtempo music tagged as \"chillhop\" or \"lo-fi hip-hop\" became popular among YouTube music streamers."
+      }
+    ]
   },
   {
     "id": "trap",
@@ -767,7 +866,19 @@
       }
     ],
     "tempo": "120–150 BPM",
-    "tempoNote": "Felt at half-time, around 60–75 BPM."
+    "tempoNote": "Felt at half-time, around 60–75 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Cloud rap",
+        "u": "https://en.wikipedia.org/wiki/Cloud_rap",
+        "q": "The style draws influences from trap, ambient and new age music to create a hazy, dreamlike, atmospheric and relaxed production style through the extensive use of reverb and ethereal chopped samples."
+      },
+      {
+        "t": "Wikipedia: Cloud rap",
+        "u": "https://en.wikipedia.org/wiki/Cloud_rap",
+        "q": "During the late 2000s, artists such as Lil B and producer Clams Casino, became key influences on the development of cloud rap, with the duo pioneering the sound as early as 2008."
+      }
+    ]
   },
   {
     "id": "drill",
@@ -832,7 +943,24 @@
       }
     ],
     "tempo": "130–145 BPM",
-    "tempoNote": "Felt at half-time, around 65–72 BPM."
+    "tempoNote": "Felt at half-time, around 65–72 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Drill music",
+        "u": "https://en.wikipedia.org/wiki/Drill_music",
+        "q": "is a subgenre of hip-hop music with sonic origins in trap music and lyrical origins in gangsta rap. It began in Chicago, Illinois, United States, in the early 2010s."
+      },
+      {
+        "t": "Wikipedia: Drill music",
+        "u": "https://en.wikipedia.org/wiki/Drill_music",
+        "q": "Drill lyricism is noted for its ominous, confrontational nature, often including references to gang rivalries and various retaliatory incidents, sometimes murder, although the subgenre is thematically broader."
+      },
+      {
+        "t": "Wikipedia: Drill music",
+        "u": "https://en.wikipedia.org/wiki/Drill_music",
+        "q": "The genre garnered mainstream attention in 2012 following the success of pioneering Chicago rappers like Chief Keef, Lil Durk, Lil Reese, Fredo Santana, G Herbo, Lil Bibby, King Louie, FBG Duck, and producer Young Chop."
+      }
+    ]
   },
   {
     "id": "rage",
@@ -897,7 +1025,19 @@
         "why": "2021: the bell-and-synth version that TikTok carried."
       }
     ],
-    "tempo": "140–170 BPM"
+    "tempo": "140–170 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Rage (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Rage_(music_genre)",
+        "q": "The early rage sound was characterized by short, looping, stereo-widened, future bass-influenced synthesizer lead hooks and basic, energetic trap rhythms."
+      },
+      {
+        "t": "Wikipedia: Rage (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Rage_(music_genre)",
+        "q": "It's also often suggested that the foundation of rage had been laid with Playboi Carti's Whole Lotta Red, released in 2020 and mostly produced by F1lthy."
+      }
+    ]
   },
   {
     "id": "plugg",
@@ -958,7 +1098,19 @@
       }
     ],
     "tempo": "140–160 BPM",
-    "tempoNote": "Felt at half-time."
+    "tempoNote": "Felt at half-time.",
+    "sources": [
+      {
+        "t": "Wikipedia: Plugg",
+        "u": "https://en.wikipedia.org/wiki/Plugg",
+        "q": "Unlike mainstream trap, which is defined by bombastic production and rattling hi-hat drum patterns, plugg is said to be dreamy, laidback, atmospheric, spacey, airy, and minimal."
+      },
+      {
+        "t": "Wikipedia: Plugg",
+        "u": "https://en.wikipedia.org/wiki/Plugg",
+        "q": "From around 2014 on, rappers like Playboi Carti, Rich the Kid, Diego Money, Kodak Black, Lil Yachty, Famous Dex, Yung Bans, Thouxanbanfauni, D Savage, and Reese LaFlare brought mainstream attention to plugg for the first time by working with Beatpluggz"
+      }
+    ]
   },
   {
     "id": "sexydrill",
@@ -1022,7 +1174,19 @@
       }
     ],
     "tempo": "140–155 BPM",
-    "tempoNote": "Felt at half-time."
+    "tempoNote": "Felt at half-time.",
+    "sources": [
+      {
+        "t": "Okayplayer: How Cash Cobain and His 'Sexy Drill' Sound Caught Fire",
+        "u": "https://www.okayplayer.com/how-cash-cobain-and-his-sexy-drill-sound-caught-fire/559664",
+        "q": "What makes Cash Cobain unique is his spin on the sound of New York drill (referred to as \"sexy drill\"), focusing more on women than street beefs, over beats that sample classic R&B and soul songs."
+      },
+      {
+        "t": "Mixmag: Cash Cobain on sexy drill",
+        "u": "https://mixmag.net/feature/cash-cobain-sexy-drill-new-york-rapper-producer-interview",
+        "q": "A watershed moment came with 2021 collaborative track 'Nobody' with Chow Lee and Lonny Love, marking the start of a movement that snowballed with Cash Cobain and Chow Lee's 2022 mixtape '2 Slizzy 2 Sexy'"
+      }
+    ]
   },
   {
     "id": "jerk",
@@ -1078,6 +1242,23 @@
       {
         "t": "Shine N Peace",
         "a": "Nettspend"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Jerk (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Jerk_(music_genre)",
+        "q": "music journalist Kieran Press-Reynolds described jerk as \"fidgety rhythms, staggered snares and mangled vocals\""
+      },
+      {
+        "t": "Wikipedia: Jerk (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Jerk_(music_genre)",
+        "q": "This new style of jerk rap blended elements of cloud rap, digicore, lowend and plugg."
+      },
+      {
+        "t": "Wikipedia: Jerkin'",
+        "u": "https://en.wikipedia.org/wiki/Jerkin'",
+        "q": "Xavier's 2022 track \"Patchmade\", produced by kashpaint is widely regarded as a foundational moment."
       }
     ]
   }

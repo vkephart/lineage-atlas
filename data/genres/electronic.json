@@ -53,6 +53,23 @@
         "t": "Hollywood",
         "a": "Cluster"
       }
+    ],
+    "sources": [
+      {
+        "t": "Sound on Sound: Tangerine Dream",
+        "u": "https://www.soundonsound.com/people/tangerine-dream-changing-use-technology-part-1-1967-1977",
+        "q": "The first thing that Froese, Franke, and Baumann (to this day the classic Tangerine Dream line‑up) did was to record a completely experimental album, with no recognisable beats or melodies — Zeit."
+      },
+      {
+        "t": "Sound on Sound: Tangerine Dream",
+        "u": "https://www.soundonsound.com/people/tangerine-dream-changing-use-technology-part-1-1967-1977",
+        "q": "The double album was all completed in 10 days in May 1972."
+      },
+      {
+        "t": "Wikipedia: Zeit (Tangerine Dream album)",
+        "u": "https://en.wikipedia.org/wiki/Zeit_(Tangerine_Dream_album)",
+        "q": "A double LP, it was released in August 1972"
+      }
     ]
   },
   {
@@ -101,6 +118,23 @@
         "t": "Illiac Suite",
         "a": "Lejaren Hiller & Leonard Isaacson"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Computer music",
+        "u": "https://en.wikipedia.org/wiki/Computer_music",
+        "q": "Computer music is the application of computing technology in music composition, to help human composers create new music or to have computers independently create music, such as with algorithmic composition programs."
+      },
+      {
+        "t": "Wikipedia: Computer music",
+        "u": "https://en.wikipedia.org/wiki/Computer_music",
+        "q": "Amongst other pioneers, the musical chemists Lejaren Hiller and Leonard Isaacson worked on a series of algorithmic composition experiments from 1956 to 1959, manifested in the 1957 premiere of the Illiac Suite for string quartet."
+      },
+      {
+        "t": "Wikipedia: Computer music",
+        "u": "https://en.wikipedia.org/wiki/Computer_music",
+        "q": "Max Mathews at Bell Laboratories developed the influential MUSIC I program and its descendants, further popularising computer music"
+      }
     ]
   },
   {
@@ -147,7 +181,19 @@
         "a": "Jamie Principle"
       }
     ],
-    "tempo": "110–125 BPM"
+    "tempo": "110–125 BPM",
+    "sources": [
+      {
+        "t": "Rolling Stone: House Music's Chicago Birthplace",
+        "u": "https://www.rollingstone.com/music/music-news/house-music-chicago-sound-cities-1235359428/",
+        "q": "And in the early Eighties, Knuckles began “editing” classics on reel-to-reel, extending beats, and isolating vocal parts, the added effect of which made bootlegs of his famous sets fly off the local retailer’s shelves."
+      },
+      {
+        "t": "Wikipedia: Chicago house",
+        "u": "https://en.wikipedia.org/wiki/Chicago_house",
+        "q": "Some even mixed in effects, drum machines, and other rhythmic electronic instrumentation in an effort to give songs more appeal."
+      }
+    ]
   },
   {
     "id": "house",
@@ -265,7 +311,24 @@
         "a": "Inner City"
       }
     ],
-    "tempo": "120–135 BPM"
+    "tempo": "120–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Detroit techno",
+        "u": "https://en.wikipedia.org/wiki/Detroit_techno",
+        "q": "Detroit techno refers to techno music originated by Detroit-based artists making innovative use of drum machines, synthesizers and sequencers beginning in the 1980s."
+      },
+      {
+        "t": "Wikipedia: Detroit techno",
+        "u": "https://en.wikipedia.org/wiki/Detroit_techno",
+        "q": "Atkins started producing his own music under the pseudonym Model 500, and in 1985 he established the record label Metroplex."
+      },
+      {
+        "t": "Wikipedia: Detroit techno",
+        "u": "https://en.wikipedia.org/wiki/Detroit_techno",
+        "q": "The same year saw an important turning point for the Detroit scene with the release of Model 500's \"No UFO's,\" a seminal work that is generally considered the first techno production."
+      }
+    ]
   },
   {
     "id": "acid",
@@ -626,7 +689,19 @@
         "why": "2016 on Jamie Jones's Hot Creations: the Manchester duo's breakthrough, a year before the festival wave."
       }
     ],
-    "tempo": "120–128 BPM"
+    "tempo": "120–128 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Tech house",
+        "u": "https://en.wikipedia.org/wiki/Tech_house",
+        "q": "The term tech house developed as a shorthand record store name for a category of electronic dance music that combined musical aspects of techno, such as \"rugged basslines\" and \"steely beats\", with the harmonies and grooves of progressive house."
+      },
+      {
+        "t": "Wikipedia: Tech house",
+        "u": "https://en.wikipedia.org/wiki/Tech_house",
+        "q": "In the mid to late 1990s, a tech house scene developed in England around club nights such as The Drop run by the former Shamen rapper Mr C (Richard West) & Paul \"Rip\" Stone (co-founder with West of Plink Plonk), Heart & Soul and Wiggle run by Terry Francis and Nathan Coles."
+      }
+    ]
   },
   {
     "id": "proghouse",
@@ -671,7 +746,19 @@
         "a": "Leftfield"
       }
     ],
-    "tempo": "122–132 BPM"
+    "tempo": "122–132 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Progressive house",
+        "u": "https://en.wikipedia.org/wiki/Progressive_house",
+        "q": "It tends to lack anthemic choruses, crescendos and drum rolling, but holds an emphasis on rhythmic layers. Intensity is added by the regular addition and subtraction of layers of sound."
+      },
+      {
+        "t": "Wikipedia: Progressive house",
+        "u": "https://en.wikipedia.org/wiki/Progressive_house",
+        "q": "The progressive house style emerged in the early 1990s. It initially developed in the United Kingdom as a natural progression of North American and European house music of the late 1980s."
+      }
+    ]
   },
   {
     "id": "ukgarage",
@@ -716,7 +803,19 @@
         "a": "Artful Dodger"
       }
     ],
-    "tempo": "128–135 BPM"
+    "tempo": "128–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: UK garage",
+        "u": "https://en.wikipedia.org/wiki/UK_garage",
+        "q": "It is defined by percussive, shuffled rhythms with syncopated hi-hats, cymbals, and snares, and may include either 4/4 house kick patterns or more irregular \"2-step\" rhythms."
+      },
+      {
+        "t": "Wikipedia: UK garage",
+        "u": "https://en.wikipedia.org/wiki/UK_garage",
+        "q": "UK garage, abbreviated as UKG, is a genre of electronic music which originated in England in the early to mid-1990s."
+      }
+    ]
   },
   {
     "id": "twostep",
@@ -761,7 +860,19 @@
         "a": "Wookie"
       }
     ],
-    "tempo": "128–135 BPM"
+    "tempo": "128–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: 2-step garage",
+        "u": "https://en.wikipedia.org/wiki/2-step_garage",
+        "q": "A typical 2-step drum pattern features syncopated kick drums that skip a beat, with shuffled rhythm or triplets applied to other elements of the percussion, resulting in a sound noticeably distinct to those present in other house or techno music."
+      },
+      {
+        "t": "Wikipedia: 2-step garage",
+        "u": "https://en.wikipedia.org/wiki/2-step_garage",
+        "q": "Other notable 2-step hits released in 1997 include \"Destiny\" by Dem 2, \"My Desire (Dreem Teem Remix)\" by Amira and \"The Theme\" by the Dreem Teem."
+      }
+    ]
   },
   {
     "id": "idm",
@@ -885,7 +996,19 @@
       }
     ],
     "tempo": "100–130 BPM",
-    "tempoNote": "Variable — often drifts toward beatless passages."
+    "tempoNote": "Variable — often drifts toward beatless passages.",
+    "sources": [
+      {
+        "t": "Wikipedia: Ambient techno",
+        "u": "https://en.wikipedia.org/wiki/Ambient_techno",
+        "q": "Ambient techno is a subgenre of techno that incorporates the atmospheric textures of ambient music with the rhythmic elements and production of techno."
+      },
+      {
+        "t": "Wikipedia: Ambient techno",
+        "u": "https://en.wikipedia.org/wiki/Ambient_techno",
+        "q": "The release of Warp's Artificial Intelligence compilation in 1992 helped to establish the genre and featured ambient techno pioneers such Aphex Twin, B12, Autechre, the Black Dog, Richie Hawtin, and the Orb's Alex Paterson."
+      }
+    ]
   },
   {
     "id": "melodictechno",
@@ -1444,7 +1567,19 @@
         "a": "Air"
       }
     ],
-    "tempo": "110–126 BPM"
+    "tempo": "110–126 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: French house",
+        "u": "https://en.wikipedia.org/wiki/French_house",
+        "q": "The defining characteristics of the genre are filter and phaser effects both on and alongside samples from late 1970s and early 1980s European disco tracks."
+      },
+      {
+        "t": "Wikipedia: French house",
+        "u": "https://en.wikipedia.org/wiki/French_house",
+        "q": "UK dance music and European DJs first recognized French house experiments in the mid-1990s with commercial success occurring in 1997."
+      }
+    ]
   },
   {
     "id": "eurodance",
@@ -1566,6 +1701,23 @@
         "t": "Maria (I Like It Loud)",
         "a": "Scooter"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Hands up (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Hands_up_(music_genre)",
+        "q": "The production relies on heavy basslines placed on the off-beat, hard kicks, and supersaw synthesizer leads."
+      },
+      {
+        "t": "Wikipedia: Hands up (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Hands_up_(music_genre)",
+        "q": "Hands up (often stylized as HandzUp!, and also known as dancecore) is an electronic dance music genre that emerged in Germany during the early 2000s."
+      },
+      {
+        "t": "Wikipedia: Hands up (music genre)",
+        "u": "https://en.wikipedia.org/wiki/Hands_up_(music_genre)",
+        "q": "Cascada's single \"Everytime We Touch\" and Scooter's \"Nessaja\" became major chart hits"
+      }
     ]
   },
   {
@@ -1614,6 +1766,18 @@
       {
         "t": "Imaginary",
         "a": "Brennan Heart & Jonathan Mendelsohn"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Hardstyle",
+        "u": "https://en.wikipedia.org/wiki/Hardstyle",
+        "q": "The first few years of hardstyle were characterized by a tempo of around 140–150 BPM, a distorted kick drum sound, vocal samples, dissonant synth sounds known as \"screeches\" and the use of a \"reverse bass\", a hard kick distorted offbeat bass within the same beat."
+      },
+      {
+        "t": "Wikipedia: Hardstyle",
+        "u": "https://en.wikipedia.org/wiki/Hardstyle",
+        "q": "In 2003, Q-dance hosted the first edition of Defqon.1."
       }
     ]
   },
@@ -1664,6 +1828,18 @@
         "t": "Hear Me Now",
         "a": "Alok, Bruno Martini & Zeeba"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: I'm Good (Blue)",
+        "u": "https://en.wikipedia.org/wiki/I'm_Good_(Blue)",
+        "q": "It is an upbeat dance-pop, which interpolates Italian group Eiffel 65's single \"Blue (Da Ba Dee)\" (1998)."
+      },
+      {
+        "t": "Wikipedia: I'm Good (Blue)",
+        "u": "https://en.wikipedia.org/wiki/I'm_Good_(Blue)",
+        "q": "In 2022, a snippet of the song garnered sudden popularity on the social media platform TikTok, prompting Guetta and Rexha to eventually finalise the song."
+      }
     ]
   },
   {
@@ -1712,7 +1888,19 @@
         "a": "Lil Uzi Vert"
       }
     ],
-    "tempo": "130–142 BPM"
+    "tempo": "130–142 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Jersey club",
+        "u": "https://en.wikipedia.org/wiki/Jersey_club",
+        "q": "Similarly to its Baltimore influences, Jersey club is an aggressive style defined by its fast, \"bouncy\" groove at tempos near 130–140 BPM, but more prominent use of staccato, chopped samples and heavy tresillo or shuffled triplet kick patterns."
+      },
+      {
+        "t": "Wikipedia: Jersey club",
+        "u": "https://en.wikipedia.org/wiki/Jersey_club",
+        "q": "Tameil was among the first Jersey artists to produce his own club tracks in 2001 with the Dat Butt EP, released on his own label Anthrax Records."
+      }
+    ]
   },
   {
     "id": "organichouse",
@@ -1777,7 +1965,19 @@
       }
     ],
     "tempo": "105–122 BPM",
-    "tempoNote": "The downtempo end of the category dips below 100 BPM."
+    "tempoNote": "The downtempo end of the category dips below 100 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Organic house",
+        "u": "https://en.wikipedia.org/wiki/Organic_house",
+        "q": "The genre is characterized by a deeper mellow sound that is a combination of a multi-layered percussion line based largely on the sound of African drums such as bongos and congas, and atmospheric melodies created using both synthesizers and traditional instruments - violin, vibraphone, or kalimba."
+      },
+      {
+        "t": "Wikipedia: Organic house",
+        "u": "https://en.wikipedia.org/wiki/Organic_house",
+        "q": "The term was first officially introduced by electronic music specialist Beatport in June 2020, although music possessing organic house characteristics had already been present since around 2017, including at well-known festivals such as Burning Man, Lightning in a Bottle, and Desert Hearts."
+      }
+    ]
   },
   {
     "id": "electro",
@@ -1915,7 +2115,19 @@
       }
     ],
     "tempo": "135–155 BPM",
-    "tempoNote": "Tempos climbed year by year, from house pace in 1990 to 150 BPM and beyond by 1992."
+    "tempoNote": "Tempos climbed year by year, from house pace in 1990 to 150 BPM and beyond by 1992.",
+    "sources": [
+      {
+        "t": "Wikipedia: Breakbeat hardcore",
+        "u": "https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+        "q": "In addition to the inclusion of breakbeats, the genre also features shuffled drum machine patterns, hoover, and other noises originating from new beat and Belgian techno, sounds from acid house and bleep techno, and often upbeat house piano riffs and vocals."
+      },
+      {
+        "t": "Wikipedia: Breakbeat hardcore",
+        "u": "https://en.wikipedia.org/wiki/Breakbeat_hardcore",
+        "q": "Breakbeat hardcore (also referred to as hardcore rave, oldskool hardcore or simply hardcore) is a music genre that spawned from the UK rave scene during the early 1990s."
+      }
+    ]
   },
   {
     "id": "jungle",
@@ -1976,7 +2188,19 @@
         "why": "First released in 1994; its reissue took jungle into the UK top ten."
       }
     ],
-    "tempo": "155–170 BPM"
+    "tempo": "155–170 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Jungle music",
+        "u": "https://en.wikipedia.org/wiki/Jungle_music",
+        "q": "Emerging from breakbeat hardcore, the style is characterised by rapid breakbeats, heavily syncopated percussive loops, samples and synthesised effects, combined with the deep basslines, melodies and vocal samples found in dub, reggae and dancehall, as well as hip-hop and funk."
+      },
+      {
+        "t": "Wikipedia: Jungle music",
+        "u": "https://en.wikipedia.org/wiki/Jungle_music",
+        "q": "During 1992 and 1993, the terms \"jungle techno\" and \"hardcore jungle\" proliferated to describe that shift of the music from breakbeat hardcore to jungle."
+      }
+    ]
   },
   {
     "id": "drumandbass",
@@ -2040,7 +2264,19 @@
         "why": "A double-bass riff under live-sounding breaks, from 'New Forms' (1997)."
       }
     ],
-    "tempo": "160–180 BPM"
+    "tempo": "160–180 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Drum and bass",
+        "u": "https://en.wikipedia.org/wiki/Drum_and_bass",
+        "q": "It is characterised by fast breakbeats (typically 165–185 beats per minute) with heavy bass and sub-bass lines, samples, and synthesizers."
+      },
+      {
+        "t": "Wikipedia: Drum and bass",
+        "u": "https://en.wikipedia.org/wiki/Drum_and_bass",
+        "q": "By 1995, whether as a reaction to, or independently of this cultural schism, some jungle producers began to move away from the ragga-influenced style and create what would become collectively labelled, for convenience, as drum and bass."
+      }
+    ]
   },
   {
     "id": "dubtechno",
@@ -2104,7 +2340,19 @@
         "why": "A Jamaican vocal over a near-static, hissing riddim; the reggae root made explicit (2001)."
       }
     ],
-    "tempo": "115–130 BPM"
+    "tempo": "115–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Dub techno",
+        "u": "https://en.wikipedia.org/wiki/Dub_techno",
+        "q": "Dub techno is a subgenre of electronic music that originated in the early 1990s, blending the repetitive, minimal structures of techno with the echo-laden, spacey production techniques of dub music."
+      },
+      {
+        "t": "Wikipedia: Dub techno",
+        "u": "https://en.wikipedia.org/wiki/Dub_techno",
+        "q": "In 1993, they formed Basic Channel, the duo credited with merging the echo-heavy production techniques of dub with the minimal structures of techno."
+      }
+    ]
   },
   {
     "id": "minimaltechno",
@@ -2167,7 +2415,24 @@
         "why": "Daniel Bell's 1994 track of a dry beat and a pitched-down voice, a template for later minimal house."
       }
     ],
-    "tempo": "125–135 BPM"
+    "tempo": "125–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Minimal techno",
+        "u": "https://en.wikipedia.org/wiki/Minimal_techno",
+        "q": "It is characterized by a stripped-down aesthetic that exploits the use of repetition and understated development."
+      },
+      {
+        "t": "Wikipedia: Minimal techno",
+        "u": "https://en.wikipedia.org/wiki/Minimal_techno",
+        "q": "Minimal techno is thought to have been developed in the early 1990s by Detroit-based producers Robert Hood and Daniel Bell."
+      },
+      {
+        "t": "Wikipedia: Minimal techno",
+        "u": "https://en.wikipedia.org/wiki/Minimal_techno",
+        "q": "By 1994, according to Sherburne, the term \"minimal\" was in use to describe \"any stripped-down, Acidic derivative of classic Detroit style\"."
+      }
+    ]
   },
   {
     "id": "microhouse",
@@ -2231,7 +2496,24 @@
         "why": "A vocoded murmur over a skeletal beat; the opening track of 'Alcachofa' (2003)."
       }
     ],
-    "tempo": "118–128 BPM"
+    "tempo": "118–128 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Microhouse",
+        "u": "https://en.wikipedia.org/wiki/Microhouse",
+        "q": "microhouse is more aptly described as 'housey minimal techno' – a marriage of the funky and groovy backroom house elements with bitpop and the driving, repetitive sound of techno."
+      },
+      {
+        "t": "Wikipedia: Isolée",
+        "u": "https://en.wikipedia.org/wiki/Isolée",
+        "q": "Isolée is credited with creating the very first microhouse record to reach the club charts. Isolée's 2000 album Rest, containing the hit \"Beau Mot Plage\", was arguably the first microhouse full-length."
+      },
+      {
+        "t": "Wikipedia: Microhouse",
+        "u": "https://en.wikipedia.org/wiki/Microhouse",
+        "q": "One characteristic feature of microhouse is the use of sampling: extremely short ('micro') samples of the human voice, musical instruments, everyday noises and computer created wave patterns are arranged to form complex melodies"
+      }
+    ]
   },
   {
     "id": "dubstep",
@@ -2459,7 +2741,24 @@
         "why": "Guitar haze and a halting beat from the 2009 debut EP."
       }
     ],
-    "tempo": "125–140 BPM"
+    "tempo": "125–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-dubstep",
+        "u": "https://en.wikipedia.org/wiki/Post-dubstep",
+        "q": "Post-dubstep typically has a more minimal and mature sound than dubstep, featuring an overall sparse soundscape overlayed with soulful vocals and greater emphasis on elements like woozy synths and use of piano."
+      },
+      {
+        "t": "Wikipedia: Post-dubstep",
+        "u": "https://en.wikipedia.org/wiki/Post-dubstep",
+        "q": "Mount Kimbie's Maybes EP, James Blake's remix of Untold's \"Stop What You're Doing\" and his eponymous debut album, and Joy Orbison's \"Hyph Mngo\" can be used as markers in the breaking off of post-dubstep as a distinct sound."
+      },
+      {
+        "t": "Wikipedia: Hyph Mngo",
+        "u": "https://en.wikipedia.org/wiki/Hyph_Mngo",
+        "q": "The track was distributed on various white labels throughout the summer before an official release on 14 September 2009 on Hotflush Recordings."
+      }
+    ]
   },
   {
     "id": "vaporwave",
@@ -2593,7 +2892,19 @@
         "a": "Slayyyter"
       }
     ],
-    "tempo": "110–140 BPM"
+    "tempo": "110–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electroclash",
+        "u": "https://en.wikipedia.org/wiki/Electroclash",
+        "q": "Around 2022, electroclash experienced a resurgence led by several prominent artists, considered the third wave of electroclash."
+      },
+      {
+        "t": "Wikipedia: What's Wrong with New York?",
+        "u": "https://en.wikipedia.org/wiki/What's_Wrong_with_New_York%3F",
+        "q": "With retro drums and abrasive synth basses, it’s a performance-geared record filled with pulsating bass lines, perfect for making bad decisions in a sweaty basement."
+      }
+    ]
   },
   {
     "id": "bigbeat",
@@ -2657,7 +2968,24 @@
         "why": "1998: a surf-guitar riff and one looped vocal line, stretched and sped up until it breaks."
       }
     ],
-    "tempo": "100–140 BPM"
+    "tempo": "100–140 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Big beat",
+        "u": "https://en.wikipedia.org/wiki/Big_beat",
+        "q": "Celebrated pioneers of the genre such as Fatboy Slim tend to feature heavily compressed loud breakbeats in their songs, which are used to define the music as much as any melodic hooks and sampled sounds."
+      },
+      {
+        "t": "Wikipedia: Exit Planet Dust",
+        "u": "https://en.wikipedia.org/wiki/Exit_Planet_Dust",
+        "q": "It was first released on 26 June 1995 in the United Kingdom by Junior Boy's Own, Freestyle Dust, and Virgin Records, and on 15 August 1995 in the United States by Astralwerks."
+      },
+      {
+        "t": "Wikipedia: Big beat",
+        "u": "https://en.wikipedia.org/wiki/Big_beat",
+        "q": "Record labels such as Junior Boy's Own and Heavenly Records demonstrated this broader-minded approach, releasing slower breakbeat-based music alongside house and acid house singles, introducing DJ-turned-artists such as the Chemical Brothers (known then as the Dust Brothers) and Monkey Mafia in 1994"
+      }
+    ]
   },
   {
     "id": "electrohouse",
@@ -2873,7 +3201,24 @@
       }
     ],
     "tempo": "130–160 BPM",
-    "tempoNote": "Felt at half-time, around 65–80 BPM."
+    "tempoNote": "Felt at half-time, around 65–80 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Future bass",
+        "u": "https://en.wikipedia.org/wiki/Future_bass",
+        "q": "Future bass is a style of electronic dance music which developed in the 2010s that mixes elements of dubstep and EDM trap with warmer, less abrasive rhythms."
+      },
+      {
+        "t": "Wikipedia: Future bass",
+        "u": "https://en.wikipedia.org/wiki/Future_bass",
+        "q": "The sound waves are often modulated using automation or low-frequency oscillation controlling the cutoff of an audio filter (typically a low- or high-pass filter)"
+      },
+      {
+        "t": "Wikipedia: Future bass",
+        "u": "https://en.wikipedia.org/wiki/Future_bass",
+        "q": "One of the first popularity-fueling releases in the genre was Rustie's album Glass Swords, released in 2011."
+      }
+    ]
   },
   {
     "id": "tropicalhouse",
@@ -2933,7 +3278,19 @@
         "why": "A country song remade at tropical-house tempo."
       }
     ],
-    "tempo": "100–115 BPM"
+    "tempo": "100–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Tropical house",
+        "u": "https://en.wikipedia.org/wiki/Tropical_house",
+        "q": "Tropical house is a derivation of deep house music characterized by its relaxed and island-inspired melodies, which give off a \"Caribbean, beach-party vibe."
+      },
+      {
+        "t": "Wikipedia: Tropical house",
+        "u": "https://en.wikipedia.org/wiki/Tropical_house",
+        "q": "However, it was not until 2013 with Klangkarussell's \"Sun Don't Shine\" and the emergence of producers such as Kygo and Robin Schulz that tropical house became a dance music trend."
+      }
+    ]
   },
   {
     "id": "edmtrap",
@@ -2999,7 +3356,19 @@
       }
     ],
     "tempo": "140–160 BPM",
-    "tempoNote": "Felt at half-time; some hits, such as 'Turn Down for What', sit near 100 BPM."
+    "tempoNote": "Felt at half-time; some hits, such as 'Turn Down for What', sit near 100 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Trap music (EDM)",
+        "u": "https://en.wikipedia.org/wiki/Trap_music_(EDM)",
+        "q": "It blends elements of hip hop trap, which is an offshoot of Southern hip-hop, with elements of EDM such as build-ups, drops, dense production with rave music synthesizers, and breakdowns."
+      },
+      {
+        "t": "Wikipedia: Trap music (EDM)",
+        "u": "https://en.wikipedia.org/wiki/Trap_music_(EDM)",
+        "q": "Around 2012, a new style of electronic dance music (EDM) emerged which incorporated elements of trap music, creating \"dirty, aggressive beats [and] dark melodies.\""
+      }
+    ]
   },
   {
     "id": "melodicdubstep",
@@ -3064,7 +3433,24 @@
       }
     ],
     "tempo": "140–150 BPM",
-    "tempoNote": "Felt at half-time, around 70–75 BPM."
+    "tempoNote": "Felt at half-time, around 70–75 BPM.",
+    "sources": [
+      {
+        "t": "SPIN: Hear Seven Lions' Uplifting Trance-Step Epic 'Days to Come' (2012)",
+        "u": "https://www.spinmagazine.com/2012/10/seven-lions-skrillex-trance-step-days-to-come/",
+        "q": "This near-perfect mashup of dubstep and trance hails from the rising EDM star’s self-titled EP, out October 16."
+      },
+      {
+        "t": "Wikipedia: Seven Lions",
+        "u": "https://en.wikipedia.org/wiki/Seven_Lions",
+        "q": "Active musically since 2010, his music combines styles as diverse as trance, melodic dubstep, drum and bass, glitch hop, and electro house."
+      },
+      {
+        "t": "Wikipedia: Seven Lions",
+        "u": "https://en.wikipedia.org/wiki/Seven_Lions",
+        "q": "His second EP Days to Come was mentioned by Vibe Magazine as one of their Top Electronic Albums of 2012, and it peaked at No. 10 on the Billboard Dance/Electronic Albums chart."
+      }
+    ]
   },
   {
     "id": "futurehouse",
@@ -3123,7 +3509,19 @@
         "why": "The bright, poppier form the style took on Spinnin' Records."
       }
     ],
-    "tempo": "120–128 BPM"
+    "tempo": "120–128 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Future house",
+        "u": "https://en.wikipedia.org/wiki/Future_house",
+        "q": "Characterized by four-on-the-floor beats, high-energy drops, and metallic, elastic-sounding frequency-modulated (FM) basslines, the style bridges underground club house with mainstream EDM arrangements."
+      },
+      {
+        "t": "Wikipedia: Future house",
+        "u": "https://en.wikipedia.org/wiki/Future_house",
+        "q": "The term \"future house\" was coined by French DJ Tchami, who first used it on SoundCloud to categorize his 2013 remix of Janet Jackson's \"Go Deep\"."
+      }
+    ]
   },
   {
     "id": "slaphouse",
@@ -3183,7 +3581,19 @@
         "why": "September 2020: a big room headliner’s turn to the sound, and a hit while the festivals were shut."
       }
     ],
-    "tempo": "120–126 BPM"
+    "tempo": "120–126 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Styles of house music",
+        "u": "https://en.wikipedia.org/wiki/Styles_of_house_music",
+        "q": "Slap house is closely related to Brazilian bass, but has less bombastic sound design, more melodic and contains radio-friendly elements, comparing to club-oriented Brazilian bass."
+      },
+      {
+        "t": "Gray Area: Anatomy Of A Trend: Slap House",
+        "u": "https://grayarea.co/magazine/anatomy-of-a-trend-slap-house",
+        "q": "In 2018, Berlin-based DJ and production duo Vize released the next notable hit of the genre on Kontor Records, \"Glad You Came.\""
+      }
+    ]
   },
   {
     "id": "futurerave",
@@ -3246,7 +3656,19 @@
         "why": "One of the two records that opened his 2022 return at Ultra, where he left his big room hits out."
       }
     ],
-    "tempo": "126–132 BPM"
+    "tempo": "126–132 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Future rave",
+        "u": "https://en.wikipedia.org/wiki/Future_rave",
+        "q": "The sound is described as futuristic techno with trance arrangements layered in."
+      },
+      {
+        "t": "Wikipedia: Future rave",
+        "u": "https://en.wikipedia.org/wiki/Future_rave",
+        "q": "In 2019, French producer David Guetta and Danish producer Morten Breum paired together to produce some tracks, the style of which they would later call Future Rave."
+      }
+    ]
   },
   {
     "id": "festivaltechhouse",
@@ -3306,7 +3728,19 @@
         "why": "August 2021: a 2006 R&B hit re-cut over a tech house bassline, number three on Billboard's dance chart."
       }
     ],
-    "tempo": "124–128 BPM"
+    "tempo": "124–128 BPM",
+    "sources": [
+      {
+        "t": "Grammy.com: The Rise of Underground House",
+        "u": "https://www.grammy.com/news/the-rise-of-underground-house-music-fisher-acraze-take-tech-house-mainstream-billie-eilish-drake-beyonce-tracks/",
+        "q": "contain groovy yet heavy basslines, affected spoken word hooks, and foghorn-driven drops — elements of a style that is generally referred to as \"tech house.\""
+      },
+      {
+        "t": "Grammy.com: The Rise of Underground House",
+        "u": "https://www.grammy.com/news/the-rise-of-underground-house-music-fisher-acraze-take-tech-house-mainstream-billie-eilish-drake-beyonce-tracks/",
+        "q": "Crenshaw arguably helped launch house music into the mainstream in 2017, when Dirtybird released the two debut works from the Australian artist FISHER."
+      }
+    ]
   },
   {
     "id": "newbeat",
@@ -3362,7 +3796,19 @@
         "a": "Confetti's"
       }
     ],
-    "tempo": "90–115 BPM"
+    "tempo": "90–115 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: New beat",
+        "u": "https://en.wikipedia.org/wiki/New_beat",
+        "q": "New beat is a Belgian electronic dance music genre that fuses elements of new wave, hi-NRG, EBM and hip hop (e.g. scratching). It flourished in Western Europe during the late-1980s."
+      },
+      {
+        "t": "Wikipedia: New beat",
+        "u": "https://en.wikipedia.org/wiki/New_beat",
+        "q": "The genre was \"accidentally invented\" in the nightclub Ancienne Belgique (AB) in Antwerp when DJ Dikke Ronny (literally \"Fat Ronny\") played the 45 rpm EBM record \"Flesh\" by A Split-Second at 33 rpm, with the pitch control set to +8."
+      }
+    ]
   },
   {
     "id": "goatrance",
@@ -3430,7 +3876,19 @@
       }
     ],
     "tempo": "130–150 BPM",
-    "tempoNote": "Some tracks run as slow as 110 or as fast as 160."
+    "tempoNote": "Some tracks run as slow as 110 or as fast as 160.",
+    "sources": [
+      {
+        "t": "Wikipedia: Goa trance",
+        "u": "https://en.wikipedia.org/wiki/Goa_trance",
+        "q": "Generally 8–12 minutes long, Goa trance tracks tend to focus on steadily building energy throughout, using changes in percussion patterns and more intricate and layered synth parts as the music progresses in order to build a hypnotic and intense feel."
+      },
+      {
+        "t": "Wikipedia: Goa trance",
+        "u": "https://en.wikipedia.org/wiki/Goa_trance",
+        "q": "Goa trance is an electronic dance music style that originated in the early 1990s in the Indian state of Goa."
+      }
+    ]
   },
   {
     "id": "psytrance",
@@ -3493,7 +3951,19 @@
       }
     ],
     "tempo": "138–150 BPM",
-    "tempoNote": "Progressive psytrance sits lower, around 130–140; dark and forest styles start at about 150."
+    "tempoNote": "Progressive psytrance sits lower, around 130–140; dark and forest styles start at about 150.",
+    "sources": [
+      {
+        "t": "Bonedo: Psytrance produzieren Workshop #1",
+        "u": "https://www.bonedo.de/artikel/psytrance-produzieren-workshop-1-kick-bass-percussion/",
+        "q": "Die Bassline eines Psytrance-Tracks besteht aus kurzen, schnell aufeinander folgenden Bassschlägen, die in der Regel jeweils eine Sechzehntelnote lang sind."
+      },
+      {
+        "t": "Wikipedia: Psychedelic trance",
+        "u": "https://en.wikipedia.org/wiki/Psychedelic_trance",
+        "q": "The Goa trance sound, which, by the late 1990s, was being used interchangeably with the term psychedelic trance, retained its popularity at outdoor raves and festivals, but also permanent psytrance nightclubs emerged such as Natraj Temple in Munich."
+      }
+    ]
   },
   {
     "id": "psybient",
@@ -3556,7 +4026,19 @@
       }
     ],
     "tempo": "70–110 BPM",
-    "tempoNote": "Often beatless for long stretches."
+    "tempoNote": "Often beatless for long stretches.",
+    "sources": [
+      {
+        "t": "Wikipedia: Shpongle",
+        "u": "https://en.wikipedia.org/wiki/Shpongle",
+        "q": "The duo are considered to be one of the progenitors of the psybient genre — a genre combining world music with psychedelic trance and ambient."
+      },
+      {
+        "t": "Wikipedia: Shpongle",
+        "u": "https://en.wikipedia.org/wiki/Shpongle",
+        "q": "Their debut album, Are You Shpongled?, was released in 1998 on Twisted Records."
+      }
+    ]
   },
   {
     "id": "altdance",
