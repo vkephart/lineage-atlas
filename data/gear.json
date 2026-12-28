@@ -275,6 +275,22 @@
             "q": "Roland TB-303 synthesizer lines resembling those of acid house"
           }
         ]
+      },
+      {
+        "id": "trance",
+        "note": "Early trance producers gave it a prominent role, and the acid trance strain takes its trademark sound from it.",
+        "sources": [
+          {
+            "t": "Roland: Essential Early Trance",
+            "u": "https://articles.roland.com/listening-guide-essential-early-trance/",
+            "q": "Practitioners of trance reserved a prominent role for the Roland TB-303 bass synthesizer."
+          },
+          {
+            "t": "Wikipedia: Acid trance",
+            "u": "https://en.wikipedia.org/wiki/Acid_trance",
+            "q": "The trademark sound of \"acid\" is produced with a Roland TB-303 by playing a sequenced melody while altering the instrument's filter cutoff frequency, resonance, envelope modulation, and accent controls."
+          }
+        ]
       }
     ]
   },
@@ -1361,6 +1377,38 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "folkrock",
+        "by": [
+          {
+            "a": "The Lovin' Spoonful",
+            "t": "Guitar World: Zal Yanovsky",
+            "u": "https://www.guitarworld.com/features/the-lovin-spoonful-zal-yanovsky",
+            "q": "Yanovsky picked up a banjo for the bluegrassy Henry Thomas and bluesy Bes’ Friends"
+          },
+          {
+            "a": "Steeleye Span",
+            "t": "Wikipedia: Hark! The Village Wait",
+            "u": "https://en.wikipedia.org/wiki/Hark!_The_Village_Wait",
+            "q": "Maddy Prior - vocals, 5-string banjo"
+          },
+          {
+            "a": "Pentangle",
+            "t": "Wikipedia: Basket of Light",
+            "u": "https://en.wikipedia.org/wiki/Basket_of_Light",
+            "q": "vocals, guitar; banjo on \"House Carpenter\""
+          },
+          {
+            "a": "Strawbs",
+            "t": "Wikipedia: Strawbs",
+            "u": "https://en.wikipedia.org/wiki/Strawbs",
+            "q": "formed in London in 1963 by Dave Cousins (vocals, guitar, banjo, mandolin, dulcimer)"
+          }
+        ],
+        "elsewhere": 3
+      }
     ]
   },
   {
@@ -2236,6 +2284,22 @@
             "t": "Russo Music: Flying Solo with Jangle Pop",
             "u": "https://www.russomusic.com/blogs/insights/flying-solo-with-jangle-pop-1",
             "q": "Guitarists Johnny Marr and Peter Buck commonly utilized semi-hollow Rickenbacker guitars and amplifiers like the Vox AC30 and Roland JC-120 to produce distinctly clean and resonant electric guitar tones."
+          }
+        ]
+      },
+      {
+        "id": "folkrock",
+        "note": "Its bright jangle and chime made it a favourite of folk rock bands. Roger McGuinn of The Byrds played a twelve-string one.",
+        "sources": [
+          {
+            "t": "Wikipedia: Rickenbacker",
+            "u": "https://en.wikipedia.org/wiki/Rickenbacker",
+            "q": "Known for their bright jangle and chime, early Rickenbacker guitars were often favored by folk rock, and British Invasion bands"
+          },
+          {
+            "t": "Guitar World: Roger McGuinn",
+            "u": "https://www.guitarworld.com/features/why-the-byrds-roger-mcguinn-is-one-of-rocks-greatest-guitar-heroes",
+            "q": "so I went out and got a Rickenbacker 360 12-string"
           }
         ]
       }
@@ -4269,6 +4333,22 @@
             "q": "There is a bit of a joke that you just have to have a delay and a reverb and you can be in a post-rock band."
           }
         ]
+      },
+      {
+        "id": "ambient",
+        "note": "Reverb and delay characterise much of the genre. Robert Rich looped his playing on a 16-second delay at his sleep concerts.",
+        "sources": [
+          {
+            "t": "MusicRadar: A brief history of ambient music",
+            "u": "https://www.musicradar.com/news/brief-history-of-ambient-music",
+            "q": "The audio effects that characterise so much ambient music – reverb and delay – became more widely available through the development of digital pedals and affordable effects units."
+          },
+          {
+            "t": "Robert Rich: conversation with Jim Aikin, 2001",
+            "u": "https://robertrich.com/?p=100",
+            "q": "loops set up on long delays, at the time the Electro-Harmonix 16-second delay, I would play into it and loop it"
+          }
+        ]
       }
     ]
   },
@@ -4487,6 +4567,22 @@
             "t": "One Two Testing, Nov 1984 (mu:zines): Cocteau Twins",
             "u": "https://www.muzines.co.uk/articles/coctale/8557",
             "q": "We're using three Lexicons and a Quantec on the mixing for this LP, that's roughly £28,000-worth of reverb"
+          }
+        ]
+      },
+      {
+        "id": "ambient",
+        "note": "Shimmer reverb, which follows each note with a wash of sound an octave higher, is a staple of the genre.",
+        "sources": [
+          {
+            "t": "Sound on Sound: Creating shimmer reverb effects",
+            "u": "https://www.soundonsound.com/techniques/creating-shimmer-reverb-effects",
+            "q": "One of the staples of ambient music is the so-called shimmer reverb effect, in which each note is followed by a reverberant wash of sound an octave higher than the original."
+          },
+          {
+            "t": "MusicRadar: A brief history of ambient music",
+            "u": "https://www.musicradar.com/news/brief-history-of-ambient-music",
+            "q": "The audio effects that characterise so much ambient music – reverb and delay – became more widely available through the development of digital pedals and affordable effects units."
           }
         ]
       }
@@ -4744,6 +4840,22 @@
             "t": "Wikipedia: Industrial music",
             "u": "https://en.wikipedia.org/wiki/Industrial_music",
             "q": "featured tape editing, stark percussion, vocal effects and loops which were distorted"
+          }
+        ]
+      },
+      {
+        "id": "ambient",
+        "note": "Brian Eno made Music for Airports by layering loops of keyboards and voices at differing lengths. Looping sound between two tape machines, a method from the 1960s, became popular through his ambient music.",
+        "sources": [
+          {
+            "t": "Wikipedia: Ambient 1: Music for Airports",
+            "u": "https://en.wikipedia.org/wiki/Ambient_1:_Music_for_Airports",
+            "q": "The album consists of four compositions created by layering tape loops of keyboard instruments and voices at differing lengths"
+          },
+          {
+            "t": "Wikipedia: Frippertronics",
+            "u": "https://en.wikipedia.org/wiki/Frippertronics",
+            "q": "made popular through its use in ambient music by composer Brian Eno, as on his album Discreet Music (1975)"
           }
         ]
       }
@@ -5508,6 +5620,30 @@
           }
         ],
         "elsewhere": 1
+      },
+      {
+        "id": "idm",
+        "by": [
+          {
+            "a": "Aphex Twin",
+            "t": "MusicRadar: Aphex Twin interview, 1993",
+            "u": "https://musicradar.com/news/aphex-twin-interview-selected-ambient-works",
+            "q": "“The only keyboard I haven't changed is the Korg MS-20; I’ve got three of those,” says Richard."
+          },
+          {
+            "a": "Autechre",
+            "t": "Sound on Sound 1997: Autechre",
+            "u": "https://www.soundonsound.com/people/autechre-techno-logical",
+            "q": "our old Korg MS20 which we had to delay on the 4‑track because it was out of time with the trigger"
+          },
+          {
+            "a": "Arovane",
+            "t": "A Strangely Isolated Place: Arovane",
+            "u": "https://www.astrangelyisolatedplace.com/blog/2013/10/03/the-return-of-the-electronic-architect-an-interview-with-arovane",
+            "q": "A couple of years later I bought a Korg MS20 and a cheap analogue delay to record my first tracks."
+          }
+        ],
+        "elsewhere": 3
       }
     ]
   },
@@ -6500,6 +6636,56 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "krautrock",
+        "by": [
+          {
+            "a": "Can",
+            "t": "Sound on Sound: Finding the lost Can tapes",
+            "u": "https://www.soundonsound.com/people/finding-lost-can-tapes-jono-padmore-irmin-schmidt-daniel-miller",
+            "q": "using it to treat the outputs of his Farfisa Organ Professional and Farfisa Electric Piano, the constants of his setup with the band throughout the '70s"
+          },
+          {
+            "a": "Kraftwerk",
+            "t": "MusicRadar: Wolfgang Flur",
+            "u": "https://musicradar.com/artists/kraftwerk-wolfgang-flur-interview-repub",
+            "q": "Ralf played a Farfisa and Hammond organ and Florian played a flute."
+          },
+          {
+            "a": "Harmonia",
+            "t": "Wikipedia: Musik von Harmonia",
+            "u": "https://en.wikipedia.org/wiki/Musik_von_Harmonia",
+            "q": "Rother would also bring some of his equipment, including Farfisa organs, a stereo mixer, and an Elka Drummer One rhythm machine."
+          },
+          {
+            "a": "Cluster",
+            "t": "Wikipedia: Zuckerzeit",
+            "u": "https://en.wikipedia.org/wiki/Zuckerzeit",
+            "q": "leave the group some of his equipment, including Farfisa instruments, a four-track recorder, a stereo mixer, and an Elka Drummer One drum machine"
+          },
+          {
+            "a": "Ash Ra Tempel",
+            "t": "Wikipedia: New Age of Earth",
+            "u": "https://en.wikipedia.org/wiki/New_Age_of_Earth",
+            "q": "Farfisa Compact, Farfisa Syntorchestra, EMS Synthi A, EKO Computerhythm, Gibson SG Guitar"
+          },
+          {
+            "a": "Tangerine Dream",
+            "t": "Sound on Sound: Tangerine Dream part 1",
+            "u": "https://www.soundonsound.com/people/tangerine-dream-changing-use-technology-part-1-1967-1977",
+            "q": "Schroeder played Hammond and Farfisa organs"
+          },
+          {
+            "a": "Gila",
+            "t": "It's Psychedelic Baby: Gila",
+            "u": "https://www.psychedelicbabymag.com/2020/04/gila.html",
+            "q": "I returned from guitar to keyboards (Farfisa organ, as a Hammond with Leslie speakers would have been unattainable)"
+          }
+        ],
+        "elsewhere": 16
+      }
     ]
   },
   {
@@ -6755,6 +6941,22 @@
             "t": "Wikipedia: Techno",
             "u": "https://en.wikipedia.org/wiki/Techno",
             "q": "Some of the more popular programs for achieving such ends included commercial releases such as Max/Msp and Reaktor"
+          }
+        ]
+      },
+      {
+        "id": "idm",
+        "note": "Many composers use it for both IDM and electroacoustic music. Autechre have had it since 1997.",
+        "sources": [
+          {
+            "t": "eContact! 14.4: Ben Ramsay on acousmatic music and IDM",
+            "u": "https://econtact.ca/14_4/ramsay_acousmatic-idm.html",
+            "q": "Tools that many composers use to create both IDM and acousmatic / electroacoustic music are often the same, such as Max/MSP, Reaktor, MetaSynth and so on."
+          },
+          {
+            "t": "Sound on Sound: Autechre",
+            "u": "https://www.soundonsound.com/people/autechre",
+            "q": "Max appears to have been the most influential piece of software in Autechre's collection, ever since they acquired it in 1997."
           }
         ]
       }
@@ -7453,6 +7655,27 @@
             "q": "Malkmus began to explore alternate guitar tunings, including different variations of Open D and Open G"
           }
         ]
+      },
+      {
+        "id": "folkrock",
+        "note": "David Crosby and Joni Mitchell were among those who used open tunings in a new, half-acoustic kind of folk rock.",
+        "sources": [
+          {
+            "t": "Guitar World: David Crosby, 2021 interview",
+            "u": "https://www.guitarworld.com/features/david-crosby-2021-guitar-interview",
+            "q": "they melded their influences into a new kind of electro-acoustic folk-rock, using open tunings and introspective lyrics"
+          },
+          {
+            "t": "Premier Guitar: David Crosby, the greatest joy",
+            "u": "https://www.premierguitar.com/artists/david-crosby-the-greatest-joy",
+            "q": "a hypnotic ballad with shifting time signatures in E–B–D–G–A–D tuning"
+          },
+          {
+            "t": "Wikipedia: Joni Mitchell",
+            "u": "https://en.wikipedia.org/wiki/Joni_Mitchell",
+            "q": "she devised alternative tunings to compensate"
+          }
+        ]
       }
     ]
   },
@@ -7837,6 +8060,517 @@
           }
         ],
         "elsewhere": 8
+      }
+    ]
+  },
+  {
+    "id": "rhythmbox",
+    "name": "Organ rhythm box",
+    "aka": "rhythm machine · preset drum machine · Elka Drummer One · Ace Tone Rhythm Ace",
+    "kind": "Drum machine",
+    "when": "1960s on",
+    "def": "A small machine with preset rhythms, made to accompany a home organ and sometimes built into one. It came before the programmable drum machine.",
+    "sources": [
+      {
+        "t": "Wikipedia: Drum machine",
+        "u": "https://en.wikipedia.org/wiki/Drum_machine",
+        "q": "these rhythm machines were gradually installed on the electronic organ as an accompaniment of organists and finally spread widely"
+      },
+      {
+        "t": "Wikipedia: Drum machine",
+        "u": "https://en.wikipedia.org/wiki/Drum_machine",
+        "q": "Ikutaro Kakehashi (later founder of Roland Corporation) developed the preset rhythm-pattern generator"
+      }
+    ],
+    "genres": [
+      {
+        "id": "krautrock",
+        "note": "The Elka Drummer One, played by Harmonia, was used by a number of German bands of the time. Can played an Ace Tone Rhythm Ace alongside their drummer on \"Peking O\".",
+        "sources": [
+          {
+            "t": "MATRIXSYNTH: The Drum Machine That Shaped Krautrock",
+            "u": "https://www.matrixsynth.com/2024/03/the-drum-machine-that-shaped-krautrock.html",
+            "q": "it deserves its place in the history of Krautrock drumming. It was used by a bunch of German bands at the time"
+          },
+          {
+            "t": "Wikipedia: Tago Mago",
+            "u": "https://en.wikipedia.org/wiki/Tago_Mago",
+            "q": "\"Peking O\" also makes use of an Ace Tone Rhythm Ace, an early drum machine, combined with acoustic drumming."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "casiofz",
+    "name": "Casio FZ-1 and FZ-10M",
+    "aka": "FZ-1 · FZ-10M · Hohner HS-1",
+    "kind": "Sampler",
+    "when": "1987",
+    "def": "A 16-bit sampler with eight voices and analogue-style filters, made as a keyboard (FZ-1) and as a rack unit (FZ-10M).",
+    "sources": [
+      {
+        "t": "Vintage Synth Explorer: Casio FZ-1",
+        "u": "https://www.vintagesynth.com/casio/fz1.php",
+        "q": "The Casio FZ-1 is an impressive sampler/synthesizer keyboard from 1987"
+      },
+      {
+        "t": "Vintage Synth Explorer: Casio FZ-1",
+        "u": "https://www.vintagesynth.com/casio/fz1.php",
+        "q": "It also has eight outputs and analog-like 8-stage filters (DCF) and envelopes (DCA)"
+      },
+      {
+        "t": "Vintage Synth Explorer: Casio FZ-1",
+        "u": "https://www.vintagesynth.com/casio/fz1.php",
+        "q": "The FZ-10M (pictured above) is the rack-module version of the FZ-1"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "idm",
+        "by": [
+          {
+            "a": "Aphex Twin",
+            "t": "MusicRadar: Aphex Twin interview, 1993",
+            "u": "https://musicradar.com/news/aphex-twin-interview-selected-ambient-works",
+            "q": "The sampler - a Casio FZ-10 with custom filters tacked on - is used on a surprising 80% of Richard’s tracks."
+          },
+          {
+            "a": "Autechre",
+            "t": "Sound on Sound: Autechre",
+            "u": "https://www.soundonsound.com/people/autechre",
+            "q": "Autechre's hardware samplers include the likes of the Ensoniq ESR and EPS, Kurzweil K2500, Emu E-Synth, and Casio samplers like the FZ1, FZ10"
+          },
+          {
+            "a": "LFO",
+            "t": "Music Technology, August 1991: Deep Vibrations",
+            "u": "https://www.muzines.co.uk/articles/deep-vibrations/854",
+            "q": "first of all with a Casio HT3000 MIDI home keyboard and a Casio FZ10M rack-mount sampler"
+          },
+          {
+            "a": "µ-Ziq",
+            "t": "MusicRadar: Mike Paradinas",
+            "u": "https://musicradar.com/news/mike-paradinas-interview",
+            "q": "When I did Lunatic Harness, I was using a Casio FZ-1 sampler that I’d just map everything onto"
+          },
+          {
+            "a": "Mark Pritchard",
+            "t": "Roland: A Few Minutes with Mark Pritchard",
+            "u": "https://articles.roland.com/?p=96063",
+            "q": "My first sampler was a FZ-1. I later got a S950."
+          }
+        ],
+        "elsewhere": 6
+      }
+    ]
+  },
+  {
+    "id": "reaktor",
+    "name": "Reaktor",
+    "aka": "Native Instruments Reaktor · Generator",
+    "kind": "Software",
+    "when": "1990s on",
+    "def": "Software for building instruments, samplers and effects out of modules. It grew out of Generator, a modular synthesizer for the PC.",
+    "sources": [
+      {
+        "t": "Wikipedia: Reaktor",
+        "u": "https://en.wikipedia.org/wiki/Reaktor",
+        "q": "It allows musicians and sound specialists to design and build their own instruments, samplers, effects and sound design tools"
+      },
+      {
+        "t": "Wikipedia: Reaktor",
+        "u": "https://en.wikipedia.org/wiki/Reaktor",
+        "q": "In 1996, Native Instruments released Generator version 0.96"
+      }
+    ],
+    "genres": [
+      {
+        "id": "idm",
+        "note": "With Max/MSP, one of the tools for treating sound in the experimental ways that other dance music rarely needs. Richard Devine sometimes builds small applications of his own in it.",
+        "sources": [
+          {
+            "t": "eContact! 14.4: Ben Ramsay on acousmatic music and IDM",
+            "u": "https://econtact.ca/14_4/ramsay_acousmatic-idm.html",
+            "q": "Tools that many composers use to create both IDM and acousmatic / electroacoustic music are often the same, such as Max/MSP, Reaktor, MetaSynth and so on."
+          },
+          {
+            "t": "eContact! 14.4: Ben Ramsay on acousmatic music and IDM",
+            "u": "https://econtact.ca/14_4/ramsay_acousmatic-idm.html",
+            "q": "These software applications lend themselves to more experimental and alternative ways of processing and treating sounds that other forms of dance music outside of IDM generally do not require."
+          },
+          {
+            "t": "Igloo Magazine: Richard Devine",
+            "u": "https://igloomag.com/?p=1497",
+            "q": "Sometimes I will build these in Reaktor or Max/Msp or record these sounds from the outside environment."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mc202",
+    "name": "Roland MC-202",
+    "aka": "MC-202 · 202 · MicroComposer",
+    "kind": "Synthesizer",
+    "when": "1983",
+    "def": "A portable one-voice analogue synthesizer with a two-track sequencer built in. Its circuit is close to the SH-101.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland MC-202",
+        "u": "https://en.wikipedia.org/wiki/Roland_MC-202",
+        "q": "is a monophonic analog synthesizer and music sequencer released by Roland in 1983"
+      },
+      {
+        "t": "Wikipedia: Roland MC-202",
+        "u": "https://en.wikipedia.org/wiki/Roland_MC-202",
+        "q": "it is nearly identical to the earlier SH-101 synthesizers"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "idm",
+        "by": [
+          {
+            "a": "LFO",
+            "t": "Music Technology, August 1991: Deep Vibrations",
+            "u": "https://www.muzines.co.uk/articles/deep-vibrations/854",
+            "q": "deep, deep bass - it's old analogue synths like the MC202 which Bell and Varley turn to"
+          },
+          {
+            "a": "Autechre",
+            "t": "Sound on Sound 1997: Autechre",
+            "u": "https://www.soundonsound.com/people/autechre-techno-logical",
+            "q": "Then we got our [Roland MC] 202, a Tascam 244 4‑track and a Juno 106."
+          },
+          {
+            "a": "Speedy J",
+            "t": "Music Technology, November 1993: Warp Factor 8",
+            "u": "https://www.muzines.co.uk/articles/warp-factor-8/7642",
+            "q": "Roland: Juno 106, MC202, NS50, R8, SH101, TB303, TR727, TR808, TR909"
+          },
+          {
+            "a": "The Black Dog / Plaid",
+            "t": "Attack: Plaid",
+            "u": "https://www.attackmagazine.com/features/interview/plaid/",
+            "q": "We had an 808, 303, 202 and 101, a monophonic digital synth, Akai 950 sampler and a few other analogue keyboards."
+          }
+        ],
+        "elsewhere": 6
+      }
+    ]
+  },
+  {
+    "id": "accessvirus",
+    "name": "Access Virus",
+    "aka": "Virus · virtual analogue",
+    "kind": "Synthesizer",
+    "when": "1997",
+    "def": "A series of German digital synthesizers that imitate analogue ones.",
+    "sources": [
+      {
+        "t": "Wikipedia: Access Virus",
+        "u": "https://en.wikipedia.org/wiki/Access_Virus",
+        "q": "is a series of virtual analog synthesizer made by the German company Access Music GmbH"
+      },
+      {
+        "t": "Wikipedia: Access Virus",
+        "u": "https://en.wikipedia.org/wiki/Access_Virus",
+        "q": "was unveiled in February 1997 at the Musikmesse Frankfurt"
+      }
+    ],
+    "genres": [
+      {
+        "id": "trance",
+        "note": "Producer Darren Tate named it among the synthesizers \"infamous for trance sounds\". It plays some of the chords on Fragma's \"Toca's Miracle\".",
+        "sources": [
+          {
+            "t": "Sound on Sound: Secrets of House & Trance",
+            "u": "https://www.soundonsound.com/techniques/secrets-house-trance",
+            "q": "There are certain synths that are infamous for trance sounds — the Roland JP8000 and JP8080, obviously the Access Virus, and I like the Novation Nova."
+          },
+          {
+            "t": "Bonedo: Synthesizer der 90er",
+            "u": "https://www.bonedo.de/?p=1911979",
+            "q": "Insbesondere für Trance konnte der Access Virus klanglich begeistern."
+          },
+          {
+            "t": "Sound on Sound: Fragma, Toca's Miracle",
+            "u": "https://www.soundonsound.com/people/ramon-zenker-recording-fragmas-tocas-miracle",
+            "q": "And a little bit later there's some synth chords, those are from the Access Virus."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nordlead",
+    "name": "Nord Lead",
+    "aka": "Clavia Nord Lead · Nord Rack · virtual analogue",
+    "kind": "Synthesizer",
+    "when": "1995",
+    "def": "A red digital synthesizer covered in knobs, made in the image of the analogue ones. It made the term \"virtual analogue\" popular.",
+    "sources": [
+      {
+        "t": "Wikipedia: Nord Lead",
+        "u": "https://en.wikipedia.org/wiki/Nord_Lead",
+        "q": "is a series of virtual analog subtractive synthesizers, manufactured by Clavia"
+      },
+      {
+        "t": "Wikipedia: Nord Lead",
+        "u": "https://en.wikipedia.org/wiki/Nord_Lead",
+        "q": "the original Nord Lead popularized the term \"virtual analog synthesis\""
+      }
+    ],
+    "genres": [
+      {
+        "id": "trance",
+        "note": "Its arpeggio on Fragma's \"Toca's Miracle\" is described as typical of the style. Israeli psytrance producers later made it a standard.",
+        "sources": [
+          {
+            "t": "Sound on Sound: Fragma, Toca's Miracle",
+            "u": "https://www.soundonsound.com/people/ramon-zenker-recording-fragmas-tocas-miracle",
+            "q": "based around a typical trance‑style arpeggiated Clavia Nord Lead synth sound treated to a panning delay"
+          },
+          {
+            "t": "Vice: Synthopedia, Nord Lead",
+            "u": "https://www.vice.com/es/article/synthopedia-nord-lead/",
+            "q": "Productores israelíes de psy-trance tomaron al nord como un standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "superbeatle",
+    "name": "Vox Super Beatle",
+    "aka": "Vox Beatle · Thomas Organ Vox",
+    "kind": "Amplifier",
+    "when": "mid-1960s",
+    "def": "A tall transistor guitar amplifier sold in the United States under the Vox name, to profit from the Beatles' link with the brand.",
+    "sources": [
+      {
+        "t": "Wikipedia: Vox (company)",
+        "u": "https://en.wikipedia.org/wiki/Vox_(company)",
+        "q": "The solid-state version of this amp (known in the US as the \"Super Beatle\") was produced to cash in on the Beatles-Vox affiliation"
+      },
+      {
+        "t": "Wikipedia: Vox (company)",
+        "u": "https://en.wikipedia.org/wiki/Vox_(company)",
+        "q": "began to produce a line of mostly solid-state amplifiers in the United States that carried the Vox brand"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "garage",
+        "by": [
+          {
+            "a": "Paul Revere & the Raiders",
+            "t": "Wikipedia: Paul Revere & the Raiders",
+            "u": "https://en.wikipedia.org/wiki/Paul_Revere_%26_the_Raiders",
+            "q": "the entire band was plugged into Vox Super Beatle amplifiers"
+          },
+          {
+            "a": "The Seeds",
+            "t": "Psychedelic Baby: Daryl Hooper of the Seeds",
+            "u": "https://www.psychedelicbabymag.com/?p=19146",
+            "q": "we were sponsored by Vox and we used the big Super-Beatle Amplifiers"
+          },
+          {
+            "a": "The Moving Sidewalks",
+            "t": "Guitar Player: Billy Gibbons, my career in five songs",
+            "u": "https://www.guitarplayer.com/players/billy-gibbons-career-in-five-songs",
+            "q": "I played a Fender Jazzmaster through a Vox Super Beatle"
+          },
+          {
+            "a": "The Monks",
+            "t": "Wikipedia: The Monks",
+            "u": "https://en.wikipedia.org/wiki/The_Monks",
+            "q": "Burger's bursts of disorienting feedback was played through a heavily modified Vox Super Beatle amplifier"
+          },
+          {
+            "a": "The Velvet Illusions",
+            "t": "Psychedelic Baby: The Velvet Illusions",
+            "u": "https://www.psychedelicbabymag.com/?p=2192",
+            "q": "It was a group of young guys with Vox Super Beatle Amps."
+          },
+          {
+            "a": "The Bachs",
+            "t": "Psychedelic Baby: The Bachs",
+            "u": "https://www.psychedelicbabymag.com/2019/03/the-bachs-interview.html",
+            "q": "Harrison played through a Vox Super Beatle and had a variety of guitars"
+          },
+          {
+            "a": "The Cave Men",
+            "t": "Garage Hangover: The Cave Men",
+            "u": "https://garagehangover.com/cave-men-its-trash-interview-bob-jabour/",
+            "q": "Andy had a Super Beatle that he got during the time we were recording."
+          },
+          {
+            "a": "The Gentlemen",
+            "t": "Garage Hangover: The Gentlemen",
+            "u": "https://garagehangover.com/gentlemen-dallas-tx/",
+            "q": "Seab Meador had a gaping hole in the center of his Vox Super Beatle so that he could stick his guitar neck inside to get the Fuzz tone"
+          },
+          {
+            "a": "The Ruins",
+            "t": "Garage Hangover: The Ruins",
+            "u": "https://garagehangover.com/ruins/",
+            "q": "We were one of the few groups in Detroit to have not one, but four Vox Beatle amps."
+          }
+        ],
+        "elsewhere": 7
+      }
+    ]
+  },
+  {
+    "id": "dulcimer",
+    "name": "Appalachian dulcimer",
+    "aka": "mountain dulcimer · lap dulcimer",
+    "kind": "Instrument",
+    "when": "traditional",
+    "def": "A long, fretted zither with three or four strings, first played in the Appalachian mountains of the United States. Some bands used an electric one.",
+    "sources": [
+      {
+        "t": "Wikipedia: Appalachian dulcimer",
+        "u": "https://en.wikipedia.org/wiki/Appalachian_dulcimer",
+        "q": "is a fretted string instrument of the zither family, typically with three or four strings, originally played in the Appalachian region"
+      },
+      {
+        "t": "Wikipedia: Hark! The Village Wait",
+        "u": "https://en.wikipedia.org/wiki/Hark!_The_Village_Wait",
+        "q": "Tim Hart - vocals, electric guitar, electric dulcimer, fiddle, 5-string banjo, harmonium"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "folkrock",
+        "by": [
+          {
+            "a": "Steeleye Span",
+            "t": "Wikipedia: Hark! The Village Wait",
+            "u": "https://en.wikipedia.org/wiki/Hark!_The_Village_Wait",
+            "q": "Tim Hart - vocals, electric guitar, electric dulcimer, fiddle, 5-string banjo, harmonium"
+          },
+          {
+            "a": "Fairport Convention",
+            "t": "Wikipedia: What We Did on Our Holidays",
+            "u": "https://en.wikipedia.org/wiki/What_We_Did_on_Our_Holidays",
+            "q": "electric & acoustic guitars, electric autoharp, electric dulcimer, backing vocals"
+          },
+          {
+            "a": "Strawbs",
+            "t": "Wikipedia: Dragonfly (Strawbs album)",
+            "u": "https://en.wikipedia.org/wiki/Dragonfly_(Strawbs_album)",
+            "q": "Vocals, acoustic guitar, dulcimer, Chinese piano, percussion"
+          },
+          {
+            "a": "Pentangle",
+            "t": "Hollow Hill Music: The Appalachian Dulcimer in British folk/rock",
+            "u": "https://hollowhillmusic.blogspot.com/2016/06",
+            "q": "Bert Jansch played dulcimer on a few Pentangle tracks"
+          },
+          {
+            "a": "Joni Mitchell",
+            "t": "Wikipedia: Blue",
+            "u": "https://en.wikipedia.org/wiki/Blue_(Joni_Mitchell_album)",
+            "q": "played on the Appalachian dulcimer, an instrument she discovered at the 1969 Big Sur Folk Festival"
+          },
+          {
+            "a": "Richard & Mimi Fariña",
+            "t": "Wikipedia: Richard Fariña",
+            "u": "https://en.wikipedia.org/wiki/Richard_Fari%C3%B1a",
+            "q": "they composed songs with a guitar and Appalachian dulcimer"
+          }
+        ],
+        "elsewhere": 1
+      }
+    ]
+  },
+  {
+    "id": "autoharp",
+    "name": "Autoharp",
+    "kind": "Instrument",
+    "when": "1880s on",
+    "def": "A zither with bars that mute every string outside the chosen chord, so that one hand picks the chord and the other strums.",
+    "sources": [
+      {
+        "t": "Wikipedia: Autoharp",
+        "u": "https://en.wikipedia.org/wiki/Autoharp",
+        "q": "is a set of bars, each with damping pads that mute the strings not belonging to a specified chord"
+      },
+      {
+        "t": "Wikipedia: Autoharp",
+        "u": "https://en.wikipedia.org/wiki/Autoharp",
+        "q": "initial autoharp patent from 1881"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "folkrock",
+        "by": [
+          {
+            "a": "The Lovin' Spoonful",
+            "t": "Wikipedia: The Lovin' Spoonful",
+            "u": "https://en.wikipedia.org/wiki/The_Lovin%27_Spoonful",
+            "q": "The Spoonful made prominent use of the autoharp, an instrument mostly associated with folk music."
+          },
+          {
+            "a": "Fairport Convention",
+            "t": "Wikipedia: What We Did on Our Holidays",
+            "u": "https://en.wikipedia.org/wiki/What_We_Did_on_Our_Holidays",
+            "q": "electric & acoustic guitars, electric autoharp, electric dulcimer, backing vocals"
+          },
+          {
+            "a": "Steeleye Span",
+            "t": "Wikipedia: Hark! The Village Wait",
+            "u": "https://en.wikipedia.org/wiki/Hark!_The_Village_Wait",
+            "q": "Gay Woods - vocals, concertina, autoharp, bodhran"
+          }
+        ],
+        "elsewhere": 3
+      }
+    ]
+  },
+  {
+    "id": "martinacoustic",
+    "name": "Martin acoustic guitar",
+    "aka": "Martin flat-top · dreadnought · D-28 · D-18",
+    "kind": "Guitar",
+    "when": "1920s on (maker since 1833)",
+    "def": "A steel-string acoustic guitar from an American maker founded in 1833. Its large dreadnought body dates from 1916.",
+    "sources": [
+      {
+        "t": "Wikipedia: C. F. Martin & Company",
+        "u": "https://en.wikipedia.org/wiki/C._F._Martin_%26_Company",
+        "q": "is an American guitar manufacturer established in 1833 by Christian Frederick Martin"
+      },
+      {
+        "t": "Wikipedia: C. F. Martin & Company",
+        "u": "https://en.wikipedia.org/wiki/C._F._Martin_%26_Company",
+        "q": "Originally devised in 1916 in collaboration with a prominent retailer, the Oliver Ditson Co., the dreadnought body"
+      }
+    ],
+    "genres": [
+      {
+        "id": "folkrock",
+        "note": "Session guitarist Bruce Langhorne put a pickup on his and plugged it into a Fender Twin, which helped turn folk into folk rock.",
+        "sources": [
+          {
+            "t": "Premier Guitar: Forgotten Heroes, Bruce Langhorne",
+            "u": "https://www.premierguitar.com/forgotten-heroes-bruce-langhorne",
+            "q": "helped pioneer ’60s folk-rock with his amplified Martin flattop"
+          },
+          {
+            "t": "Premier Guitar: Forgotten Heroes, Bruce Langhorne",
+            "u": "https://www.premierguitar.com/forgotten-heroes-bruce-langhorne",
+            "q": "his decision to place a pickup on his Martin acoustic and plug in to a Fender Twin"
+          }
+        ]
       }
     ]
   }
