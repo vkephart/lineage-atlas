@@ -1926,7 +1926,24 @@
         "q": "The short scale may make playing easier for people with small hands"
       }
     ],
-    "genres": [],
+    "genres": [
+      {
+        "id": "grunge",
+        "note": "An unfashionable student guitar that could be had cheaply, it was one of the \"offset\" guitars the style took up. Kurt Cobain and Steve Turner of Mudhoney played one.",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "Grunge guitarists like Kurt Cobain often used \"offset\" guitars like the Fender Jaguar, Jazzmaster, or Mustang"
+          },
+          {
+            "t": "Guitar.com: Grunge bands and their gear",
+            "u": "https://guitar.com/features/best-grunge-bands-gear-players-guitars/",
+            "q": "a lot of it was reclaiming gear that guitarists had kind of dismissed as garbage. Like the [Fender] Mustang"
+          }
+        ]
+      }
+    ],
     "used": [
       {
         "id": "newpostpunk",
@@ -1969,6 +1986,30 @@
             "q": "We also used Dan's 1960s Mustang on the record"
           }
         ]
+      },
+      {
+        "id": "dreampop",
+        "by": [
+          {
+            "a": "Warpaint",
+            "t": "Guitar.com: Warpaint interview",
+            "u": "https://guitar.com/features/interviews/warpaint-new-album-radiate-like-this/",
+            "q": "Wayman favours a '66 Mustang"
+          },
+          {
+            "a": "The xx",
+            "t": "Mixdown: The xx gear rundown",
+            "u": "https://mixdownmag.com.au/features/columns/gear-rundown-the-xx/",
+            "q": "Madley Croft tends to use her Mustang for the majority of the tracks from I See You"
+          },
+          {
+            "a": "Alvvays",
+            "t": "Guitar.com: Alvvays interview",
+            "u": "https://guitar.com/features/ones-to-watch-alvvays/",
+            "q": "Molly, for a while, bounced between a Mustang and a JagStang on the road"
+          }
+        ],
+        "elsewhere": 4
       }
     ]
   },
@@ -2143,6 +2184,38 @@
             "q": "became something of a classic combination for British blues (and later rock) guitarists"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "grunge",
+        "by": [
+          {
+            "a": "Stone Temple Pilots",
+            "t": "Guitar World: Dean DeLeo on Core",
+            "u": "https://www.guitarworld.com/artists/stone-temple-pilots-core-revisited-guitarist-dean-deleo",
+            "q": "my '78 sunburst Gibson Les Paul, which was the main guitar on the record"
+          },
+          {
+            "a": "Melvins",
+            "t": "Guitar.com: Buzz Osborne interview",
+            "u": "https://guitar.com/features/interviews/melvins-buzz-osborne-working-with-god/",
+            "q": "I play Les Paul on some of the album"
+          },
+          {
+            "a": "Candlebox",
+            "t": "Guitar World: Peter Klett of Candlebox",
+            "u": "https://www.guitarworld.com/artists/guitarists/peter-klett-candlebox-2026",
+            "q": "it was and still is late '70s early '80s Gibson Les Pauls"
+          },
+          {
+            "a": "Pearl Jam",
+            "t": "Guitar World: How to play like Pearl Jam",
+            "u": "https://www.guitarworld.com/lessons/how-to-play-guitar-like-pearl-jam",
+            "q": "helping to bring Strats, Les Pauls and single-channel tube amps back into fashion"
+          }
+        ],
+        "elsewhere": 3
       }
     ]
   },
@@ -2556,6 +2629,44 @@
     ]
   },
   {
+    "id": "dropd",
+    "name": "Drop D and lower tunings",
+    "aka": "downtuning · dropped tuning",
+    "kind": "Technique",
+    "when": "Renaissance on; in rock since the 1960s",
+    "def": "Tuning a guitar below standard pitch for a deeper, heavier sound. In drop D only the lowest string comes down, by a whole step, which puts a power chord under one finger.",
+    "sources": [
+      {
+        "t": "Wikipedia: Drop D tuning",
+        "u": "https://en.wikipedia.org/wiki/Drop_D_tuning",
+        "q": "the lowest (sixth) string is tuned down from the usual E of standard tuning by one whole step to D"
+      },
+      {
+        "t": "Wikipedia: Drop D tuning",
+        "u": "https://en.wikipedia.org/wiki/Drop_D_tuning",
+        "q": "Early hard rock songs tuned in drop D include The Beatles' \"I Want You (She's So Heavy)\" and Led Zeppelin's \"Moby Dick\", both first released in 1969"
+      }
+    ],
+    "genres": [
+      {
+        "id": "grunge",
+        "note": "Guitarists often tuned down for a lower, heavier sound. In Soundgarden, drop D became the standard tuning.",
+        "sources": [
+          {
+            "t": "Wikipedia: Grunge",
+            "u": "https://en.wikipedia.org/wiki/Grunge",
+            "q": "Grunge guitarists often downtuned their instruments for a lower, heavier sound"
+          },
+          {
+            "t": "Guitar Player: Kim Thayil on Superunknown",
+            "u": "https://www.guitarplayer.com/players/soundgarden-kim-thayil-superunknown",
+            "q": "I introduced drop D and that became our standard"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "marshall",
     "name": "Marshall stack",
     "aka": "Marshall amp · JCM800 · JCM900",
@@ -2627,13 +2738,23 @@
     ]
   },
   {
-    "id": "rectifier",
-    "name": "Mesa/Boogie Rectifier",
-    "aka": "Dual Rectifier · Mesa Boogie",
+    "id": "mesaboogie",
+    "name": "Mesa/Boogie amplifiers",
+    "aka": "Boogie · Dual Rectifier · Mark series",
     "kind": "Amplifier",
-    "when": "1991",
-    "def": "A Californian high-gain amplifier with a raw, bass-heavy sound, conceived as a \"big, monster-metal head\".",
+    "when": "1969 on",
+    "def": "Californian amplifiers that began as Fender Princetons modified for more distortion. The Mark series made high-gain circuits popular, and the Dual Rectifier of 1991 added a raw, bass-heavy sound.",
     "sources": [
+      {
+        "t": "Wikipedia: Mesa/Boogie",
+        "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
+        "q": "started in 1969 by Randall Smith as a small repair shop that modified Fender amplifiers"
+      },
+      {
+        "t": "Wikipedia: Mesa/Boogie",
+        "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
+        "q": "Mark Series, which popularized modern, high-gain circuits"
+      },
       {
         "t": "Wikipedia: Mesa/Boogie",
         "u": "https://en.wikipedia.org/wiki/Mesa/Boogie",
@@ -2648,7 +2769,7 @@
     "genres": [
       {
         "id": "hardrock",
-        "note": "Immensely popular in the heavier rock that followed grunge, hard rock included.",
+        "note": "The Rectifier was immensely popular in the heavier rock that followed grunge, hard rock included.",
         "sources": [
           {
             "t": "Wikipedia: Mesa/Boogie",
@@ -2656,6 +2777,38 @@
             "q": "immensely popular among heavier styles of rock music in the wake of grunge"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "grunge",
+        "by": [
+          {
+            "a": "Nirvana",
+            "t": "Guitar.com: Kurt Cobain's gear on Nevermind",
+            "u": "https://guitar.com/features/artist-rigs/the-humble-gear-used-by-kurt-cobain-on-nirvana-nevermind/",
+            "q": "Kurt had a Mesa/Boogie, but we also used a Fender Bassman a lot"
+          },
+          {
+            "a": "Soundgarden",
+            "t": "Guitar Player: Kim Thayil on Superunknown",
+            "u": "https://www.guitarplayer.com/players/soundgarden-kim-thayil-superunknown",
+            "q": "we started using Mesa/Boogies and toured with an endorsement"
+          },
+          {
+            "a": "Candlebox",
+            "t": "Guitar World: Peter Klett of Candlebox",
+            "u": "https://www.guitarworld.com/artists/guitarists/peter-klett-candlebox-2026",
+            "q": "I was using all Mesa/Boogie amps and Rectifier cabinets"
+          },
+          {
+            "a": "Hole",
+            "t": "Mixdown: Courtney Love gear rundown",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-courtney-love-of-hole-band/",
+            "q": "Kurt Cobain's previous touring rig before his death, which consisted of 2 Mesa Boogie Studio Preamps"
+          }
+        ],
+        "elsewhere": 2
       }
     ]
   },
@@ -2738,6 +2891,42 @@
             "pic": "Roland JC-120"
           }
         ]
+      },
+      {
+        "id": "dreampop",
+        "by": [
+          {
+            "a": "Slowdive",
+            "t": "Guitar.com rig diagram: Neil Halstead",
+            "u": "https://guitar.com/rig-diagrams/rig-diagram-neil-halstead-slowdive-1993/",
+            "pic": "Roland JC-120"
+          },
+          {
+            "a": "DIIV",
+            "t": "Guitar World: DIIV interview",
+            "u": "https://www.guitarworld.com/features/diiv-zachary-cole-smith-andrew-bailey-frog-in-boiling-water",
+            "q": "For years we used a Roland Jazz Chorus"
+          },
+          {
+            "a": "Warpaint",
+            "t": "Mixdown: Warpaint gear rundown",
+            "u": "https://mixdownmag.com.au/features/columns/gear-rundown-warpaint/",
+            "q": "she now plugs into a Roland Jazz Chorus JC120"
+          },
+          {
+            "a": "Japanese Breakfast",
+            "t": "Guitar.com: Japanese Breakfast interview",
+            "u": "https://guitar.com/features/interviews/japanese-breakfast-communal-spirit-behind-her-new-album/",
+            "q": "Going on tour with Slowdive made me really into the JC-120"
+          },
+          {
+            "a": "Wild Nothing",
+            "t": "MusicRadar: Jack Tatum interview",
+            "u": "https://www.musicradar.com/news/wild-nothings-jack-tatum-ive-never-really-understood-the-argument-against-doing-something-that-has-been-done-before-well",
+            "q": "a clean Fender Tele or Strat through a Twin or a [Roland] JC-120"
+          }
+        ],
+        "elsewhere": 6
       }
     ]
   },
@@ -2798,6 +2987,70 @@
             "q": "the AC30 helped create a distinctly \"jangly\" guitar tone that defined much of the sound of rock music in the 1960s"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "hhcarlsbro",
+    "name": "HH and Carlsbro amplifiers",
+    "aka": "HH Electronic · H/H · IC100 · Carlsbro Stingray",
+    "kind": "Amplifier",
+    "when": "1970s",
+    "def": "Transistor amplifiers from two British makers. HH's were cheap enough for new bands, and Andy Gill of Gang of Four chose Carlsbro for its clean sound.",
+    "sources": [
+      {
+        "t": "Wikipedia: HH Electronics",
+        "u": "https://en.wikipedia.org/wiki/HH_Electronics",
+        "q": "The IC100 was also available for musical instrument use in a combination version built into a cabinet with two speakers"
+      },
+      {
+        "t": "Guitar World: Daniel Ash interview",
+        "u": "https://www.guitarworld.com/features/bauhaus-daniel-ash-drink-the-new-wine",
+        "q": "all the punk bands [in the UK] had HH gear – because it was cheap"
+      },
+      {
+        "t": "One Two Testing, Dec 1983 (mu:zines): Gang of Four",
+        "u": "https://www.muzines.co.uk/articles/gangland/4761",
+        "q": "choosing a clean transistor sound because valves \"are too sweet\""
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "postpunk",
+        "by": [
+          {
+            "a": "Gang of Four",
+            "t": "One Two Testing, Dec 1983 (mu:zines): Gang of Four",
+            "u": "https://www.muzines.co.uk/articles/gangland/4761",
+            "q": "He uses Carlsbro Professional amps with built-in chorus, reverb and vibrato"
+          },
+          {
+            "a": "Simple Minds",
+            "t": "One Two Testing, Jan 1983 (mu:zines): Charlie Burchill",
+            "u": "https://www.muzines.co.uk/articles/guitars-made-simple/4702",
+            "q": "Charlie always used a Carlsbro Stingray for recording"
+          },
+          {
+            "a": "Shriekback",
+            "t": "One Two Testing, Feb 1985 (mu:zines): Shriekback",
+            "u": "https://www.muzines.co.uk/articles/shriekback-and-sides/11671",
+            "q": "Carl goes for a Carlsbro Stingray combo and a Strat"
+          },
+          {
+            "a": "Bauhaus",
+            "t": "Guitar World: Daniel Ash interview",
+            "u": "https://www.guitarworld.com/features/bauhaus-daniel-ash-drink-the-new-wine",
+            "q": "That was an HH. It was two 12-inch speakers in a HH combo. It's called an IC100-S"
+          },
+          {
+            "a": "Magazine",
+            "t": "One Two Testing, Dec 1985 (mu:zines): John McGeoch",
+            "u": "https://www.muzines.co.uk/articles/arms-the-man/11948",
+            "q": "I also bought an H/H combo with built-in flanger"
+          }
+        ],
+        "elsewhere": 3
       }
     ]
   },
@@ -3233,6 +3486,75 @@
             "q": "the use of effects such as filters, phasing, and flanging was common in the genre"
           }
         ]
+      },
+      {
+        "id": "postpunk",
+        "note": "Probably the most significant effect in the style's guitar sound. An MXR flanger was the cornerstone of John McGeoch's playing in Magazine.",
+        "sources": [
+          {
+            "t": "guitarguitar: Post-punk pedals",
+            "u": "https://www.guitarguitar.co.uk/news/142472/",
+            "q": "Flangers are probably the most significant, too"
+          },
+          {
+            "t": "Guitar.com: The genius of Real Life by Magazine",
+            "u": "https://guitar.com/features/opinion-analysis/the-genius-of-real-life-magazine/",
+            "q": "his MXR flanger, the cornerstone of his sound"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "memoryman",
+    "name": "Electro-Harmonix Memory Man",
+    "aka": "Deluxe Memory Man · analog delay",
+    "kind": "Pedal",
+    "when": "1976",
+    "def": "One of the first echo pedals to use chips in place of tape. The Deluxe version of the late 1970s added chorus and vibrato, for warm, wavering repeats.",
+    "sources": [
+      {
+        "t": "Guitar World: Deluxe Memory Man",
+        "u": "https://www.guitarworld.com/gear/guitar-pedals/ehx-deluxe-memory-man",
+        "q": "The original 1976 Memory Man was a basic analog delay effect featuring three controls"
+      },
+      {
+        "t": "Guitar World: Deluxe Memory Man",
+        "u": "https://www.guitarworld.com/gear/guitar-pedals/ehx-deluxe-memory-man",
+        "q": "introduced in late 1978 that added a chorus/vibrato effect"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "postpunk",
+        "by": [
+          {
+            "a": "U2",
+            "t": "Making Music, Oct 1986 (mu:zines): The Edge",
+            "u": "https://www.muzines.co.uk/articles/edgeways/6970",
+            "q": "the biggest innovation in his sound came when he discovered echo, originally in the shape of an Electro-Harmonix Memory Man Deluxe"
+          },
+          {
+            "a": "Killing Joke",
+            "t": "Guitar World: Geordie Walker's tone on Eighties",
+            "u": "https://www.guitarworld.com/features/the-secrets-behind-geordie-walkers-guitar-tone-on-eighties",
+            "q": "Geordie plugged his ES-295 directly into an Electro-Harmonix Deluxe Memory Man"
+          },
+          {
+            "a": "The Sisters of Mercy",
+            "t": "International Musician, July 1985 (mu:zines): Wayne Hussey",
+            "u": "https://www.muzines.co.uk/articles/sister-wayne/12559",
+            "q": "My Deluxe Memory Man echo: the direct signal goes to the Marshall"
+          },
+          {
+            "a": "The Cure",
+            "t": "Guitar World: Deluxe Memory Man",
+            "u": "https://www.guitarworld.com/gear/guitar-pedals/ehx-deluxe-memory-man",
+            "q": "Geordie Walker, Robert Smith and (most notably) the Edge, used the box as a cornerstone of their signature sounds"
+          }
+        ],
+        "elsewhere": 1
       }
     ]
   },
@@ -3402,6 +3724,22 @@
             "t": "Wikipedia: Minimal music",
             "u": "https://en.wikipedia.org/wiki/Minimal_music",
             "q": "Riley made two electronic works using tape delay, Mescalin Mix (1960-1962) and The Gift (1963), which injected the idea of repetition into minimalism"
+          }
+        ]
+      },
+      {
+        "id": "dreampop",
+        "note": "Much of what sounds like reverb in the style is several delays running at once. A.R. Kane bought a digital delay first, wanting the Cocteau Twins' guitar sound.",
+        "sources": [
+          {
+            "t": "MusicRadar: Dream pop pedal tones",
+            "u": "https://www.musicradar.com/news/dream-pop-effects-pedal-tones",
+            "q": "a lot of this 'reverb' actually stems from several cascading delay lines"
+          },
+          {
+            "t": "Tone Glow: A.R. Kane interview",
+            "u": "https://toneglow.substack.com/p/tone-glow-101-ar-kane",
+            "q": "a digital delay because we wanted that guitar sound like Cocteau Twins"
           }
         ]
       }
@@ -3578,6 +3916,39 @@
             "t": "Wikipedia: Gated reverb",
             "u": "https://en.wikipedia.org/wiki/Gated_reverb",
             "q": "Gated reverb was prominently used for the snare drum by Japanese electronic music band Yellow Magic Orchestra (YMO) for the synth-pop songs"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "digitalreverb",
+    "name": "Digital reverb",
+    "aka": "Lexicon · Quantec · EMT 250 · Strymon BigSky",
+    "kind": "Effect",
+    "when": "1976",
+    "def": "Reverb worked out by a processor, which can imitate a room of any size. It began as costly studio units and later fitted in a pedal.",
+    "sources": [
+      {
+        "t": "Wikipedia: Reverb effect",
+        "u": "https://en.wikipedia.org/wiki/Reverb_effect",
+        "q": "Digital reverb was introduced in 1976 by EMT with the EMT 250, and became popular in the 1980s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "dreampop",
+        "note": "Reverb runs all through the style. Cocteau Twins mixed a 1984 record through four digital units, about £28,000 worth.",
+        "sources": [
+          {
+            "t": "Wikipedia: Dream pop",
+            "u": "https://en.wikipedia.org/wiki/Dream_pop",
+            "q": "Effects such as reverb and echo are ubiquitous"
+          },
+          {
+            "t": "One Two Testing, Nov 1984 (mu:zines): Cocteau Twins",
+            "u": "https://www.muzines.co.uk/articles/coctale/8557",
+            "q": "We're using three Lexicons and a Quantec on the mixing for this LP, that's roughly £28,000-worth of reverb"
           }
         ]
       }
@@ -4936,6 +5307,53 @@
             "q": "\"Enola Gay\" by OMD, \"Mad World\" by Tears for Fears, \"Heart of Glass\" by Blondie"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "dr55",
+    "name": "Boss Dr. Rhythm DR-55",
+    "aka": "Doctor Rhythm",
+    "kind": "Drum machine",
+    "when": "1980",
+    "def": "A small, battery-powered drum machine with four plain sounds, and one of the first on which users could write their own patterns.",
+    "sources": [
+      {
+        "t": "Vintage Synth Explorer: Boss DR-55",
+        "u": "https://www.vintagesynth.com/roland/dr55.php",
+        "q": "was released in 1980 and was one of the first step-write-style drum machines"
+      },
+      {
+        "t": "MusicTech: Boss DR-55",
+        "u": "https://www.musictech.com/features/opinion-analysis/boss-dr-rhythm-dr-55/",
+        "q": "Offering a mere four voices, bass drum, snare drum and rim shot could all be programmed"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "postpunk",
+        "by": [
+          {
+            "a": "Joy Division / New Order",
+            "t": "One Two Testing, July 1984 (mu:zines): New Order",
+            "u": "https://www.muzines.co.uk/articles/in-working-order/8448",
+            "q": "We started with a Dr Rhythm drum machine, we got one as soon as they came out"
+          },
+          {
+            "a": "Siouxsie and the Banshees",
+            "t": "Making Music, May 1986 (mu:zines): Siouxsie and the Banshees",
+            "u": "https://www.muzines.co.uk/articles/banshee-banter/4833",
+            "q": "We used a Dr Rhythm, on 'Red Light'"
+          },
+          {
+            "a": "The Sisters of Mercy",
+            "t": "Mixdown: The Sisters of Mercy gear rundown",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-the-sisters-of-mercy/",
+            "q": "Boss's DR55 \"Doktor Rhythm\", from which Doktor Avalanche got its name"
+          }
+        ],
+        "elsewhere": 0
       }
     ]
   },
