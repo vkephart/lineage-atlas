@@ -435,7 +435,19 @@
         "a": "Kerri Chandler"
       }
     ],
-    "tempo": "115–125 BPM"
+    "tempo": "115–125 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Deep house",
+        "u": "https://en.wikipedia.org/wiki/Deep_house",
+        "q": "is a subgenre of house music that originated in the 1980s, initially fusing elements of Chicago house with the lush chords of 1980s jazz-funk and touches of soul music."
+      },
+      {
+        "t": "Wikipedia: Deep house",
+        "u": "https://en.wikipedia.org/wiki/Deep_house",
+        "q": "with tracks such as \"Mystery of Love\" (1985) and \"Can You Feel It?\" (1986); the latter became internationally emblematic of deep house"
+      }
+    ]
   },
   {
     "id": "trance",
@@ -918,7 +930,19 @@
         "a": "Maceo Plex"
       }
     ],
-    "tempo": "118–126 BPM"
+    "tempo": "118–126 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Melodic techno",
+        "u": "https://en.wikipedia.org/wiki/Melodic_techno",
+        "q": "is a subgenre of techno, characterized by the combination of repetitive rhythmic structures with a greater emphasis on melodies, harmonic progressions, and immersive atmospheres."
+      },
+      {
+        "t": "Wikipedia: Melodic techno",
+        "u": "https://en.wikipedia.org/wiki/Melodic_techno",
+        "q": "Developed primarily in Europe between the late 2000s and the early 2010s, the genre incorporates influences from progressive house, trance, and ambient music"
+      }
+    ]
   },
   {
     "id": "italodisco",
@@ -975,6 +999,18 @@
         "t": "Dolce Vita",
         "a": "Ryan Paris"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Italo disco",
+        "u": "https://en.wikipedia.org/wiki/Italo_disco",
+        "q": "The genre employs electronic drums, drum machines, synthesizers, and occasionally vocoders. It is usually sung in English, and to a lesser extent in Italian and Spanish."
+      },
+      {
+        "t": "Wikipedia: Italo disco",
+        "u": "https://en.wikipedia.org/wiki/Italo_disco",
+        "q": "The origin of the genre's name is strongly tied to marketing efforts of the ZYX record label, which began licensing and marketing the music outside Italy in 1982."
+      }
     ]
   },
   {
@@ -1026,7 +1062,19 @@
         "a": "The Midnight"
       }
     ],
-    "tempo": "85–118 BPM"
+    "tempo": "85–118 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Synthwave",
+        "u": "https://en.wikipedia.org/wiki/Synthwave",
+        "q": "is an electronic music microgenre that is based predominantly on the music associated with the soundtracks of action, science fiction, and horror films of the 1970s and 1980s."
+      },
+      {
+        "t": "Wikipedia: Synthwave",
+        "u": "https://en.wikipedia.org/wiki/Synthwave",
+        "q": "Drive featured Kavinsky's \"Nightcall\" and \"A Real Hero\" by College and Electric Youth, which catapulted synthwave into mainstream recognition and solidified its stature as a music genre."
+      }
+    ]
   },
   {
     "id": "electropop",
@@ -1162,6 +1210,18 @@
       {
         "t": "The Be Colony",
         "a": "Broadcast & The Focus Group"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Hauntology (music)",
+        "u": "https://en.wikipedia.org/wiki/Hauntology_(music)",
+        "q": "typically draws on mid-century broadcast media, particularly British sources from the 1930s to the 1970s, including library music, film and TV soundtracks, psychedelia, and public information films; often through the use of sampling."
+      },
+      {
+        "t": "Wikipedia: Ghost Box Records",
+        "u": "https://en.wikipedia.org/wiki/Ghost_Box_Records",
+        "q": "is an independent, UK-based electronic music record label, launched in 2004 by graphic designer Julian House and producer Jim Jupp."
       }
     ]
   },
@@ -1397,6 +1457,18 @@
       {
         "t": "What Is Love",
         "a": "Haddaway"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Eurodance",
+        "u": "https://en.wikipedia.org/wiki/Eurodance",
+        "q": "This, combined with cutting-edge synthesizers, strong bass rhythm and melodic hooks, establishes the core foundation of Eurodance music."
+      },
+      {
+        "t": "Wikipedia: Eurodance",
+        "u": "https://en.wikipedia.org/wiki/Eurodance",
+        "q": "After the breakthrough single \"Rhythm is a Dancer\" by Snap! in 1992, new groups started to appear all over Europe, mainly in Belgium, the Netherlands and Italy."
       }
     ]
   },
@@ -1729,7 +1801,19 @@
         "why": "A 1983 instrumental that showed electro needed no MC."
       }
     ],
-    "tempo": "110–135 BPM"
+    "tempo": "110–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electro (music)",
+        "u": "https://en.wikipedia.org/wiki/Electro_(music)",
+        "q": "It is defined by the prominent use of the Roland TR-808 drum machine, and draws direct influence from early hip-hop and funk music."
+      },
+      {
+        "t": "Wikipedia: Electro (music)",
+        "u": "https://en.wikipedia.org/wiki/Electro_(music)",
+        "q": "Pioneering tracks like \"Planet Rock\" (1982) and \"Nunk\" (1982) established the genre’s signature sound."
+      }
+    ]
   },
   {
     "id": "breakbeathardcore",
@@ -2171,7 +2255,24 @@
       }
     ],
     "tempo": "138–142 BPM",
-    "tempoNote": "Usually felt at half-time, around 70 BPM."
+    "tempoNote": "Usually felt at half-time, around 70 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dubstep",
+        "u": "https://en.wikipedia.org/wiki/Dubstep",
+        "q": "it emerged as a UK garage offshoot that blended 2-step rhythms and sparse dub production, as well as incorporating elements of broken beat, grime, and drum and bass."
+      },
+      {
+        "t": "Wikipedia: Dubstep",
+        "u": "https://en.wikipedia.org/wiki/Dubstep",
+        "q": "is a genre of electronic dance music and bass music that originated in South London in the early 2000s."
+      },
+      {
+        "t": "Wikipedia: Dubstep",
+        "u": "https://en.wikipedia.org/wiki/Dubstep",
+        "q": "With a large majority of releases at 140bpm, the genre (as well as others, including grime) is sometimes referred to as \"140\"."
+      }
+    ]
   },
   {
     "id": "brostep",
@@ -2236,7 +2337,24 @@
       }
     ],
     "tempo": "140–150 BPM",
-    "tempoNote": "Felt at half-time, around 70–75 BPM."
+    "tempoNote": "Felt at half-time, around 70–75 BPM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dubstep",
+        "u": "https://en.wikipedia.org/wiki/Dubstep",
+        "q": "Brostep is a harder form of dubstep that emerged during the late 2000s and early 2010s and pioneered by artists like Skrillex and Rusko."
+      },
+      {
+        "t": "Wikipedia: Dubstep",
+        "u": "https://en.wikipedia.org/wiki/Dubstep",
+        "q": "In September 2011, a Spin Magazine EDM special referred to brostep as a \"lurching and aggressive\" variant of dubstep that has proven commercially successful"
+      },
+      {
+        "t": "Wikipedia: FabricLive.37",
+        "u": "https://en.wikipedia.org/wiki/FabricLive.37",
+        "q": "is a 2007 album by the British dubstep producers Caspa and Rusko."
+      }
+    ]
   },
   {
     "id": "postdubstep",
@@ -2359,6 +2477,18 @@
       {
         "t": "Global Lunch",
         "a": "James Ferraro"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Vaporwave",
+        "u": "https://en.wikipedia.org/wiki/Vaporwave",
+        "q": "It is defined partly by its slowed-down, chopped and screwed samples of smooth jazz, elevator music, R&B, and lounge music from the 1980s and 1990s."
+      },
+      {
+        "t": "Wikipedia: Vaporwave",
+        "u": "https://en.wikipedia.org/wiki/Vaporwave",
+        "q": "In 2010, Lopatin included several of the tracks from Memory Vague, as well as a few new ones, on his album Chuck Person's Eccojams Vol. 1, released in August under the alias \"Chuck Person\"."
       }
     ]
   },
@@ -2550,7 +2680,19 @@
         "why": "2010: Dutch house as pop, a squealing lead over a sparse, bouncing drum track."
       }
     ],
-    "tempo": "125–135 BPM"
+    "tempo": "125–135 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Electro house",
+        "u": "https://en.wikipedia.org/wiki/Electro_house",
+        "q": "is a genre of electronic dance music and a subgenre of house music characterized by heavy bass, prominent melodic riffs and a tempo around 125–135 beats per minute."
+      },
+      {
+        "t": "Wikipedia: Electro house",
+        "u": "https://en.wikipedia.org/wiki/Electro_house",
+        "q": "have pinpointed \"Satisfaction\" (2002) by Italian DJ Benny Benassi as being the track which defined the sound which would become codified as electro house."
+      }
+    ]
   },
   {
     "id": "bigroom",
@@ -2614,7 +2756,19 @@
         "why": "2013: the drop reduced to a tuned kick and a pluck, by a 17-year-old."
       }
     ],
-    "tempo": "126–132 BPM"
+    "tempo": "126–132 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Big room house",
+        "u": "https://en.wikipedia.org/wiki/Big_room_house",
+        "q": "Songs typically include long buildups followed by an electro-style drop accompanied by the four on the floor kick drums typical of house music."
+      },
+      {
+        "t": "Wikipedia: Big room house",
+        "u": "https://en.wikipedia.org/wiki/Big_room_house",
+        "q": "the current state of this subgenre emerged around 2010—12 and was popularized by songs such as \"Epic\" and \"Cannonball\"."
+      }
+    ]
   },
   {
     "id": "futurebass",
@@ -3426,7 +3580,19 @@
       }
     ],
     "tempo": "100–130 BPM",
-    "tempoNote": "Measured from recordings: the sequenced singles of the 1980s run about 118–131, the breakbeat ones around 1990 about 100–116, and 'Loaded' slower still."
+    "tempoNote": "Measured from recordings: the sequenced singles of the 1980s run about 118–131, the breakbeat ones around 1990 about 100–116, and 'Loaded' slower still.",
+    "sources": [
+      {
+        "t": "Wikipedia: Alternative dance",
+        "u": "https://en.wikipedia.org/wiki/Alternative_dance",
+        "q": "AllMusic states that alternative dance mixes the \"melodic song structure of alternative and indie rock with electronic beats, synths and/or samples, and club orientation of post-disco dance music\"."
+      },
+      {
+        "t": "Wikipedia: Alternative dance",
+        "u": "https://en.wikipedia.org/wiki/Alternative_dance",
+        "q": "New Order are cited by AllMusic as the genre's first group because of their 1982–83 recordings, which merged post-punk with electro/synth pop in the style of German group Kraftwerk."
+      }
+    ]
   },
   {
     "id": "bloghouse",
@@ -3492,6 +3658,23 @@
       }
     ],
     "tempo": "112–136 BPM",
-    "tempoNote": "Measured from recordings of 2005–09; most sit between 120 and 130."
+    "tempoNote": "Measured from recordings of 2005–09; most sit between 120 and 130.",
+    "sources": [
+      {
+        "t": "Wikipedia: Bloghouse",
+        "u": "https://en.wikipedia.org/wiki/Bloghouse",
+        "q": "The style was characterized by its fusion of electroclash, house music, nu rave, electro house, electro dance, electro hop, nu-disco, French touch, new wave, and indie rock aesthetics."
+      },
+      {
+        "t": "Wikipedia: Bloghouse",
+        "u": "https://en.wikipedia.org/wiki/Bloghouse",
+        "q": "The scene originally emerged from the early online musical blogosphere, with music being distributed through MP3 blogs, like Hype Machine and Hipster Runoff, as well as early social media platforms such as Myspace."
+      },
+      {
+        "t": "Wikipedia: Bloghouse",
+        "u": "https://en.wikipedia.org/wiki/Bloghouse",
+        "q": "Lasting from roughly 2006 to 2011, there isn't a particular sound or sonic signature unique to the genre"
+      }
+    ]
   }
 ]

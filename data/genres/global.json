@@ -535,7 +535,19 @@
         "a": "Taeko Ohnuki"
       }
     ],
-    "tempo": "95–120 BPM"
+    "tempo": "95–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: City pop",
+        "u": "https://en.wikipedia.org/wiki/City_pop",
+        "q": "is a loosely defined form of Japanese pop music that emerged in the mid-1970s and peaked in popularity during the 1980s."
+      },
+      {
+        "t": "Wikipedia: City pop",
+        "u": "https://en.wikipedia.org/wiki/City_pop",
+        "q": "came to include a range of styles—including funk, disco, R&B, AOR, soft rock, and boogie—that were associated with Japan's nascent economic boom and leisure class."
+      }
+    ]
   },
   {
     "id": "desertblues",
@@ -2332,7 +2344,24 @@
       }
     ],
     "tempo": "60–180 BPM",
-    "tempoNote": "Wide range: rubato ballads to fast waltzes. Tempo follows the text."
+    "tempoNote": "Wide range: rubato ballads to fast waltzes. Tempo follows the text.",
+    "sources": [
+      {
+        "t": "Wikipedia: Chanson",
+        "u": "https://en.wikipedia.org/wiki/Chanson",
+        "q": "is generally any lyric-driven French song."
+      },
+      {
+        "t": "Wikipedia: Chanson",
+        "u": "https://en.wikipedia.org/wiki/Chanson",
+        "q": "The term is most commonly used in English to refer either to the secular polyphonic French songs of late medieval and Renaissance music or to a specific style of French pop music which emerged in the 1950s and 1960s."
+      },
+      {
+        "t": "Wikipedia: Chanson",
+        "u": "https://en.wikipedia.org/wiki/Chanson",
+        "q": "Another offshoot of chanson, called chanson réaliste (realist song), was a popular musical genre in France, primarily from the 1880s until the end of World War II."
+      }
+    ]
   },
   {
     "id": "yeye",

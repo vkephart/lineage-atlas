@@ -48,7 +48,24 @@
       }
     ],
     "tempo": "70–130 BPM",
-    "tempoNote": "Wide range — tempo follows the song, not the genre."
+    "tempoNote": "Wide range — tempo follows the song, not the genre.",
+    "sources": [
+      {
+        "t": "Wikipedia: American folk music revival",
+        "u": "https://en.wikipedia.org/wiki/American_folk_music_revival",
+        "q": "The American folk music revival began during the 1940s and peaked in popularity in the mid-1960s."
+      },
+      {
+        "t": "Wikipedia: Tom Dooley (song)",
+        "u": "https://en.wikipedia.org/wiki/Tom_Dooley_(song)",
+        "q": "a popular hit version recorded in 1958 by The Kingston Trio reached No. 1 on the Billboard Hot 100 singles chart"
+      },
+      {
+        "t": "Wikipedia: The Kingston Trio",
+        "u": "https://en.wikipedia.org/wiki/The_Kingston_Trio",
+        "q": "is an American folk and pop music group that helped launch the folk revival of the late 1950s to the late 1960s."
+      }
+    ]
   },
   {
     "id": "country",
@@ -438,7 +455,19 @@
       }
     ],
     "tempo": "90–130 BPM",
-    "tempoNote": "Mid-tempo shuffles and easy 4/4 — the lope of 'Take It Easy' rather than honky-tonk drive."
+    "tempoNote": "Mid-tempo shuffles and easy 4/4 — the lope of 'Take It Easy' rather than honky-tonk drive.",
+    "sources": [
+      {
+        "t": "Wikipedia: Country rock",
+        "u": "https://en.wikipedia.org/wiki/Country_rock",
+        "q": "These musicians recorded records blending rock with country themes, vocal styles, and additional instrumentation, most characteristically pedal steel guitars."
+      },
+      {
+        "t": "Wikipedia: Country rock",
+        "u": "https://en.wikipedia.org/wiki/Country_rock",
+        "q": "The result of Parsons' brief tenure in the Byrds was Sweetheart of the Rodeo (1968), generally considered one of the finest and most influential recordings in the genre."
+      }
+    ]
   },
   {
     "id": "singersongwriter",
@@ -503,7 +532,24 @@
       }
     ],
     "tempo": "60–110 BPM",
-    "tempoNote": "Ballad to easy mid-tempo; rubato and conversational phrasing are common."
+    "tempoNote": "Ballad to easy mid-tempo; rubato and conversational phrasing are common.",
+    "sources": [
+      {
+        "t": "Wikipedia: Singer-songwriter",
+        "u": "https://en.wikipedia.org/wiki/Singer-songwriter",
+        "q": "is used by record labels and critics to define popular music artists who write and perform their own material, which is often self-accompanied – generally on acoustic guitar or piano."
+      },
+      {
+        "t": "Wikipedia: Sweet Baby James",
+        "u": "https://en.wikipedia.org/wiki/Sweet_Baby_James",
+        "q": "is the second studio album by American singer-songwriter James Taylor, released on February 1, 1970, by Warner Bros. Records."
+      },
+      {
+        "t": "Wikipedia: Sweet Baby James",
+        "u": "https://en.wikipedia.org/wiki/Sweet_Baby_James",
+        "q": "This success made Taylor one of the most prominent figures in the emerging singer-songwriter movement."
+      }
+    ]
   },
   {
     "id": "freakfolk",
@@ -635,7 +681,24 @@
       }
     ],
     "tempo": "70–140 BPM",
-    "tempoNote": "Wide: hushed ballads to brisk, strummed anthems."
+    "tempoNote": "Wide: hushed ballads to brisk, strummed anthems.",
+    "sources": [
+      {
+        "t": "Wikipedia: Indie folk",
+        "u": "https://en.wikipedia.org/wiki/Indie_folk",
+        "q": "is an alternative genre of music that emerged in the 1990s among musicians from indie rock scenes who were influenced by folk music."
+      },
+      {
+        "t": "Wikipedia: Indie folk",
+        "u": "https://en.wikipedia.org/wiki/Indie_folk",
+        "q": "The genre has its earliest origins in 1990s folk artists who displayed alternative rock influences in their music, such as Ani DiFranco and Dan Bern, and acoustic artists such as Elliott Smith and Will Oldham."
+      },
+      {
+        "t": "Wikipedia: There Is No-One What Will Take Care of You",
+        "u": "https://en.wikipedia.org/wiki/There_Is_No-One_What_Will_Take_Care_of_You",
+        "q": "It was released under the band name Palace Brothers on Drag City in 1993."
+      }
+    ]
   },
   {
     "id": "stompholler",

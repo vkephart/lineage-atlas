@@ -116,7 +116,19 @@
         "a": "The Cure"
       }
     ],
-    "tempo": "90–130 BPM"
+    "tempo": "90–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Gothic rock",
+        "u": "https://en.wikipedia.org/wiki/Gothic_rock",
+        "q": "who shifted their music toward darker gothic overtones through an emphasis on minor chords, reverb, dark arrangements, and melancholic melodies."
+      },
+      {
+        "t": "Wikipedia: Gothic rock",
+        "u": "https://en.wikipedia.org/wiki/Gothic_rock",
+        "q": "\"Bela Lugosi's Dead\", released in late 1979, was retrospectively considered to be the beginning of the gothic rock genre."
+      }
+    ]
   },
   {
     "id": "industrial",
@@ -699,7 +711,24 @@
         "a": "Fontaines D.C."
       }
     ],
-    "tempo": "110–150 BPM"
+    "tempo": "110–150 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Crank wave",
+        "u": "https://en.wikipedia.org/wiki/Crank_wave",
+        "q": "Crank wave (also known as the post-Brexit new wave or wonk) is a subgenre of post-punk that emerged in the mid-to late 2010s."
+      },
+      {
+        "t": "Wikipedia: Crank wave",
+        "u": "https://en.wikipedia.org/wiki/Crank_wave",
+        "q": "A prominent feature is a style of conscious lyricism, deadpan delivery and the use of sprechgesang vocals, which sit between singing and spoken word."
+      },
+      {
+        "t": "Wikipedia: Crank wave",
+        "u": "https://en.wikipedia.org/wiki/Crank_wave",
+        "q": "The band inspired the sound to be taken up by Idles, Fontaines D.C. and Silverbacks. The genre gained its earliest mainstream crossover in 2018 through the releases of Idles' Joy as an Act of Resistance, Fontaines D.C.'s \"Chequeless Reckless/Boys in The Better Land\" and Shame's Songs of Praise."
+      }
+    ]
   },
   {
     "id": "artpop",
@@ -1083,7 +1112,19 @@
       }
     ],
     "tempo": "120–160 BPM",
-    "tempoNote": "Dancefloor-fast; 'Take Me Out' famously halves its tempo for the main riff."
+    "tempoNote": "Dancefloor-fast; 'Take Me Out' famously halves its tempo for the main riff.",
+    "sources": [
+      {
+        "t": "Wikipedia: Post-punk revival",
+        "u": "https://en.wikipedia.org/wiki/Post-punk_revival",
+        "q": "The commercial breakthrough of the genre came with the release of the Strokes' Is This It in 2001"
+      },
+      {
+        "t": "Wikipedia: Post-punk revival",
+        "u": "https://en.wikipedia.org/wiki/Post-punk_revival",
+        "q": "It was characterised by a stripped-down and back-to-basics version of guitar rock inspired by indie rock, post-punk and garage rock."
+      }
+    ]
   },
   {
     "id": "windmill",

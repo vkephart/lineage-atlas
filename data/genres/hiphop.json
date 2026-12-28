@@ -125,7 +125,24 @@
         "a": "Aaliyah"
       }
     ],
-    "tempo": "60–100 BPM"
+    "tempo": "60–100 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Contemporary R&B",
+        "u": "https://en.wikipedia.org/wiki/Contemporary_R&B",
+        "q": "is a popular music genre, originating from African American musicians in the early 1980s that combines rhythm and blues with elements of pop, funk, soul and hip-hop."
+      },
+      {
+        "t": "Wikipedia: What's the 411?",
+        "u": "https://en.wikipedia.org/wiki/What's_the_411?",
+        "q": "is the debut studio album by American R&B singer Mary J. Blige. It was released on July 28, 1992, by Uptown Records and MCA Records."
+      },
+      {
+        "t": "Wikipedia: What's the 411?",
+        "u": "https://en.wikipedia.org/wiki/What's_the_411?",
+        "q": "The resulting music covered hip hop soul, contemporary R&B, and new jack swing styles."
+      }
+    ]
   },
   {
     "id": "triphop",
@@ -184,7 +201,24 @@
         "a": "Tricky"
       }
     ],
-    "tempo": "60–90 BPM"
+    "tempo": "60–90 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Trip hop",
+        "u": "https://en.wikipedia.org/wiki/Trip_hop",
+        "q": "is a music genre defined as a psychedelic fusion of hip-hop and electronica with slow tempos and an atmospheric sound."
+      },
+      {
+        "t": "Wikipedia: Blue Lines",
+        "u": "https://en.wikipedia.org/wiki/Blue_Lines",
+        "q": "is the debut studio album by English electronic music group Massive Attack, released on 8 April 1991 by Wild Bunch and Virgin Records."
+      },
+      {
+        "t": "Wikipedia: Blue Lines",
+        "u": "https://en.wikipedia.org/wiki/Blue_Lines",
+        "q": "Generally regarded as the first \"trip hop\" album, Blue Lines blended elements of hip-hop (such as breakbeats, sampling, and rapping) with dub, soul, reggae, and electronic music."
+      }
+    ]
   },
   {
     "id": "altrnb",

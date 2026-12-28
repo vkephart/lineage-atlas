@@ -103,7 +103,19 @@
       }
     ],
     "tempo": "60–120 BPM",
-    "tempoNote": "Wide range — slow blues to uptempo shuffles."
+    "tempoNote": "Wide range — slow blues to uptempo shuffles.",
+    "sources": [
+      {
+        "t": "Wikipedia: Blues",
+        "u": "https://en.wikipedia.org/wiki/Blues",
+        "q": "is characterized by the call-and-response pattern, the blues scale, and specific chord progressions, of which the twelve-bar blues is the most common."
+      },
+      {
+        "t": "Wikipedia: Blues",
+        "u": "https://en.wikipedia.org/wiki/Blues",
+        "q": "The first publication of blues sheet music was in 1908."
+      }
+    ]
   },
   {
     "id": "delta",
@@ -989,7 +1001,24 @@
       }
     ],
     "tempo": "60–150 BPM",
-    "tempoNote": "Two speeds — slow 12/8 ballads and up-tempo jump numbers."
+    "tempoNote": "Two speeds — slow 12/8 ballads and up-tempo jump numbers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Doo-wop",
+        "u": "https://en.wikipedia.org/wiki/Doo-wop",
+        "q": "It features vocal group harmony that carries an engaging melodic line to a simple beat with little or no instrumentation."
+      },
+      {
+        "t": "Wikipedia: Doo-wop",
+        "u": "https://en.wikipedia.org/wiki/Doo-wop",
+        "q": "is a subgenre of rhythm and blues music that originated in African-American communities during the late 1940s"
+      },
+      {
+        "t": "Wikipedia: Doo-wop",
+        "u": "https://en.wikipedia.org/wiki/Doo-wop",
+        "q": "The Orioles helped develop the doo-wop sound with their hits \"It's Too Soon to Know\" (1948) and \"Crying in the Chapel\" (1953)."
+      }
+    ]
   },
   {
     "id": "sophistipop",
@@ -1052,7 +1081,19 @@
         "why": "First released in October 1984; it reached the Top 40 only when reissued a year later."
       }
     ],
-    "tempo": "80–130 BPM"
+    "tempo": "80–130 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Sophisti-pop",
+        "u": "https://en.wikipedia.org/wiki/Sophisti-pop",
+        "q": "is a pop music subgenre that developed during the mid-1980s out of the British new wave era. It originated with acts who blended elements of jazz, soul, and pop with lavish production."
+      },
+      {
+        "t": "Wikipedia: Sophisti-pop",
+        "u": "https://en.wikipedia.org/wiki/Sophisti-pop",
+        "q": "Sophisti-pop is characterised by its extensive use of electronic keyboards, synthesizers, and polished arrangements."
+      }
+    ]
   },
   {
     "id": "nudisco",

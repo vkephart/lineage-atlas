@@ -158,7 +158,19 @@
       }
     ],
     "tempo": "100–160 BPM",
-    "tempoNote": "Variable — open vamps invite tempo freedom."
+    "tempoNote": "Variable — open vamps invite tempo freedom.",
+    "sources": [
+      {
+        "t": "Wikipedia: Modal jazz",
+        "u": "https://en.wikipedia.org/wiki/Modal_jazz",
+        "q": "Modal jazz is jazz that makes use of musical modes, often modulating among them to accompany the chords instead of relying on one tonal center used across the piece."
+      },
+      {
+        "t": "Wikipedia: Modal jazz",
+        "u": "https://en.wikipedia.org/wiki/Modal_jazz",
+        "q": "modal jazz was most popular in the 1950s and 1960s, as evidenced by the success of Miles Davis's 1958 composition \"Milestones\" and 1959 album Kind of Blue"
+      }
+    ]
   },
   {
     "id": "free",
@@ -313,7 +325,24 @@
         "a": "Donald Byrd"
       }
     ],
-    "tempo": "95–120 BPM"
+    "tempo": "95–120 BPM",
+    "sources": [
+      {
+        "t": "Wikipedia: Jazz-funk",
+        "u": "https://en.wikipedia.org/wiki/Jazz-funk",
+        "q": "is a subgenre of jazz music characterized by a strong back beat, electrified sounds, and analog synthesizers."
+      },
+      {
+        "t": "Wikipedia: Jazz-funk",
+        "u": "https://en.wikipedia.org/wiki/Jazz-funk",
+        "q": "Examples of early jazz-funk albums include Miles Davis' On the Corner (1972) and Jimmy Smith's Root Down (1972)."
+      },
+      {
+        "t": "Wikipedia: Donald Byrd",
+        "u": "https://en.wikipedia.org/wiki/Donald_Byrd",
+        "q": "By 1969's Fancy Free, Byrd was moving away from the hard bop jazz idiom and began to record jazz fusion and jazz-funk."
+      }
+    ]
   },
   {
     "id": "fusion",
@@ -373,7 +402,19 @@
       }
     ],
     "tempo": "100–160 BPM",
-    "tempoNote": "Variable — virtuosic pieces move through many tempos."
+    "tempoNote": "Variable — virtuosic pieces move through many tempos.",
+    "sources": [
+      {
+        "t": "Wikipedia: Jazz fusion",
+        "u": "https://en.wikipedia.org/wiki/Jazz_fusion",
+        "q": "is a popular music genre that developed in the late 1960s when musicians combined jazz harmony and improvisation with rock music, funk, and rhythm and blues."
+      },
+      {
+        "t": "Wikipedia: Jazz fusion",
+        "u": "https://en.wikipedia.org/wiki/Jazz_fusion",
+        "q": "When Davis recorded Bitches Brew in 1969, he mostly abandoned the swing beat in favor of a rock and roll backbeat and bass guitar grooves."
+      }
+    ]
   },
   {
     "id": "ambientjazz",
@@ -673,6 +714,18 @@
         "t": "Kyema",
         "a": "Éliane Radigue"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Drone music",
+        "u": "https://en.wikipedia.org/wiki/Drone_music",
+        "q": "is a minimalist genre of music that emphasizes the use of sustained sounds, notes, or tone clusters called drones. It is typically characterized by lengthy compositions featuring relatively slight harmonic variations."
+      },
+      {
+        "t": "Wikipedia: The Theatre of Eternal Music",
+        "u": "https://en.wikipedia.org/wiki/The_Theatre_of_Eternal_Music",
+        "q": "was an avant-garde musical group formed by American composer La Monte Young in New York City in 1962."
+      }
     ]
   },
   {
@@ -822,6 +875,23 @@
         "t": "Pierrot Lunaire",
         "a": "Arnold Schoenberg"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: 20th-century classical music",
+        "u": "https://en.wikipedia.org/wiki/20th-century_classical_music",
+        "q": "Aleatory, atonality, serialism, musique concrète, and electronic music were all developed during the century."
+      },
+      {
+        "t": "Wikipedia: 20th-century classical music",
+        "u": "https://en.wikipedia.org/wiki/20th-century_classical_music",
+        "q": "At the same time, the Impressionist movement, spearheaded by Claude Debussy, was being developed in France."
+      },
+      {
+        "t": "Wikipedia: Atonality",
+        "u": "https://en.wikipedia.org/wiki/Atonality",
+        "q": "The twelve-tone technique was preceded by Schoenberg's freely atonal pieces of 1908 to 1923"
+      }
     ]
   },
   {
@@ -970,7 +1040,19 @@
       }
     ],
     "tempo": "120–200 BPM",
-    "tempoNote": "Wide range — ballroom sways to killer-diller flag-wavers."
+    "tempoNote": "Wide range — ballroom sways to killer-diller flag-wavers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Swing music",
+        "u": "https://en.wikipedia.org/wiki/Swing_music",
+        "q": "Swing bands usually featured soloists who would improvise on the melody over the arrangement."
+      },
+      {
+        "t": "Wikipedia: Swing music",
+        "u": "https://en.wikipedia.org/wiki/Swing_music",
+        "q": "The danceable swing style of big bands and bandleaders such as Fletcher Henderson and Benny Goodman was the dominant form of American popular music from roughly 1935 to 1946, a period known as the swing era"
+      }
+    ]
   },
   {
     "id": "concrete",
@@ -1083,6 +1165,18 @@
       {
         "t": "Funktion Grün",
         "a": "Gottfried Michael Koenig"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Electroacoustic music",
+        "u": "https://en.wikipedia.org/wiki/Electroacoustic_music",
+        "q": "In Cologne, elektronische Musik, pioneered in 1949–51 by the composer Herbert Eimert and the physicist Werner Meyer-Eppler, was based solely on electronically generated (synthetic) sounds, particularly sine waves."
+      },
+      {
+        "t": "Wikipedia: Studio for Electronic Music (WDR)",
+        "u": "https://en.wikipedia.org/wiki/Studio_for_Electronic_Music_(WDR)",
+        "q": "was a facility of the Westdeutscher Rundfunk (WDR) in Cologne. It was the first of its kind in the world"
       }
     ]
   },
@@ -1316,6 +1410,13 @@
         "t": "Vorspiel (Tristan und Isolde)",
         "a": "Richard Wagner"
       }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Opera",
+        "u": "https://en.wikipedia.org/wiki/Opera",
+        "q": "However, the honour of being the first opera still to be regularly performed goes to Claudio Monteverdi's L'Orfeo, composed for the court of Mantua in 1607."
+      }
     ]
   },
   {
@@ -1364,6 +1465,18 @@
       {
         "t": "Swan Lake (Scene)",
         "a": "Pyotr Ilyich Tchaikovsky"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Classical period (music)",
+        "u": "https://en.wikipedia.org/wiki/Classical_period_(music)",
+        "q": "The Classical period was an era of classical music between roughly 1750 and 1820."
+      },
+      {
+        "t": "Wikipedia: Common practice period",
+        "u": "https://en.wikipedia.org/wiki/Common_practice_period",
+        "q": "Most features of the common practice (the accepted concepts of composition during this time) persisted from the mid-Baroque period through the Classical and Romantic periods, roughly from 1650 to 1900."
       }
     ]
   },
@@ -1475,6 +1588,18 @@
       {
         "t": "Watermark",
         "a": "Enya"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: New-age music",
+        "u": "https://en.wikipedia.org/wiki/New-age_music",
+        "q": "is a genre of music intended to create artistic inspiration, relaxation, and optimism."
+      },
+      {
+        "t": "Wikipedia: New-age music",
+        "u": "https://en.wikipedia.org/wiki/New-age_music",
+        "q": "Steven Halpern's 1975 Spectrum Suite was a key work that began the new-age music movement."
       }
     ]
   },
@@ -1634,6 +1759,23 @@
       {
         "t": "O Superman",
         "a": "Laurie Anderson"
+      }
+    ],
+    "sources": [
+      {
+        "t": "Wikipedia: Experimental music",
+        "u": "https://en.wikipedia.org/wiki/Experimental_music",
+        "q": "Elements of experimental music include indeterminacy, in which the composer introduces the elements of chance or unpredictability with regard to either the composition or its performance."
+      },
+      {
+        "t": "Wikipedia: Experimental music",
+        "u": "https://en.wikipedia.org/wiki/Experimental_music",
+        "q": "The practice became prominent in the mid-20th century, particularly in Europe and North America."
+      },
+      {
+        "t": "Wikipedia: Experimental music",
+        "u": "https://en.wikipedia.org/wiki/Experimental_music",
+        "q": "John Cage was also using the term as early as 1955."
       }
     ]
   },
