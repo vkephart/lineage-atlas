@@ -195,9 +195,9 @@
     "name": "Highlife",
     "fam": "global",
     "fam2": "soul",
-    "year": 1954,
+    "year": 1928,
     "role": "foundational",
-    "yOff": -23,
+    "yOff": 205,
     "def": "West African dance music marrying Akan melody and rhythm with jazz-band horns and guitars — buoyant, urbane and guitar-and-horn-led.",
     "traits": [
       {
@@ -215,6 +215,7 @@
     ],
     "why": "Its guitar-and-horn dance-band template is the bedrock Fela Kuti fused with funk to invent Afrobeat.",
     "artists": [
+      "Kumasi Trio",
       "E.T. Mensah",
       "Nana Ampadu",
       "Osibisa"
@@ -245,6 +246,11 @@
         "t": "Wikipedia: Highlife",
         "u": "https://en.wikipedia.org/wiki/Highlife",
         "q": "In the post-war period, larger dance orchestras began to be replaced by smaller professional dance bands, typified by the success of E.T. Mensah and the Tempos."
+      },
+      {
+        "t": "Wikipedia: Highlife",
+        "u": "https://en.wikipedia.org/wiki/Highlife",
+        "q": "In June 1928, he and his group, the Kumasi Trio, recorded \"Yaa Amponsah\" (Amponsah Parts I & II) in London for the Zonophone label."
       }
     ]
   },
@@ -984,7 +990,7 @@
     "name": "Anatolian Rock",
     "fam": "global",
     "fam2": "rock",
-    "year": 1971,
+    "year": 1970,
     "role": "hybrid",
     "yOff": -290,
     "def": "Turkish folk melodies and the electric saz run through fuzz and psychedelic rock — protest-era songcraft in odd Anatolian meters.",
@@ -1040,6 +1046,11 @@
         "t": "Wikipedia: Anatolian rock",
         "u": "https://en.wikipedia.org/wiki/Anatolian_rock",
         "q": "From 1968 to about 1975, psychedelic rock became popular in Turkey, notably the work of Koray, regarded as a \"hugely influential figure on the Istanbul music scene\"."
+      },
+      {
+        "t": "Wikipedia: Barış Manço",
+        "u": "https://en.wikipedia.org/wiki/Barış_Manço",
+        "q": "In 1970, he formed Barış Manço Ve ... (Barış Manço and ...) again with foreign musicians, to record his first hit single, Dağlar Dağlar (Mountains, Mountains!), which was a success in both Turkey and Belgium, selling over 700,000 copies."
       }
     ]
   },
@@ -1048,7 +1059,7 @@
     "name": "Zamrock",
     "fam": "global",
     "fam2": "rock",
-    "year": 1973,
+    "year": 1972,
     "role": "hybrid",
     "yOff": 175,
     "def": "Zambia's 70s rock explosion — fuzz-heavy psych and funk grooves cut in Lusaka during the copper boom, sung in English and Nyanja.",
@@ -1117,7 +1128,7 @@
     "name": "Afro-Rock",
     "fam": "global",
     "fam2": "rock",
-    "year": 1972,
+    "year": 1971,
     "role": "hybrid",
     "yOff": -170,
     "def": "African rock bands fusing highlife and polyrhythm with heavy guitar — the pan-African, rock-facing sibling of Afro-funk.",
@@ -1637,7 +1648,7 @@
     "fam": "global",
     "year": 1918,
     "role": "foundational",
-    "yOff": 60,
+    "yOff": 16,
     "aka": "Son · Son Montuno",
     "def": "Cuba's foundational dance-song form — Spanish-derived verse and African-derived call-and-response over the clave, played by sextets and septets of tres, guitar, bongó, maracas, bass and, later, trumpet.",
     "traits": [
@@ -2030,7 +2041,7 @@
     "fam2": "electronic",
     "year": 2005,
     "role": "hybrid",
-    "yOff": -210,
+    "yOff": -180,
     "aka": "Afro-House · Afro Tech · South African House",
     "def": "House music re-centred on African percussion and voice — a steady four-on-the-floor kick under layered hand drums and shakers, minor-key pads and long, soulful vocals.",
     "traits": [

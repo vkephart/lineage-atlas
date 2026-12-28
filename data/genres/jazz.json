@@ -134,7 +134,7 @@
     "fam": "jazz",
     "year": 1958,
     "role": "branch",
-    "yOff": -102,
+    "yOff": -152,
     "def": "Jazz built on scales and vamps instead of fast chord changes — fewer chords, more space and improvisation over modes.",
     "traits": [
       {
@@ -200,9 +200,9 @@
     "id": "free",
     "name": "Free Jazz",
     "fam": "jazz",
-    "year": 1960,
+    "year": 1959,
     "role": "branch",
-    "yOff": 257,
+    "yOff": 96,
     "def": "Jazz freed from fixed chords, meter and form — collective, often atonal improvisation prioritising energy and interaction.",
     "traits": [
       {
@@ -1002,7 +1002,7 @@
     "id": "noladixie",
     "name": "New Orleans Jazz",
     "fam": "jazz",
-    "year": 1915,
+    "year": 1917,
     "role": "foundational",
     "yOff": -150,
     "def": "The first jazz — collective, polyphonic improvisation by a front line of cornet, clarinet and trombone over a ragtime-and-blues rhythm section.",
@@ -1022,6 +1022,7 @@
     ],
     "why": "Several horns improvise at once over a ragtime-blues pulse, inventing jazz's collective, swinging language.",
     "artists": [
+      "Original Dixieland Jass Band",
       "Louis Armstrong",
       "King Oliver",
       "Jelly Roll Morton"
@@ -1933,7 +1934,7 @@
     "fam": "jazz",
     "year": 1952,
     "role": "foundational",
-    "yOff": 190,
+    "yOff": 276,
     "def": "Music built to test what music can be — chance operations, graphic scores, prepared instruments and noise admitted as material.",
     "traits": [
       {

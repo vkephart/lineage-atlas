@@ -72,7 +72,7 @@
     "fam": "metal",
     "year": 1983,
     "role": "branch",
-    "yOff": -110,
+    "yOff": -163,
     "def": "Metal accelerated by hardcore punk — palm-muted riffing at breakneck tempo, precision aggression and an underground tape-trading ethos.",
     "traits": [
       {
@@ -266,7 +266,7 @@
     "fam2": "rock",
     "year": 1990,
     "role": "hybrid",
-    "yOff": 145,
+    "yOff": 54,
     "def": "The Palm Desert sound: desert punk kids tuning down and slowing Sabbath-weight riffs into long, rolling grooves. Worked out at generator parties in the late 1980s, put on record by Kyuss from 1990 and carried on by Queens of the Stone Age from 1996.",
     "traits": [
       {
@@ -344,9 +344,9 @@
     "id": "sludge",
     "name": "Sludge Metal",
     "fam": "metal",
-    "year": 1993,
+    "year": 1987,
     "role": "branch",
-    "yOff": -30,
+    "yOff": 140,
     "def": "Doom's crawl poisoned by hardcore's rage — tarry, feedback-caked riffs, screamed bile and a swampy Southern heaviness.",
     "traits": [
       {
@@ -363,7 +363,7 @@
       },
       {
         "k": "Scene / context",
-        "v": "New Orleans and the post-Melvins underground."
+        "v": "The Melvins in Washington State, then New Orleans."
       }
     ],
     "why": "It welds doom's glacial weight to hardcore's fury — heaviness as abjection rather than ritual.",
@@ -374,6 +374,10 @@
     ],
     "albums": [
       {
+        "t": "Gluey Porch Treatments",
+        "a": "Melvins"
+      },
+      {
         "t": "Take as Needed for Pain",
         "a": "Eyehategod"
       }
@@ -382,7 +386,7 @@
       {
         "t": "Boris",
         "a": "Melvins",
-        "why": "One riff dragged to breaking point — the founding document of sludge."
+        "why": "One riff dragged to breaking point, four years after their debut."
       },
       {
         "t": "Dixie Whiskey",
@@ -404,6 +408,16 @@
         "t": "Wikipedia: Sludge metal",
         "u": "https://en.wikipedia.org/wiki/Sludge_metal",
         "q": "Eyehategod became one of the defining and most influential bands in the genre: their second album Take as Needed for Pain (1993), inspired a multitude of bands to form or change sounds"
+      },
+      {
+        "t": "Wikipedia: Gluey Porch Treatments",
+        "u": "https://en.wikipedia.org/wiki/Gluey_Porch_Treatments",
+        "q": "is the debut studio album by American rock band Melvins, released in 1987 through Alchemy Records."
+      },
+      {
+        "t": "Wikipedia: Gluey Porch Treatments",
+        "u": "https://en.wikipedia.org/wiki/Gluey_Porch_Treatments",
+        "q": "The album is considered one of the first examples of sludge metal and a blueprint for grunge."
       }
     ]
   },
@@ -486,7 +500,7 @@
     "fam": "metal",
     "year": 1987,
     "role": "branch",
-    "yOff": -20,
+    "yOff": -190,
     "def": "Thrash pushed past its limits — guttural vocals, blast beats, downtuned tremolo riffing and virtuosic, labyrinthine song structures.",
     "traits": [
       {
@@ -550,7 +564,7 @@
     "fam": "metal",
     "year": 1991,
     "role": "branch",
-    "yOff": -130,
+    "yOff": -235,
     "def": "The Norwegian second wave — shrieked vocals, lo-fi production and icy tremolo riffing aimed at atmosphere, misanthropy and the sublime.",
     "traits": [
       {
@@ -685,7 +699,7 @@
     "name": "Blackgaze",
     "fam": "metal",
     "fam2": "gaze",
-    "year": 2013,
+    "year": 2005,
     "role": "hybrid",
     "yOff": -30,
     "def": "Black metal's shriek and blast beats flooded with shoegaze's blissed-out wall of sound — extremity and euphoria in the same wash.",
@@ -746,6 +760,11 @@
         "t": "Wikipedia: Blackgaze",
         "u": "https://en.wikipedia.org/wiki/Blackgaze",
         "q": "Exclaim! described their second album Sunbather – the most critically acclaimed album of 2013 on Metacritic – as seminal to blackgaze."
+      },
+      {
+        "t": "Wikipedia: Blackgaze",
+        "u": "https://en.wikipedia.org/wiki/Blackgaze",
+        "q": "According to Nelson, Alcest's 2005 EP Le Secret was \"the birth of blackgaze\""
       }
     ]
   },
@@ -754,7 +773,7 @@
     "name": "Progressive Metal",
     "fam": "metal",
     "fam2": "rock",
-    "year": 1990,
+    "year": 1986,
     "role": "hybrid",
     "yOff": -249,
     "def": "Prog rock's odd meters and suite forms fused with metal's weight — virtuosic, conceptual and rhythmically labyrinthine.",
@@ -811,6 +830,11 @@
         "t": "Wikipedia: Progressive metal",
         "u": "https://en.wikipedia.org/wiki/Progressive_metal",
         "q": "Although the genre emerged towards the late-1980s, it was not until the 1990s that progressive metal achieved widespread success."
+      },
+      {
+        "t": "Wikipedia: Progressive metal",
+        "u": "https://en.wikipedia.org/wiki/Progressive_metal",
+        "q": "up to the two seminal works in 1986: Rage for Order and Awaken the Guardian."
       }
     ]
   },
@@ -821,7 +845,7 @@
     "fam2": "rock",
     "year": 2002,
     "role": "hybrid",
-    "yOff": -77,
+    "yOff": -19,
     "def": "Hardcore punk's breakdowns welded to melodic metal riffing — scream-and-sing dynamics built around the mosh-part drop.",
     "traits": [
       {
