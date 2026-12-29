@@ -2724,7 +2724,7 @@
       "Kesha"
     ],
     "elsewhere": {
-      "of": 272,
+      "of": 270,
       "what": "other electronic, pop and R&B acts and producers, about 2005 to 2015",
       "how": "Studio features on MusicRadar and in Sound on Sound, with pages for the genre from other music sites. Matches were found by script and read. Mix engineers and producers interviewed about their work are counted as acts in the comparison. Ellie Goulding's gear is that of Starsmith, their producer. Hurts' Moog Voyager stands in a co-producer's studio and is not counted. Little was found about the gear of La Roux and Robyn.",
       "artists": [
@@ -2805,7 +2805,6 @@
         "Fatboy Slim",
         "Flashmob",
         "Florian Meindl",
-        "Flume",
         "Francis Neve",
         "François K",
         "Fred Falke",
@@ -2832,7 +2831,6 @@
         "Hysteric Ego",
         "Icarus",
         "Icicle",
-        "Imogen Heap",
         "Jake Gosling",
         "Jakwob",
         "James Holden",
@@ -3002,6 +3000,8 @@
         "Yousef"
       ],
       "leftOut": [
+        "Imogen Heap",
+        "Flume",
         "Labrinth",
         "Stuart Price",
         "Goldfrapp",
@@ -3605,7 +3605,7 @@
     "elsewhere": {
       "of": 215,
       "what": "other electronic and dance producers, 2009 to 2018",
-      "how": "MusicRadar and Splice pages for the comparison; Sound on Sound, Splice, MusicRadar and others for the genre, about three an act against one. Matches were found by script and read. Vicetone, Otto Knows, Sunnery James & Ryan Marciano, Syn Cole and Oliver Heldens are borderline big room; each count holds without them. Interviews from 2023 on are left out, except where Afrojack speaks of using FL Studio for 23 years.",
+      "how": "MusicRadar and Splice pages for the comparison; Sound on Sound, Splice, MusicRadar and others for the genre, about three an act against one. Matches were found by script and read. Vicetone, Otto Knows, Sunnery James & Ryan Marciano, Syn Cole and Oliver Heldens are borderline big room; each count holds without them. Two of the genre's pages date from 2020 and 2021 (Oliver Heldens, Martin Garrix), and Afrojack's for Sylenth1 has no date. Interviews from 2023 on are left out, except where Afrojack speaks of using FL Studio for 23 years.",
       "artists": [
         "Addison Groove",
         "Ade Fenton",

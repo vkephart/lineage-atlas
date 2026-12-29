@@ -4793,7 +4793,12 @@
           {
             "t": "Wikipedia: Vaporwave",
             "u": "https://en.wikipedia.org/wiki/Vaporwave",
-            "q": "is a microgenre and early progenitor of vaporwave originally coined by musician Daniel Lopatin with the release of Chuck Person's Eccojams Vol. 1 (2010)"
+            "q": "Eccojams (also known as echo jams) is a microgenre and early progenitor of vaporwave originally coined by musician Daniel Lopatin with the release of Chuck Person's Eccojams Vol. 1 (2010)"
+          },
+          {
+            "t": "Wikipedia: Vaporwave",
+            "u": "https://en.wikipedia.org/wiki/Vaporwave",
+            "q": "According to Lopatin, the style began as a simple exercise in looping a slowed-down segment of a song while adding vibrating echoes."
           },
           {
             "t": "ASAP/Journal: interview with Strawberry Illuminati",
@@ -10781,7 +10786,7 @@
             "q": "His Moog Voyager synth drives major bass grooves and, in the past, lead synth lines."
           }
         ],
-        "elsewhere": 14
+        "elsewhere": 20
       }
     ]
   },
@@ -10790,7 +10795,7 @@
     "name": "Yamaha CS-60 and CS-50",
     "aka": "CS60 · CS50",
     "kind": "Synthesizer",
-    "when": "1977",
+    "when": "1977 (CS-60)",
     "def": "Smaller analog relatives of the CS-80. The CS-60 has eight voices like the CS-80 but is cheaper and lacks its polyphonic aftertouch; the CS-50 has four.",
     "sources": [
       {
@@ -11031,7 +11036,7 @@
     "name": "Slowed-down samples",
     "aka": "screwed · pitched down · chopped and screwed",
     "kind": "Technique",
-    "when": "1990s on",
+    "when": "1990s on (as a style)",
     "def": "A recording played back more slowly, which also lowers its pitch. DJ Screw pioneered a whole style built on it.",
     "sources": [
       {
