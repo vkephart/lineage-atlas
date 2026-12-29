@@ -14,7 +14,7 @@
 //   node scripts/gear.mjs words [gear]            the words by which a piece is looked for on a page
 //   node scripts/gear.mjs file <folder>           turns the judged matches into folder/additions.json for merge-additions.mjs
 //
-// The folder is a workspace outside the repository: pages are not ours to publish. Only `status` works without one, and
+// The folder is a workspace outside the repository: pages are not ours to publish. Only `status` and `words` work without one, and
 // nothing here writes to data/. Behind a proxy (a cloud session) put NODE_USE_ENV_PROXY=1 in front of `fetch`.
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -147,25 +147,29 @@ function thin(dir, s) {
 // shows what is looked for. What this cannot know goes in MORE (a regex); a word that says nothing alone goes in BROAD.
 const MAKERS = /^(roland|yamaha|korg|akai|e-mu|fender|gibson|gretsch|epiphone|marshall|vox|laney|peavey|ampeg|ibanez|boss|electro-harmonix|eventide|ams|emt|alesis|tascam|shure|sony|oberheim( and dave smith)?|moog|arp|ems|casio|linn|simmons|ensoniq|hohner|steinberg|dave smith|sequential( circuits)?|clavia|native instruments|proco|focusrite|lennardigital|refx|u-he|line 6|emg|access|mesa\/boogie|rca|technics|lexicon|propellerhead|strymon) (?=\S)/;
 const KIND = / (electric guitar|acoustic guitar|guitars?|organ|electric piano|piano|pedals?|speaker|amp|amplifiers|stack|microphone|synthesizer|drums|percussion|active pickups|sequencer|drum computer|plug-ins|live|series|machine|deck)$/;
-const BROAD = new Set('acoustic,active,alternate,analog delay,apple,bass,bass amp,bass amplifier,brass,catalog,chopped,classical,combo,compressor,computer,contact,daw,delay modeler,digital,distortion,drop d and lower tunings,dsi,electric,electronic,envelope,faders,flamenco,fm synthesis,found objects,fuzz-tone,generator,hawaiian,hollow-body,horn,hybrid,kay, harmony and silvertone,loop,lower tunings,mandolins,max,metal,mixer,moog,national,octave,organ,overdriven valve,percussion,plug-in,pumping,ribbon,sequencer,sequential,six-string,slide,soft synth,spanish,steel,studio,tape,tape loops,triggers,tube,usb,vst,330,360,505,700,studios,chorus,sub,compact,wah,small,modular,baritone,offset,vi,popping,slapping,stack,amp,amplifiers,mark,overdrive,rotary,heavy metal,echo,250,44,77,520,81,tube vocal,circuits,string,drums,midi,rhythm,preset drum,triggered,v-shaped,instruments,saturation,oberheim,harmony,sears,beatle,virtual analogue,martin,guild,screwed,sampling,seven-,modular synthesizer,eps,acoustic recording,electric'.split(','));
+const BROAD = new Set('acoustic,active,alternate,analog delay,apple,bass,bass amp,bass amplifier,brass,catalog,chopped,classical,combo,compressor,computer,contact,daw,delay modeler,digital,distortion,drop d and lower tunings,dsi,electric,electronic,envelope,faders,flamenco,fm synthesis,found objects,fuzz-tone,generator,hawaiian,hollow-body,horn,hybrid,kay, harmony and silvertone,loop,lower tunings,mandolins,max,metal,mixer,moog,national,octave,organ,overdriven valve,percussion,plug-in,pumping,ribbon,sequencer,sequential,six-string,slide,soft synth,spanish,steel,studio,tape,tape loops,triggers,tube,usb,vst,330,360,505,700,studios,chorus,sub,compact,wah,small,modular,baritone,offset,vi,popping,slapping,stack,amp,amplifiers,mark,overdrive,rotary,heavy metal,echo,250,44,77,520,81,tube vocal,circuits,string,drums,midi,rhythm,preset drum,triggered,v-shaped,instruments,saturation,oberheim,harmony,sears,beatle,virtual analogue,martin,guild,screwed,sampling,seven-,modular synthesizer,eps,twin,bass line,acoustic recording,electric'.split(','));
 // everyday words that are also a piece's name: only counted with a capital
 const CASED = /^(reason|massive|nexus|diva|voyager|virus|continental|odyssey|mustang|jaguar|boogie|supergroup|rat|kramer|esquire|emulator|tele|marshall|mesa|guild|linn|triton|precision|taurus|decapitator|hummingbird|strat|twin|casino|riviera|sheraton|princeton|movement|scarlett|solina|lexicon|bozak|clav|rhodes)s?$/;
 const MORE = {
+  fairlight: 'fairlight', solina: 'solina', slapback: 'slapback', sidechain: 'side[\\s-]*chain(?:ed|ing)?', dr55: 'dr[\\s-]*55|dr\\.? rhythm', phaser: 'phas(?:ing|ed)', autotune: 'auto[\\s-]*tun(?:ed|ing)',
+  twinreverb: '(?:an?|the|my|his|her|our|their|old|two|fender|blackface|silverface) twins?',
   minimoog: 'mini[\\s-]*moog|model[\\s-]*d', prophet5: 'prophet[\\s-]*(?:five|v|t8)?', mpc: 'mpc[\\s-]*\\d+\\w*', spaceecho: 're[\\s-]*(?:150|501|555)|roland (?:301|501|555)|555|301 echo unit', marshall: 'jtm[\\s-]*45|plexi|valvestate|silver jubilee',
   mesaboogie: 'mesa|rectifier', hammond: 'c[\\s-]*3|[bc][\\s-]*3 organ', pbass: 'precision', jazzchorus: 'jc[\\s-]*(?:55|77|120)|jazz chorus', farfisa: 'farfisia', vcs3: 'synthi', clavinet: 'clav', jp8000: 'jp[\\s-]*8080', juno: 'juno', ableton: 'ableton', nordlead: 'nord (?:lead|rack|modular|wave|stage|electro)',
   martinacoustic: 'martin (?:acoustic|guitars?|flat|dreadnought|0+-?\\d+|d-?\\d+)', guildacoustic: 'guild (?:acoustic|[dfm]-?\\d+)', wah: 'wah', fuzz: 'fuzz', twelvestring: '(?:twelve|12)[\\s-]*strings?', rickenbacker: 'rickenbacker|rickenbackers', moogmodular: 'modular moog|moog modular|moog (?:55|35|iii|3)', turntable: 'sl[\\s-]*1200|1210s?', tubeamp: 'valve amps?|tube amps?',
-  emulator: 'emulator (?:i|ii|iii|2|3)', akais: 's[\\s-]*(?:612|700|900|950|1000|1100|2000|3000)', simmons: 'simmons|sds[\\s-]*\\w+', lm1: 'linn(?:[\\s-]*drum)?', delay: 'delays?', tape: 'tape (?:loops?|machine|recorder|deck)|reel[\\s-]to[\\s-]reel|revox', slide: 'slide guitar|bottleneck', extendedrange: '(?:seven|eight|7|8)[\\s-]*strings?', resonator: 'dobro|national (?:steel|guitar|resonator)|resonator', hollowbody: 'es[\\s-]*(?:125|175|225|295)|hollow[\\s-]*body', mellotron: 'mellotron|chamberlin', chorus: 'chorus pedal|ce[\\s-]*2|small clone', catalogueguitar: 'silvertone|harmony (?:guitar|stratotone|rocket|sovereign|bobkat)|kay (?:guitar|bass)', usbmic: 'usb mic(?:rophone)?', platereverb: 'emt[\\s-]*140|plate reverb', ds1: 'ds[\\s-]*[12]', cs60: 'cs[\\s-]*[56]0',
+  emulator: 'emulator (?:i|ii|iii|2|3)', akais: 's[\\s-]*(?:612|700|900|950|1000|1100|2000|3000)(?:xl|s|i|hd)?', simmons: 'simmons|sds[\\s-]*\\w+', lm1: 'linn(?:[\\s-]*drum)?', delay: 'delays?', tape: 'tape (?:loops?|machine|recorder|deck)|reel[\\s-]to[\\s-]reel|revox', slide: 'slide guitar|bottleneck', extendedrange: '(?:seven|eight|7|8)[\\s-]*strings?', resonator: 'dobro|national (?:steel|guitar|resonator)|resonator', hollowbody: 'es[\\s-]*(?:125|175|225|295)|hollow[\\s-]*body', mellotron: 'mellotron|chamberlin', chorus: 'chorus pedal|ce[\\s-]*2|small clone', catalogueguitar: 'silvertone|harmony (?:guitar|stratotone|rocket|sovereign|bobkat)|kay (?:guitar|bass)', usbmic: 'usb mic(?:rophone)?', platereverb: 'emt[\\s-]*140|plate reverb', ds1: 'ds[\\s-]*[12]', cs60: 'cs[\\s-]*[56]0',
 };
+// aliases that are for the atlas's own search: on a page they are any delay, any interface
+const NOT_FOR = { dl4: ['delay', 'looper'], dmx1580: ['digital delay'], scarlett: ['audio interface'], jaguar: ['offset guitar'], jazzmaster: ['offset guitar'], voxcontinental: ['combo organ'], farfisa: ['combo organ'] };
 const flat = (s) => s.replace(/[^\x00-\x7f]/g, (c) => { const f = fold(c); return f.length === 1 ? f : c; }).toLowerCase(); // like fold, but every character keeps its place
 const names = (x) => {
-  const out = new Set(), put = (w) => { w = w.trim(); if (w.length > 1 && !BROAD.has(w)) out.add(w); };
+  const out = new Set(), put = (w) => { w = w.trim(); if (w.length > 1 && !BROAD.has(w) && !NOT_FOR[x.id]?.includes(w)) out.add(w); };
   [x.name, ...(x.aka || '').split(' · ')].filter(Boolean).map((w) => fold(w).trim()).forEach((w) => {
     const maker = (w.match(MAKERS) || [''])[0];
     [w, ...w.split(/,? and |, /).map((p, i) => (i && maker && !MAKERS.test(p) ? maker + p : p))].forEach((p) => { [p, p.replace(MAKERS, ''), p.replace(KIND, ''), p.replace(MAKERS, '').replace(KIND, '')].forEach(put); });
   });
   return [...out];
 };
-const pattern = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[\s-]+/g, '[\\s-]*').replace(/(?<=[a-z])(?=\d)/g, '[\\s-]*') + "(?:'?s)?";
+const pattern = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[\s-]+/g, '[\\s-]*').replace(/(?<=[a-z])(?=\d)/g, '[\\s-]*') + (/[a-z].*\d$/.test(w) ? '(?:[a-z]{1,3}\\d?)?' : '') + "(?:'?s)?"; // and "SL-1200MK2", "DX7IID"
 const words = (x) => [...names(x).map(pattern), MORE[x.id]].filter(Boolean).join('|');
 const finder = (re) => { try { return new RegExp(`(?<![a-z0-9])(?:${re})(?![a-z0-9])`, 'gi'); } catch (e) { return die(`not a regex: ${e.message}`); } };
 /** Where a piece is named on a page. `more`: words the caller gave, which are taken as they are. */
@@ -271,4 +275,4 @@ else if (cmd === 'scan') scan(a1);
 else if (cmd === 'read') read(a1, a2, a3);
 else if (cmd === 'file') file(a1);
 else if (cmd === 'words') gear.filter((x) => !a1 || x.id === a1).forEach((x) => console.log(`${x.id}: ${names(x).join(' · ')}${MORE[x.id] ? ` · /${MORE[x.id]}/` : ''}`));
-else die('usage: node scripts/gear.mjs status | start | fetch | scan | read | file   (see the header of this script)');
+else die('usage: node scripts/gear.mjs status | words | start | fetch | scan | read | file   (see the header of this script)');
