@@ -257,6 +257,27 @@
             "q": "most tracks were constructed around a Roland TR-808 or Roland TR-909 drum machine"
           }
         ]
+      },
+      {
+        "id": "eurodance",
+        "note": "A 909 drives 2 Unlimited's \"No Limit\" and supplies the beat of Whigfield's \"Saturday Night\". The Italian producer Roby Arduini describes the 1990s Eurodance kick as a mix of several, a 909 among them, with equalizer and compression.",
+        "sources": [
+          {
+            "t": "Thomann blog: The best Eurodance songs of the 90s",
+            "u": "https://www.thomannmusic.com/blog/?p=521629",
+            "q": "The catchy synth hook and driving 909 beat of “No Limit” are no exception."
+          },
+          {
+            "t": "Thomann blog: The best Eurodance songs of the 90s",
+            "u": "https://www.thomannmusic.com/blog/?p=521629",
+            "q": "The ingredients: a beat from a Roland TR-909, a KORG M1 house piano"
+          },
+          {
+            "t": "The Eurodance Tutorial: interview with Roby Arduini, June 2013",
+            "u": "https://eurodancetutorial.blogspot.com/2013/06",
+            "q": "It's a mix of varius kicks,such as from Linn,Tr909 and eq and compression."
+          }
+        ]
       }
     ]
   },
@@ -778,6 +799,27 @@
             "q": "organ-drenched trance of tracks like \"The Only One I Know\" crystallized the Madchester sound"
           }
         ]
+      },
+      {
+        "id": "canterbury",
+        "note": "It was Caravan's \"not-so-secret weapon\", played by Dave Sinclair. He and Dave Stewart of Egg and Hatfield and the North used Hammonds to come close to Mike Ratledge's fuzzed Lowrey.",
+        "sources": [
+          {
+            "t": "Louder: the story of the Canterbury Scene",
+            "u": "https://www.loudersound.com/features/canterbury-scene-history-prog-caravan-soft-machine",
+            "q": "with Dave Sinclair’s Hammond organ their not-so-secret weapon"
+          },
+          {
+            "t": "Perfect Sound Forever: Mike Ratledge",
+            "u": "https://www.furious.com/perfect/mikeratledge.html",
+            "q": "The sound was one of a kind, although Dave Sinclair and Dave Stewart approximated his sound using Hammond organs."
+          },
+          {
+            "t": "Wikipedia: Hatfield and the North",
+            "u": "https://en.wikipedia.org/wiki/Hatfield_and_the_North",
+            "q": "was replaced by Dave Stewart (from Egg) before the band's first recordings were made"
+          }
+        ]
       }
     ]
   },
@@ -1088,6 +1130,27 @@
             "t": "Wikipedia: Distortion (music)",
             "u": "https://en.wikipedia.org/wiki/Distortion_(music)",
             "q": "some Seattle grunge guitarists chained together as many as four fuzz pedals"
+          }
+        ]
+      },
+      {
+        "id": "canterbury",
+        "note": "Put on an organ instead of a guitar, it made a signature sound of Canterbury keyboardists. Mike Ratledge of Soft Machine and Dave Sinclair of Caravan both played through one.",
+        "sources": [
+          {
+            "t": "Wikipedia: Lowrey organ",
+            "u": "https://en.wikipedia.org/wiki/Lowrey_organ",
+            "q": "He was allegedly the first to use a fuzz box with an organ, creating a signature sound of Canterbury keyboardists."
+          },
+          {
+            "t": "Louder: the ultimate Canterbury Scene playlist",
+            "u": "https://www.loudersound.com/features/progs-ultimate-canterbury-scene-playlist",
+            "q": "the album is dominated by keyboardist Dave Sinclair’s tasteful use of fuzzed organ, which does so much to define the Canterbury sound"
+          },
+          {
+            "t": "Wikipedia: In the Land of Grey and Pink",
+            "u": "https://en.wikipedia.org/wiki/In_the_Land_of_Grey_and_Pink",
+            "q": "David Sinclair played most of the solos on the track, and indeed the entire album, on either fuzztone organ or piano."
           }
         ]
       }
@@ -1740,6 +1803,22 @@
             "q": "Allman playing his 60s Gibson SG with a glass slide made from a Coricidin cold medicine bottle"
           }
         ]
+      },
+      {
+        "id": "nowave",
+        "note": "James Chance says the other no wave guitarists picked it up from Connie Burg of Mars, who played slide because she did not know chords. Lydia Lunch used a knife or a beer bottle, and found that glass gave the best sound.",
+        "sources": [
+          {
+            "t": "Mojo: James Chance Remembered",
+            "u": "https://mojo4music.com/articles/stories/james-chance-remembered",
+            "q": "“Connie Burg played slide because she didn’t know chords,” says James Chance, an early Mars witness. “All the other no wave guitarists picked up the slide from her.”"
+          },
+          {
+            "t": "Wikipedia: Teenage Jesus and the Jerks",
+            "u": "https://en.wikipedia.org/wiki/Teenage_Jesus_and_the_Jerks",
+            "q": "To play slide guitar I'd use a knife, a beer bottle... glass gave the best sound"
+          }
+        ]
       }
     ]
   },
@@ -2317,6 +2396,27 @@
             "t": "Wikipedia: Funk",
             "u": "https://en.wikipedia.org/wiki/Funk",
             "q": "Fender Stratocasters and Telecasters were widely used for their cutting treble tone"
+          }
+        ]
+      },
+      {
+        "id": "slackerrock",
+        "note": "Stephen Malkmus's main guitar on Pavement's \"Slanted and Enchanted\". Mixdown magazine says single-coil pickups like its own keep the strings of a loosely played chord distinct, which adds to the style's loose, jangly sound.",
+        "sources": [
+          {
+            "t": "Guitar.com: The Genius Of… Slanted and Enchanted by Pavement",
+            "u": "https://guitar.com/reviews/album/the-genius-of-slanted-and-enchanted-by-pavement/",
+            "q": "at this stage a Fender Strat was Stephen’s primary sonic paintbrush"
+          },
+          {
+            "t": "Mixdown: Building a pedalboard for Lo-fi/Slacker Rock",
+            "u": "https://mixdownmag.com.au/features/building-a-pedalboard-for-lo-fi-slacker-rock/",
+            "q": "Stratocasters and Jazzmasters are the weapon of choice for Slacker pioneers Pavement"
+          },
+          {
+            "t": "Mixdown: Building a pedalboard for Lo-fi/Slacker Rock",
+            "u": "https://mixdownmag.com.au/features/building-a-pedalboard-for-lo-fi-slacker-rock/",
+            "q": "single coils help make each string of a chord more articulate, contributing to the loose, jangly, Slacker sound"
           }
         ]
       }
@@ -5616,6 +5716,22 @@
             "q": "Production often foregrounds the grain of the recording, including vinyl noise and tape hiss derived from the degraded musical or spoken word samples commonly used."
           }
         ]
+      },
+      {
+        "id": "drone",
+        "note": "Phill Niblock's early works overdub long tones on tape, in up to sixteen tracks. Éliane Radigue recorded her long tones to tape and slowly cross-faded them.",
+        "sources": [
+          {
+            "t": "Wikipedia: Phill Niblock",
+            "u": "https://en.wikipedia.org/wiki/Phill_Niblock",
+            "q": "His early works were all done with tape, overdubbing unprocessed recordings of precisely tuned long tones played on traditional instruments in four, eight, or sixteen tracks"
+          },
+          {
+            "t": "Artforum: Sasha Frere-Jones on the art of Éliane Radigue",
+            "u": "https://www.artforum.com/features/sasha-frere-jones-on-the-art-of-eliane-radigue-251778/",
+            "q": "However she produced her long tones, they would be recorded to reel-to-reel tapes and then slowly cross-faded together"
+          }
+        ]
       }
     ]
   },
@@ -5674,6 +5790,27 @@
             "t": "Dazed: Ariel Pink",
             "u": "https://www.dazeddigital.com/music/article/406/1/noise-pop-recording-artist-ariel-pink",
             "q": "I record on my Portastudio, which is very much an instrument, if not the main instrument in my case."
+          }
+        ]
+      },
+      {
+        "id": "slackerrock",
+        "note": "Sebadoh helped pioneer a lo-fi indie rock recorded on four-track cassette machines. Mac DeMarco recorded nearly all of \"Rock and Roll Night Club\" on a Tascam 244, and bouncing tracks on it added to the record's sludgy sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: Sebadoh",
+            "u": "https://en.wikipedia.org/wiki/Sebadoh",
+            "q": "Sebadoh helped pioneer a lo-fi style of indie rock characterized by low-fidelity recording techniques that employed four-track cassette tape machines."
+          },
+          {
+            "t": "Wikipedia: Rock and Roll Night Club",
+            "u": "https://en.wikipedia.org/wiki/Rock_and_Roll_Night_Club",
+            "q": "All of the tracks were recorded on a TASCAM 244 Portastudio 4 track cassette recorder except for one track"
+          },
+          {
+            "t": "Wikipedia: Rock and Roll Night Club",
+            "u": "https://en.wikipedia.org/wiki/Rock_and_Roll_Night_Club",
+            "q": "Bouncing the tracks degraded the signal resulting in generation loss. This contributed to the sludgy lo-fi sound of the record"
           }
         ]
       }
@@ -5846,6 +5983,22 @@
             "t": "Wikipedia: Contact microphone",
             "u": "https://en.wikipedia.org/wiki/Contact_microphone",
             "q": "they also enjoy wide usage by electroacoustic music artists experimenting with sound"
+          }
+        ]
+      },
+      {
+        "id": "drone",
+        "note": "Tony Conrad and John Cale added cheap ones to their string instruments in La Monte Young's Theatre of Eternal Music. That made the group's drone louder and more distorted, and blended its timbres.",
+        "sources": [
+          {
+            "t": "Cambridge University Press: Fugitive Tapes from the Theatre of Eternal Music Archive",
+            "u": "https://www.cambridge.org/core/product/5ED83CC781BB8CEE22F36FB0A30076A3/core-reader",
+            "q": "Conrad and Cale each added ‘cheap contact microphones"
+          },
+          {
+            "t": "Cambridge University Press: Fugitive Tapes from the Theatre of Eternal Music Archive",
+            "u": "https://www.cambridge.org/core/product/5ED83CC781BB8CEE22F36FB0A30076A3/core-reader",
+            "q": "This increased not only the volume but also the distortion and timbral blend of the ensemble. The importance of this shift in amplification and timbre cannot be overstated"
           }
         ]
       }
@@ -7246,6 +7399,37 @@
             "q": "\"Then recorded onto multitrack tape, bounced it down to stereo and stuck it in the S1000."
           }
         ]
+      },
+      {
+        "id": "eurodance",
+        "note": "Snap! had racks of them. In a 1994 interview they called the sampler their main tool: vocals, drums and synthesizer patterns all went through it. Asked what Eurodance was made with in the 1990s, the producer Roby Arduini also names an Akai sampler.",
+        "sources": [
+          {
+            "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
+            "u": "https://www.muzines.co.uk/articles/snap-to-tomorrow/8245",
+            "q": "sampling by Akai, and DATs by Tascam - part of the armoury used to create the Snap! sound."
+          },
+          {
+            "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
+            "u": "https://www.muzines.co.uk/articles/snap-to-tomorrow/8245",
+            "q": "Did Luca and Michael see the sampler as their first musical instrument?"
+          },
+          {
+            "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
+            "u": "https://www.muzines.co.uk/articles/snap-to-tomorrow/8245",
+            "q": "It is our main tool because we believe in keeping everything in one format."
+          },
+          {
+            "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
+            "u": "https://www.muzines.co.uk/articles/snap-to-tomorrow/8245",
+            "q": "We also sample drums and synthesizer patterns from the sequencer, and chop them up and piece them together"
+          },
+          {
+            "t": "The Eurodance Tutorial: interview with Roby Arduini, June 2013",
+            "u": "https://eurodancetutorial.blogspot.com/2013/06",
+            "q": "Analogue machine lke Jupiter8 Prophet5 and akay sampler."
+          }
+        ]
       }
     ]
   },
@@ -8564,6 +8748,64 @@
             "t": "Wikipedia: Joni Mitchell",
             "u": "https://en.wikipedia.org/wiki/Joni_Mitchell",
             "q": "she devised alternative tunings to compensate"
+          }
+        ]
+      },
+      {
+        "id": "slackerrock",
+        "note": "Pavement's \"Slanted and Enchanted\" leans on a few of them, such as CGDGBE, now regarded as \"slacker\" tunings. Tuning down also gave the band a lower, fuller sound when it had no bass guitar.",
+        "sources": [
+          {
+            "t": "Guitar.com: The Genius Of… Slanted and Enchanted by Pavement",
+            "u": "https://guitar.com/reviews/album/the-genius-of-slanted-and-enchanted-by-pavement/",
+            "q": "These tunings have now become generally regarded as ‘slacker’ tuning, as a result of their heavy use through the record."
+          },
+          {
+            "t": "Guitar World: Stephen Malkmus Talks Pavement-Era Gear, Alternate Tunings",
+            "u": "https://www.guitarworld.com/artists/stephen-malkmus-talks-pavement-era-gear-alternate-tunings-and-new-jicks-album-sparkle-hard",
+            "q": "In Pavement, we didn’t have a bass guitar on the early recordings. So tuning down gave us a lower sound but also a fullness to the sound."
+          }
+        ]
+      },
+      {
+        "id": "mathrock",
+        "note": "They boomed in the math rock, post-rock and Midwest emo scenes of the mid-2000s, with American Football's 1999 album as a reference point. Each of its songs is in a different tuning.",
+        "sources": [
+          {
+            "t": "Guitar World: Mike Kinsella",
+            "u": "https://www.guitarworld.com/features/mike-kinsella-american-football-owen",
+            "q": "twinkly guitar tones, alternate tunings and uncommon time signatures boomed in the midwest emo, post-rock and math-rock scenes of the mid-2000s"
+          },
+          {
+            "t": "Guitar World: Mike Kinsella",
+            "u": "https://www.guitarworld.com/features/mike-kinsella-american-football-owen",
+            "q": "they became a sonic reference point of almost Biblical importance"
+          },
+          {
+            "t": "Wikipedia: American Football (1999 album)",
+            "u": "https://en.wikipedia.org/wiki/American_Football_(1999_album)",
+            "q": "Each song is in a different tuning."
+          }
+        ]
+      },
+      {
+        "id": "nowave",
+        "note": "Mars detuned their guitars, which was hardly related to any rock tradition. Glenn Branca, a driving force behind the genre, was known for alternative tunings.",
+        "sources": [
+          {
+            "t": "Warped Reality: interview with Byron Coley",
+            "u": "https://warpedrealitymagazine.com/2008/06/interview-byron-coley.html",
+            "q": "The decision to start detuning guitar strings and playing slide the way that Connie did were only tangentially related to any known rock tradition"
+          },
+          {
+            "t": "Vice: Bringing in the String Section with Mars’ Mark Cunningham",
+            "u": "https://www.vice.com/en/article/bringing-in-the-string-section-with-mars-mark-cunningham",
+            "q": "detuned guitars thoroughly rupture what were once fixed notions about the tonality, structure, and attitude that define rock music"
+          },
+          {
+            "t": "Wikipedia: Glenn Branca",
+            "u": "https://en.wikipedia.org/wiki/Glenn_Branca",
+            "q": "Known for his use of volume, alternative guitar tunings, repetition, droning, and the harmonic series, he was a driving force behind the genres of no wave, totalism and noise rock"
           }
         ]
       }
@@ -10523,7 +10765,24 @@
         "q": "the RAT2, was released in 1988"
       }
     ],
-    "genres": [],
+    "genres": [
+      {
+        "id": "slackerrock",
+        "note": "A pair of Turbo Rats muddied both guitars on Pavement's \"Slanted and Enchanted\". Stephen Malkmus recalls the pedals on the record as \"pretty much just a Rat\".",
+        "sources": [
+          {
+            "t": "Guitar.com: The Genius Of… Slanted and Enchanted by Pavement",
+            "u": "https://guitar.com/reviews/album/the-genius-of-slanted-and-enchanted-by-pavement/",
+            "q": "Both their signals were ably muddied up by a pair of ProCo Turbo Rat distortion pedals (and the occasional use of a Boss DS-1 distortion)."
+          },
+          {
+            "t": "Guitar World: Stephen Malkmus Talks Pavement-Era Gear, Alternate Tunings",
+            "u": "https://www.guitarworld.com/artists/stephen-malkmus-talks-pavement-era-gear-alternate-tunings-and-new-jicks-album-sparkle-hard",
+            "q": "Slanted and Enchanted was pretty much just a Rat."
+          }
+        ]
+      }
+    ],
     "used": [
       {
         "id": "postpunkrevival",
@@ -12246,6 +12505,284 @@
             "t": "Wikipedia: Standing bell",
             "u": "https://en.wikipedia.org/wiki/Standing_bell",
             "q": "have been credited with the singing bowl's introduction for musical purposes in their 1972 new-age album Tibetan Bells"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lowrey",
+    "name": "Lowrey organ",
+    "aka": "Lowrey Holiday Deluxe · Lowery",
+    "kind": "Keyboard",
+    "when": "1955",
+    "def": "An American electronic organ intended at first for the home. It made its tones entirely electronically, where the Hammond of its day used spinning tonewheels.",
+    "sources": [
+      {
+        "t": "Wikipedia: Lowrey organ",
+        "u": "https://en.wikipedia.org/wiki/Lowrey_organ",
+        "q": "Lowrey's first commercially successful full-sized electronic organ, the Model S Spinet or Berkshire, came to market in 1955"
+      },
+      {
+        "t": "Wikipedia: Lowrey organ",
+        "u": "https://en.wikipedia.org/wiki/Lowrey_organ",
+        "q": "While originally intended for the home entertainment market"
+      },
+      {
+        "t": "Wikipedia: Lowrey organ",
+        "u": "https://en.wikipedia.org/wiki/Lowrey_organ",
+        "q": "whereas Hammond used electromechanical tonewheels until 1975"
+      }
+    ],
+    "genres": [
+      {
+        "id": "canterbury",
+        "note": "Mike Ratledge of Soft Machine played a Holiday Deluxe through a fuzz pedal, for a stinging, distorted lead sound that Dave Sinclair and Dave Stewart approximated on Hammonds.",
+        "sources": [
+          {
+            "t": "Louder: Mike Ratledge remembered",
+            "u": "https://www.loudersound.com/features/behind-those-dark-glasses-and-unsmiling-visage-he-presented-an-inscrutable-presence-soft-machines-mike-ratledge-remembered",
+            "q": "Having augmented his Lowery Holiday Deluxe organ with a fuzz pedal he fashioned a stinging sound brimming with a glowering, Hendrix-inspired distortion."
+          },
+          {
+            "t": "Perfect Sound Forever: Mike Ratledge",
+            "u": "https://www.furious.com/perfect/mikeratledge.html",
+            "q": "The sound was one of a kind, although Dave Sinclair and Dave Stewart approximated his sound using Hammond organs."
+          },
+          {
+            "t": "Wikipedia: Lowrey organ",
+            "u": "https://en.wikipedia.org/wiki/Lowrey_organ",
+            "q": "He was allegedly the first to use a fuzz box with an organ, creating a signature sound of Canterbury keyboardists."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "glissando",
+    "name": "Glissando guitar",
+    "aka": "gliss guitar",
+    "kind": "Technique",
+    "when": "late 1960s on",
+    "def": "Stroking an electric guitar's strings up and down with a metal rod, through an echo unit, for long sustained notes.",
+    "sources": [
+      {
+        "t": "mu:zines: Steve Hillage interview",
+        "u": "https://www.muzines.co.uk/articles/steve-hillage/6035",
+        "q": "you damp the strings with your left hand and stroke them, up and down, with the metal rod"
+      },
+      {
+        "t": "mu:zines: Steve Hillage interview",
+        "u": "https://www.muzines.co.uk/articles/steve-hillage/6035",
+        "q": "You plug the guitar into an echo unit"
+      },
+      {
+        "t": "mu:zines: Steve Hillage interview",
+        "u": "https://www.muzines.co.uk/articles/steve-hillage/6035",
+        "q": "the gliss guitar is a long sustained note representing the other polarity"
+      },
+      {
+        "t": "Louder: Daevid Allen, the master builder",
+        "u": "https://www.loudersound.com/features/daevid-allen-the-master-builder",
+        "q": "In 1967 after returning from a gig in Europe, Allen was refused re-entry into the UK."
+      },
+      {
+        "t": "Louder: Gong, 2004 interview",
+        "u": "https://www.loudersound.com/features/gong-psychedelic-band-interview-daevid-allen-2004",
+        "q": "developing the ‘space-whisper’ vocals and glissando guitar technique (inspired by Pink Floyd’s Syd Barrett)"
+      }
+    ],
+    "genres": [
+      {
+        "id": "canterbury",
+        "note": "Daevid Allen's technique became fundamental to the sound of Gong. Their former bassist Mike Howlett hears the band's defining sound in a groove with the glissando flying over it and a soloist at work.",
+        "sources": [
+          {
+            "t": "Louder: Gong, 2004 interview",
+            "u": "https://www.loudersound.com/features/gong-psychedelic-band-interview-daevid-allen-2004",
+            "q": "glissando guitar technique (inspired by Pink Floyd’s Syd Barrett) that would become fundamental to the Gong sound"
+          },
+          {
+            "t": "Louder: Daevid Allen, the master builder",
+            "u": "https://www.loudersound.com/features/daevid-allen-the-master-builder",
+            "q": "when you’ve got the groove going and the glissando flying over the top and someone like Didier Malherbe or Steve Hillage soloing"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tapping",
+    "name": "Tapping",
+    "aka": "finger tapping · two-hand tapping · two-handed tapping",
+    "kind": "Technique",
+    "when": "early 20th century on; popularized in the late 1970s",
+    "def": "Sounding a string by striking it against the fingerboard with a finger of either hand, so that notes run smoothly into each other without a pick.",
+    "sources": [
+      {
+        "t": "Wikipedia: Tapping",
+        "u": "https://en.wikipedia.org/wiki/Tapping",
+        "q": "executed by using either hand to 'tap' the strings against the fingerboard, thus producing legato notes"
+      },
+      {
+        "t": "Wikipedia: Tapping",
+        "u": "https://en.wikipedia.org/wiki/Tapping",
+        "q": "have been documented in film, records, and performances throughout the early 20th century"
+      },
+      {
+        "t": "Wikipedia: Tapping",
+        "u": "https://en.wikipedia.org/wiki/Tapping",
+        "q": "Eddie Van Halen went on to popularize the two-handed tapping technique in the late 1970s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "mathrock",
+        "note": "Guitarists use it, along with loop pedals, to build on the style's complex rhythms. Ian Williams became noted for it in Don Caballero, Storm & Stress and Battles.",
+        "sources": [
+          {
+            "t": "Wikipedia: Math rock",
+            "u": "https://en.wikipedia.org/wiki/Math_rock",
+            "q": "Math rock guitarists make use of tapping techniques and loop pedals to build on these rhythms"
+          },
+          {
+            "t": "Wikipedia: Ian Williams",
+            "u": "https://en.wikipedia.org/wiki/Ian_Williams_(musician)",
+            "q": "He became noted for his finger tapping guitar playing in bands such as Don Caballero, Storm & Stress and currently in Battles."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "signalgenerator",
+    "name": "Signal generator",
+    "aka": "sine wave generator · audio generator · audio oscillator · test oscillator",
+    "kind": "Studio gear",
+    "when": "1928 on",
+    "def": "A piece of test equipment that puts out a steady electrical signal, most often a sine wave. It is made for testing and repairing electronics, and has artistic uses as well.",
+    "sources": [
+      {
+        "t": "Wikipedia: Signal generator",
+        "u": "https://en.wikipedia.org/wiki/Signal_generator",
+        "q": "typically used in designing, testing, troubleshooting, and repairing electronic or electroacoustic devices, though it often has artistic uses as well"
+      },
+      {
+        "t": "Wikipedia: Signal generator",
+        "u": "https://en.wikipedia.org/wiki/Signal_generator",
+        "q": "The most common waveform is a sine wave"
+      },
+      {
+        "t": "Wikipedia: Signal generator",
+        "u": "https://en.wikipedia.org/wiki/Signal_generator",
+        "q": "In June 1928, the General Radio 403 was the first commercial signal generator ever marketed."
+      }
+    ],
+    "genres": [
+      {
+        "id": "drone",
+        "note": "La Monte Young used sine wave generators for tones that never have to end. His Dream House, first set up with Marian Zazeela's lighting in 1966, is an installation of continuous sine wave drones.",
+        "sources": [
+          {
+            "t": "Bard Graduate Center: The Dream House",
+            "u": "https://www.bgc.bard.edu/research/articles/394/the-dream-house-the-worlds",
+            "q": "Young used tones produced on electronic sine wave generators to produce frequencies of unending duration"
+          },
+          {
+            "t": "Wikipedia: Dream House (installation)",
+            "u": "https://en.wikipedia.org/wiki/Dream_House_(installation)",
+            "q": "The installation features Young's continuous sine wave drones and Zazeela's lighting and design"
+          },
+          {
+            "t": "Wikipedia: Dream House (installation)",
+            "u": "https://en.wikipedia.org/wiki/Dream_House_(installation)",
+            "q": "in 1966 with sine wave generators and Zazeela's lighting"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arp2500",
+    "name": "ARP 2500",
+    "aka": "ARP2500 · ARP modular",
+    "kind": "Synthesizer",
+    "when": "1970–1981",
+    "def": "The first product of ARP Instruments: a modular synthesizer programmed with rows of matrix switches instead of patch cables. Only about 100 were made.",
+    "sources": [
+      {
+        "t": "Wikipedia: ARP 2500",
+        "u": "https://en.wikipedia.org/wiki/ARP_2500",
+        "q": "It was the first product of ARP Instruments, built from 1970 to 1981. Although only about 100 units were made"
+      },
+      {
+        "t": "Wikipedia: ARP 2500",
+        "u": "https://en.wikipedia.org/wiki/ARP_2500",
+        "q": "It is notable for being programmed via matrix switches instead of conventional patch cables"
+      }
+    ],
+    "genres": [
+      {
+        "id": "drone",
+        "note": "Éliane Radigue worked almost exclusively with it from 1974 to 2000. She left its keyboard aside and turned the knobs, making layered, drone-based pieces that reveal themselves slowly.",
+        "sources": [
+          {
+            "t": "Wikipedia: ARP 2500",
+            "u": "https://en.wikipedia.org/wiki/ARP_2500",
+            "q": "Composer Éliane Radigue worked almost exclusively with the 2500 from 1974 to 2000"
+          },
+          {
+            "t": "Rubin Museum: Composing a Life",
+            "u": "https://rubinmuseum.org/composing-a-life/",
+            "q": "With her synthesizer of choice, she created drone-based sounds and deeply layered compositions that reveal themselves slowly"
+          },
+          {
+            "t": "Rubin Museum: Composing a Life",
+            "u": "https://rubinmuseum.org/composing-a-life/",
+            "q": "optional keyboard was left behind. Radigue preferred to connect directly with the ARP’s potentiometers"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sunnmodelt",
+    "name": "Sunn Model T",
+    "aka": "Sunn amp · Sunn amplifier",
+    "kind": "Amplifier",
+    "when": "1973 on",
+    "def": "A loud, powerful valve amplifier head from the American maker Sunn, built to give more power with less distortion.",
+    "sources": [
+      {
+        "t": "Premier Guitar: On the Bench: A 1973 Sunn Model T",
+        "u": "https://www.premierguitar.com/columns/diy/on-the-bench-a-1973-sunn-model-t",
+        "q": "The Sunn Model T was introduced in 1973"
+      },
+      {
+        "t": "Premier Guitar: On the Bench: A 1973 Sunn Model T",
+        "u": "https://www.premierguitar.com/columns/diy/on-the-bench-a-1973-sunn-model-t",
+        "q": "This is the magic of ultralinear amp circuits: They can produce more power with less distortion"
+      }
+    ],
+    "genres": [
+      {
+        "id": "drone",
+        "note": "The core of the sound of Sunn O))), who named themselves after the maker. With no drummer, the duo's music is driven by these amps.",
+        "sources": [
+          {
+            "t": "Guitar World: Sunn O))): Black Hole Sunn",
+            "u": "https://guitarworld.com/features/sunn-o-black-hole-sunn",
+            "q": "the core of the group’s sound is still firmly rooted in the classic tube amps after which they’re named, the Sunn Model-T"
+          },
+          {
+            "t": "Guitar World: Sunn O))): Black Hole Sunn",
+            "u": "https://guitarworld.com/features/sunn-o-black-hole-sunn",
+            "q": "With no drummer in the band, Sunn O)))’s sound is truly driven by their Model-Ts"
+          },
+          {
+            "t": "Premier Guitar: Drone Alone: The Savage Soundscapes of Sunn O)))",
+            "u": "https://www.premierguitar.com/gear/drone-alone-the-savage-soundscapes-of-sunn-o",
+            "q": "We use vintage Sunn Model Ts from the early ’70s. They’re a crucial part of the show"
           }
         ]
       }
