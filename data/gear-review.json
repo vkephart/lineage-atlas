@@ -37,7 +37,6 @@
     "brphonk",
     "bubblegum",
     "burundi",
-    "canterbury",
     "canzone",
     "chanson",
     "chicago",
@@ -72,7 +71,6 @@
     "doom",
     "doowop",
     "drill",
-    "drone",
     "drumandbass",
     "dub",
     "dubstep",
@@ -91,7 +89,6 @@
     "emorevival",
     "ethereal",
     "ethiojazz",
-    "eurodance",
     "experimental",
     "festivaltechhouse",
     "filmscore",
@@ -147,7 +144,6 @@
     "mandelao",
     "mathcore",
     "mathpop",
-    "mathrock",
     "melodicdubstep",
     "metalcore",
     "miamibass",
@@ -168,7 +164,6 @@
     "noladixie",
     "norteno",
     "nouvellechanson",
-    "nowave",
     "nudisco",
     "nuevoflamenco",
     "nugaze",
@@ -218,7 +213,6 @@
     "skapunk",
     "skatepunk",
     "skinnytie",
-    "slackerrock",
     "slaphouse",
     "slowcore",
     "sludge",
@@ -1092,6 +1086,142 @@
         }
       ],
       "note": "Primal Scream's \"Loaded\" was searched for too: the pages found tell where its samples came from, not what made them. No count was tried: few acts of the genre have described their gear."
+    },
+    "eurodance": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Korg M1",
+          "why": "Named for a house piano in Whigfield's \"Saturday Night\" and for some of the piano in Snap!'s \"Rhythm Is a Dancer\", but the pages tie its sound to house, not to Eurodance."
+        },
+        {
+          "gear": "Roland Alpha Juno",
+          "why": "Its hoover sound belongs to Belgian techno and rave. No page was found that hears it in 2 Unlimited or another Eurodance act."
+        },
+        {
+          "gear": "Roland Jupiter-8",
+          "why": "One producer, Roby Arduini, names it in a short list of what the style was made with, and does not say for what."
+        },
+        {
+          "gear": "Prophet-5",
+          "why": "One producer, Roby Arduini, names it in a short list of what the style was made with, and does not say for what."
+        }
+      ],
+      "note": "No count was possible: only Snap! and the producers Roby Arduini and Steve Rodway (Motiv8) were found describing their gear. Nothing usable on the studios of 2 Unlimited, Culture Beat, Haddaway or Corona."
+    },
+    "slackerrock": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Tape recorder and tape loops",
+          "why": "Mac DeMarco calls a tape machine's pitch control the trick to his sound, but that is one act. For Parquet Courts' \"Light Up Gold\" the engineer names the eight-track machine, not what it did."
+        },
+        {
+          "gear": "Big Muff",
+          "why": "One guide calls it \"true to Slacker\". J Mascis of Dinosaur Jr. says there is hardly ever one on his studio recordings."
+        },
+        {
+          "gear": "Fender Jaguar",
+          "why": "Kurt Vile's main electric guitar, and Mixdown names Courtney Barnett's beside the Stratocaster when it credits single-coil pickups with the style's sound. But she bought hers for the stage, and no page ties it to a defining record."
+        },
+        {
+          "gear": "Chorus pedal",
+          "why": "Mac DeMarco has used one, and Courtney Barnett added one for a tour; nothing ties it to the style as a whole."
+        },
+        {
+          "gear": "Fender Jazzmaster",
+          "why": "Mixdown names it with the Stratocaster as Pavement's guitar, but Guitar.com says Stephen Malkmus mainly played a Stratocaster on Slanted and Enchanted and was known for the Jazzmaster only later."
+        }
+      ],
+      "note": "No count was made: too few of its acts were read to compare them fairly with others. Also looked at, not filed: the Boss DS-1, named beside the Rat for occasional use only, and slapback delay."
+    },
+    "canterbury": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Hohner Pianet",
+          "why": "Credited to Mike Ratledge and Robert Wyatt on Soft Machine's Third, but no readable page says it shaped the sound."
+        },
+        {
+          "gear": "EMS VCS 3",
+          "why": "Tim Blake's synthesizer in Gong. Steve Hillage praises how Blake ran his synthesizers through echo, but no page names this one as part of the scene's sound."
+        },
+        {
+          "gear": "Delay",
+          "why": "Steve Hillage says echo was part of his playing style before he joined Gong: one player's account, not the scene's."
+        },
+        {
+          "gear": "Wah-wah pedal",
+          "why": "Wikipedia has Mike Ratledge trying one on his organ with the fuzz box, at Hendrix's suggestion: one player on one album, and nothing on what it added."
+        },
+        {
+          "gear": "Mellotron",
+          "why": "Played by Dave Sinclair and others and credited on several albums, but no page ties it to this sound rather than to progressive rock at large."
+        }
+      ],
+      "note": "No count was tried: the atlas lists 13 acts here, and many share the same few players. Hugh Hopper's fuzz bass and Robert Wyatt's small organ on Rock Bottom were looked for too, without a page that says enough. AllMusic and Prog Archives refused the visit."
+    },
+    "mathrock": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Aluminium-neck guitar",
+          "why": "Wikipedia says Shellac's signature sound was often associated with their Travis Bean guitars. That is one band, and the page that describes what the metal does to the tone speaks of noise rock and doom, not math rock."
+        },
+        {
+          "gear": "Fender Telecaster",
+          "why": "Mike Kinsella of American Football says he can only play Telecasters, and Yama of toe once had a cheap copy. Only a guitar-lesson site recommends it for the style; no history or player says it shaped the sound."
+        },
+        {
+          "gear": "Interfax Harmonic Percolator",
+          "why": "The distortion pedal is part of Steve Albini's sound in Shellac, but he had used it since about 1986, before the genre, and no other band is tied to it."
+        },
+        {
+          "gear": "Fender Twin Reverb",
+          "why": "American Football use them on stage today: Mike Kinsella calls Twins their backline every night, and Steve Holmes chose a reissue because it is loud and stays clean. That is one band, long after the records."
+        }
+      ],
+      "note": "Clean tone is named often, but as a way of setting up and not as a piece of gear. No count was tried: the atlas lists eight acts here, fewer than the twelve needed. Jeff Gomez's book, excerpted by Stereogum, also backs the loop pedal: Don Caballero wrote American Don with an Akai Headrush."
+    },
+    "drone": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Tanpura",
+          "why": "Wikipedia calls it a decisive influence on La Monte Young's interest in long-sustained sounds, but names it beside gagaku and other sources; no page read says it shaped the sound of the drone pieces themselves."
+        },
+        {
+          "gear": "ProCo RAT",
+          "why": "Greg Anderson of Sunn O))) calls it the foundation of the front end of the band's sound, but Guitar World puts the core in the Sunn amps, which are filed. A second piece from the same band would say more about the band than the genre."
+        },
+        {
+          "gear": "Guitar feedback",
+          "why": "Lou Reed's \"Metal Machine Music\" is built from it and names drone among its aims, but it is one record; no page read says feedback shaped the genre."
+        },
+        {
+          "gear": "Just intonation",
+          "why": "Central to La Monte Young and Tony Conrad, but it is a system of pitch rather than gear, and the pages do not tie it to one instrument."
+        }
+      ],
+      "note": "The genre runs from La Monte Young to Sunn O))), so its key gear rests on single acts and differs from one to the next. No count was tried: too few of its acts describe their gear."
+    },
+    "nowave": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Alto saxophone",
+          "why": "James Chance's free-jazz squawk leads the Contortions, and he also played in the first line-up of Teenage Jesus and the Jerks. It is one player above all, and no page read says the saxophone shaped the genre."
+        },
+        {
+          "gear": "Kay, Harmony and Silvertone guitars",
+          "why": "Mars bought cheap Danelectro-made Silvertones in a pawn shop, but the page gives only the price and says nothing of the sound."
+        },
+        {
+          "gear": "Ace Tone organ",
+          "why": "Adele Bertei played tone clusters on one in the Contortions; it is one act, and the pages do not say it shaped the genre."
+        }
+      ],
+      "note": "Arto Lindsay's Danelectro 12-string and Ikue Mori's drum kit were looked for and no readable page tied either to the sound. No count was tried: too few of the scene's acts describe their gear. Lindsay tunes for tension and not to notes, which is no alternate tuning."
     }
   }
 }
