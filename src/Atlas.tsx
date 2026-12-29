@@ -504,6 +504,73 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   /** Where each lane label sits at each tier (see computeLod): the right-hand end of a family's name, the left-hand
    *  end of the stem's heading. Handed to the page as CSS, one rule per label and tier. */
   bandPos: Record<string, { x: number; y: number; s: number; hide: boolean }[]> = {};
+  /** Where the names of a piece of gear's genres are drawn. All of them are lit, at the landmarks' size and whatever the
+   *  tier, so computeLod's promise that no two names overlap does not cover them. A name keeps its place under its
+   *  disc where it can; one that would run into another lit name or disc is moved sideways, else beside,
+   *  below or above its disc, and not nearer to another lit disc than to its own, or it reads as that one's name.
+   *  Worked out per tier and written as CSS (gearCss), like the lane labels: a pinch only switches tier. Returns, per tier, how far each name is moved in map units; one that stays put is left out. */
+  private gearNames(gear: Gear) {
+    if (this._gearNames && this._gearNames.id === gear.id) return this._gearNames.at;
+    type B = [number, number, number, number];
+    const area = (a: B, b: B) => Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
+    const gap = (b: B, d: B) => Math.hypot(Math.max(0, d[0] - b[2], b[0] - d[2]), Math.max(0, d[1] - b[3], b[1] - d[3]));
+    const list = this.gearGenres(gear).map((id) => this.byId[id]).sort((a, b) => this.rank[a.id] - this.rank[b.id]).map((g) => {
+      // nameBox is on the wide side; here that would leave a name moved sideways short of its disc
+      const r = this.nodeR(g), h = this.nameBox[g.id].h, n = { w: Math.min(this.nameBox[g.id].w, g.name.length * 5.8 + 6), h }, top = g.y - (2 * r + 8 + h + 15) / 2;
+      return { g, r, n, top, ly: top + 2 * r + 8, disc: [g.x - r, top, g.x + r, top + 2 * r] as B };
+    });
+    const at = LOD_S.map((sc) => {
+      const yearH = sc <= LOD_YEAR_MAX_S ? 15 : 0;
+      const spots = list.map(({ g, r, n, top, ly }) => {
+        const hw = (n.w / 2 + 4) * sc, h = (n.h + yearH + 3) * sc, side = Math.max(0, hw - r * 0.5), up = top - 6 - h - ly;
+        const spot = (dx: number, dy: number, c: number) => ({ dx, dy, c, b: [g.x - hw + dx, ly + dy - sc, g.x + hw + dx, ly + dy + h] as B });
+        const out = [spot(0, 0, 0)];
+        [0.2, 0.4, 0.6, 0.8, 1].forEach((f) => out.push(spot(side * f, 0, f), spot(-side * f, 0, f)));
+        [1, -1].forEach((f) => out.push(spot(f * (hw + r), top + r - ly - h / 2, 1.5))); // beside the disc
+        [0, 0.5, -0.5, 1, -1].forEach((f) => out.push(spot(side * f, up, 2 + Math.abs(f)), spot(side * f, h, 3 + Math.abs(f))));
+        return out;
+      });
+      // the frame is often as far out as it goes: a name moved past the first or last genre would be under the ruler or the sheet
+      const y0 = Math.min(...list.map((n) => n.top)), y1 = Math.max(...spots.map((o) => o[0].b[3]));
+      let pick = list.map(() => 0);
+      const cost = (i: number, o: number) => {
+        const a = spots[i][o]; let c = a.c * 0.01 + (a.b[1] < y0 - 1 || a.b[3] > y1 + 1 ? 60 : 0), own = gap(a.b, list[i].disc), stray = 0;
+        list.forEach((m, j) => {
+          if (j === i) return;
+          c += (area(a.b, spots[j][pick[j]].b) + area(a.b, m.disc)) / (sc * sc);
+          const d = gap(a.b, m.disc) - own; if (d < 3 * sc) stray = Math.max(stray, d < 0 ? 40 : 12);
+        });
+        return c + stray;
+      };
+      // Each name in turn takes its best place given where the others stand, for a few rounds. Where that ends depends on
+      // who goes first, so it is tried from several of them and the best result kept.
+      const N = list.length; let best = pick, bestC = Infinity;
+      for (let from = 0; from < Math.min(N, 8) && bestC > 0; from++) {
+        pick = list.map(() => 0);
+        for (let q = 0, moved = true; moved && q < 6; q++) {
+          moved = false;
+          for (let n = 0; n < N; n++) {
+            const i = (from + N - 1 - n + N) % N; let to = pick[i], c = cost(i, to);
+            spots[i].forEach((_, o) => { const d = cost(i, o); if (d < c - 1e-6) { to = o; c = d; } });
+            if (to !== pick[i]) { pick[i] = to; moved = true; }
+          }
+        }
+        const total = list.reduce((t, _, i) => t + cost(i, pick[i]), 0);
+        if (total < bestC) { bestC = total; best = pick; }
+      }
+      pick = best;
+      const o: Record<string, { dx: number; dy: number }> = {};
+      list.forEach(({ g }, i) => { const p = spots[i][pick[i]]; if (p.dx || p.dy) o[g.id] = { dx: Math.round(p.dx), dy: Math.round(p.dy) }; });
+      return o;
+    });
+    this._gearNames = { id: gear.id, at };
+    return at;
+  }
+  private _gearNames: { id: string; at: Record<string, { dx: number; dy: number }>[] } | null = null;
+  private gearCss(gear: Gear) {
+    return this.gearNames(gear).map((o, t) => Object.keys(o).map((id) =>
+      '.gx-gear [data-lod="' + t + '"] .gx-lit [data-name="' + id + '"]{transform:translate(' + o[id].dx + 'px,' + o[id].dy + 'px) scale(' + LOD_S[t] + ');}').join('')).join('');
+  }
   bandCss() {
     const rule = (p: { x: number; y: number; s: number; hide: boolean }) => '{--bx:' + Math.round(p.x) + 'px;--by:' + Math.round(p.y) + 'px;--bsc:' + p.s + ';' + 'visibility:' + (p.hide ? 'hidden' : 'visible') + ';}';
     return Object.keys(this.bandPos).map((key) => {
@@ -951,7 +1018,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
    *  at (see nodeExt; the fixed room below is in map units, a third of a name's width at a phone's zoom, which left
    *  names off the side of the screen and under the zoom buttons), and that genre is kept in the room whatever else
    *  has to give: three steps rows apart can be more than the smallest zoom holds above a journey card. */
-  private frameOf(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[]; cur?: string; floor?: number } = {}) {
+  private frameOf(list: { x: number; y: number; id?: string }[], opts: { minK?: number; maxK?: number; box?: number[]; cur?: string; floor?: number; names?: Record<string, { dx: number; dy: number }>[] } = {}) {
     const vp = this.viewportRef.current; if (!vp || !list || !list.length) return null;
     const r = vp.getBoundingClientRect(); const mob = this.state.isMobile;
     let top = Math.max(mob ? 112 : 116, this.clearances(r).top + 10), bottom = 40, left = mob ? 16 : 32, right = mob ? 16 : 32; const pad = 20;
@@ -984,7 +1051,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (opts.cur) {
       const span = (q: number) => { // the screen box of the discs and names at zoom q, before the pan
         let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
-        list.forEach((g) => { const e = this.nodeExt(this.byId[g.id!], q); a = Math.min(a, (g.x - e[0]) * q); b = Math.min(b, (g.y - e[1]) * q); c = Math.max(c, (g.x + e[2]) * q); d = Math.max(d, (g.y + e[3]) * q); });
+        list.forEach((g) => { const e = this.nodeExt(this.byId[g.id!], q, opts.names); a = Math.min(a, (g.x - e[0]) * q); b = Math.min(b, (g.y - e[1]) * q); c = Math.max(c, (g.x + e[2]) * q); d = Math.max(d, (g.y + e[3]) * q); });
         return [a, b, c, d];
       };
       // The largest zoom that holds them. Stepped down, not solved: a name's share of the frame jumps at every tier.
@@ -993,7 +1060,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       while ((e[2] - e[0] > aw || e[3] - e[1] > ah) && q > lo) { q = Math.max(lo, q * 0.97); e = span(q); }
       if (opts.minK && (e[2] - e[0] > aw || e[3] - e[1] > ah)) return null;
       let x = left + aw / 2 - (e[0] + e[2]) / 2, y = top + ah / 2 - (e[1] + e[3]) / 2;
-      const g = this.byId[opts.cur], c = this.nodeExt(g, q);
+      const g = this.byId[opts.cur], c = this.nodeExt(g, q, opts.names);
       x -= Math.max(0, x + (g.x + c[2]) * q - (r.width - right)); x += Math.max(0, left - x - (g.x - c[0]) * q);
       y -= Math.max(0, y + (g.y + c[3]) * q - (r.height - bottom)); y += Math.max(0, top - y - (g.y - c[1]) * q); // the disc before the name
       return { x, y, k: q, room: [left, top, r.width - right, r.height - bottom] };
@@ -1005,11 +1072,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     return { x: left + aw / 2 - cx * k, y: top + ah / 2 - cy * k, k, room: [left, top, r.width - right, r.height - bottom] };
   }
   /** How far a genre's disc and name reach from its centre at zoom k, in map units: [left, up, right, down]. A name
-   *  keeps its size on screen (LOD_S), so in map units it grows as the map shrinks. The geometry is computeLod's. */
-  private nodeExt(g: GNode, k: number) {
-    const r = this.nodeR(g), n = this.nameBox[g.id], s = LOD_S[lodFor(k)];
+   *  keeps its size on screen (LOD_S), so in map units it grows as the map shrinks. The geometry is computeLod's.
+   *  `names` holds the names gearNames has moved. */
+  private nodeExt(g: GNode, k: number, names?: Record<string, { dx: number; dy: number }>[]) {
+    const r = this.nodeR(g), n = this.nameBox[g.id], s = LOD_S[lodFor(k)], m = names && names[lodFor(k)][g.id];
     const hw = Math.max(r, (n.w / 2 + 4) * s), up = (2 * r + 8 + n.h + 15) / 2;
-    return [hw, up, hw, 2 * r + 8 - up + (n.h + (s <= LOD_YEAR_MAX_S ? 15 : 0) + 3) * s];
+    const y = 2 * r + 8 - up, h = (n.h + (s <= LOD_YEAR_MAX_S ? 15 : 0) + 3) * s;
+    if (m) return [Math.max(r, hw - m.dx), Math.max(up, -y - m.dy), Math.max(r, hw + m.dx), Math.max(2 * r - up, y + h + m.dy)]; // a name moved by gearNames
+    return [hw, up, hw, y + h];
   }
   fitJourney() {
     const j = this.state.activeJourney; if (!j) return;
@@ -1120,7 +1190,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         if (this.state.gearId !== id) return;
         // A few pieces reach from the first row to the last, more than the smallest zoom holds beside the panel or
         // above the sheet: those may go as far out as the whole-map fit may (fitCalc), which then sets it again.
-        const f = this.frameOf(list, { maxK: 0.85, cur: list[0].id, floor: this.state.isMobile ? 0.085 : 0.105 }); if (!f) return;
+        const f = this.frameOf(list, { maxK: 0.85, cur: list[0].id, floor: this.state.isMobile ? 0.085 : 0.105, names: this.gearNames(x) }); if (!f) return;
         this.kMin = Math.min(this.kMin, f.k); this.view = { x: f.x, y: f.y, k: f.k }; this.applyTransform(true);
       }); });
     });
@@ -1611,7 +1681,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                   <div className={discClass} onMouseEnter={() => this.setHover(g.id)} onMouseLeave={() => this.setHover(null)} style={{ width: (2 * r) + 'px', height: (2 * r) + 'px', '--c': this.FAM[g.fam].rgb, '--c2': this.FAM[g.fam2 || g.fam].rgb } as React.CSSProperties}>
                     {(g.role === 'rising' || g.role === 'revival') && <div style={{ position: 'absolute', inset: '-7px', borderRadius: '50%', border: (g.role === 'revival' ? '1.5px dotted ' : '2px solid ') + hx, opacity: g.role === 'rising' ? 0.9 : 0.55, animation: g.role === 'rising' ? 'gxpulse 2.6s ease-out infinite' : 'none', pointerEvents: 'none' }}></div>}
                   </div>
-                  <div className="gx-nl" data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (g._root ? ROOT_NAME_W : 2 * r + 150) + 'px', padding: '0 4px' }}>
+                  <div className="gx-nl" data-name={g.id} data-lt={this.labelTier[g.id]} style={{ textAlign: 'center', maxWidth: (g._root ? ROOT_NAME_W : 2 * r + 150) + 'px', padding: '0 4px' }}>
                     <div style={{ fontStretch: '84%', fontSize: (isSel ? 14.5 : 12.5) + 'px', fontWeight: 600, color: isSel ? '#ffffff' : (dim ? '#7e786d' : '#ebe8e2'), lineHeight: 1.12, transition: 'color .4s, font-size .3s', textShadow: LABEL_HALO }}>{g.name}</div>
                     <div className="gx-ny" style={{ fontVariantNumeric: 'tabular-nums', fontSize: '10.5px', fontWeight: 500, color: g.role === 'rising' ? hx : (dim ? '#5c5850' : '#9a958b'), marginTop: '2px', transition: 'color .4s', textShadow: LABEL_HALO }}>{g.role === 'rising' ? (this.fmtYear(g.year) + ' · rising') : this.fmtYear(g.year)}</div>
                   </div>
@@ -1622,7 +1692,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
           </div>
         </div>
 
-        <style>{LOD_CSS + (ok ? this.bandCss() : '')}</style>
+        <style>{LOD_CSS + (ok ? this.bandCss() : '') + (ok && gear ? this.gearCss(gear) : '')}</style>
         <svg width="0" height="0" aria-hidden="true" style={css('position:absolute;')}>
           <filter id="gx-melt" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.011 0.02" numOctaves="2" seed="4" /><feDisplacementMap in="SourceGraphic" scale="15" xChannelSelector="R" yChannelSelector="G" /></filter>
         </svg>
