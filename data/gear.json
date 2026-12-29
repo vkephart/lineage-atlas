@@ -143,6 +143,43 @@
             "q": "especially those from the Japanese Roland Corporation, including the TR-909, TR-808 and TR-707 drum machines, TR-727 Latin percussion machine, Juno synthesizers"
           }
         ]
+      },
+      {
+        "id": "electroclash",
+        "note": "It was often used, or copied, for the drum patterns. The Hacker says there would be no \"Hacker sound\" without it, the Korg MS-20 and the SH-101.",
+        "sources": [
+          {
+            "t": "Roland: What Was Electroclash and Where Did it Go?",
+            "u": "https://articles.roland.com/?p=28122",
+            "q": "The Roland TR-808 was often used (or replicated) to create drum patterns."
+          },
+          {
+            "t": "The Playground: The Hacker",
+            "u": "https://theplayground.co.uk/interview-in-retrospect-with-the-hacker/",
+            "q": "I will say the Korg MS 20, the TR 808 and the SH 101, without those, there’s no ‘The Hacker sound’ for sure"
+          }
+        ]
+      },
+      {
+        "id": "italodisco",
+        "note": "With the Simmons SDS, it supplied the electronic drums the producers leaned on. Klein + M.B.O. recorded their only album with one.",
+        "sources": [
+          {
+            "t": "MusicRadar: beginner's guide to Italo disco",
+            "u": "https://musicradar.com/news/beginners-guide-italo-disco",
+            "q": "electronic drums courtesy of Roland TR-808s and the Simmons SDS"
+          },
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Der Disco-Beat kam aus den damals begehrten Drum Machines wie LinnDrum, Oberheim DMX, Roland TR-808, E-mu Drumulator oder auch Simmons Systems."
+          },
+          {
+            "t": "Wikipedia: Klein + M.B.O.",
+            "u": "https://en.wikipedia.org/wiki/Klein_%2B_M.B.O.",
+            "q": "The album was recorded using Roland synthesizers and a Roland TR-808 drum machine"
+          }
+        ]
       }
     ]
   },
@@ -368,6 +405,27 @@
             "q": "Gary Numan stumbled across one in a studio while he was recording a punk album, played a note which happened to be a sound that opened Are Friends Electric? and synth pop was born"
           }
         ]
+      },
+      {
+        "id": "italodisco",
+        "note": "One of the synthesizers its producers leaned on heavily. Claudio Simonetti bought his first in 1972.",
+        "sources": [
+          {
+            "t": "MusicRadar: beginner's guide to Italo disco",
+            "u": "https://musicradar.com/news/beginners-guide-italo-disco",
+            "q": "the genre's producers leaned heavily into the sound of synths like Roland's Junos and JXs, Minimoogs, Yamaha DX7s"
+          },
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Im Studio standen die bekannten Größen: Moog Minimoog, Roland Jupiter-8, Oberheim OB-X(a), Sequential Prophet-5, Elka Synthex oder PPG Wave 2.2 und das NED Synclavier."
+          },
+          {
+            "t": "Red Bull Music Academy: Claudio Simonetti",
+            "u": "https://www.redbullmusicacademy.com/lectures/claudio-simonetti-gothic-disco-godfather",
+            "q": "I bought my first Minimoog in 1972, so I had lots of synthesizers from the start."
+          }
+        ]
       }
     ]
   },
@@ -437,6 +495,22 @@
             "t": "Wikipedia: Techno",
             "u": "https://en.wikipedia.org/wiki/Techno",
             "q": "Roland SH-101, Kawai KC10, Yamaha DX7"
+          }
+        ]
+      },
+      {
+        "id": "italodisco",
+        "note": "One of the synthesizers its producers leaned on heavily, and among the cheaper alternatives to the big names.",
+        "sources": [
+          {
+            "t": "MusicRadar: beginner's guide to Italo disco",
+            "u": "https://musicradar.com/news/beginners-guide-italo-disco",
+            "q": "the genre's producers leaned heavily into the sound of synths like Roland's Junos and JXs, Minimoogs, Yamaha DX7s"
+          },
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Preiswertere Alternativen waren Korg Poly-61, Crumar BIT 01, Roland Juno-60 und auch der Yamaha DX7."
           }
         ]
       }
@@ -774,6 +848,22 @@
             "t": "Wikipedia: Trip hop",
             "u": "https://en.wikipedia.org/wiki/Trip_hop",
             "q": "Trip hop tracks often incorporate Rhodes pianos"
+          }
+        ]
+      },
+      {
+        "id": "yachtrock",
+        "note": "The electric piano, often a Rhodes, is often the defining element of a yacht rock song.",
+        "sources": [
+          {
+            "t": "The Ringer: The Yacht Rock Dictionary",
+            "u": "https://www.theringer.com/music/2024/11/27/24306981/yacht-rock-documentary-dictionary-steely-dan-michael-mcdonald",
+            "q": "Electric piano: Often a Rhodes, often the defining element of any good yacht rock song."
+          },
+          {
+            "t": "Gear4music: Yacht Rock",
+            "u": "https://www.gear4music.com/blog/yacht-rock/",
+            "q": "The Fender Rhodes, for example, appears constantly in yacht rock recordings, adding warm chords that support the melody."
           }
         ]
       }
@@ -1172,6 +1262,27 @@
             "q": "who used this instrument from their first album, Homework (1997), to their final one"
           }
         ]
+      },
+      {
+        "id": "electroclash",
+        "note": "Vocals were sung through a vocoder or in a bored monotone. I-F's \"Space Invaders Are Smoking Grass\", one of the pioneering tracks, uses one.",
+        "sources": [
+          {
+            "t": "SoundBridge: Electroclash",
+            "u": "https://soundbridge.io/en/electroclash",
+            "q": "the vocals were delivered via vocoders or in a bored monotone"
+          },
+          {
+            "t": "Wikipedia: Electroclash",
+            "u": "https://en.wikipedia.org/wiki/Electroclash",
+            "q": "burbling electro in a vocodered homage to Atari-era hi-jinks"
+          },
+          {
+            "t": "Red Bull Music Academy: I-F",
+            "u": "https://www.redbullmusicacademy.com/lectures/i-f-body-language",
+            "q": "I wanted to use a vocoder and make a record with space invaders"
+          }
+        ]
       }
     ]
   },
@@ -1304,6 +1415,22 @@
             "q": "To add a country element, Lanois played pedal steel guitar on several tracks"
           }
         ]
+      },
+      {
+        "id": "americana",
+        "note": "Many country and Americana bands of the modern era have worked it into their music. Sturgill Simpson bought one for his co-guitarist to learn and play on the road.",
+        "sources": [
+          {
+            "t": "Americana UK: The Unsung Heroes of Americana, The Pedal Steel Guitar",
+            "u": "https://americana-uk.com/the-unsung-heroes-of-americana-the-pedal-steel-guitar",
+            "q": "In the modern era, many country and Americana bands have incorporated the pedal steel guitar into their work"
+          },
+          {
+            "t": "Premier Guitar: Sturgill Simpson Guitar Setup Breakdown 2024",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/sturgill-simpson",
+            "q": "Sturgill bought it for Joamets in 2016 because he wanted his co-guitarist to learn and play pedal steel on the road"
+          }
+        ]
       }
     ]
   },
@@ -1374,6 +1501,17 @@
             "t": "Wikipedia: Banjo",
             "u": "https://en.wikipedia.org/wiki/Banjo",
             "q": "he wrote the book, How to Play the Five-String Banjo"
+          }
+        ]
+      },
+      {
+        "id": "americana",
+        "note": "A column on the genre's instruments calls it important in Americana and \"at the root of a lot of seminal recordings\".",
+        "sources": [
+          {
+            "t": "Americana UK: The Unsung Heroes of Americana, The Banjo",
+            "u": "https://americana-uk.com/the-unsung-heroes-of-americana-the-banjo",
+            "q": "it remains an important instrument in Americana and is at the root of a lot of seminal recordings"
           }
         ]
       }
@@ -1595,6 +1733,42 @@
           }
         ],
         "elsewhere": 9
+      },
+      {
+        "id": "americana",
+        "by": [
+          {
+            "a": "Jason Isbell",
+            "t": "Premier Guitar: Jason Isbell & Guitarist Sadler Vaden Rig Rundown [2024]",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/jason-isbell-2024",
+            "q": "Finally, here’s Sadler’s 1992 12-string Rickenbacker 360-12."
+          },
+          {
+            "a": "Wilco",
+            "t": "Premier Guitar: Rig Rundown - Wilco's Nels Cline",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-wilcos-nels-cline",
+            "q": "Gibson Les Paul Junior for open tuning and slide, Jerry Jones Neptune 12-string, a unique Jerry Jones"
+          },
+          {
+            "a": "Buddy Miller",
+            "t": "Premier Guitar: Rig Rundown: Buddy Miller",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-buddy-miller",
+            "q": "This 12-string Veillette Avante Gryphon came from the famed guitar dealer George Gruhn."
+          },
+          {
+            "a": "Steve Earle",
+            "t": "Premier Guitar: Rig Rundown: Steve Earle and the Dukes",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/steve-earle",
+            "q": "The other Jerry Jones onstage is a Neptune 12-string that's also stock."
+          },
+          {
+            "a": "Tyler Childers",
+            "t": "Premier Guitar: Tyler Childers Guitar Rig Showcase for 2024",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/tyler-childers-2024",
+            "q": "On the far right is Wells’ Danelectro 59X12 12-string."
+          }
+        ],
+        "elsewhere": 7
       }
     ]
   },
@@ -2739,6 +2913,36 @@
             "q": "Reverend Baritone guitar. It can handle baritone gauge strings"
           }
         ]
+      },
+      {
+        "id": "americana",
+        "by": [
+          {
+            "a": "Wilco",
+            "t": "Premier Guitar: Rig Rundown - Wilco's Nels Cline",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-wilcos-nels-cline",
+            "q": "12-string, a unique Jerry Jones doubleneck with a 12-string neck and baritone 6-string neck"
+          },
+          {
+            "a": "Buddy Miller",
+            "t": "Premier Guitar: Rig Rundown: Buddy Miller",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-buddy-miller",
+            "q": "A Jerry Jones baritone is another of Miller’s favorite instruments."
+          },
+          {
+            "a": "Steve Earle",
+            "t": "Premier Guitar: Rig Rundown: Steve Earle and the Dukes",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/steve-earle",
+            "q": "For truly deep twang, a baritone is the right guitar for the job, and this Jerry Jones brings the spaghetti-Western"
+          },
+          {
+            "a": "Tyler Childers",
+            "t": "Premier Guitar: Tyler Childers Guitar Rig Showcase for 2024",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/tyler-childers-2024",
+            "q": "Next is the Collings 360 Baritone that has a 27.5\" scale length"
+          }
+        ],
+        "elsewhere": 7
       }
     ]
   },
@@ -2799,6 +3003,74 @@
             "q": "was largely supplanted by the pedal steel guitar during the 1950s"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "singersongwriter",
+        "by": [
+          {
+            "a": "Neil Young",
+            "t": "Wikipedia: Harvest (Neil Young album)",
+            "u": "https://en.wikipedia.org/wiki/Harvest_(Neil_Young_album)",
+            "q": "Neil Young – guitar, harmonica, vocal; Ben Keith – dobro; John Harris – piano"
+          },
+          {
+            "a": "Gordon Lightfoot",
+            "t": "Wikipedia: Sundown (Gordon Lightfoot album)",
+            "u": "https://en.wikipedia.org/wiki/Sundown_(Gordon_Lightfoot_album)",
+            "q": "Red Shea – electric, acoustic and classical guitars, dobro, slide dobro"
+          },
+          {
+            "a": "John Denver",
+            "t": "Wikipedia: Back Home Again (John Denver album)",
+            "u": "https://en.wikipedia.org/wiki/Back_Home_Again_(John_Denver_album)",
+            "q": "Steve Weisberg – acoustic guitar, dulcimer, dobro, backing vocals"
+          },
+          {
+            "a": "Townes Van Zandt",
+            "t": "Wikipedia: Our Mother the Mountain",
+            "u": "https://en.wikipedia.org/wiki/Our_Mother_the_Mountain",
+            "q": "Ben Bernay - harmonica James Burton - Dobro, guitar"
+          },
+          {
+            "a": "John Prine",
+            "t": "Wikipedia: Sweet Revenge (John Prine album)",
+            "u": "https://en.wikipedia.org/wiki/Sweet_Revenge_(John_Prine_album)",
+            "q": "Ralph MacDonald – percussion Grady Martin – guitar, dobro"
+          },
+          {
+            "a": "Don McLean",
+            "t": "Wikipedia: Tapestry (Don McLean album)",
+            "u": "https://en.wikipedia.org/wiki/Tapestry_(Don_McLean_album)",
+            "q": "Richard Turner – guitar, bass guitar Peter Childs – dobro, bass guitar"
+          },
+          {
+            "a": "Al Stewart",
+            "t": "Wikipedia: Modern Times (Al Stewart album)",
+            "u": "https://en.wikipedia.org/wiki/Modern_Times_(Al_Stewart_album)",
+            "q": "Gerry Conway - drums Stuart Cowell - dobro, electric guitar"
+          },
+          {
+            "a": "Graham Nash",
+            "t": "Wikipedia: Wild Tales (album)",
+            "u": "https://en.wikipedia.org/wiki/Wild_Tales_(album)",
+            "q": "\"And So it Goes\" and \"On the Line\"; dobro on \"Another Sleep Song\""
+          },
+          {
+            "a": "Kris Kristofferson",
+            "t": "Wikipedia: The Silver Tongued Devil and I",
+            "u": "https://en.wikipedia.org/wiki/The_Silver_Tongued_Devil_and_I",
+            "q": "Norman Blake – Dobro Charlie McCoy – harmonica, vibraphone"
+          },
+          {
+            "a": "Loudon Wainwright III",
+            "t": "Wikipedia: Album III",
+            "u": "https://en.wikipedia.org/wiki/Album_III",
+            "q": "Bob Schmidt – harmonica Eric Weissberg – dobro, guitar"
+          }
+        ],
+        "elsewhere": 14
       }
     ]
   },
@@ -2903,6 +3175,56 @@
             "q": "Bossa nova is most commonly performed on the nylon-string classical guitar, played with the fingers rather than with a pick"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "singersongwriter",
+        "by": [
+          {
+            "a": "Leonard Cohen",
+            "t": "Wikipedia: Songs from a Room",
+            "u": "https://en.wikipedia.org/wiki/Songs_from_a_Room",
+            "q": "Leonard Cohen – vocals, classical guitar, Jew's harp"
+          },
+          {
+            "a": "Van Morrison",
+            "t": "Wikipedia: Astral Weeks",
+            "u": "https://en.wikipedia.org/wiki/Astral_Weeks",
+            "q": "\"I played a lot of classical guitar on those sessions"
+          },
+          {
+            "a": "Paul Simon",
+            "t": "Mixdown: Gear Rundown, Paul Simon",
+            "u": "https://mixdownmag.com.au/features/gear-rundown/gear-rundown-paul-simon/",
+            "q": "which you can hear in the nylon-string chords of “So Long, Frank Lloyd Wright.”"
+          },
+          {
+            "a": "Al Stewart",
+            "t": "Wikipedia: Year of the Cat (album)",
+            "u": "https://en.wikipedia.org/wiki/Year_of_the_Cat_(album)",
+            "q": "Peter White - acoustic guitar & spanish guitar solos"
+          },
+          {
+            "a": "Gordon Lightfoot",
+            "t": "Wikipedia: Sundown (Gordon Lightfoot album)",
+            "u": "https://en.wikipedia.org/wiki/Sundown_(Gordon_Lightfoot_album)",
+            "q": "Red Shea – electric, acoustic and classical guitars, dobro"
+          },
+          {
+            "a": "John Prine",
+            "t": "Wikipedia: Sweet Revenge (John Prine album)",
+            "u": "https://en.wikipedia.org/wiki/Sweet_Revenge_(John_Prine_album)",
+            "q": "Raun MacKinnon – harmony vocals, gut-string guitar"
+          },
+          {
+            "a": "Elton John",
+            "t": "Wikipedia: Elton John (album)",
+            "u": "https://en.wikipedia.org/wiki/Elton_John_(album)",
+            "q": "Colin Green – additional guitar (1, 7), Spanish guitar (6)"
+          }
+        ],
+        "elsewhere": 10
       }
     ]
   },
@@ -4617,6 +4939,22 @@
             "q": "The audio effects that characterise so much ambient music – reverb and delay – became more widely available through the development of digital pedals and affordable effects units."
           }
         ]
+      },
+      {
+        "id": "italodisco",
+        "note": "The Lexicon 224 and the smaller PCM70 were in almost constant use. A guide to the studios of the time says the sound would not be perfect without such effects.",
+        "sources": [
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Ohne die ebenfalls hochwertigen Effektgeräte wäre der Italo Disco Sound nicht perfekt."
+          },
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Der edle Reverb des Lexicon 224 und die kleinere Version PCM70 waren praktisch im Dauereinsatz."
+          }
+        ]
       }
     ]
   },
@@ -5199,6 +5537,22 @@
             "q": "especially those from the Japanese Roland Corporation, including the TR-909, TR-808 and TR-707 drum machines, TR-727 Latin percussion machine, Juno synthesizers"
           }
         ]
+      },
+      {
+        "id": "italodisco",
+        "note": "Its producers leaned heavily on synthesizers like this one. The Juno-60 was among the cheaper alternatives to the big names.",
+        "sources": [
+          {
+            "t": "MusicRadar: beginner's guide to Italo disco",
+            "u": "https://musicradar.com/news/beginners-guide-italo-disco",
+            "q": "the genre's producers leaned heavily into the sound of synths like Roland's Junos and JXs, Minimoogs, Yamaha DX7s"
+          },
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Preiswertere Alternativen waren Korg Poly-61, Crumar BIT 01, Roland Juno-60 und auch der Yamaha DX7."
+          }
+        ]
       }
     ]
   },
@@ -5698,6 +6052,42 @@
           }
         ],
         "elsewhere": 3
+      },
+      {
+        "id": "electroclash",
+        "by": [
+          {
+            "a": "Miss Kittin & The Hacker",
+            "t": "Metal Magazine: Kittin and The Hacker",
+            "u": "https://metalmagazine.eu/post/kittin-and-the-hacker-reviving-beats-from-the-past",
+            "q": "If I have to choose one item that's been here since the beginning, I would say the Korg MS20. It's been in nearly every track."
+          },
+          {
+            "a": "Ladytron",
+            "t": "Chaos Control: Ladytron",
+            "u": "https://www.chaoscontrol.com/ladytron-2/",
+            "q": "Mira loves her Korg MS20, Reuben loves his Korg MS10"
+          },
+          {
+            "a": "Vitalic",
+            "t": "MusicRadar: Vitalic studio tour",
+            "u": "https://www.musicradar.com/news/tech/vitalic-video-studio-tour-and-interview-580912",
+            "q": "started his music-making career on an MS-20 and an Ensoniq Mirage sampler"
+          },
+          {
+            "a": "Goldfrapp",
+            "t": "Sound on Sound: Will Gregory, Recording Black Cherry",
+            "u": "https://www.soundonsound.com/techniques/will-gregory-recording-black-cherry",
+            "q": "I find it hard to make it sit in the track, but I love my [Korg] MS20 a lot"
+          },
+          {
+            "a": "Add N to (X)",
+            "t": "Hot Press: You can call me Mr Algebra",
+            "u": "https://hotpress.com/music/you-can-call-me-mr-algebra-416941",
+            "q": "found a discarded MS20 synthesiser in a bin in Piccadilly Circus"
+          }
+        ],
+        "elsewhere": 2
       }
     ]
   },
@@ -6001,6 +6391,22 @@
             "t": "Wikipedia: Linn LM-1",
             "u": "https://en.wikipedia.org/wiki/Linn_LM-1",
             "q": "The LM-1 became a staple of 1980s pop music, used by acts including the Human League, Gary Numan"
+          }
+        ]
+      },
+      {
+        "id": "italodisco",
+        "note": "The beat came from the drum machines sought after at the time, the LinnDrum among them. Den Harrow's producers worked with one.",
+        "sources": [
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Der Disco-Beat kam aus den damals begehrten Drum Machines wie LinnDrum, Oberheim DMX, Roland TR-808, E-mu Drumulator oder auch Simmons Systems."
+          },
+          {
+            "t": "Italy Segreta: Italo Disco",
+            "u": "https://italysegreta.com/italo-disco-dance-to-the-music-of-the-80s/",
+            "q": "I remember using Korg Poly 800, Prophet, Roland, Linn Drum, E-Mu Drumulator."
           }
         ]
       }
@@ -6320,6 +6726,22 @@
             "t": "Wikipedia: Disco",
             "u": "https://en.wikipedia.org/wiki/Disco",
             "q": "electronic drums such as Simmons and Roland drum modules"
+          }
+        ]
+      },
+      {
+        "id": "italodisco",
+        "note": "With the TR-808, they supplied the electronic drums the producers leaned on.",
+        "sources": [
+          {
+            "t": "MusicRadar: beginner's guide to Italo disco",
+            "u": "https://musicradar.com/news/beginners-guide-italo-disco",
+            "q": "electronic drums courtesy of Roland TR-808s and the Simmons SDS"
+          },
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Der Disco-Beat kam aus den damals begehrten Drum Machines wie LinnDrum, Oberheim DMX, Roland TR-808, E-mu Drumulator oder auch Simmons Systems."
           }
         ]
       }
@@ -8668,6 +9090,78 @@
             "q": "his decision to place a pickup on his Martin acoustic and plug in to a Fender Twin"
           }
         ]
+      },
+      {
+        "id": "americana",
+        "note": "A column on the genre's instruments puts the D-28 \"at the very heart\" of it. Martin has made a Steve Earle signature model.",
+        "sources": [
+          {
+            "t": "Americana UK: The Unsung Heroes of Americana, Martin D-28",
+            "u": "https://americana-uk.com/the-unsung-heroes-of-americana-martin-d28",
+            "q": "an instrument that is at the very heart of this genre; the Martin D28"
+          },
+          {
+            "t": "Premier Guitar: Rig Rundown: Steve Earle and the Dukes",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/steve-earle",
+            "q": "Earle has a long history with Martin Guitars. They released an M-21 Steve Earle Custom Artist Edition a few years ago"
+          }
+        ]
+      }
+    ],
+    "used": [
+      {
+        "id": "singersongwriter",
+        "by": [
+          {
+            "a": "Joni Mitchell",
+            "t": "Guitar Player: Joni Mitchell on the guitar behind her earliest hits",
+            "u": "https://www.guitarplayer.com/guitarists/joni-mitchell-on-the-guitar-behind-her-earliest-hits",
+            "q": "Mitchell said her 1956 Martin D-28 helped create ‘Blue’ and her most beloved songs."
+          },
+          {
+            "a": "Neil Young",
+            "t": "Guitar.com: The guitar gear used by Neil Young on his Harvest album",
+            "u": "https://guitar.com/features/artist-rigs/the-guitar-gear-used-by-neil-young-on-his-harvest-album/",
+            "q": "The main acoustic used on Harvest was a Martin D-45. That guitar was used on songs like Old Man."
+          },
+          {
+            "a": "Don McLean",
+            "t": "Guitar.com: Guitar Don McLean used to write and record Vincent",
+            "u": "https://guitar.com/news/gear-news/guitar-don-mclean-used-to-write-record-vincent-auction-american-pie-album/",
+            "q": "the 1969 Martin 00-21 acoustic was also used by McLean to record a handful of other songs"
+          },
+          {
+            "a": "John Prine",
+            "t": "Premier Guitar: John Prine's Souvenirs",
+            "u": "https://www.premierguitar.com/artists/john-prines-souvenirs",
+            "q": "his most prized possession is the 1968 Martin D-28 he’s played throughout his career"
+          },
+          {
+            "a": "Jim Croce",
+            "t": "Wikipedia: Maury Muehleisen",
+            "u": "https://en.wikipedia.org/wiki/Maury_Muehleisen",
+            "q": "used a Martin D-18 and D-35 in his studio recordings, both on Gingerbreadd and on Jim Croce's three albums"
+          },
+          {
+            "a": "Graham Nash",
+            "t": "Guitar.com: Graham Nash is auctioning off 19 guitars",
+            "u": "https://guitar.com/news/graham-nash-guitars-heritage-auctions/",
+            "q": "The first is Nash’s 1969 Martin D-45 which he played at Woodstock."
+          },
+          {
+            "a": "David Crosby",
+            "t": "Guitar World: David Crosby interview, 2021",
+            "u": "https://www.guitarworld.com/features/david-crosby-2021-guitar-interview",
+            "q": "you were all playing Martin D-45s around the Woodstock era… “Yes, And we loved them. I have three 1969 D-45s."
+          },
+          {
+            "a": "James Taylor",
+            "t": "Martin Guitar: James Taylor's 1937 D-18 in the Martin Museum",
+            "u": "https://www.martinguitar.com/blog-categories/from-the-factory/blog-101525-james-taylor-1937-d18-martin-museum.html",
+            "q": "James Taylor’s 1937 D-18 falls into the latter category. He toured with the guitar for just a couple of years in the early 1970s"
+          }
+        ],
+        "elsewhere": 9
       }
     ]
   },
@@ -8894,6 +9388,519 @@
             "q": "Brass and woodwind were preferred, which suited the cornet, trumpet and clarinet-led sounds of New Orleans jazz"
           }
         ]
+      }
+    ]
+  },
+  {
+    "id": "gibsonflattop",
+    "name": "Gibson J-45 and other flat-tops",
+    "aka": "J-45 · J-50 · J-200 · Hummingbird · Gibson acoustic",
+    "kind": "Guitar",
+    "when": "1942 on (J-45)",
+    "def": "Steel-string acoustic guitars from Gibson. The best known, the J-45, has a deep body and rounded, sloping shoulders.",
+    "sources": [
+      {
+        "t": "Wikipedia: Gibson J-45",
+        "u": "https://en.wikipedia.org/wiki/Gibson_J-45",
+        "q": "Widely regarded as Gibson's most famous and widely used acoustic model"
+      },
+      {
+        "t": "Wikipedia: Gibson J-45",
+        "u": "https://en.wikipedia.org/wiki/Gibson_J-45",
+        "q": "The J-45 features a body depth of over 4 inches from endpin to neck heel and a rounded, \"sloped-shoulder\" outline"
+      },
+      {
+        "t": "Wikipedia: Gibson J-45",
+        "u": "https://en.wikipedia.org/wiki/Gibson_J-45",
+        "q": "Introduced in 1942 to replace the inexpensive Great Depression-era flattop J-35"
+      }
+    ],
+    "genres": [
+      {
+        "id": "americana",
+        "note": "A column on the genre's instruments credits the J-45 with \"a significant influence on the sound and feel of Americana music\". Buddy Miller says his old one has \"that old rhythm guitar sound\".",
+        "sources": [
+          {
+            "t": "Americana UK: The Unsung Heroes of Americana, Gibson J-45",
+            "u": "https://americana-uk.com/the-unsung-heroes-of-americana-gibson-j-45",
+            "q": "The Gibson J45 acoustic guitar can lay claim to having had a significant influence on the sound and feel of Americana music over the course of the past 70 years or so."
+          },
+          {
+            "t": "Premier Guitar: Rig Rundown: Buddy Miller",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-buddy-miller",
+            "q": "This old Gibson J-45 is another of Miller’s acoustic workhorses. It has an L.R. Baggs Anthem System. He says it has “that old rhythm guitar sound” like you’d hear on an early Dylan recording"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mandolin",
+    "name": "Mandolin",
+    "kind": "Instrument",
+    "when": "17th century on",
+    "def": "A small member of the lute family, played with a pick. Its eight strings run in four pairs, usually tuned like a violin.",
+    "sources": [
+      {
+        "t": "Wikipedia: Mandolin",
+        "u": "https://en.wikipedia.org/wiki/Mandolin",
+        "q": "is a stringed musical instrument in the lute family and is generally plucked with a pick"
+      },
+      {
+        "t": "Wikipedia: Mandolin",
+        "u": "https://en.wikipedia.org/wiki/Mandolin",
+        "q": "It most commonly has four courses of doubled strings tuned in unison, thus giving a total of eight strings"
+      },
+      {
+        "t": "Americana UK: The Unsung Heroes of Americana, The Mandolin",
+        "u": "https://americana-uk.com/the-unsung-heroes-of-americana-the-mandolin",
+        "q": "The Mandolin evolved during the 17th and 18th centuries in Italy"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "americana",
+        "by": [
+          {
+            "a": "Steve Earle",
+            "t": "Premier Guitar: Rig Rundown: Steve Earle and the Dukes",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/steve-earle",
+            "q": "Playing Earle's standard mandolin is a Gilchrist"
+          },
+          {
+            "a": "Old Crow Medicine Show",
+            "t": "Premier Guitar: Old Crow Medicine Show's Mike Harris Rig",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/old-crow-medicine-show",
+            "q": "This Collings MF Mandolin features an Adirondack spruce top"
+          },
+          {
+            "a": "Tyler Childers",
+            "t": "Premier Guitar: Tyler Childers Guitar Rig Showcase for 2024",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/tyler-childers-2024",
+            "q": "old. This A-style mando is barky and choppy, qualities that let it gnash through their full-band"
+          }
+        ],
+        "elsewhere": 8
+      }
+    ]
+  },
+  {
+    "id": "fenderprinceton",
+    "name": "Fender Princeton",
+    "aka": "Princeton Reverb",
+    "kind": "Amplifier",
+    "when": "1946–1979 · reissued since",
+    "def": "One of the smallest amplifiers in the Fender line. The Princeton Reverb was reissued in 2008.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Princeton",
+        "u": "https://en.wikipedia.org/wiki/Fender_Princeton",
+        "q": "It was introduced in 1946 and discontinued in 1979"
+      },
+      {
+        "t": "Wikipedia: Fender Princeton",
+        "u": "https://en.wikipedia.org/wiki/Fender_Princeton",
+        "q": "After Fender introduced the Champ Amp in 1948, the Princeton occupied the next to the bottom spot in the Fender line"
+      },
+      {
+        "t": "Wikipedia: Fender Princeton",
+        "u": "https://en.wikipedia.org/wiki/Fender_Princeton",
+        "q": "Fender also reissued the Princeton Reverb in 2008"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "americana",
+        "by": [
+          {
+            "a": "Old Crow Medicine Show",
+            "t": "Premier Guitar: Old Crow Medicine Show's Mike Harris Rig",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/old-crow-medicine-show",
+            "q": "His other touring amp is a Fender Chris Stapleton Signature ’62 Princeton with an Eminence George"
+          },
+          {
+            "a": "Tyler Childers",
+            "t": "Premier Guitar: Tyler Childers Guitar Rig Showcase for 2024",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/tyler-childers-2024",
+            "q": "Muleskinner Tweed based on the 5E3 circuit with a couple 6V6s, and a 1974 Fender Princeton Reverb."
+          },
+          {
+            "a": "Madison Cunningham",
+            "t": "Premier Guitar: Rig Rundown: Madison Cunningham",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/madison-cunningham",
+            "q": "This Fender Princeton combo is Cunningham’s go-to for both studio and stage purposes."
+          },
+          {
+            "a": "Shakey Graves",
+            "t": "Premier Guitar: Rig Rundown: Shakey Graves",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-shakey-graves",
+            "q": "EarthQuaker Devices Transmisser Fender ’68 Custom Princeton Reverb Fender American Original ’60s Jazzmaster"
+          }
+        ],
+        "elsewhere": 9
+      }
+    ]
+  },
+  {
+    "id": "magnatone",
+    "name": "Magnatone amp",
+    "aka": "Magnatone Twilighter · Panoramic Stereo",
+    "kind": "Amplifier",
+    "when": "1937–1969 · revived 2013",
+    "def": "An American make of guitar amplifier known for its built-in vibrato. The name was revived in 2013 for new amplifiers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Magnatone",
+        "u": "https://en.wikipedia.org/wiki/Magnatone",
+        "q": "The company was founded in 1937, producing amps and guitars until closing down in 1969"
+      },
+      {
+        "t": "Wikipedia: Magnatone",
+        "u": "https://en.wikipedia.org/wiki/Magnatone",
+        "q": "In the 1950s and 1960s, the company produced vibrato-equipped amplifiers"
+      },
+      {
+        "t": "Wikipedia: Magnatone",
+        "u": "https://en.wikipedia.org/wiki/Magnatone",
+        "q": "The brand was revived in 2013 by Ted Kornblum to produce both new amp models"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "americana",
+        "by": [
+          {
+            "a": "Jason Isbell",
+            "t": "Premier Guitar: Jason Isbell & Guitarist Sadler Vaden Rig Rundown [2024]",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/jason-isbell-2024",
+            "q": "Isbell runs two 22-watt Magnatone Twilighter Stereo 2x12 Combos in stereo."
+          },
+          {
+            "a": "Old Crow Medicine Show",
+            "t": "Premier Guitar: Old Crow Medicine Show's Mike Harris Rig",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/old-crow-medicine-show",
+            "q": "On tour, however, he carries two, including this Magnatone Panoramic Stereo 2x10 combo."
+          },
+          {
+            "a": "Sturgill Simpson",
+            "t": "Premier Guitar: Sturgill Simpson Guitar Setup Breakdown 2024",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/sturgill-simpson",
+            "q": "Simpson bought one of these Magnatone Panoramic Stereos in California and kept it as his bedroom"
+          },
+          {
+            "a": "Lukas Nelson",
+            "t": "Premier Guitar: Rig Rundown: Lukas Nelson & Promise of the Real",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-lukas-nelson-promise-of-the-real",
+            "q": "Lukas Nelson runs two Magnatone amps—a Stereo Twilighter 2x12 and a smaller Stereo Panoramic"
+          }
+        ],
+        "elsewhere": 3
+      }
+    ]
+  },
+  {
+    "id": "catalogueguitar",
+    "name": "Kay, Harmony and Silvertone guitars",
+    "aka": "catalog guitar · Sears guitar · Stratotone · Bobkat",
+    "kind": "Guitar",
+    "when": "to the 1970s",
+    "def": "Low-cost American guitars. Silvertone was the brand Sears sold in its stores and catalog, made by Harmony, Kay and other companies.",
+    "sources": [
+      {
+        "t": "Wikipedia: Silvertone (brand)",
+        "u": "https://en.wikipedia.org/wiki/Silvertone_(brand)",
+        "q": "Silvertone guitars became popular with novice musicians due to their low cost and wide availability in Sears stores and the Sears catalog"
+      },
+      {
+        "t": "Wikipedia: Silvertone (brand)",
+        "u": "https://en.wikipedia.org/wiki/Silvertone_(brand)",
+        "q": "were manufactured by various companies, including Danelectro, Valco, Harmony, Thomas, Kay and Teisco"
+      },
+      {
+        "t": "Wikipedia: Kay Musical Instrument Company",
+        "u": "https://en.wikipedia.org/wiki/Kay_Musical_Instrument_Company",
+        "q": "best known for their large production of student-grade, budget instruments"
+      },
+      {
+        "t": "Wikipedia: Harmony Company",
+        "u": "https://en.wikipedia.org/wiki/Harmony_Company",
+        "q": "The company closed in 1975"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "americana",
+        "by": [
+          {
+            "a": "Buddy Miller",
+            "t": "Premier Guitar: Rig Rundown: Buddy Miller",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-buddy-miller",
+            "q": "This Silvertone acoustic was, let’s say, supercharged by luthier Scott Baxendale in Athens"
+          },
+          {
+            "a": "Old Crow Medicine Show",
+            "t": "Premier Guitar: Old Crow Medicine Show's Mike Harris Rig",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/old-crow-medicine-show",
+            "q": "This mid-1960s Harmony Meteor actually belongs to Harris’ great uncle, Howard."
+          },
+          {
+            "a": "Tyler Childers",
+            "t": "Premier Guitar: Tyler Childers Guitar Rig Showcase for 2024",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/tyler-childers-2024",
+            "q": "These old beauts are a pair of vintage Harmony instruments. The electric on the left is a 1960 Stratotone that’s"
+          },
+          {
+            "a": "The Wood Brothers",
+            "t": "Premier Guitar: Rig Rundown: Oliver Wood",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/oliver-wood",
+            "q": "Here is a 1960s Harmony \"Holiday\" Bobkat that is loaded with stock DeArmond gold-foil pickups."
+          },
+          {
+            "a": "Madison Cunningham",
+            "t": "Premier Guitar: Rig Rundown: Madison Cunningham",
+            "u": "https://www.premierguitar.com/videos/rig-rundown/madison-cunningham",
+            "q": "Cunningham’s friend and longtime collaborator Tyler Chester lent her this Silvertone acoustic, which had been fixed up with a rubber bridge"
+          }
+        ],
+        "elsewhere": 15
+      }
+    ]
+  },
+  {
+    "id": "tenorsax",
+    "name": "Tenor saxophone",
+    "aka": "tenor sax · sax · saxophone · horn",
+    "kind": "Instrument",
+    "when": "1840s on",
+    "def": "The medium-sized member of the saxophone family, best known to the public through jazz.",
+    "sources": [
+      {
+        "t": "Wikipedia: Tenor saxophone",
+        "u": "https://en.wikipedia.org/wiki/Tenor_saxophone",
+        "q": "The tenor saxophone is a medium-sized member of the saxophone family, a group of instruments invented by Adolphe Sax in the 1840s"
+      },
+      {
+        "t": "Wikipedia: Tenor saxophone",
+        "u": "https://en.wikipedia.org/wiki/Tenor_saxophone",
+        "q": "The tenor saxophone became best known to the general public through its frequent use in jazz music"
+      }
+    ],
+    "genres": [
+      {
+        "id": "rnb",
+        "note": "The jump bands of the 1940s, which gave rise to the genre, played the saxophone with a strong tone and a heavy rhythm. Big Jay McNeely's solo on \"Deacon's Hop\", a hit of 1949, defined the style with honks, squeals and smears.",
+        "sources": [
+          {
+            "t": "Wikipedia: Saxophone",
+            "u": "https://en.wikipedia.org/wiki/Saxophone",
+            "q": "The \"jump swing\" bands of the 1940s gave rise to rhythm and blues, featuring horn sections and exuberant, strong-toned, heavily rhythmic styles of saxophone playing"
+          },
+          {
+            "t": "WBGO: Big Jay McNeely",
+            "u": "https://www.wbgo.org/music/2018-09-17/big-jay-mcneely-r-b-legend-who-defined-the-honking-tenor-saxophone-style-dies-at-91",
+            "q": "involving honks, squeals and smears in a solo that defined the soon-to-be-named rhythm and-blues saxophone style"
+          },
+          {
+            "t": "Encyclopedia.com: Rhythm and Blues",
+            "u": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/rhythm-and-blues",
+            "q": "In the 1940s many big bands featured \"honking\" tenor saxophonists who played in a bluesy, at times histrionic style"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drumulator",
+    "name": "E-mu Drumulator",
+    "aka": "Drumulator",
+    "kind": "Drum machine",
+    "when": "1983",
+    "def": "A drum machine that plays samples of real drums, and the first programmable one of that kind to cost less than $1,000.",
+    "sources": [
+      {
+        "t": "Wikipedia: E-mu Drumulator",
+        "u": "https://en.wikipedia.org/wiki/E-mu_Drumulator",
+        "q": "the Drumulator was the first programmable drum machine with built-in samples for under $1,000"
+      },
+      {
+        "t": "Wikipedia: E-mu Drumulator",
+        "u": "https://en.wikipedia.org/wiki/E-mu_Drumulator",
+        "q": "The Drumulator utilizes 8-bit samples for 12 sounds"
+      }
+    ],
+    "genres": [
+      {
+        "id": "italodisco",
+        "note": "Widely used in the style's productions in the early 1980s. Den Harrow's producers worked with one and a LinnDrum.",
+        "sources": [
+          {
+            "t": "Wikipedia: E-mu Drumulator",
+            "u": "https://en.wikipedia.org/wiki/E-mu_Drumulator",
+            "q": "It was widely used in early 1980s in synth-pop and Italo disco productions."
+          },
+          {
+            "t": "Bonedo: Italo Disco (in German)",
+            "u": "https://www.bonedo.de/artikel/italo-disco-dolce-vita-der-vintage-synthesizer",
+            "q": "Der Disco-Beat kam aus den damals begehrten Drum Machines wie LinnDrum, Oberheim DMX, Roland TR-808, E-mu Drumulator oder auch Simmons Systems."
+          },
+          {
+            "t": "Italy Segreta: Italo Disco",
+            "u": "https://italysegreta.com/italo-disco-dance-to-the-music-of-the-80s/",
+            "q": "I remember using Korg Poly 800, Prophet, Roland, Linn Drum, E-Mu Drumulator."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guildacoustic",
+    "name": "Guild acoustic guitar",
+    "aka": "Guild D-40 · Guild F-30",
+    "kind": "Guitar",
+    "when": "maker since 1952",
+    "def": "A steel-string acoustic guitar from an American maker founded in 1952. Its dreadnoughts competed with Martin's D-18 and D-28.",
+    "sources": [
+      {
+        "t": "Wikipedia: Guild Guitar Company",
+        "u": "https://en.wikipedia.org/wiki/Guild_Guitar_Company",
+        "q": "is a United States–based guitar manufacturer founded in 1952 by Alfred Dronge"
+      },
+      {
+        "t": "Wikipedia: Guild Guitar Company",
+        "u": "https://en.wikipedia.org/wiki/Guild_Guitar_Company",
+        "q": "including a dreadnought series (D-40, D-50 and, later, D-55) that competed successfully with Martin's D-18 and D-28 models"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "singersongwriter",
+        "by": [
+          {
+            "a": "Jackson Browne",
+            "t": "Guitar World: Jackson Browne, Downhill From Everywhere",
+            "u": "https://www.guitarworld.com/features/jackson-browne-downhill-from-everywhere",
+            "q": "a D-40, which was a Guild. I really loved that and it was a Dreadnought, too. I bought that from a friend and it was what I played on a lot of my first record."
+          },
+          {
+            "a": "Al Stewart",
+            "t": "Guitar Player: Al Stewart on Year of the Cat",
+            "u": "https://www.guitarplayer.com/players/al-stewart-on-year-of-the-cat",
+            "q": "“Tim borrowed a large-bodied Guild that belonged to me for the acoustic solos,” Stewart recalls."
+          },
+          {
+            "a": "Cat Stevens",
+            "t": "MusicRadar: The story of Wild World",
+            "u": "https://www.musicradar.com/news/the-story-of-wild-world-i-dont-think-that-either-cat-stevens-or-alun-davies-would-have-been-the-same-without-the-other-they-were-a-complete-fit",
+            "q": "Stevens’ Ovation electro-acoustic and vocals, plus the Guild acoustic of his right-hand man Alun Davies"
+          },
+          {
+            "a": "Paul Simon",
+            "t": "Mixdown: Gear Rundown, Paul Simon",
+            "u": "https://mixdownmag.com.au/features/gear-rundown/gear-rundown-paul-simon/",
+            "q": "Through the Simon & Garfunkel years, Simon’s main guitars were a pair of custom Guild F-30s."
+          },
+          {
+            "a": "John Denver",
+            "t": "UniqueGuitar blog: John Denver's guitars",
+            "u": "https://uniqueguitar.blogspot.com/2015/08/john-denvers-guitars.html",
+            "q": "Denver utilized several Guild 12 string models throughout the 1970’s"
+          }
+        ],
+        "elsewhere": 3
+      }
+    ]
+  },
+  {
+    "id": "flugelhorn",
+    "name": "Flugelhorn",
+    "aka": "flügelhorn · fluegelhorn · horn",
+    "kind": "Instrument",
+    "when": "19th century on",
+    "def": "A brass instrument like a trumpet with a wider bore, which makes it darker and mellower.",
+    "sources": [
+      {
+        "t": "Wikipedia: Flugelhorn",
+        "u": "https://en.wikipedia.org/wiki/Flugelhorn",
+        "q": "similar to the trumpet and cornet, but with the wider conical bore of a bugle, producing a darker, mellower sound or timbre"
+      },
+      {
+        "t": "Wikipedia: Flugelhorn",
+        "u": "https://en.wikipedia.org/wiki/Flugelhorn",
+        "q": "The first bugles with valves were sold in Berlin in 1828 by Heinrich Stölzel"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "yachtrock",
+        "by": [
+          {
+            "a": "Steely Dan",
+            "t": "Wikipedia: Gaucho (album)",
+            "u": "https://en.wikipedia.org/wiki/Gaucho_(album)",
+            "q": "Randy Brecker – trumpet (1, 4, 5), flugelhorn (1, 6)"
+          },
+          {
+            "a": "The Doobie Brothers",
+            "t": "Wikipedia: One Step Closer (The Doobie Brothers album)",
+            "u": "https://en.wikipedia.org/wiki/One_Step_Closer_(The_Doobie_Brothers_album)",
+            "q": "Lee Thornburg – trumpet (6, 8), flugelhorn (1)"
+          },
+          {
+            "a": "Christopher Cross",
+            "t": "Wikipedia: Christopher Cross (album)",
+            "u": "https://en.wikipedia.org/wiki/Christopher_Cross_(album)",
+            "q": "Chuck Findley – trumpet (2, 6), flugelhorn (3)"
+          },
+          {
+            "a": "Boz Scaggs",
+            "t": "Wikipedia: Silk Degrees",
+            "u": "https://en.wikipedia.org/wiki/Silk_Degrees",
+            "q": "Chuck Findley – trumpet, flugelhorn solo (5)"
+          },
+          {
+            "a": "Bobby Caldwell",
+            "t": "Wikipedia: Cat in the Hat (Bobby Caldwell album)",
+            "u": "https://en.wikipedia.org/wiki/Cat_in_the_Hat_(Bobby_Caldwell_album)",
+            "q": "Jeffrey Kievit – trumpet, flugelhorn Hollis Burridge – trumpet, flugelhorn"
+          },
+          {
+            "a": "Little River Band",
+            "t": "Wikipedia: Sleeper Catcher",
+            "u": "https://en.wikipedia.org/wiki/Sleeper_Catcher",
+            "q": "Bob Venier – flugelhorn Pam Raines – harp"
+          },
+          {
+            "a": "Al Jarreau",
+            "t": "Wikipedia: This Time (Al Jarreau album)",
+            "u": "https://en.wikipedia.org/wiki/This_Time_(Al_Jarreau_album)",
+            "q": "Jerry Hey – flugelhorn (1, 2, 7, 8), trumpet (3, 7), horn arrangements"
+          },
+          {
+            "a": "Airplay",
+            "t": "Wikipedia: Airplay (band)",
+            "u": "https://en.wikipedia.org/wiki/Airplay_(band)",
+            "q": "Jerry Hey – trumpet & flugelhorn Gary Grant – trumpet"
+          },
+          {
+            "a": "Donald Fagen",
+            "t": "Wikipedia: The Nightfly",
+            "u": "https://en.wikipedia.org/wiki/The_Nightfly",
+            "q": "Randy Brecker – trumpet (1, 3), flugelhorn (3, 4)"
+          },
+          {
+            "a": "Nicolette Larson",
+            "t": "Wikipedia: In the Nick of Time (album)",
+            "u": "https://en.wikipedia.org/wiki/In_the_Nick_of_Time_(album)",
+            "q": "Jerry Hey – flugelhorn (4) Ben Cauley – flugelhorn (4)"
+          }
+        ],
+        "elsewhere": 6
       }
     ]
   }
