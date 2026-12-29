@@ -182,6 +182,7 @@ gear.forEach((x, i) => {
   if (!GEAR_KINDS.includes(x.kind)) err(`${where}: unknown kind "${x.kind}"`);
   if (!Array.isArray(x.maker)) err(`${where}: needs its maker, e.g. ["Fender"], or [] for a general type of gear`);
   else if (new Set(x.maker).size !== x.maker.length || x.maker.some((m) => typeof m !== 'string' || !m.trim())) err(`${where}: maker is empty or listed twice`);
+  if (x.line !== undefined && (typeof x.line !== 'string' || !x.line.trim())) err(`${where}: line is empty: name the family of models, or leave it out`);
   if (!x.sources) err(`${where}: missing sources`); else checkSources(where, x.sources);
   if (!Array.isArray(x.genres) || !(x.genres.length || x.used?.length)) { err(`${where}: needs at least one genre, under genres or used`); return; }
   const seen = new Set<string>();
@@ -213,14 +214,15 @@ gear.forEach((x, i) => {
 
 // One spelling per maker, and a family of models (line) holds two pieces or more of one maker.
 const spelled = new Map<string, string>();
-gear.flatMap((x) => x.maker ?? []).forEach((m) => {
+const makersOf = (x: Gear) => Array.isArray(x.maker) ? x.maker.filter((m) => typeof m === 'string') : [];
+gear.flatMap(makersOf).forEach((m) => {
   const k = m.toLowerCase().replace(/[^a-z0-9]/g, '');
   if ((spelled.get(k) ?? m) !== m) err(`gear: the maker "${m}" is also written "${spelled.get(k)}"`);
   spelled.set(k, m);
 });
 new Set(gear.map((x) => x.line).filter((l) => l !== undefined)).forEach((l) => {
   const all = gear.filter((x) => x.line === l);
-  if (all.length < 2 || !(all[0].maker ?? []).some((m) => all.every((x) => x.maker?.includes(m)))) err(`gear line "${l}": needs two pieces or more, all of one maker`);
+  if (all.length < 2 || !makersOf(all[0]).some((m) => all.every((x) => makersOf(x).includes(m)))) err(`gear line "${l}": needs two pieces or more, all of one maker`);
 });
 
 // A surveyed artist is an entry in the artist index, so gear, artist and genre hold together. A note in brackets or two

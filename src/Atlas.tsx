@@ -69,15 +69,18 @@ const MAKERS = [...new Set(atlasData.gear.flatMap((x) => x.maker))].map((name) =
 /** Other names people search a maker by. */
 const MAKER_WORDS = new Map<string, string>(Object.entries({ ehx: 'Electro-Harmonix', mesa: 'Mesa/Boogie', boogie: 'Mesa/Boogie', 'dave smith': 'Sequential', 'dave smith instruments': 'Sequential', dsi: 'Sequential', 'sequential circuits': 'Sequential', ni: 'Native Instruments', emu: 'E-mu', nord: 'Clavia', propellerhead: 'Reason Studios' }));
 /** The gear a folded query asks for by its maker, with a kind or without ("fender", "fend", "fender amps", "roland drum
- *  machines"), or by a family of models ("offset guitars"): a test for one piece, or null where it names neither. */
+ *  machines", "fender bass"), or by a family of models ("offset guitars"): a test for one piece, or null where it names neither. */
 const gearFamily = (p: string): ((x: Gear) => boolean) | null => {
   if (p.length < 2) return null;
   const named = (w: string) => MAKER_WORDS.get(w) ? [MAKER_WORDS.get(w)!] : MAKERS.filter((m) => m.key === w).map((m) => m.name);
   const of = (makers: string[], kinds?: GearKind[]) => (x: Gear) => x.maker.some((m) => makers.includes(m)) && (!kinds || kinds.includes(x.kind));
   if (named(p).length) return of(named(p));
   for (let i = p.indexOf(' '); i > 0; i = p.indexOf(' ', i + 1)) {
-    const makers = named(p.slice(0, i)), kinds = gearKinds(p.slice(i + 1));
-    if (makers.length && kinds.length) return of(makers, kinds);
+    const makers = named(p.slice(0, i)), rest = p.slice(i + 1), kinds = gearKinds(rest); if (!makers.length) continue;
+    if (kinds.length) return of(makers, kinds);
+    // any other word after the maker, or the start of one, is looked for in the piece's names, kind and family: "fender bass", "linn drum", "fender am"
+    const by = of(makers), has = (x: Gear) => { const text = ' ' + fold([x.name, x.aka, x.kind, x.line].join(' ')); return by(x) && rest.split(' ').every((w) => text.indexOf(' ' + w) >= 0); };
+    if (atlasData.gear.some(has)) return has;
   }
   if (p.length < 3) return null;
   const makers = MAKERS.filter((m) => m.key.indexOf(p) === 0).map((m) => m.name);

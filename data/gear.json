@@ -8810,7 +8810,9 @@
     "name": "UMI sequencer",
     "aka": "UMI-2B · BBC Micro · MIDI sequencer",
     "kind": "Software",
-    "maker": [],
+    "maker": [
+      "Umusic"
+    ],
     "when": "1980s",
     "def": "A MIDI sequencer for the BBC Micro, a British home computer. The UMI-2B version recorded 16 tracks.",
     "sources": [
@@ -11984,7 +11986,9 @@
     "name": "Sausage Fattener",
     "aka": "Dada Life plug-in · compressor · saturation",
     "kind": "Software",
-    "maker": [],
+    "maker": [
+      "Tailored Noise"
+    ],
     "when": "2011",
     "def": "A plug-in with two knobs, Fatness and Color, that goes from heavy compression to full distortion. The dance duo Dada Life made it with the developer Tailored Noise.",
     "sources": [
