@@ -1909,6 +1909,22 @@
             "q": "combined with instrumental hip-hop, turntable scratching, and breakbeat rhythms"
           }
         ]
+      },
+      {
+        "id": "hauntology",
+        "note": "The critic Mark Fisher called the crackle of vinyl \"the principal sonic signature of hauntology\". James Kirby began The Caretaker with only a turntable and effects.",
+        "sources": [
+          {
+            "t": "Wikipedia: The Caretaker (musician)",
+            "u": "https://en.wikipedia.org/wiki/The_Caretaker_(musician)",
+            "q": "He identifies the \"crackle\" of vinyl as \"the principal sonic signature of hauntology\""
+          },
+          {
+            "t": "Wikipedia: Selected Memories from the Haunted Ballroom",
+            "u": "https://en.wikipedia.org/wiki/Selected_Memories_from_the_Haunted_Ballroom",
+            "q": "In 1997, Kirby started working in a new project, with only a turntable and effects at his disposal."
+          }
+        ]
       }
     ]
   },
@@ -4806,6 +4822,28 @@
             "q": "grabbing a phrase from a track, slowing it down, and putting a load of echo on it"
           }
         ]
+      },
+      {
+        "id": "melodictechno",
+        "note": "Used often, with reverb and moving filters, \"to create a sense of spatial depth\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Melodic techno",
+            "u": "https://en.wikipedia.org/wiki/Melodic_techno",
+            "q": "atmospheric pads, and the frequent use of reverberation, delay, and filter automation to create a sense of spatial depth."
+          }
+        ]
+      },
+      {
+        "id": "hypnagogic",
+        "note": "Vice, in a 2011 article centered on the label Olde English Spelling Bee, said the result was often a long lo-fi track \"saturated with echo, delay, smothered guitars and amputated synths\".",
+        "sources": [
+          {
+            "t": "Vice: hypnagogic pop",
+            "u": "https://www.vice.com/en/article/the-80s-nostalgia-aesthetic-of-musics-hottest-new-subgenre-hypnagogic-pop/",
+            "q": "The result is often a lo-fi, nine-minute long track saturated with echo, delay, smothered guitars and amputated synths"
+          }
+        ]
       }
     ]
   },
@@ -5110,6 +5148,22 @@
             "t": "Wikipedia: Big room house",
             "u": "https://en.wikipedia.org/wiki/Big_room_house",
             "q": "Big room features relative minimalism, with the sound enhanced by 'large-hall' reverb effects."
+          }
+        ]
+      },
+      {
+        "id": "melodictechno",
+        "note": "Frequent reverb gives the music its sense of depth. Gearnews writes that without \"long, shimmering reverb\" it \"is basically just Techno\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Melodic techno",
+            "u": "https://en.wikipedia.org/wiki/Melodic_techno",
+            "q": "atmospheric pads, and the frequent use of reverberation, delay, and filter automation to create a sense of spatial depth."
+          },
+          {
+            "t": "Gearnews: Melodic Techno with Hardware",
+            "u": "https://www.gearnews.com/melodic-techno-with-hardware-perfect-match/",
+            "q": "Melodic Techno without long, shimmering reverb is basically just Techno."
           }
         ]
       }
@@ -5445,6 +5499,22 @@
             "q": "made popular through its use in ambient music by composer Brian Eno, as on his album Discreet Music (1975)"
           }
         ]
+      },
+      {
+        "id": "hauntology",
+        "note": "Its artists typically use old recording devices such as cassettes, and the music often brings tape hiss to the fore.",
+        "sources": [
+          {
+            "t": "Wikipedia: Hauntology (music)",
+            "u": "https://en.wikipedia.org/wiki/Hauntology_(music)",
+            "q": "Artists typically use vintage recording devices such as cassettes and synthesisers from the 1960s and 1980s."
+          },
+          {
+            "t": "Wikipedia: Hauntology (music)",
+            "u": "https://en.wikipedia.org/wiki/Hauntology_(music)",
+            "q": "Production often foregrounds the grain of the recording, including vinyl noise and tape hiss derived from the degraded musical or spoken word samples commonly used."
+          }
+        ]
       }
     ]
   },
@@ -5487,6 +5557,22 @@
             "t": "Wikipedia: Sebadoh",
             "u": "https://en.wikipedia.org/wiki/Sebadoh",
             "q": "helped pioneer a lo-fi style of indie rock characterized by low-fidelity recording techniques that employed four-track cassette tape machines"
+          }
+        ]
+      },
+      {
+        "id": "hypnagogic",
+        "note": "Its artists often use or imitate outdated cassette recording. Ariel Pink calls the Portastudio \"very much an instrument, if not the main instrument in my case\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Hypnagogic pop",
+            "u": "https://en.wikipedia.org/wiki/Hypnagogic_pop",
+            "q": "Hypnagogic pop artists often use or emulate outdated cassette recording technology."
+          },
+          {
+            "t": "Dazed: Ariel Pink",
+            "u": "https://www.dazeddigital.com/music/article/406/1/noise-pop-recording-artist-ariel-pink",
+            "q": "I record on my Portastudio, which is very much an instrument, if not the main instrument in my case."
           }
         ]
       }
@@ -8568,6 +8654,38 @@
             "q": "I'd just got this sampler and thought it might be a good idea if I could start using it with the guitars. It really wasn't calculated at all - it seemed very natural to me."
           }
         ]
+      },
+      {
+        "id": "indietronica",
+        "note": "One of the electronic elements that bands with roots in independent rock took up, with synthesizers, drum machines and computer programs. Solex made the album Solex vs. the Hitmeister with an old one.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electronic music, Indie electronic",
+            "u": "https://en.wikipedia.org/wiki/Indietronica",
+            "q": "embraced electronic elements (such as synthesizers, samplers, drum machines, and computer programs)"
+          },
+          {
+            "t": "Tape Op 32: Solex",
+            "u": "https://tapeop.com/interviews/32/solex",
+            "q": "So the first Solex record, Solex vs. the Hitmeister, is made with that old sampler"
+          }
+        ]
+      },
+      {
+        "id": "hauntology",
+        "note": "The music samples older sound sources \"to evoke deep cultural memory\", often worn musical or spoken recordings.",
+        "sources": [
+          {
+            "t": "Wikipedia: Hauntology (music)",
+            "u": "https://en.wikipedia.org/wiki/Hauntology_(music)",
+            "q": "The trend involves the sampling of older sound sources to evoke deep cultural memory."
+          },
+          {
+            "t": "Wikipedia: Hauntology (music)",
+            "u": "https://en.wikipedia.org/wiki/Hauntology_(music)",
+            "q": "Production often foregrounds the grain of the recording, including vinyl noise and tape hiss derived from the degraded musical or spoken word samples commonly used."
+          }
+        ]
       }
     ]
   },
@@ -9892,6 +10010,32 @@
             "q": "In the 1940s many big bands featured \"honking\" tenor saxophonists who played in a bluesy, at times histrionic style"
           }
         ]
+      },
+      {
+        "id": "sophistipop",
+        "note": "The saxophone comes first among the genre's typical instruments, and players used alto and baritone as well as tenor. Stuart Matthewman played it for Sade.",
+        "sources": [
+          {
+            "t": "Wikipedia: Sophisti-pop",
+            "u": "https://en.wikipedia.org/wiki/Sophisti-pop",
+            "q": "Typical instruments Saxophone synthesizer drums guitar bass guitar"
+          },
+          {
+            "t": "Wikipedia: Diamond Life",
+            "u": "https://en.wikipedia.org/wiki/Diamond_Life",
+            "q": "Stuart Matthewman – saxophone, guitar"
+          },
+          {
+            "t": "Wikipedia: Animal Magic (The Blow Monkeys album)",
+            "u": "https://en.wikipedia.org/wiki/Animal_Magic_(The_Blow_Monkeys_album)",
+            "q": "Neville Henry - tenor saxophone tracks 1–8, 11; alto saxophone tracks 2, 5, 8"
+          },
+          {
+            "t": "Wikipedia: Picture Book (Simply Red album)",
+            "u": "https://en.wikipedia.org/wiki/Picture_Book_(Simply_Red_album)",
+            "q": "Ronnie Ross – baritone saxophone (2, 4, 5)"
+          }
+        ]
       }
     ]
   },
@@ -10083,6 +10227,66 @@
           }
         ],
         "elsewhere": 6
+      },
+      {
+        "id": "sophistipop",
+        "by": [
+          {
+            "a": "The Style Council",
+            "t": "Wikipedia: Our Favourite Shop",
+            "u": "https://en.wikipedia.org/wiki/Our_Favourite_Shop",
+            "q": "Stewart Prosser – trumpet, flugelhorn (1, 8, 14)"
+          },
+          {
+            "a": "Everything but the Girl",
+            "t": "Wikipedia: The Language of Life",
+            "u": "https://en.wikipedia.org/wiki/The_Language_of_Life",
+            "q": "Jerry Hey – flugelhorn (tracks 3, 10), horn arrangements"
+          },
+          {
+            "a": "Simply Red",
+            "t": "Wikipedia: Men and Women (album)",
+            "u": "https://en.wikipedia.org/wiki/Men_and_Women_(album)",
+            "q": "Tim Kellett – keyboards, trumpet, flugelhorn, percussion, live backing vocals"
+          },
+          {
+            "a": "Swing Out Sister",
+            "t": "Wikipedia: Kaleidoscope World (Swing Out Sister album)",
+            "u": "https://en.wikipedia.org/wiki/Kaleidoscope_World_(Swing_Out_Sister_album)",
+            "q": "Guy Barker – trumpet (1, 6), flugelhorn (4)"
+          },
+          {
+            "a": "China Crisis",
+            "t": "Wikipedia: Working with Fire and Steel – Possible Pop Songs Volume Two",
+            "u": "https://en.wikipedia.org/wiki/Working_with_Fire_and_Steel_%E2%80%93_Possible_Pop_Songs_Volume_Two",
+            "q": "Luke Tunney — flugelhorn (track 7)"
+          },
+          {
+            "a": "Joe Jackson",
+            "t": "Wikipedia: Body and Soul (Joe Jackson album)",
+            "u": "https://en.wikipedia.org/wiki/Body_and_Soul_(Joe_Jackson_album)",
+            "q": "Michael Morreale – trumpet, flugelhorn"
+          },
+          {
+            "a": "Matt Bianco",
+            "t": "Wikipedia: Whose Side Are You On?",
+            "u": "https://en.wikipedia.org/wiki/Whose_Side_Are_You_On%3F",
+            "q": "Guy Barker – flugelhorn on \"More Than I Can Bear\""
+          },
+          {
+            "a": "Working Week",
+            "t": "Wikipedia: Working Nights (album)",
+            "u": "https://en.wikipedia.org/wiki/Working_Nights_(album)",
+            "q": "Guy Barker – trumpet and flugelhorn (disc 1, tracks 1, 3, 4)"
+          },
+          {
+            "a": "ABC",
+            "t": "Wikipedia: The Lexicon of Love",
+            "u": "https://en.wikipedia.org/wiki/The_Lexicon_of_Love",
+            "q": "John Thirkell – trumpet (2, 6), flugelhorn (2, 6)"
+          }
+        ],
+        "elsewhere": 5
       }
     ]
   },
@@ -11075,6 +11279,417 @@
             "t": "Wikipedia: Chopped and screwed",
             "u": "https://en.wikipedia.org/wiki/Chopped_and_screwed",
             "q": "The screwed technique involves slowing the tempo of a song down to 60 and 70 quarter-note beats per minute and applying techniques such as skipping beats, record scratching, stop-time"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diva",
+    "name": "u-he Diva",
+    "aka": "soft synth · plug-in · VST",
+    "kind": "Software",
+    "when": "2011",
+    "def": "A software synthesizer whose oscillators, filters and envelopes closely model parts of great analog synths.",
+    "sources": [
+      {
+        "t": "MusicRadar: u-he Diva plug-in synth released",
+        "u": "https://www.musicradar.com/news/tech/u-he-diva-plug-in-synth-released-513032",
+        "q": "oscillators, filters and envelopes closely model components found in some of the great monophonic and polyphonic synthesizers of yesteryear"
+      }
+    ],
+    "genres": [
+      {
+        "id": "melodictechno",
+        "note": "In an account of making the track \"Rising\", producer Hannes Bieger calls it \"one of the pivotal VSTs for producing Melodic Techno\".",
+        "sources": [
+          {
+            "t": "Magnetic Magazine: How It Was Made, Hannes Bieger, Rising",
+            "u": "https://magneticmag.com/2024/05/how-it-was-made-hannes-bieger-rising/",
+            "q": "No doubt Diva is one of the pivotal VSTs for producing Melodic Techno."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sub37",
+    "name": "Moog Sub 37 and Subsequent 37",
+    "aka": "Sub37",
+    "kind": "Synthesizer",
+    "when": "2014",
+    "def": "An analog synthesizer that plays one note at a time, or two in its duophonic mode. The Subsequent 37 replaced it in 2017.",
+    "sources": [
+      {
+        "t": "Wikipedia: Moog Sub 37",
+        "u": "https://en.wikipedia.org/wiki/Moog_Sub_37",
+        "q": "The Moog Sub 37 is a limited edition monophonic analog synthesizer manufactured by Moog Music from 2014."
+      },
+      {
+        "t": "Wikipedia: Moog Sub 37",
+        "u": "https://en.wikipedia.org/wiki/Moog_Sub_37",
+        "q": "In May 2017, Moog announced its successor, the Moog Subsequent 37 CV"
+      },
+      {
+        "t": "Wikipedia: Moog Sub 37",
+        "u": "https://en.wikipedia.org/wiki/Moog_Sub_37",
+        "q": "A few months later, Moog brought out the Moog Subsequent 37"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "melodictechno",
+        "by": [
+          {
+            "a": "Stephan Bodzin",
+            "t": "Attack Magazine: Stephan Bodzin, Boavista track by track",
+            "u": "https://www.attackmagazine.com/features/track-by-track/stephan-bodzin-boavista-track-by-track/",
+            "q": "There is a cool viral video where I heard the bassline, from my classic Moog Sub 37, for the first time myself right after programming it."
+          },
+          {
+            "a": "Rodriguez Jr.",
+            "t": "MusicTech: Show Off Your Studio, Rodriguez Jr.",
+            "u": "https://musictech.com/features/studios/show-off-your-studio-rodriguez-jr-s-parisian-paradise/",
+            "q": "the Moog Voyager and Sub37, and the OB-6 quite a lot during the making of the BLISSS album."
+          },
+          {
+            "a": "Patrice Bäumel",
+            "t": "MusicRadar: Patrice Bäumel",
+            "u": "https://www.musicradar.com/news/patrice-baumel-ive-never-seen-anyone-who-applies-themselves-100-in-that-scene-who-didnt-make-it-somewhere",
+            "q": "My go-to synths are the Moog Sub 37, my favourite is the Dave Smith Poly Evolver, and I also have a Prophet-6"
+          },
+          {
+            "a": "Joris Delacroix",
+            "t": "MusicRadar: Me in my studio, Joris Delacroix",
+            "u": "https://www.musicradar.com/news/career-in-gear-joris-delacroix",
+            "q": "The Moog Subsequent (or Sub37) is certainly my favorite one. I have had it since its release in 2014"
+          },
+          {
+            "a": "Local Dialect",
+            "t": "Attack Magazine: My Studio, Local Dialect",
+            "u": "https://www.attackmagazine.com/features/my-studio/local-dialect/",
+            "q": "We got the Moog Subsequent 37 on a fun day a couple years ago."
+          },
+          {
+            "a": "Giorgia Angiuli",
+            "t": "MusicRadar: Giorgia Angiuli",
+            "u": "https://musicradar.com/news/giorgia-angiuli-lately-i-realised-how-important-the-acoustics-are-to-get-good-results-in-music-production",
+            "q": "90% of my basslines are made with the fantastic Sub 37 from Moog."
+          }
+        ],
+        "elsewhere": 21
+      }
+    ]
+  },
+  {
+    "id": "prophet6",
+    "name": "Sequential Prophet-6",
+    "aka": "Prophet 6 · Dave Smith Instruments · DSI",
+    "kind": "Synthesizer",
+    "when": "2015",
+    "def": "An analog synthesizer with six voices, the first released under the Sequential name after Dave Smith got it back from Yamaha.",
+    "sources": [
+      {
+        "t": "Wikipedia: Dave Smith (engineer)",
+        "u": "https://en.wikipedia.org/wiki/Dave_Smith_(engineer)",
+        "q": "In 2015, Smith regained the rights to the Sequential name from Yamaha, and released the Prophet-6 under that name"
+      },
+      {
+        "t": "Sound on Sound: Sequential Prophet 6",
+        "u": "https://www.soundonsound.com/reviews/dave-smith-instruments-sequential-prophet-6",
+        "q": "The Prophet 6 is, as its name implies, a six-voice polysynth"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "melodictechno",
+        "by": [
+          {
+            "a": "Monolink",
+            "t": "MusicTech: Monolink",
+            "u": "https://musictech.com/features/interviews/monolink-folk-synths-monitoring/",
+            "q": "However, his favourite synth is the Prophet 6, primarily because of the breadth of sounds he can coax from it."
+          },
+          {
+            "a": "Lastlings",
+            "t": "MusicTech: Show Off Your Studio, Lastlings",
+            "u": "https://musictech.com/features/show-off-your-studio-lastlings/",
+            "q": "The Prophet-6 is probably my favourite piece of gear."
+          },
+          {
+            "a": "Local Dialect",
+            "t": "Attack Magazine: My Studio, Local Dialect",
+            "u": "https://www.attackmagazine.com/features/my-studio/local-dialect/",
+            "q": "The Prophet-6 was the first synth we ever got."
+          },
+          {
+            "a": "Joris Voorn",
+            "t": "MusicRadar: Joris Voorn",
+            "u": "https://www.musicradar.com/news/joris-voorn-i-could-probably-throw-away-90-of-my-gear-and-still-make-the-music-i-do-today",
+            "q": "At the moment I’m using the OB-6 a lot, the Prophet-6 on quite a few tracks"
+          },
+          {
+            "a": "Patrice Bäumel",
+            "t": "MusicRadar: Patrice Bäumel",
+            "u": "https://www.musicradar.com/news/patrice-baumel-ive-never-seen-anyone-who-applies-themselves-100-in-that-scene-who-didnt-make-it-somewhere",
+            "q": "I also have a Prophet-6, a Virus TI and the Teenage Engineering OP-1."
+          }
+        ],
+        "elsewhere": 20
+      }
+    ]
+  },
+  {
+    "id": "ob6",
+    "name": "Oberheim and Dave Smith OB-6",
+    "aka": "OB6 · Sequential · DSI",
+    "kind": "Synthesizer",
+    "when": "2016",
+    "def": "An analog synthesizer with six voices, by Tom Oberheim and Dave Smith together. It has the body and effects of the Prophet-6, with voice circuits based on Oberheim's SEM.",
+    "sources": [
+      {
+        "t": "Wikipedia: Oberheim Electronics",
+        "u": "https://en.wikipedia.org/wiki/Oberheim_Electronics",
+        "q": "At the January 2016 NAMM Show, Tom Oberheim and Dave Smith Instruments announced the OB-6"
+      },
+      {
+        "t": "Sound on Sound: Dave Smith Instruments OB6",
+        "u": "https://www.soundonsound.com/reviews/dave-smith-instruments-ob6",
+        "q": "the motherboard in both instruments is the same, but the six voice cards in each"
+      },
+      {
+        "t": "MusicRadar: Dave Smith Instruments OB-6 review",
+        "u": "https://www.musicradar.com/reviews/tech/dave-smith-instruments-ob-6-639615",
+        "q": "essentially uses the same chassis, effects engine and basic design as the Prophet-6, but Oberheim has popped in SEM-based voice cards"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "melodictechno",
+        "by": [
+          {
+            "a": "Stephan Bodzin",
+            "t": "Attack Magazine: Stephan Bodzin, Boavista track by track",
+            "u": "https://www.attackmagazine.com/features/track-by-track/stephan-bodzin-boavista-track-by-track/",
+            "q": "Tonal snare: Dave Smith Sequential OB-6"
+          },
+          {
+            "a": "Joris Voorn",
+            "t": "MusicRadar: Joris Voorn",
+            "u": "https://www.musicradar.com/news/joris-voorn-i-could-probably-throw-away-90-of-my-gear-and-still-make-the-music-i-do-today",
+            "q": "At the moment I’m using the OB-6 a lot, the Prophet-6 on quite a few tracks"
+          },
+          {
+            "a": "Rodriguez Jr.",
+            "t": "MusicTech: Show Off Your Studio, Rodriguez Jr.",
+            "u": "https://musictech.com/features/studios/show-off-your-studio-rodriguez-jr-s-parisian-paradise/",
+            "q": "the Moog Voyager and Sub37, and the OB-6 quite a lot during the making of the BLISSS album."
+          },
+          {
+            "a": "Local Dialect",
+            "t": "Attack Magazine: My Studio, Local Dialect",
+            "u": "https://www.attackmagazine.com/features/my-studio/local-dialect/",
+            "q": "The DSI OB-6 is our pad machine."
+          },
+          {
+            "a": "Giorgia Angiuli",
+            "t": "Attack Magazine: My Studio, Giorgia Angiuli",
+            "u": "https://www.attackmagazine.com/features/my-studio/giorgia-angiuli/",
+            "q": "at the moment my favourite synths are Moog Sub37, Roland Juno-106 and SH-2, Korg MS2000 and Dave Smith OB-6."
+          }
+        ],
+        "elsewhere": 13
+      }
+    ]
+  },
+  {
+    "id": "soundtoys",
+    "name": "Soundtoys plug-ins",
+    "aka": "EchoBoy · Decapitator · Crystallizer · plug-in",
+    "kind": "Software",
+    "when": "by 2006",
+    "def": "Effects in software that imitate analog classics and add tricks of their own. EchoBoy is a delay and Decapitator a distortion.",
+    "sources": [
+      {
+        "t": "Sound on Sound: Sound Toys Native Effects",
+        "u": "https://www.soundonsound.com/reviews/sound-toys-native-effects",
+        "q": "plug–ins that combine detailed emulations of analogue classics with a wealth of new tricks"
+      },
+      {
+        "t": "Sound on Sound: Sound Toys Native Effects",
+        "u": "https://www.soundonsound.com/reviews/sound-toys-native-effects",
+        "q": "the equally marvellous Echo Boy delay. This too has already been reviewed by Sound On Sound, in April 2006"
+      },
+      {
+        "t": "Sound on Sound: Soundtoys 5",
+        "u": "https://www.soundonsound.com/reviews/soundtoys-5",
+        "q": "Effects like the Crystallizer granular delay, Decapitator distortion and Filter Freak filter bank"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "melodictechno",
+        "by": [
+          {
+            "a": "Mathame",
+            "t": "Magnetic Magazine: Mathame and the PolyBrute",
+            "u": "https://magneticmag.com/2022/10/sound-design-with-the-arturia-polybrute/",
+            "q": "The Soundtoys suite is ubiquitous throughout our productions."
+          },
+          {
+            "a": "Innellea",
+            "t": "Torture the Artist: In the studio with Innellea",
+            "u": "https://torturetheartist.net/2019/04/18/in-the-studio-with-innellea/",
+            "q": "We use the Echoboy of Soundtoys for the delays and the Ableton reverb for almost all our reverbs."
+          },
+          {
+            "a": "Agents of Time",
+            "t": "Magnetic Magazine: Agents of Time and the Virus TI",
+            "u": "https://magneticmag.com/2022/10/sound-design-with-the-virus-ti/",
+            "q": "We also use plug-ins like Echoboy (for an extra delay combined with the one from the Virus) and Crystallizer"
+          },
+          {
+            "a": "Local Dialect",
+            "t": "Magnetic Magazine: How It Was Made, Local Dialect, Frequency",
+            "u": "https://magneticmag.com/2024/07/how-it-was-made-local-dialect-frequency/",
+            "q": "We added some saturation (Soundtoys Decapitator is a favorite, more on that later) as well as some EQ and compression."
+          },
+          {
+            "a": "Lastlings",
+            "t": "MusicTech: Show Off Your Studio, Lastlings",
+            "u": "https://musictech.com/features/show-off-your-studio-lastlings/",
+            "q": "For effects, I used a lot of Soundtoys plug-ins and I love the FabFilter stuff as well."
+          },
+          {
+            "a": "Hannes Bieger",
+            "t": "Magnetic Magazine: How It Was Made, Hannes Bieger, Rising",
+            "u": "https://magneticmag.com/2024/05/how-it-was-made-hannes-bieger-rising/",
+            "q": "I have used Soundtoys Decapitator to give it a little bit of an extra edge."
+          },
+          {
+            "a": "Keinemusik",
+            "t": "MusicRadar: Keinemusik",
+            "u": "https://www.musicradar.com/news/keinemusik-interview",
+            "q": "I change my favourites all the time as I like to try new things, but I use Soundtoys a lot, FabFilter"
+          },
+          {
+            "a": "Joris Delacroix",
+            "t": "MusicRadar: Me in my studio, Joris Delacroix",
+            "u": "https://www.musicradar.com/news/career-in-gear-joris-delacroix",
+            "q": "I use many external plugin suites: Arturia, Native Instruments, Waves, FabFilter, U-He, Soundtoys, ShaperBox, Output… etc."
+          }
+        ],
+        "elsewhere": 44
+      }
+    ]
+  },
+  {
+    "id": "laptop",
+    "name": "Laptop",
+    "aka": "computer · PowerBook · MacBook · bedroom studio",
+    "kind": "Studio gear",
+    "when": "about 2000 on (as a studio)",
+    "def": "A portable computer. With the right software it can be a whole studio, which has let many more people make electronic music at home.",
+    "sources": [
+      {
+        "t": "Wikipedia: Laptop",
+        "u": "https://en.wikipedia.org/wiki/Laptop",
+        "q": "is a portable personal computer (PC). Laptops typically have a clamshell form factor"
+      },
+      {
+        "t": "Wikipedia: Electronic music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_music",
+        "q": "it is now possible to create high-quality music using little more than a single laptop computer"
+      },
+      {
+        "t": "Wikipedia: Electronic music",
+        "u": "https://en.wikipedia.org/wiki/Electronic_music",
+        "q": "leading to a massive increase in the amount of home-produced"
+      }
+    ],
+    "genres": [
+      {
+        "id": "indietronica",
+        "note": "Its recordings are commonly made on laptops. Jimmy Tamborello made the tracks of the Postal Service's Give Up in a bedroom studio, on \"whatever Apple laptop was out at the time\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Electronic music, Indie electronic",
+            "u": "https://en.wikipedia.org/wiki/Indietronica",
+            "q": "Recordings are commonly made on laptops using digital audio workstations."
+          },
+          {
+            "t": "MusicRadar: The Postal Service on Give Up",
+            "u": "https://musicradar.com/artists/bands/i-didnt-really-understand-how-any-of-it-worked-we-were-just-young-and-up-for-anything-the-postal-service-on-creating-indie-electronic-classic-give-up",
+            "q": "My studio was in my bedroom in LA. Dying Songs is what I called it. I had whatever Apple laptop was out at the time and I was using Cubase 5."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "trumpet",
+    "name": "Trumpet",
+    "aka": "cornet · horn · brass",
+    "kind": "Instrument",
+    "when": "in music since about 1400",
+    "def": "A brass instrument. Modern ones generally have three valves, which change the pitch.",
+    "sources": [
+      {
+        "t": "Wikipedia: Trumpet",
+        "u": "https://en.wikipedia.org/wiki/Trumpet",
+        "q": "They began to be used as musical instruments only in the late 14th or early 15th century"
+      },
+      {
+        "t": "Wikipedia: Trumpet",
+        "u": "https://en.wikipedia.org/wiki/Trumpet",
+        "q": "whereas modern instruments generally have three (or sometimes four) valves which are used to change their pitch"
+      }
+    ],
+    "genres": [
+      {
+        "id": "indiepop",
+        "note": "The June Brides mixed guitar pop with viola and trumpet, \"a blueprint for many of the indie pop bands that would follow\".",
+        "sources": [
+          {
+            "t": "Wikipedia: The June Brides",
+            "u": "https://en.wikipedia.org/wiki/The_June_Brides",
+            "q": "their mix of guitar pop with viola and trumpet formed a blueprint for many of the indie pop bands that would follow"
+          }
+        ]
+      },
+      {
+        "id": "noladixie",
+        "note": "It usually carries the tune: it plays the melody, or a variation the listener can still recognize, while the clarinet and trombone improvise around it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Dixieland",
+            "u": "https://en.wikipedia.org/wiki/Dixieland",
+            "q": "The definitive Dixieland sound is created when one instrument (usually the trumpet) plays the melody or a recognizable paraphrase or variation on it, and the other instruments of the \"front line\" improvise around that melody"
+          },
+          {
+            "t": "Wikipedia: Dixieland",
+            "u": "https://en.wikipedia.org/wiki/Dixieland",
+            "q": "\"front line\" of trumpet (or cornet), trombone, and clarinet"
+          }
+        ]
+      },
+      {
+        "id": "bebop",
+        "note": "Part of the classic combo, with saxophone, piano, double bass and drums. Dizzy Gillespie played it in the 1940s groups that made the format popular.",
+        "sources": [
+          {
+            "t": "Wikipedia: Bebop",
+            "u": "https://en.wikipedia.org/wiki/Bebop",
+            "q": "The classic bebop combo consisted of saxophone, trumpet, double bass, drums and piano"
+          },
+          {
+            "t": "Wikipedia: Bebop",
+            "u": "https://en.wikipedia.org/wiki/Bebop",
+            "q": "This was a format used (and popularized) by both Parker (alto sax) and Gillespie (trumpet) in their 1940s groups"
           }
         ]
       }
