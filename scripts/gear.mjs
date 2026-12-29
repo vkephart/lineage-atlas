@@ -151,6 +151,7 @@ const BROAD = new Set('acoustic,active,alternate,analog delay,apple,bass,bass am
 // everyday words that are also a piece's name: only counted with a capital
 const CASED = /^(reason|massive|nexus|diva|voyager|virus|continental|odyssey|mustang|jaguar|boogie|supergroup|rat|kramer|esquire|emulator|tele|marshall|mesa|guild|linn|triton|precision|taurus|decapitator|hummingbird|strat|twin|casino|riviera|sheraton|princeton|movement|scarlett|solina|lexicon|bozak|clav|rhodes)s?$/;
 const MORE = {
+  vinylcrackle: 'vinyl (?:crackle|hiss|dust)', vocalchops: 'vocal[\\s-]*chop(?:ping)?|chopped(?:[\\s-]*up)? vocals?',
   fairlight: 'fairlight', solina: 'solina', slapback: 'slapback', sidechain: 'side[\\s-]*chain(?:ed|ing)?', dr55: 'dr[\\s-]*55|dr\\.? rhythm', phaser: 'phas(?:ing|ed)', autotune: 'auto[\\s-]*tun(?:ed|ing)',
   twinreverb: '(?:an?|the|my|his|her|our|their|old|two|fender|blackface|silverface) twins?',
   minimoog: 'mini[\\s-]*moog|model[\\s-]*d', prophet5: 'prophet[\\s-]*(?:five|v|t8)?', mpc: 'mpc[\\s-]*\\d+\\w*', spaceecho: 're[\\s-]*(?:150|501|555)|roland (?:301|501|555)|555|301 echo unit', marshall: 'jtm[\\s-]*45|plexi|valvestate|silver jubilee',

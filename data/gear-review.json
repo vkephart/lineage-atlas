@@ -28,14 +28,12 @@
     "bigbeat",
     "black",
     "blackgaze",
-    "bloghouse",
     "bluegrass",
     "blues",
     "bomba",
     "boogie",
     "bossanova",
     "breakbeathardcore",
-    "brostep",
     "brphonk",
     "bubblegum",
     "burundi",
@@ -106,7 +104,6 @@
     "funk",
     "funkrock",
     "fusion",
-    "futurebass",
     "futurefunk",
     "futurehouse",
     "futurepop",
@@ -147,8 +144,6 @@
     "latinpsych",
     "libraryfunk",
     "lofi",
-    "lofihiphop",
-    "madchester",
     "mandelao",
     "mathcore",
     "mathpop",
@@ -165,7 +160,6 @@
     "moombahton",
     "ndh",
     "neopsych",
-    "newage",
     "newbeat",
     "newmetalcore",
     "newrave",
@@ -894,6 +888,210 @@
           "why": "An engineer who loves the desk, talking about Teddy Riley's new jack swing. It reads like publicity, and no second page was found."
         }
       ]
+    },
+    "brostep": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Resampling",
+          "why": "Only a two-line summary of a Datsik interview calls it essential, and to his sound, not the genre's. The other pages are about dubstep in general."
+        },
+        {
+          "gear": "Ableton Live",
+          "why": "Skrillex cuts and transposes his vocals in it, but no page says it shaped the genre. Its OTT preset is filed instead."
+        },
+        {
+          "gear": "FL Studio",
+          "why": "Its maker says Excision has built his sound in it from the start. That is one act, on the maker's own page."
+        },
+        {
+          "gear": "iZotope Trash and Ohmicide",
+          "why": "Skrillex's choice of distortion. No other act or history names them."
+        },
+        {
+          "gear": "LennarDigital Sylenth1",
+          "why": "Skrillex and Flux Pavilion mention it, both after Massive and FM8."
+        },
+        {
+          "gear": "Rob Papen Albino",
+          "why": "It made the bass of one Rusko track, Rat Track, in a tutorial. No page ties it to more."
+        }
+      ],
+      "note": "No count: too few of its acts have a page on their gear from the genre's years (Skrillex, Flux Pavilion and Rusko were read)."
+    },
+    "futurebass": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "LennarDigital Sylenth1",
+          "why": "Flume said in 2013 that he worked with Sylenth, one compressor and Ableton Live, but no page read ties it to the sound of a record or of the genre."
+        },
+        {
+          "gear": "Xfer Serum",
+          "why": "Only tutorials, preset shops and advice pages tie it to the genre. It came out in 2014, after the records that set the style."
+        },
+        {
+          "gear": "Roland JP-8000",
+          "why": "The genre's supersaw chords are made in software. The pages are about the sound, not the Roland."
+        },
+        {
+          "gear": "OTT compression",
+          "why": "MusicRadar names Flume once beside Skrillex, but ties the sound to brostep and EDM, not to future bass."
+        },
+        {
+          "gear": "FL Studio",
+          "why": "Hudson Mohawke says it has always been his go-to, and nothing about what it did for the sound."
+        },
+        {
+          "gear": "Yamaha VSS-30",
+          "why": "San Holo used this toy sampler on \"Light\". One act, one song."
+        }
+      ],
+      "note": "Rustie names only compressors and tape distortion plug-ins, no models. The wobble of the chords by LFO is a setting on any synth, so it was not made a piece. No count: too few of its acts describe their gear."
+    },
+    "bloghouse": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Sidechain compression",
+          "why": "It is filed for French Touch and Electro House, but no page found says it of this genre or of one of its records."
+        },
+        {
+          "gear": "Slap bass",
+          "why": "Wikipedia's page on Justice speaks of cut-up or slapped basslines, without a source. Nothing better was found."
+        },
+        {
+          "gear": "Korg MS-20",
+          "why": "Digitalism always tour with it and Simian Mobile Disco used it on \"It's the Beat\", but no page says it shaped the sound."
+        },
+        {
+          "gear": "Moog Voyager",
+          "why": "The main synthesizer on tracks of MSTRKRFT's Fist of God such as \"It Ain't Love\". They did not use it before or after."
+        },
+        {
+          "gear": "Analogue Systems modular",
+          "why": "The loops of Simian Mobile Disco's \"Sleep Deprivation\" came from it: one track."
+        },
+        {
+          "gear": "Roland TR-707",
+          "why": "MSTRKRFT used its snare a lot on The Looks: one drum on one act's record."
+        },
+        {
+          "gear": "Roland Juno-60 and Juno-106",
+          "why": "Justice composed on a Juno-106, then replaced most parts with samples."
+        },
+        {
+          "gear": "Steinberg Cubase",
+          "why": "Justice made † in it and GarageBand, but the pages do not say what it did for the sound."
+        },
+        {
+          "gear": "Roland SH-101",
+          "why": "It plays lots of the bass lines on MSTRKRFT's The Looks, and a member of Digitalism calls it his favorite synthesizer. No page says it shaped the genre."
+        },
+        {
+          "gear": "Sherman Filterbank",
+          "why": "Digitalism say it helps make their signature sound. That is one act, in one interview."
+        }
+      ],
+      "note": "No count: pages on their gear were found for only nine acts, and 12 are needed. Distortion is what pages name most, but as a sound: none names a unit."
+    },
+    "lofihiphop": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Akai MPC",
+          "why": "It is J Dilla's instrument, and Dilla is a forerunner. No page ties it to this genre's own records."
+        },
+        {
+          "gear": "Ableton Live",
+          "why": "DJBooth says it and FL Studio now reign supreme among the beatmakers: that they use it, not what it did to the sound."
+        },
+        {
+          "gear": "FL Studio",
+          "why": "As for Ableton Live."
+        },
+        {
+          "gear": "Bitcrusher",
+          "why": "Only in general tutorials by companies that sell one."
+        },
+        {
+          "gear": "RC-20 Retro Color",
+          "why": "A plug-in that Splice says cannot be left out of any discussion of lo-fi music. That is a shop's guide, and about lo-fi at large."
+        },
+        {
+          "gear": "Classical guitar",
+          "why": "Winston and Saywood (IASPM Journal, 2019) say the guitar in it is usually nylon-stringed or hollow-bodied electric. That is a PDF, which the source check cannot read, and no web page was found that says it."
+        }
+      ],
+      "note": "No count: its producers are often anonymous and few describe their gear. The best study, Winston and Saywood, \"Beats to Relax/Study To\" (IASPM Journal, 2019), also names the Rhodes, sidechaining and iZotope's Vinyl."
+    },
+    "newage": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Minimoog",
+          "why": "Kitaro wrote the Silk Road music mainly on it and two Korgs, but it rests on him alone, and it was the Korgs he later called his favourites."
+        },
+        {
+          "gear": "Digital reverb",
+          "why": "MusicRadar calls cavernous Lexicon reverb characteristic of Enya's voice, but a 1989 interview names another Lexicon and says her producer found it characterless. No page ties it to the genre."
+        },
+        {
+          "gear": "Roland Juno-60 and Juno-106",
+          "why": "Enya played a Juno-60 on many tracks of Watermark, but the page says nothing of what it did for the sound."
+        },
+        {
+          "gear": "Yamaha DX7",
+          "why": "A likely guess that no page found bears out. Kitaro owned one in 1989 and said he really liked analogue machines."
+        },
+        {
+          "gear": "Nature sounds",
+          "why": "The genre's Wikipedia page says they are popular in it, but they are a kind of sound rather than a piece of gear or a playing technique."
+        },
+        {
+          "gear": "Piano",
+          "why": "The genre's Wikipedia page lists it with flute, acoustic guitar and harp among the acoustic instruments. No page found says more than that, and the atlas has no entry for the ordinary piano."
+        },
+        {
+          "gear": "Native American flute",
+          "why": "Its Wikipedia page says R. Carlos Nakai's playing took in new age, not that the flute shaped the genre, and he disagrees with the label."
+        },
+        {
+          "gear": "Rhodes piano",
+          "why": "Steven Halpern's keyboard, but no page found says outright that Spectrum Suite (1975), the key work, was played on one."
+        }
+      ],
+      "note": "Search found no page on the gear of the genre at large, only on single artists and instruments. Alternate tunings at Windham Hill were looked at briefly and not settled. No count was tried."
+    },
+    "madchester": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Fender Twin Reverb",
+          "why": "John Squire's amp on The Stone Roses, liked because it \"sounded fantastic\". The pages do not say what it did for the sound, and it is one band's."
+        },
+        {
+          "gear": "Hollow-body electric guitar",
+          "why": "The pages disagree: Mixdown calls John Squire's Gretsch a hallmark of The Stone Roses, but he told Guitar World the producer hated it, and thinks it made only the feedback that opens the album."
+        },
+        {
+          "gear": "Roland TR-909",
+          "why": "Steve Osborne added its kick to \"Step On\", but it is one record, and he says the album that followed was all played by the band."
+        },
+        {
+          "gear": "Steinberg Cubase",
+          "why": "It sequenced the loop of \"Fools Gold\", but the page gives it no part in the sound beyond that."
+        },
+        {
+          "gear": "Roland Juno-60 and Juno-106",
+          "why": "A Juno-106 plays the lead line of the \"Wrote for Luck\" remix by Oakenfold and Osborne. That is one remix."
+        },
+        {
+          "gear": "Fender Stratocaster",
+          "why": "John Squire made most of The Stone Roses with one. That is one band, and the page that says what it did for the sound is contradicted by him on another guitar."
+        }
+      ],
+      "note": "Primal Scream's \"Loaded\" was searched for too: the pages found tell where its samples came from, not what made them. No count was tried: few acts of the genre have described their gear."
     }
   }
 }

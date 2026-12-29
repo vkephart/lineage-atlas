@@ -762,6 +762,22 @@
             "q": "The Hammond was a key instrument in progressive rock music"
           }
         ]
+      },
+      {
+        "id": "madchester",
+        "note": "Rob Collins's Hammond characterised the sound of the Charlatans. The A.V. Club says the \"organ-drenched trance\" of tracks like \"The Only One I Know\" crystallized the Madchester sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: The Charlatans (English band)",
+            "u": "https://en.wikipedia.org/wiki/The_Charlatans_(English_band)",
+            "q": "characterised by Collins's Hammond organ, underpinned by the driving rhythm section"
+          },
+          {
+            "t": "The A.V. Club: Madchester",
+            "u": "https://www.avclub.com/madchester-1798228880",
+            "q": "organ-drenched trance of tracks like \"The Only One I Know\" crystallized the Madchester sound"
+          }
+        ]
       }
     ]
   },
@@ -866,6 +882,22 @@
             "q": "The Fender Rhodes, for example, appears constantly in yacht rock recordings, adding warm chords that support the melody."
           }
         ]
+      },
+      {
+        "id": "lofihiphop",
+        "note": "One of the jazz instruments used throughout the genre, which has its roots in jazz.",
+        "sources": [
+          {
+            "t": "LANDR: What is lo-fi?",
+            "u": "https://blog.landr.com/lofi/",
+            "q": "you hear so much piano, Rhodes, upright bass, sax, trumpet and guitar used throughout the genre"
+          },
+          {
+            "t": "Norient: Work Soft, Play Soft",
+            "u": "https://norient.com/malte-pelleter/work-soft-play-soft-pleasurable-horror-lofi-beat-playlists",
+            "q": "Wavering Rhodes piano chords are now gradually filling up every corner"
+          }
+        ]
       }
     ]
   },
@@ -952,6 +984,22 @@
             "t": "Wikipedia: Grunge",
             "u": "https://en.wikipedia.org/wiki/Grunge",
             "q": "were great advocates of the wah wah pedal"
+          }
+        ]
+      },
+      {
+        "id": "madchester",
+        "note": "John Squire's wah-wah licks run between the main lines of \"Fools Gold\". Producer John Leckie says the wah-wah guitar alone took four days.",
+        "sources": [
+          {
+            "t": "Sound on Sound: The Stone Roses, Fools Gold",
+            "u": "https://www.soundonsound.com/techniques/classic-tracks-stone-roses-fools-gold",
+            "q": "played all of the little wah-wah guitar licks that he'd worked out to go between the main lines"
+          },
+          {
+            "t": "Mojo: Inside the making of the Stone Roses' debut album",
+            "u": "https://mojo4music.com/articles/stories/inside-the-making-of-the-stone-roses-debut-album",
+            "q": "It took four days alone just doing the wah-wah guitar."
           }
         ]
       }
@@ -2132,6 +2180,22 @@
             "t": "MusicRadar: Massive",
             "u": "https://www.musicradar.com/music-tech/violinists-have-their-stradivarius-guitarists-have-their-strats-and-producers-have-massive-how-native-instruments-massive-became-the-go-to-bass-synth-for-a-generation-of-music-makers",
             "q": "from the deepest underground dubstep to the chart-topping EDM"
+          }
+        ]
+      },
+      {
+        "id": "brostep",
+        "note": "Skrillex named it with FM8 as the plug-ins he was always using for his sound design, and Flux Pavilion said he always went to one of those two when he knew the sound he needed.",
+        "sources": [
+          {
+            "t": "iZotope: Stories from a Pro: Skrillex",
+            "u": "https://izotope.com/community/blog/skrillex",
+            "q": "The most common plug-ins I'm always using are FM8 and Massive, I think, as far as where my sound design comes from"
+          },
+          {
+            "t": "MusicRadar: Flux Pavilion on the tech and technique used on his latest record",
+            "u": "https://www.musicradar.com/news/tech/flux-pavilion-on-the-tech-and-technique-used-on-his-latest-record-634486",
+            "q": "when I know the sound that I need, it's always Massive or FM8 that I go to"
           }
         ]
       }
@@ -5362,6 +5426,43 @@
             "q": "Big room artists routinely use sidechain compression on most - if not every - channel in a production."
           }
         ]
+      },
+      {
+        "id": "futurebass",
+        "note": "Vice hears \"stomach-churning side-chain compression\" and stuttering synths in Flume's typical drop, and names his 2013 remix of \"You & Me\". Rolling Stone says that remix laid out the genre's blueprint.",
+        "sources": [
+          {
+            "t": "Vice: How Flume's Signature Drop Became SoundCloud's Most Annoying Trend",
+            "u": "https://www.vice.com/en/article/flume-drop-op-ed-feature/",
+            "q": "like his 2013 flip of Disclosure's \"You and Me,\" many of his productions started featuring the same dizzy drop"
+          },
+          {
+            "t": "Vice: How Flume's Signature Drop Became SoundCloud's Most Annoying Trend",
+            "u": "https://www.vice.com/en/article/flume-drop-op-ed-feature/",
+            "q": "these piercing flurries of stuttering synths and stomach-churning side-chain compression"
+          },
+          {
+            "t": "Rolling Stone: Future Bass: Get Familiar With EDM's Sound of 2017",
+            "u": "https://www.rollingstone.com/music/music-features/future-bass-get-familiar-with-edms-sound-of-2017-125892/",
+            "q": "That particular remix, also cited by Louis the Child, laid out the genre's blueprint"
+          }
+        ]
+      },
+      {
+        "id": "lofihiphop",
+        "note": "A tutorial calls its more brutal form part of the genre's aesthetic. A writer listening to the \"beats to relax/study to\" stream hears the kick drum change the volume of every other layer.",
+        "sources": [
+          {
+            "t": "EDMProd: How to make lofi hip hop",
+            "u": "https://www.edmprod.com/lofi-hip-hop/",
+            "q": "In lo-fi hip hop, you can get away with a more brutal form of sidechain compression, as it's part of the aesthetic"
+          },
+          {
+            "t": "Norient: Work Soft, Play Soft",
+            "u": "https://norient.com/malte-pelleter/work-soft-play-soft-pleasurable-horror-lofi-beat-playlists",
+            "q": "heavy waves of side-chain compression, with a muffled kick drum weightily modulating the amplitude of all other layers"
+          }
+        ]
       }
     ]
   },
@@ -7129,6 +7230,22 @@
             "q": "Hardcore, jungle and drum and bass would have turned out very differently without the S series"
           }
         ]
+      },
+      {
+        "id": "madchester",
+        "note": "The drum loop of the Stone Roses' \"Fools Gold\" was copied from a record into an S1000, and the band played over it. For Happy Mondays' \"Step On\", Steve Osborne put Gary Whelan's own groove into one and programmed it from there.",
+        "sources": [
+          {
+            "t": "Sound on Sound: The Stone Roses, Fools Gold",
+            "u": "https://www.soundonsound.com/techniques/classic-tracks-stone-roses-fools-gold",
+            "q": "so we copied the drum track and made the loop in an [Akai] S1000, sequenced on Cubase"
+          },
+          {
+            "t": "Sound on Sound: Happy Mondays, Step On",
+            "u": "https://www.soundonsound.com/techniques/classic-tracks-happy-mondays-step?page=2",
+            "q": "\"Then recorded onto multitrack tape, bounced it down to stereo and stuck it in the S1000."
+          }
+        ]
       }
     ]
   },
@@ -7390,6 +7507,22 @@
             "t": "Wikipedia: Farfisa",
             "u": "https://en.wikipedia.org/wiki/Farfisa",
             "q": "were revived in the late 1970s by several punk rock and new wave bands"
+          }
+        ]
+      },
+      {
+        "id": "madchester",
+        "note": "Trouser Press picks out the \"distinctive chortle\" of Clint Boon's vintage Farfisa in the sound of Inspiral Carpets. Radio X calls it his trademark, and says it powers \"Find Out Why\".",
+        "sources": [
+          {
+            "t": "Trouser Press: Inspiral Carpets",
+            "u": "https://trouserpress.com/reviews/inspiral-carpets/",
+            "q": "with the distinctive chortle of Clint Boon's vintage Farfisa beat"
+          },
+          {
+            "t": "Radio X: The best Madchester and baggy tunes",
+            "u": "https://www.radiox.co.uk/features/x-lists/best-madchester-and-baggy-tunes/",
+            "q": "This lively track is powered by Clint's trademark Farfisa organ"
           }
         ]
       }
@@ -10546,6 +10679,27 @@
             "q": "its lo-fi GarageBand production, consisting of a drum machine and synths, ultimately led to the song being deemed bedroom pop."
           }
         ]
+      },
+      {
+        "id": "bloghouse",
+        "note": "Justice made † with it and Cubase SX. They liked that software does not sound like analog gear, and mainly used the sound libraries of the two programs.",
+        "sources": [
+          {
+            "t": "Attack Magazine: Justice Tell the Story of D.A.N.C.E.",
+            "u": "https://www.attackmagazine.com/features/long-read/justice-tell-the-story-of-d-a-n-c-e/2/",
+            "q": "Justice used GarageBand on a Mac G5 computer, Cubase SX, Genelec 8030 monitors and a Wunder Audio PEQ1 mic pre-amp"
+          },
+          {
+            "t": "Life Without Andy: Did Justice Record Cross on GarageBand?",
+            "u": "https://lifewithoutandy.com/news/music/justice-record-debut-album-garageband/",
+            "q": "the fact that it doesn't sound like analog gear — but something else entirely — is why we like to use it"
+          },
+          {
+            "t": "Life Without Andy: Did Justice Record Cross on GarageBand?",
+            "u": "https://lifewithoutandy.com/news/music/justice-record-debut-album-garageband/",
+            "q": "we mainly used the sound libraries, which are quite amazing"
+          }
+        ]
       }
     ]
   },
@@ -11690,6 +11844,403 @@
             "t": "Wikipedia: Bebop",
             "u": "https://en.wikipedia.org/wiki/Bebop",
             "q": "This was a format used (and popularized) by both Parker (alto sax) and Gillespie (trumpet) in their 1940s groups"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fm8",
+    "name": "Native Instruments FM8",
+    "aka": "FM8 · FM7 · FM synthesis · soft synth · plug-in",
+    "kind": "Software",
+    "when": "2006",
+    "def": "A software synthesizer that works by frequency modulation, the method of the Yamaha DX7. It replaced FM7, Native Instruments' emulation of that keyboard.",
+    "sources": [
+      {
+        "t": "Vintage Synth Explorer: Native Instruments FM8",
+        "u": "https://www.vintagesynth.com/native-instruments/fm8",
+        "q": "It's a powerful FM software synthesizer (VSTi, DXi, RTAS) which can be used for a wide range of genres"
+      },
+      {
+        "t": "MusicRadar: Native Instruments FM8 review",
+        "u": "https://www.musicradar.com/reviews/tech/native-instruments-fm8-22776",
+        "q": "FM7 has been superseded by FM8"
+      },
+      {
+        "t": "MusicRadar: Native Instruments FM8 review",
+        "u": "https://www.musicradar.com/reviews/tech/native-instruments-fm8-22776",
+        "q": "When Native Instruments unleashed its clone of Yamaha's blockbuster DX7, pretty much everyone agreed that it was a fine emulation"
+      },
+      {
+        "t": "Vintage Synth Explorer: Native Instruments FM8",
+        "u": "https://www.vintagesynth.com/native-instruments/fm8",
+        "q": "Date Produced - 2006 Websites of Interest"
+      }
+    ],
+    "genres": [
+      {
+        "id": "brostep",
+        "note": "Skrillex made his best growls in it: he started by copying Noisia's synthesis and arrived at what he calls the \"Monsters sound\".",
+        "sources": [
+          {
+            "t": "iZotope: Stories from a Pro: Skrillex",
+            "u": "https://izotope.com/community/blog/skrillex",
+            "q": "it turned into its own sound itself, within [Native Instruments] FM8, which is what I was using for my best growly sounds"
+          },
+          {
+            "t": "iZotope: Stories from a Pro: Skrillex",
+            "u": "https://izotope.com/community/blog/skrillex",
+            "q": "For me, it was the whole Monsters sound. I was just copying Noisia's sound at first, their synthesis."
+          },
+          {
+            "t": "MusicRadar: Interview: Skrillex",
+            "u": "https://www.musicradar.com/news/tech/interview-skrillex-on-ableton-live-plug-ins-production-and-more-510973",
+            "q": "My best monster bass sounds have come from FM8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ott",
+    "name": "OTT compression",
+    "aka": "OTT · Xfer OTT · Multiband Dynamics · multiband compressor",
+    "kind": "Software",
+    "when": "2009 (preset) · 2012 (plug-in)",
+    "def": "An extreme multiband compressor setting that pushes loud sounds down and quiet ones up in the lows, mids and highs alike. It began as a preset in Ableton Live 8, and Xfer Records copied it in a free plug-in.",
+    "sources": [
+      {
+        "t": "MusicRadar: What is OTT compression",
+        "u": "https://www.musicradar.com/music-tech/plugins/its-loud-in-your-face-and-got-more-punch-than-a-kangaroo-at-boxing-practice-what-is-ott-compression-and-how-do-you-use-it",
+        "q": "an innocuous preset for Multiband Dynamics, one of Live 8's new devices, would end up becoming vastly influential"
+      },
+      {
+        "t": "MusicRadar: What is OTT compression",
+        "u": "https://www.musicradar.com/music-tech/plugins/its-loud-in-your-face-and-got-more-punch-than-a-kangaroo-at-boxing-practice-what-is-ott-compression-and-how-do-you-use-it",
+        "q": "It performs uniform, low-threshold (downward) limiting on the lows, mids, and highs, whilst also performing low-threshold moderate upward compression on each of the bands"
+      },
+      {
+        "t": "MusicRadar: What is OTT compression",
+        "u": "https://www.musicradar.com/music-tech/plugins/its-loud-in-your-face-and-got-more-punch-than-a-kangaroo-at-boxing-practice-what-is-ott-compression-and-how-do-you-use-it",
+        "q": "Until the latter part of 2012, that is, when Steve Duda of Xfer Records released a free plugin that mimics the preset"
+      }
+    ],
+    "genres": [
+      {
+        "id": "brostep",
+        "note": "The brostep scene took up its boisterous sound soon after it appeared in 2009. MusicRadar calls it a quick and authentic way to the aggressive bass of Skrillex's 2010 dubstep.",
+        "sources": [
+          {
+            "t": "MusicRadar: What is OTT compression",
+            "u": "https://www.musicradar.com/music-tech/plugins/its-loud-in-your-face-and-got-more-punch-than-a-kangaroo-at-boxing-practice-what-is-ott-compression-and-how-do-you-use-it",
+            "q": "its boisterous sound was being championed by the burgeoning brostep and EDM scenes"
+          },
+          {
+            "t": "MusicRadar: What is OTT compression",
+            "u": "https://www.musicradar.com/music-tech/plugins/its-loud-in-your-face-and-got-more-punch-than-a-kangaroo-at-boxing-practice-what-is-ott-compression-and-how-do-you-use-it",
+            "q": "If you want to get that Skrillex-esque, aggressive 2010 dubstep sound to your bass, OTT is a quick and authentic solution"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vocalchops",
+    "name": "Vocal chops",
+    "aka": "chopped vocals · vocal chopping · pitched vocals",
+    "kind": "Technique",
+    "when": "1980s on",
+    "def": "A recorded vocal is cut into short pieces, which are rearranged, and often re-pitched, into a new melody or rhythm.",
+    "sources": [
+      {
+        "t": "Native Instruments: Vocal chops 101",
+        "u": "https://www.native-instruments.com/blogs/blog/vocal-chops",
+        "q": "the technique of slicing up and rearranging small snippets or \"chops\" of a recorded vocal sample to create a new melody or rhythm"
+      },
+      {
+        "t": "Soundtrap: What are vocal chops",
+        "u": "https://blog.soundtrap.com/what-are-vocal-chops/",
+        "q": "They can be pitched up or down, elongated or spliced beyond comprehension"
+      },
+      {
+        "t": "Soundtrap: What are vocal chops",
+        "u": "https://blog.soundtrap.com/what-are-vocal-chops/",
+        "q": "Yellow Magic Orchestra's 1981 album 'Technodelic' immediately kicks off with stuttered vocal chops"
+      }
+    ],
+    "genres": [
+      {
+        "id": "futurebass",
+        "note": "A vocal cut up and played like an instrument is a hallmark of the genre. Flume, one of its pioneers, is known for it.",
+        "sources": [
+          {
+            "t": "Future Audio Workshop: Genre DNA: Future Bass",
+            "u": "https://futureaudioworkshop.com/genre-dna-future-bass/",
+            "q": "Chopping up a vocal and using it like an instrument is a hallmark of Future Bass"
+          },
+          {
+            "t": "Melodics: How to use vocal samples in your music",
+            "u": "https://melodics.com/blog/how-to-use-vocal-samples-in-your-music",
+            "q": "Flume is a pioneer of the future bass genre and is known for his heavy use of vocal chops"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "microsampling",
+    "name": "Micro-sampling",
+    "aka": "microsampling · micro-samples",
+    "kind": "Technique",
+    "when": "by 2002",
+    "def": "Building a track from extremely short samples, arranged into new melodies and patterns.",
+    "sources": [
+      {
+        "t": "Wikipedia: Microhouse",
+        "u": "https://en.wikipedia.org/wiki/Microhouse",
+        "q": "extremely short ('micro') samples of the human voice, musical instruments, everyday noises and computer created wave patterns are arranged to form complex melodies"
+      },
+      {
+        "t": "Wikipedia: Akufen",
+        "u": "https://en.wikipedia.org/wiki/Akufen",
+        "q": "His 2002 debut studio album My Way introduced his concept of \"microsampling\""
+      }
+    ],
+    "genres": [
+      {
+        "id": "bloghouse",
+        "note": "Xavier de Rosnay of Justice says it was about 90% of what they did on †. For \"D.A.N.C.E.\" they took every note of the bass and strings from other records.",
+        "sources": [
+          {
+            "t": "Attack Magazine: Justice Tell the Story of D.A.N.C.E.",
+            "u": "https://www.attackmagazine.com/features/long-read/justice-tell-the-story-of-d-a-n-c-e/3/",
+            "q": "representing about 90% of what we did on the first album, is 'micro-sampling'"
+          },
+          {
+            "t": "Attack Magazine: Justice Tell the Story of D.A.N.C.E.",
+            "u": "https://www.attackmagazine.com/features/long-read/justice-tell-the-story-of-d-a-n-c-e/3/",
+            "q": "we also sampled every single note of the bass from other records and did the same with the strings"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sp404",
+    "name": "Roland SP-404 and SP-303",
+    "aka": "Boss SP-303 Dr. Sample · SP-404SX · SP-404MKII",
+    "kind": "Sampler",
+    "when": "2001 (SP-303); 2005 (SP-404)",
+    "def": "Samplers played from a grid of pads, with effects built in, among them one that imitates vinyl. The SP-303 was sold under the Boss name.",
+    "sources": [
+      {
+        "t": "Wikipedia: Boss SP-303",
+        "u": "https://en.wikipedia.org/wiki/Boss_SP-303",
+        "q": "The SP-303 was released in the year of 2001 and was revamped and redesigned in 2005, and released as the SP-404, by Roland Corporation"
+      },
+      {
+        "t": "Wikipedia: Roland SP-404",
+        "u": "https://en.wikipedia.org/wiki/Roland_SP-404",
+        "q": "Its design, which features 12 pads, and its effects that were available on previous models, were introduced as selling points"
+      },
+      {
+        "t": "Engadget: Roland SP-404MKII hands-on",
+        "u": "https://www.engadget.com/roland-sp-404-mkii-hands-on-dragging-an-iconic-sampler-into-the-modern-age-070043439.html",
+        "q": "a bit crusher and the vinyl simulator from both the 303 and the 404"
+      }
+    ],
+    "genres": [
+      {
+        "id": "lofihiphop",
+        "note": "The genre came out of the underground beat scene of the 2000s, particularly after these samplers arrived. MusicTech says it is centered on the dusty character of the SP-404's effects and filters.",
+        "sources": [
+          {
+            "t": "Wikipedia: Lofi hip-hop",
+            "u": "https://en.wikipedia.org/wiki/Lofi_hip-hop",
+            "q": "particularly after the advent of Roland SP-303 and Roland SP-404 samplers"
+          },
+          {
+            "t": "MusicTech: Roland SP-404 and a new generation of beatmakers",
+            "u": "https://musictech.com/features/opinion-analysis/roland-sp-404-new-generation-producers-beatmakers/",
+            "q": "Lo-fi hip-hop and lo-fi house are centred around the dusty characteristics of the 404's effects and filters"
+          },
+          {
+            "t": "Wikipedia: Roland SP-404",
+            "u": "https://en.wikipedia.org/wiki/Roland_SP-404",
+            "q": "has played a huge role in influencing the sound of the popular hip-hop sub-genre known as lofi hip-hop"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vinylcrackle",
+    "name": "Added vinyl crackle",
+    "aka": "vinyl simulation · vinyl noise · iZotope Vinyl",
+    "kind": "Technique",
+    "when": "1990s on",
+    "def": "The pops, crackle and hum of a record, from a recording or a plug-in, laid under digital music so that it sounds as if it came from vinyl.",
+    "sources": [
+      {
+        "t": "MusicRadar: How to use vinyl crackle and tape hiss",
+        "u": "https://www.musicradar.com/tuition/tech/how-to-use-vinyl-crackle-and-tape-hiss-to-add-feel-and-vibe-632491",
+        "q": "Many electronic producers layer vinyl or tape noise underneath other track elements in order to emulate the dusty pops, crackles and noise floor of vinyl"
+      },
+      {
+        "t": "Organised Sound: Lo-fi Today",
+        "u": "https://www.cambridge.org/core/journals/organised-sound/article/lofi-today/73B4DDB240C2B2DC0A0E64249AB44325",
+        "q": "note a trend of adding this kind of lo-fi noise to recordings in 1990s alternative rock"
+      }
+    ],
+    "genres": [
+      {
+        "id": "lofihiphop",
+        "note": "Made mainly on computers, the music adds sampled or digitally created dust and rolls off the highs, in pursuit of an \"authentic\", worn-out sound.",
+        "sources": [
+          {
+            "t": "Organised Sound: Lo-fi Today",
+            "u": "https://www.cambridge.org/core/journals/organised-sound/article/lofi-today/73B4DDB240C2B2DC0A0E64249AB44325",
+            "q": "attempts to recreate this 'authentic' sound by rolling off high frequencies and introducing sampled or digitally created 'dust'"
+          },
+          {
+            "t": "DJBooth: The evolution of lo-fi hip-hop",
+            "u": "https://djbooth.net/features/2018-06-13-lo-fi-hip-hop-evolution/",
+            "q": "Beatmakers still seek the desirable vinyl fuzz, but often abstain from touching records"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d50",
+    "name": "Roland D-50",
+    "aka": "D50 · D-550 · linear arithmetic synthesis · LA synthesis",
+    "kind": "Synthesizer",
+    "when": "1987",
+    "def": "A digital synthesizer that starts a note with a short recorded sample and sustains it with ordinary subtractive synthesis. Its factory presets are on many records of the late 1980s.",
+    "sources": [
+      {
+        "t": "Wikipedia: Roland D-50",
+        "u": "https://en.wikipedia.org/wiki/Roland_D-50",
+        "q": "is a synthesizer produced by Roland and released in 1987"
+      },
+      {
+        "t": "Wikipedia: Roland D-50",
+        "u": "https://en.wikipedia.org/wiki/Roland_D-50",
+        "q": "The synthesizer played back an attack sample which was dove-tailed with more conventional subtractive synthesis to create the sustain of the sound."
+      },
+      {
+        "t": "Wikipedia: Roland D-50",
+        "u": "https://en.wikipedia.org/wiki/Roland_D-50",
+        "q": "most of them can be heard on numerous commercial albums of the late 1980s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "newage",
+        "note": "Enya's Watermark (1988) features it heavily, its presets edited and layered into bigger sounds; the plucked strings of \"Orinoco Flow\" are one of them. In 1997 Sound on Sound called another preset, \"Glass Voices\", still the mainstay of much new age and electronic music.",
+        "sources": [
+          {
+            "t": "Sound on Sound: Roland D50",
+            "u": "https://www.soundonsound.com/reviews/roland-d50",
+            "q": "The ethereal 'Glass Voices' is still the mainstay of much new age and electronic music"
+          },
+          {
+            "t": "Sound on Sound, 1989 (mu:zines): Enya's Watermark",
+            "u": "https://www.muzines.co.uk/articles/enya-watermark/4506",
+            "q": "the Roland D50 is featured heavily on the album: the preset voices were mostly edited and then layered on top of one another using conventional multitracking techniques to create 'bigger' sounds and richer textures"
+          },
+          {
+            "t": "Wikipedia: Roland D-50",
+            "u": "https://en.wikipedia.org/wiki/Roland_D-50",
+            "q": "famously featured \"Pizzagogo\" with emphasised attack"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "minikorg700",
+    "name": "Korg miniKORG 700 and 800DV",
+    "aka": "Mini Korg 700 · 700S · Maxi-Korg 800DV",
+    "kind": "Synthesizer",
+    "when": "1973",
+    "def": "Korg's first mass-produced synthesizer, a small one-note-at-a-time analogue keyboard with its controls below the keys. The 800DV of 1974 is in essence two of the later 700S in one case.",
+    "sources": [
+      {
+        "t": "Wikipedia: Korg miniKORG 700",
+        "u": "https://en.wikipedia.org/wiki/Korg_miniKORG_700",
+        "q": "is a monophonic analog synthesizer released by Korg in 1973, marking their entry into mass-produced synthesizers"
+      },
+      {
+        "t": "Wikipedia: Korg miniKORG 700",
+        "u": "https://en.wikipedia.org/wiki/Korg_miniKORG_700",
+        "q": "its controls are located below the keyboard facing towards the performer"
+      },
+      {
+        "t": "Sound on Sound: The Korg MiniKorg family",
+        "u": "https://www.soundonsound.com/reviews/korg-minikorg-family-retrozone",
+        "q": "You then had, in essence, two Korg 700S synthesizers"
+      }
+    ],
+    "genres": [
+      {
+        "id": "newage",
+        "note": "Kitaro composed the Silk Road music mainly on these two and a Minimoog. In 1989 he called the two Korgs his favourite keyboards, for their \"warm, analogue sound\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Kitarō",
+            "u": "https://en.wikipedia.org/wiki/Kitar%C5%8D",
+            "q": "The music was composed mainly using a Minimoog, miniKORG 700, and Maxikorg DV800."
+          },
+          {
+            "t": "Sound on Sound, May 1989 (mu:zines): Kitaro",
+            "u": "https://www.muzines.co.uk/articles/kitaro/4554",
+            "q": "My favourite keyboards are the Korg 800DV and the Mini Korg 700"
+          },
+          {
+            "t": "Sound on Sound, May 1989 (mu:zines): Kitaro",
+            "u": "https://www.muzines.co.uk/articles/kitaro/4554",
+            "q": "because they have a warm, analogue sound"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "singingbowl",
+    "name": "Singing bowl",
+    "aka": "Tibetan singing bowl · standing bell · Himalayan bowl",
+    "kind": "Instrument",
+    "when": "1970s in the West",
+    "def": "A bowl-shaped bell that rests with its rim upward. Rubbing a covered mallet around the rim draws out a sustained note; it can also be struck.",
+    "sources": [
+      {
+        "t": "Wikipedia: Standing bell",
+        "u": "https://en.wikipedia.org/wiki/Standing_bell",
+        "q": "may also be played by rotating a suede covered mallet around the outside rim to produce a sustained musical note"
+      },
+      {
+        "t": "Wikipedia: Standing bell",
+        "u": "https://en.wikipedia.org/wiki/Standing_bell",
+        "q": "Bowls that were capable of singing began to be imported to the West from around the early 1970s."
+      }
+    ],
+    "genres": [
+      {
+        "id": "newage",
+        "note": "It has become a popular instrument in the genre since bowls that could sing reached the West in the early 1970s. Henry Wolff and Nancy Hennings are credited with introducing it to music, on Tibetan Bells (1972).",
+        "sources": [
+          {
+            "t": "Wikipedia: Standing bell",
+            "u": "https://en.wikipedia.org/wiki/Standing_bell",
+            "q": "Since then they have become a popular instrument in the US-originating new-age genre"
+          },
+          {
+            "t": "Wikipedia: Standing bell",
+            "u": "https://en.wikipedia.org/wiki/Standing_bell",
+            "q": "have been credited with the singing bowl's introduction for musical purposes in their 1972 new-age album Tibetan Bells"
           }
         ]
       }
