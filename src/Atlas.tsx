@@ -1094,13 +1094,13 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (this.fitNodes(win, { minK, cur })) return;
     this.fitNodes(all.slice(Math.max(0, i - 1), Math.min(all.length, i + 2)), { cur });
   }
-  centerOnNode(node: { x: number; y: number }, k: number, panelOpen: boolean) {
+  centerOnNode(node: { x: number; y: number }, k: number, panelOpen: boolean, glide = true) {
     const vp = this.viewportRef.current; if (!vp) return;
     const r = vp.getBoundingClientRect();
     const tx = (panelOpen && !this.state.isMobile) ? (r.width - 408) / 2 : r.width / 2;
     const ty = this.state.isMobile ? Math.max(110, (r.height - 230) * 0.45) : r.height * 0.46;
     this.view = { x: tx - node.x * k, y: ty - node.y * k, k };
-    this.applyTransform(true);
+    this.applyTransform(glide);
   }
   zoom(f: number) {
     const vp = this.viewportRef.current; if (!vp) return;
@@ -1158,7 +1158,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   }
 
   // ── actions ──────────────────────────────────────────────────────────────
-  selectNode(id: string, viaLink: boolean) {
+  selectNode(id: string, viaLink: boolean, glide = true) {
     clearInterval(this._t);
     this.setState((p) => {
       let bc = p.breadcrumb.slice();
@@ -1167,7 +1167,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     });
     const node = this.byId[id];
     const k = this.state.isMobile ? Math.max(this.view.k, 0.6) : Math.max(this.view.k, 0.85);
-    requestAnimationFrame(() => { this.centerOnNode(node, k, true); });
+    requestAnimationFrame(() => { this.centerOnNode(node, k, true, glide); });
   }
   selectEdge(i: string) {
     clearInterval(this._t);
@@ -1182,11 +1182,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const gear = m[1] === 'gear', out = atlasData.retired[gear ? 'gear' : 'genres'], id = out[m[2]] ?? m[2];
     return (gear ? this.gearById[id] : this.byId[id]) ? { gear, id } : null;
   }
+  /** On load the map is put in place at once, not flown there: WebKit, still busy with the first drawing, can leave that
+   *  flight unstarted and show the whole map. Whatever was tapped before this ran is left alone. */
+  private openAddress = () => { const s = this.state; if (panelOpen(s) || s.mode === 'journey' || s.playing) this.writeAddress(); else this.followAddress(false); };
   /** Open what the address names, if it is not open already. */
-  private followAddress = () => {
+  private followAddress = (glide = true) => {
     const a = this.readAddress(); if (!a) { this.writeAddress(); return; }
     if (a.gear ? this.state.gearId === a.id : this.state.selectedNodeId === a.id) { this.writeAddress(); return; }
-    if (a.gear) this.selectGear(a.id); else this.selectNode(a.id, false);
+    if (a.gear) this.selectGear(a.id, glide); else this.selectNode(a.id, false, glide);
   };
   /** The address follows what is open. It replaces the entry in the history: Back leaves the atlas, as it always did. */
   private writeAddress() {
@@ -1199,7 +1202,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   /** Every genre on a piece of gear's page: those it shaped, then those whose artists often use it. */
   gearGenres(x: Gear) { return [...x.genres, ...(x.used || [])].map((l) => l.id); }
   /** Open a piece of gear: its page in the panel, its genres lit on the map and brought into view. */
-  selectGear(id: string) {
+  selectGear(id: string, glide = true) {
     const x = this.gearById[id]; if (!x) return;
     clearInterval(this._t);
     const list = this.gearGenres(x).map((id) => this.byId[id]);
@@ -1212,7 +1215,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         // A few pieces reach from the first row to the last, more than the smallest zoom holds beside the panel or
         // above the sheet: those may go as far out as the whole-map fit may (fitCalc), which then sets it again.
         const f = this.frameOf(list, { maxK: 0.85, cur: list[0].id, floor: this.state.isMobile ? 0.085 : 0.105, names: this.gearNames(x) }); if (!f) return;
-        this.kMin = Math.min(this.kMin, f.k); this.view = { x: f.x, y: f.y, k: f.k }; this.applyTransform(true);
+        this.kMin = Math.min(this.kMin, f.k); this.view = { x: f.x, y: f.y, k: f.k }; this.applyTransform(glide);
       }); });
     });
   }
@@ -1449,10 +1452,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     setTimeout(() => { this.doFit(); }, 120);
     setTimeout(() => { this.doFit(); }, 360);
     // after the last of those, which would undo the framing of what the address opens
-    if (this.readAddress()) this._addrT = window.setTimeout(this.followAddress, 380); else this.writeAddress();
-    window.addEventListener('hashchange', this.followAddress);
+    if (this.readAddress()) this._addrT = window.setTimeout(this.openAddress, 380); else this.writeAddress();
+    window.addEventListener('hashchange', this._onHash);
   }
   private _addrT = 0;
+  private _onHash = () => { this.followAddress(); };
 
   /** The collapsed phone sheet is as tall as its content (a genre's title card varies by style and by web-font load),
    *  and so is a journey's card, so the height is measured and published as --peek-h for the controls above it. */
@@ -1487,7 +1491,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   componentWillUnmount() {
     clearInterval(this._t); clearTimeout(this._hoverT); this._stopGlide(); clearInterval(this._focusTick);
-    clearTimeout(this._addrT); window.removeEventListener('hashchange', this.followAddress);
+    clearTimeout(this._addrT); window.removeEventListener('hashchange', this._onHash);
     if (this._insetProbe) { this._insetProbe.remove(); this._insetProbe = null; }
     if (this._peekRO) { this._peekRO.disconnect(); this._peekRO = null; } this._peekEl = null;
     if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }

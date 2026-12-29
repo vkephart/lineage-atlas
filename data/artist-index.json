@@ -5587,6 +5587,7 @@
     "newpostpunk"
   ],
   "Yard Act": [
+    "sprechgesang",
     "newpostpunk"
   ],
   "Wet Leg": [
@@ -5599,7 +5600,8 @@
     "newpostpunk"
   ],
   "Nirvana": [
-    "grunge"
+    "grunge",
+    "alternative"
   ],
   "Soundgarden": [
     "grunge"
@@ -5608,6 +5610,7 @@
     "grunge"
   ],
   "Melvins": [
+    "sludge",
     "grunge"
   ],
   "Hole": [
@@ -5660,6 +5663,7 @@
   ],
   "Talking Heads": [
     "newwave",
+    "artrock",
     "postpunk"
   ],
   "Devo": [
@@ -5679,6 +5683,7 @@
   ],
   "Cocteau Twins": [
     "dreampop",
+    "ethereal",
     "gothrock"
   ],
   "A.R. Kane": [
@@ -5704,9 +5709,10 @@
     "dreampop"
   ],
   "Blonde Redhead": [
+    "noiserock",
+    "indie",
     "dreampop",
-    "shoegaze",
-    "indie"
+    "shoegaze"
   ],
   "Heaven 17": [
     "synthpop"
@@ -5835,15 +5841,15 @@
     "gothrock"
   ],
   "Clan of Xymox": [
-    "gothrock",
-    "darkwave"
+    "darkwave",
+    "gothrock"
   ],
   "Rosetta Stone": [
     "gothrock"
   ],
   "R.E.M.": [
-    "janglepop",
-    "alternative"
+    "alternative",
+    "janglepop"
   ],
   "The Go-Betweens": [
     "janglepop"
@@ -5898,6 +5904,7 @@
     "britpop"
   ],
   "The Charlatans": [
+    "madchester",
     "britpop"
   ],
   "Longpigs": [
@@ -5952,6 +5959,7 @@
     "idm"
   ],
   "This Will Destroy You": [
+    "ambientpostrock",
     "postrock"
   ],
   "Red Sparowes": [
@@ -6008,6 +6016,7 @@
   ],
   "Cluster": [
     "krautrock",
+    "kosmische",
     "ambient"
   ],
   "Harmonia": [
@@ -6059,6 +6068,7 @@
     "techno"
   ],
   "The Black Dog": [
+    "ambienttechno",
     "idm"
   ],
   "Plaid": [
@@ -6159,6 +6169,7 @@
     "garage"
   ],
   "Love": [
+    "psych",
     "folkrock"
   ],
   "The Lovin' Spoonful": [
@@ -6233,7 +6244,7 @@
   "Le Tigre": [
     "electroclash"
   ],
-  "Add N to": [
+  "Add N to (X)": [
     "electroclash"
   ],
   "Scissor Sisters": [
@@ -6380,12 +6391,15 @@
     "yachtrock"
   ],
   "Bobby Caldwell": [
+    "soul",
     "yachtrock"
   ],
   "Little River Band": [
+    "softrock",
     "yachtrock"
   ],
   "Al Jarreau": [
+    "fusion",
     "yachtrock"
   ],
   "Airplay": [
@@ -6407,30 +6421,37 @@
     "yachtrock"
   ],
   "England Dan & John Ford Coley": [
+    "softrock",
     "yachtrock"
   ],
   "Seals and Crofts": [
+    "softrock",
     "yachtrock"
   ],
   "Firefall": [
+    "softrock",
     "yachtrock"
   ],
   "Orleans": [
     "yachtrock"
   ],
   "Captain & Tennille": [
+    "softrock",
     "yachtrock"
   ],
   "Michael Franks": [
+    "fusion",
     "yachtrock"
   ],
   "George Benson": [
+    "jazzfunk",
     "yachtrock"
   ],
   "Ned Doheny": [
     "yachtrock"
   ],
   "Air Supply": [
+    "softrock",
     "yachtrock"
   ],
   "Kings of Leon": [
@@ -6446,6 +6467,7 @@
     "postpunkrevival"
   ],
   "The National": [
+    "indie",
     "postpunkrevival"
   ],
   "The Raveonettes": [
@@ -6453,18 +6475,25 @@
     "noisepop"
   ],
   "The Libertines": [
-    "postpunkrevival"
+    "postpunkrevival",
+    "indie",
+    "garage"
   ],
   "The Hold Steady": [
+    "indie",
+    "heartland",
     "postpunkrevival"
   ],
   "Two Door Cinema Club": [
     "postpunkrevival"
   ],
   "Black Rebel Motorcycle Club": [
-    "postpunkrevival"
+    "postpunkrevival",
+    "garage",
+    "neopsych"
   ],
   "The Hives": [
+    "garage",
     "postpunkrevival"
   ],
   "Clairo": [
@@ -6503,7 +6532,7 @@
   "Dada Life": [
     "electrohouse"
   ],
-  "Dirty South": [
+  "Dirty South (DJ)": [
     "electrohouse"
   ],
   "EDX": [
@@ -6689,8 +6718,8 @@
     "sophistipop"
   ],
   "ABC": [
-    "sophistipop",
+    "synthpop",
     "newwave",
-    "synthpop"
+    "sophistipop"
   ]
 }

@@ -16,7 +16,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `data/gear.json` | Guitars, amps, pedals, studio gear, microphones, synthesizers, software and techniques, each with the genres it shaped. Not part of the map's layout. |
 | `data/gear-survey.json` | Per genre, the artists whose gear was looked up and what they are compared with: the basis of the "often used" counts. |
 | `data/gear-review.json` | Per genre, when its gear was looked for, and what was left out and why. |
-| `data/ids.json` | Every genre and gear id ever published. The validator fails if one disappears. |
+| `data/ids.json` | Every genre and gear id ever published. The validator fails if one on it disappears from the data. |
 | `docs/gear-research.md` | How a genre's gear is searched, counted and filed. Read before doing it. |
 | `src/Atlas.tsx` | The whole interactive component (map, panels, search, journeys, gestures). |
 | `src/atlas.css` | Global styles, keyframes, hover states, the title-card styles and the `max-width:720px` mobile rules. |
@@ -112,7 +112,7 @@ Famous gear is missing where its pages only list users: the SM57, the U47. Add i
 
 **Ids are for good.** Every genre and piece of gear has a web address made of its id (`#/genre/shoegaze`, `#/gear/jazzmaster`), and the
 owner means to link to them from elsewhere (a gear map, their own gear and songs). So an id is never renamed, reused or dropped:
-`data/ids.json` lists every one published, `merge-additions.mjs` adds new ones, and one that has to go moves to `retired`, with the id
+`data/ids.json` lists every one published (nothing is ever taken off it), `merge-additions.mjs` adds new ones (by hand, add it there), and one that has to go moves to `retired`, with the id
 that takes its place, which its old address then opens (`rectifier` leads to `mesaboogie`). Changing a `name` is free. The address
 follows what is open by replacing the history entry, so Back still leaves the atlas (`writeAddress`, `readAddress` in `src/Atlas.tsx`).
 
