@@ -1182,9 +1182,9 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const gear = m[1] === 'gear', out = atlasData.retired[gear ? 'gear' : 'genres'], id = out[m[2]] ?? m[2];
     return (gear ? this.gearById[id] : this.byId[id]) ? { gear, id } : null;
   }
-  /** On load the map is put in place at once, not flown there: WebKit, still busy with the first drawing, can leave that
-   *  flight unstarted and show the whole map. Whatever was tapped before this ran is left alone. */
-  private openAddress = () => { const s = this.state; if (panelOpen(s) || s.mode === 'journey' || s.playing) this.writeAddress(); else this.followAddress(false); };
+  /** On load the map is put in place at once, not flown there: while the page is still being drawn there may be no frames
+   *  to fly in. Whatever was tapped before this ran is left alone (an empty setState lets a pending one land first). */
+  private openAddress = () => this.setState(null, () => { const s = this.state; if (panelOpen(s) || s.mode === 'journey' || s.playing) this.writeAddress(); else this.followAddress(false); });
   /** Open what the address names, if it is not open already. */
   private followAddress = (glide = true) => {
     const a = this.readAddress(); if (!a) { this.writeAddress(); return; }
