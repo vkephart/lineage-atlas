@@ -105,10 +105,14 @@ npm run build        # validate + typecheck + production build into dist/
    minute after the merge.
 
 **Gear** (`data/gear.json`): a record is `id`, `name`, `aka` (searchable), `kind` (the list is `GEAR_KINDS` in
-`src/data/types.ts`), `when` (free text), `def`, `sources`, and `genres`, a list of `{id, note, sources}`. List a genre only
+`src/data/types.ts`), `maker`, `when` (free text), `def`, `sources`, and `genres`, a list of `{id, note, sources}`. List a genre only
 where a page says the gear shaped its sound, not that someone once used it. Never put gear in `data/edges.json`: link count
 sets a genre's disc size, name rank and seat, so it would move the map. `node scripts/check-sources.mjs tr808` checks one.
 Famous gear is missing where its pages only list users: the SM57, the U47. Add it when a page ties it to a genre's sound.
+
+`maker` is a list, since one record can cover two makers (HH and Carlsbro), and is `[]` for a general type (fuzz, banjo). `line` names the
+maker's own family of models where the atlas has two or more of them ("Offset guitars": Jazzmaster, Jaguar, Mustang). The maker is who makes or made it,
+not who owns the brand now, and spelled one way throughout. The validator checks all of this. Makers have no page or address of their own.
 
 **Ids are for good.** Every genre and piece of gear has a web address made of its id (`#/genre/shoegaze`, `#/gear/jazzmaster`), and the
 owner means to link to them from elsewhere (a gear map, their own gear and songs). So an id is never renamed, reused or dropped:
@@ -290,7 +294,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   from the genre's own family (Synthwave lists Synth Pop, 85%, first; its trunk comes from Italo Disco).
 - Gear is a third kind of selection beside a genre and a link (`gearId`; `panelOpen` is true for any of the three). It
   is found by search or from the chips in a genre's panel: Key Gear, grouped by kind (`GEAR_KINDS`) once there are more
-  than six, and Often Used by Its Artists, each with its count. A piece's page keeps the two apart as well, and lights both on the map. A search for a kind ("amps", "fx", "rack": `KIND_WORDS` holds the everyday words) lists all of it. Its genres are lit and framed, and no line is lit:
+  than six, and Often Used by Its Artists, each with its count. A piece's page keeps the two apart as well, and lights both on the map. A search for a kind ("amps", "fx", "rack": `KIND_WORDS` holds the everyday words) lists all of it, and so does one for a maker ("fender", "roland synths"; `gearFamily`) or a family of models ("offset guitars"). The foot of a piece's page lists the rest of its maker's gear, its own family of models first (`relatives`). Its genres are lit and framed, and no line is lit:
   the genres share a tool, not a lineage. Some gear reaches from the first row to the last, so its frame may go as far
   out as the whole-map fit (0.085 on a phone, 0.105 wider), and lit names are drawn at the landmarks' size (`.gx-gear`).
   All of them are lit whatever the tier, so `computeLod` does not keep them apart: `gearNames` moves one that would run into another

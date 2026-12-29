@@ -4,6 +4,10 @@
     "name": "Roland TR-808",
     "aka": "808",
     "kind": "Drum machine",
+    "maker": [
+      "Roland"
+    ],
+    "line": "TR drum machines",
     "when": "1980",
     "def": "An analog drum machine that let users program their own rhythms. It sold poorly, then became a second-hand cult favourite for its deep, booming bass drum.",
     "sources": [
@@ -188,6 +192,10 @@
     "name": "Roland TR-909",
     "aka": "909",
     "kind": "Drum machine",
+    "maker": [
+      "Roland"
+    ],
+    "line": "TR drum machines",
     "when": "1983",
     "def": "The 808's successor, and Roland's first drum machine to use samples for some of its sounds. It was dropped after a year and found its place second-hand, in dance music.",
     "sources": [
@@ -286,6 +294,9 @@
     "name": "Roland TB-303",
     "aka": "303 · Bass Line",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
     "when": "1981",
     "def": "A small bass synthesizer meant to stand in for a bass guitar. It failed at that, and cheap second-hand units gave dance music a new squelching sound.",
     "sources": [
@@ -357,6 +368,10 @@
     "name": "Minimoog",
     "aka": "Moog · Moog Model D",
     "kind": "Synthesizer",
+    "maker": [
+      "Moog"
+    ],
+    "line": "Minimoogs",
     "when": "1970",
     "def": "A portable, cheaper version of Moog's modular synthesizer, and the first synthesizer sold in shops.",
     "sources": [
@@ -455,6 +470,9 @@
     "name": "Yamaha DX7",
     "aka": "DX7 · FM synthesis",
     "kind": "Synthesizer",
+    "maker": [
+      "Yamaha"
+    ],
     "when": "1983",
     "def": "The first successful digital synthesizer. Its FM synthesis makes brighter, glassier sounds than analog circuits, and its presets were all over 1980s pop.",
     "sources": [
@@ -541,6 +559,9 @@
     "id": "sp1200",
     "name": "E-mu SP-1200",
     "kind": "Sampler",
+    "maker": [
+      "E-mu"
+    ],
     "when": "1987",
     "def": "A drum machine that samples. Its low sampling rate and 12-bit resolution give a sound often called warm, dirty and gritty.",
     "sources": [
@@ -579,6 +600,9 @@
     "name": "Akai MPC",
     "aka": "MPC60 · MPC2000",
     "kind": "Sampler",
+    "maker": [
+      "Akai"
+    ],
     "when": "1988",
     "def": "A sampler and sequencer in one box, designed by Roger Linn. Sounds are recorded, changed and played back as sequences.",
     "sources": [
@@ -633,6 +657,9 @@
     "id": "mellotron",
     "name": "Mellotron",
     "kind": "Keyboard",
+    "maker": [
+      "Mellotron"
+    ],
     "when": "1963",
     "def": "A keyboard that plays tape: each key pulls a length of recorded tape across a playback head.",
     "sources": [
@@ -693,6 +720,9 @@
     "name": "Hammond organ",
     "aka": "B-3 · Hammond B3",
     "kind": "Keyboard",
+    "maker": [
+      "Hammond"
+    ],
     "when": "1935",
     "def": "An electric organ with sliding drawbars that vary its sound, commonly played through a Leslie speaker. It was first marketed to churches.",
     "sources": [
@@ -828,6 +858,10 @@
     "name": "Rhodes piano",
     "aka": "Fender Rhodes · electric piano",
     "kind": "Keyboard",
+    "maker": [
+      "Rhodes",
+      "Fender"
+    ],
     "when": "1965",
     "def": "An electric piano: the hammers strike thin metal tines beside a pickup, where a piano has strings.",
     "sources": [
@@ -948,6 +982,7 @@
     "name": "Wah-wah pedal",
     "aka": "Cry Baby · wah wah",
     "kind": "Pedal",
+    "maker": [],
     "when": "1966",
     "def": "A foot pedal that sweeps a filter up and down, so that a guitar seems to say its name.",
     "sources": [
@@ -1073,6 +1108,7 @@
     "name": "Fuzz pedal",
     "aka": "Fuzz-Tone · fuzzbox · Fuzz Face",
     "kind": "Pedal",
+    "maker": [],
     "when": "1962",
     "def": "A box that clips a guitar's signal into a thick, buzzing, sustained tone. Gibson's Maestro Fuzz-Tone was one of the first to sell widely.",
     "sources": [
@@ -1235,6 +1271,9 @@
     "name": "Roland Space Echo",
     "aka": "tape echo · tape delay · RE-201 · RE-301 · Chorus Echo",
     "kind": "Effect",
+    "maker": [
+      "Roland"
+    ],
     "when": "1974",
     "def": "A tape delay sturdy enough to take on the road: a running loop of tape repeats whatever is played into it.",
     "sources": [
@@ -1352,6 +1391,7 @@
     "name": "Spring reverb",
     "aka": "reverb tank",
     "kind": "Effect",
+    "maker": [],
     "when": "patented 1939",
     "def": "Reverb made by sending sound through metal springs. It fits inside a guitar amplifier.",
     "sources": [
@@ -1405,6 +1445,7 @@
     "id": "vocoder",
     "name": "Vocoder",
     "kind": "Effect",
+    "maker": [],
     "when": "1937",
     "def": "Invented at Bell Labs to synthesize speech, it later let musicians make a synthesizer seem to sing.",
     "sources": [
@@ -1514,6 +1555,9 @@
     "name": "Auto-Tune",
     "aka": "pitch correction",
     "kind": "Effect",
+    "maker": [
+      "Antares"
+    ],
     "when": "1997",
     "def": "Software that corrects a singer's pitch. Pushed hard, it turns into an effect: the robotic voice of Cher's \"Believe\" (1998).",
     "sources": [
@@ -1596,6 +1640,7 @@
     "name": "Pedal steel guitar",
     "aka": "steel guitar · pedal steel",
     "kind": "Guitar",
+    "maker": [],
     "when": "1940s",
     "def": "A steel guitar on a frame, with pedals and knee levers that change the pitch of chosen strings while they ring.",
     "sources": [
@@ -1678,6 +1723,7 @@
     "name": "Banjo",
     "aka": "five-string banjo",
     "kind": "Instrument",
+    "maker": [],
     "when": "17th century",
     "def": "A plucked string instrument with a skin or plastic head. It derives from instruments that enslaved West and Central Africans played in the Caribbean and North America.",
     "sources": [
@@ -1814,6 +1860,7 @@
     "name": "Slide guitar",
     "aka": "bottleneck",
     "kind": "Technique",
+    "maker": [],
     "when": "first recorded 1923",
     "def": "Playing with a hard object, such as a bottleneck, against the strings, so that notes glide and waver like a voice.",
     "sources": [
@@ -1922,6 +1969,7 @@
     "name": "Twelve-string guitar",
     "aka": "12-string · Rickenbacker",
     "kind": "Guitar",
+    "maker": [],
     "when": "popular from the 1920s",
     "def": "A guitar with its strings in six close pairs, which gives a thick, shimmering ring. The electric version took off with the Rickenbacker 360 of 1964.",
     "sources": [
@@ -2068,6 +2116,7 @@
     "name": "Turntable",
     "aka": "Technics SL-1200 · scratching · turntablism",
     "kind": "Instrument",
+    "maker": [],
     "when": "from the 1930s",
     "def": "A record player used as an instrument: records are cued, scratched and mixed by hand. The Technics SL-1200, released in 1972, was the most influential.",
     "sources": [
@@ -2155,6 +2204,9 @@
     "name": "FL Studio",
     "aka": "FruityLoops · Fruity Loops",
     "kind": "Software",
+    "maker": [
+      "Image-Line"
+    ],
     "when": "1997",
     "def": "A studio in software, built around a pattern sequencer. It began as FruityLoops.",
     "sources": [
@@ -2288,6 +2340,9 @@
     "id": "ableton",
     "name": "Ableton Live",
     "kind": "Software",
+    "maker": [
+      "Ableton"
+    ],
     "when": "2001",
     "def": "A studio in software designed to be played on stage as well as used for recording. Two of its creators, Gerhard Behles and Robert Henke, were the minimal techno act Monolake.",
     "sources": [
@@ -2331,6 +2386,9 @@
     "name": "Massive",
     "aka": "Native Instruments Massive · NI Massive",
     "kind": "Software",
+    "maker": [
+      "Native Instruments"
+    ],
     "when": "2006",
     "def": "A software synthesizer that builds its sound from wavetables, known above all for bass.",
     "sources": [
@@ -2380,6 +2438,9 @@
     "name": "Roland JP-8000",
     "aka": "Supersaw",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
     "when": "1996",
     "def": "A digital synthesizer modelled on analog ones. Its Supersaw oscillator made the lead sound of anthem trance.",
     "sources": [
@@ -2413,6 +2474,9 @@
     "name": "Fender Telecaster",
     "aka": "Tele · Esquire",
     "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
     "when": "1950s on",
     "def": "The first solid-body electric guitar to succeed as a mass-produced instrument. Its bridge pickup is bright and cutting, the source of country \"twang\"; its neck pickup is mellower.",
     "sources": [
@@ -2457,6 +2521,9 @@
     "name": "Fender Stratocaster",
     "aka": "Strat",
     "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
     "when": "1954",
     "def": "A double-cutaway solid-body electric guitar with three single-coil pickups. Two of them switched on together give its hollow, \"quacky\" tone.",
     "sources": [
@@ -2522,6 +2589,10 @@
     "name": "Fender Jazzmaster",
     "aka": "offset guitar",
     "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
+    "line": "Offset guitars",
     "when": "1958",
     "def": "A solid-body electric guitar meant for jazz players, who largely ignored it. Surf, indie and shoegaze guitarists took it up instead.",
     "sources": [
@@ -2666,6 +2737,10 @@
     "name": "Fender Jaguar",
     "aka": "offset guitar",
     "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
+    "line": "Offset guitars",
     "when": "1962",
     "def": "A short-scale electric guitar with an offset body and separate lead and rhythm circuits. It sold modestly when new and became popular second-hand.",
     "sources": [
@@ -2742,6 +2817,10 @@
     "id": "mustang",
     "name": "Fender Mustang",
     "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
+    "line": "Offset guitars",
     "when": "1964",
     "def": "A light, short-scale solid-body electric guitar, first sold to students. There is a bass version too.",
     "sources": [
@@ -2848,6 +2927,9 @@
     "name": "Rickenbacker electric guitar",
     "aka": "330 · 360 · Rickenbacker 12-string",
     "kind": "Guitar",
+    "maker": [
+      "Rickenbacker"
+    ],
     "when": "1958 on (300 series)",
     "def": "Semi-hollow electric guitars with six or twelve strings, known for a bright jangle and chime.",
     "sources": [
@@ -2952,6 +3034,7 @@
     "name": "Hollow-body electric guitar",
     "aka": "Gretsch 6120 · archtop · semi-acoustic",
     "kind": "Guitar",
+    "maker": [],
     "when": "1930s on",
     "def": "An electric guitar with a fully or partly hollow body that the sound can resonate in. The Gretsch 6120, made with Chet Atkins, is a famous example.",
     "sources": [
@@ -3078,6 +3161,10 @@
     "id": "lespaul",
     "name": "Gibson Les Paul",
     "kind": "Guitar",
+    "maker": [
+      "Gibson"
+    ],
+    "line": "Les Paul models",
     "when": "1952",
     "def": "A solid-body electric guitar with a mahogany body and a carved maple top. Players prize the humbucker-equipped models of the late 1950s for their tone.",
     "sources": [
@@ -3257,6 +3344,7 @@
     "name": "Seven- and eight-string guitar",
     "aka": "extended-range guitar · 7-string · 8-string",
     "kind": "Guitar",
+    "maker": [],
     "when": "1990 on (electric)",
     "def": "An electric guitar with one or two strings more than usual, most often added below the low E for deeper riffs.",
     "sources": [
@@ -3295,6 +3383,9 @@
     "name": "Baritone guitar and Bass VI",
     "aka": "tic-tac bass · six-string bass · Fender VI",
     "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
     "when": "1956 on (electric)",
     "def": "Guitars with a longer scale than standard, built to be tuned lower. The Fender Bass VI goes a full octave down: strictly a six-string bass, but sometimes counted among the baritones.",
     "sources": [
@@ -3406,6 +3497,7 @@
     "name": "Resonator guitar",
     "aka": "Dobro · National · resophonic guitar",
     "kind": "Guitar",
+    "maker": [],
     "when": "1920s on",
     "def": "An acoustic guitar whose strings drive one or more spun metal cones instead of a wooden top. It was built for volume and kept for its tone.",
     "sources": [
@@ -3466,6 +3558,7 @@
     "name": "Lap steel guitar",
     "aka": "Hawaiian guitar",
     "kind": "Guitar",
+    "maker": [],
     "when": "1880s on; electric from the 1930s",
     "def": "A guitar laid across the lap and played with a steel bar, which lets notes glide. It came from Hawaii.",
     "sources": [
@@ -3509,6 +3602,7 @@
     "id": "flamencoguitar",
     "name": "Flamenco guitar",
     "kind": "Guitar",
+    "maker": [],
     "when": "19th century on",
     "def": "A close relative of the classical guitar with a thinner top, lighter bracing and a lower action. Tap plates protect the top from the player's fingers.",
     "sources": [
@@ -3537,6 +3631,7 @@
     "name": "Classical guitar",
     "aka": "nylon-string guitar · Spanish guitar",
     "kind": "Guitar",
+    "maker": [],
     "when": "19th century on",
     "def": "An acoustic guitar with gut or nylon strings, softer in tone than a steel-string and played with the fingers.",
     "sources": [
@@ -3570,6 +3665,9 @@
     "name": "Fender Precision Bass",
     "aka": "P-Bass",
     "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
     "when": "1951",
     "def": "The first commercially successful electric bass: a solid body, four strings and a fretted neck in place of the upright's.",
     "sources": [
@@ -3630,6 +3728,7 @@
     "name": "Slap bass",
     "aka": "slapping and popping",
     "kind": "Technique",
+    "maker": [],
     "when": "1900s on (upright); late 1960s on (electric)",
     "def": "Striking and plucking the bass strings so that they snap percussively. It began on the upright bass and moved to the electric.",
     "sources": [
@@ -3712,6 +3811,7 @@
     "name": "Drop D and lower tunings",
     "aka": "downtuning · dropped tuning",
     "kind": "Technique",
+    "maker": [],
     "when": "Renaissance on; in rock since the 1960s",
     "def": "Tuning a guitar below standard pitch for a deeper, heavier sound. In drop D only the lowest string comes down, by a whole step, which puts a power chord under one finger.",
     "sources": [
@@ -3771,6 +3871,9 @@
     "name": "Marshall stack",
     "aka": "Marshall amp · JCM800 · JCM900",
     "kind": "Amplifier",
+    "maker": [
+      "Marshall"
+    ],
     "when": "1962 on",
     "def": "British valve amplifiers, first built as an alternative to costly American Fenders. Set on top of large speaker cabinets, they form the \"Marshall stack\".",
     "sources": [
@@ -3938,6 +4041,9 @@
     "name": "Mesa/Boogie amplifiers",
     "aka": "Boogie · Dual Rectifier · Mark series",
     "kind": "Amplifier",
+    "maker": [
+      "Mesa/Boogie"
+    ],
     "when": "1969 on",
     "def": "Californian amplifiers that began as Fender Princetons modified for more distortion. The Mark series made high-gain circuits popular, and the Dual Rectifier of 1991 added a raw, bass-heavy sound.",
     "sources": [
@@ -4013,6 +4119,9 @@
     "name": "Roland Jazz Chorus",
     "aka": "JC-120",
     "kind": "Amplifier",
+    "maker": [
+      "Roland"
+    ],
     "when": "1975",
     "def": "A solid-state amplifier with a chorus effect built in, known for a tone that stays clean when loud.",
     "sources": [
@@ -4183,6 +4292,9 @@
     "name": "Peavey 5150",
     "aka": "6505",
     "kind": "Amplifier",
+    "maker": [
+      "Peavey"
+    ],
     "when": "1992",
     "def": "A valve amplifier first made as Eddie Van Halen's signature model, known for its high-gain distortion.",
     "sources": [
@@ -4215,6 +4327,9 @@
     "id": "ac30",
     "name": "Vox AC30",
     "kind": "Amplifier",
+    "maker": [
+      "Vox"
+    ],
     "when": "1959",
     "def": "A British valve combo with a bright, \"jangly\" tone, introduced for players who wanted more volume than the AC15 gave.",
     "sources": [
@@ -4243,6 +4358,10 @@
     "name": "HH and Carlsbro amplifiers",
     "aka": "HH Electronic · H/H · IC100 · Carlsbro Stingray",
     "kind": "Amplifier",
+    "maker": [
+      "HH",
+      "Carlsbro"
+    ],
     "when": "1970s",
     "def": "Transistor amplifiers from two British makers. HH's were cheap enough for new bands, and Andy Gill of Gang of Four chose Carlsbro for its clean sound.",
     "sources": [
@@ -4324,6 +4443,9 @@
     "name": "Fender Twin Reverb",
     "aka": "Fender Twin",
     "kind": "Amplifier",
+    "maker": [
+      "Fender"
+    ],
     "when": "1952 on; reverb from 1963",
     "def": "A loud valve combo with two speakers, the standard choice for a clean tone and known for its built-in spring reverb.",
     "sources": [
@@ -4352,6 +4474,9 @@
     "name": "Fender DeVille",
     "aka": "Hot Rod DeVille · Blues DeVille",
     "kind": "Amplifier",
+    "maker": [
+      "Fender"
+    ],
     "when": "1990s on",
     "def": "A loud 60-watt valve combo, sold as the Blues DeVille and then, with more gain, as the Hot Rod DeVille.",
     "sources": [
@@ -4435,6 +4560,9 @@
     "name": "Laney Supergroup",
     "aka": "Laney amp",
     "kind": "Amplifier",
+    "maker": [
+      "Laney"
+    ],
     "when": "1967 on",
     "def": "An early amplifier by the Birmingham maker Laney. Tony Iommi drove his with a Dallas Rangemaster treble booster.",
     "sources": [
@@ -4463,6 +4591,7 @@
     "name": "Overdriven valve amp",
     "aka": "tube amp · amp distortion · overdrive",
     "kind": "Amplifier",
+    "maker": [],
     "when": "1940s on",
     "def": "A valve (tube) guitar amplifier turned up until it distorts. That is how electric blues guitarists first got a dirty tone.",
     "sources": [
@@ -4513,6 +4642,9 @@
     "name": "Leslie speaker",
     "aka": "rotary speaker",
     "kind": "Amplifier",
+    "maker": [
+      "Leslie"
+    ],
     "when": "1941 on",
     "def": "A combined amplifier and loudspeaker with rotating parts that make the sound swirl. It was made for the organ and later used on guitars.",
     "sources": [
@@ -4541,6 +4673,9 @@
     "name": "Big Muff",
     "aka": "Electro-Harmonix Big Muff Pi",
     "kind": "Pedal",
+    "maker": [
+      "Electro-Harmonix"
+    ],
     "when": "1969",
     "def": "A fuzz pedal with a smooth, heavily saturated distortion and long sustain.",
     "sources": [
@@ -4585,6 +4720,9 @@
     "name": "Boss HM-2",
     "aka": "Heavy Metal pedal · chainsaw tone",
     "kind": "Pedal",
+    "maker": [
+      "Boss"
+    ],
     "when": "1983",
     "def": "A distortion pedal designed to imitate a Marshall stack. With every control turned up full it gives a buzzing \"chainsaw\" tone.",
     "sources": [
@@ -4623,6 +4761,9 @@
     "name": "Boss DS-1 and DS-2",
     "aka": "DS-1 · DS-2 · distortion pedal",
     "kind": "Pedal",
+    "maker": [
+      "Boss"
+    ],
     "when": "1978 on",
     "def": "A cheap, widely sold distortion pedal with a tight, aggressive tone. The pedals that followed its hard-clipping circuit are called distortion pedals after it.",
     "sources": [
@@ -4656,6 +4797,9 @@
     "name": "Ibanez Tube Screamer",
     "aka": "TS808 · TS9 · overdrive pedal",
     "kind": "Pedal",
+    "maker": [
+      "Ibanez"
+    ],
     "when": "1979",
     "def": "An overdrive pedal with a boosted midrange and a distortion close to that of an amp.",
     "sources": [
@@ -4684,6 +4828,7 @@
     "name": "Phaser",
     "aka": "phase shifter",
     "kind": "Effect",
+    "maker": [],
     "when": "Late 1960s on",
     "def": "An effect that moves peaks and troughs through the frequency spectrum, making the sound sweep.",
     "sources": [
@@ -4756,6 +4901,7 @@
     "name": "Flanger",
     "aka": "flanging",
     "kind": "Effect",
+    "maker": [],
     "when": "1950s on",
     "def": "Two copies of a sound, one delayed by a tiny, changing amount, so that the mix sweeps like a passing jet. It was first done with tape or disc machines, later with a pedal.",
     "sources": [
@@ -4833,6 +4979,9 @@
     "name": "Electro-Harmonix Memory Man",
     "aka": "Deluxe Memory Man · analog delay",
     "kind": "Pedal",
+    "maker": [
+      "Electro-Harmonix"
+    ],
     "when": "1976",
     "def": "One of the first echo pedals to use chips in place of tape. The Deluxe version of the late 1970s added chorus and vibrato, for warm, wavering repeats.",
     "sources": [
@@ -4886,6 +5035,7 @@
     "name": "Chorus pedal",
     "aka": "Small Clone · Boss CE-2",
     "kind": "Pedal",
+    "maker": [],
     "when": "1976 on",
     "def": "An effect that adds slightly detuned copies of a sound, so that one guitar shimmers like several.",
     "sources": [
@@ -4963,6 +5113,7 @@
     "name": "Envelope filter",
     "aka": "Mu-Tron III · auto-wah",
     "kind": "Pedal",
+    "maker": [],
     "when": "1972",
     "def": "A wah effect worked by how hard the note is played instead of by the foot.",
     "sources": [
@@ -5007,6 +5158,7 @@
     "name": "Delay",
     "aka": "echo pedal · digital delay",
     "kind": "Effect",
+    "maker": [],
     "when": "1940s on",
     "def": "A sound recorded and played back a moment later, once or many times over. It has been done with tape, with chips and in software.",
     "sources": [
@@ -5180,6 +5332,7 @@
     "name": "Loop pedal",
     "aka": "looper · live looping",
     "kind": "Pedal",
+    "maker": [],
     "when": "2001 on",
     "def": "A pedal that records a phrase and repeats it while the player adds more on top.",
     "sources": [
@@ -5218,6 +5371,7 @@
     "id": "talkbox",
     "name": "Talk box",
     "kind": "Effect",
+    "maker": [],
     "when": "1960s on",
     "def": "A tube carries an instrument's sound into the player's mouth, which shapes it into words in front of a microphone.",
     "sources": [
@@ -5262,6 +5416,7 @@
     "name": "Slapback echo",
     "aka": "Sun Records echo",
     "kind": "Effect",
+    "maker": [],
     "when": "1954",
     "def": "A single quick repeat of the sound. Sam Phillips made it at Sun Records with two tape recorders.",
     "sources": [
@@ -5317,6 +5472,7 @@
     "name": "Echo chamber",
     "aka": "reverb chamber",
     "kind": "Studio gear",
+    "maker": [],
     "when": "1930s on",
     "def": "A hard-walled room with a loudspeaker and a microphone in it. Sound played into the room comes back with real reverberation.",
     "sources": [
@@ -5350,6 +5506,7 @@
     "name": "Gated reverb",
     "aka": "AMS RMX16 · NonLin2",
     "kind": "Studio gear",
+    "maker": [],
     "when": "1978 on",
     "def": "A big reverb cut off sharply, so that a drum hit sounds huge and then stops dead. Most 1980s records got it from a program in the AMS RMX16 rack unit.",
     "sources": [
@@ -5415,6 +5572,7 @@
     "name": "Digital reverb",
     "aka": "Lexicon · Quantec · EMT 250 · Strymon BigSky",
     "kind": "Effect",
+    "maker": [],
     "when": "1976",
     "def": "Reverb worked out by a processor, which can imitate a room of any size. It began as costly studio units and later fitted in a pedal.",
     "sources": [
@@ -5518,6 +5676,9 @@
     "name": "Yamaha SPX90",
     "aka": "reverse reverb",
     "kind": "Studio gear",
+    "maker": [
+      "Yamaha"
+    ],
     "when": "1980s",
     "def": "A digital effects unit for the studio rack. Its early-reflections patch swells up almost like a sound played backwards.",
     "sources": [
@@ -5551,6 +5712,7 @@
     "name": "Rack multi-effects units",
     "aka": "Roland GP-16 · Alesis Quadraverb · Alesis MIDIverb · Yamaha FX500 · Zoom 9030",
     "kind": "Studio gear",
+    "maker": [],
     "when": "mid-1980s on",
     "def": "Digital processors in a rack case that hold several effects, such as compression, delay and phasing, in one programmable box.",
     "sources": [
@@ -5620,6 +5782,9 @@
     "name": "Alesis 3630",
     "aka": "rack compressor",
     "kind": "Studio gear",
+    "maker": [
+      "Alesis"
+    ],
     "when": "1989",
     "def": "A cheap rack compressor, limiter and noise gate that many producers look down on.",
     "sources": [
@@ -5658,6 +5823,7 @@
     "name": "Sidechain compression",
     "aka": "pumping · ducking",
     "kind": "Technique",
+    "maker": [],
     "when": "1930s on; in dance music from the 1990s",
     "def": "A compressor on one sound is controlled by another. In dance music the kick drum ducks everything else, so the track pumps in time.",
     "sources": [
@@ -5772,6 +5938,7 @@
     "name": "Mixing desk",
     "aka": "mixing console · mixer · faders",
     "kind": "Studio gear",
+    "maker": [],
     "when": "20th century on",
     "def": "The console where separate recorded tracks are balanced and treated. It can also be played, by moving the controls as the tape runs.",
     "sources": [
@@ -5822,6 +5989,7 @@
     "name": "Tape recorder and tape loops",
     "aka": "tape machine · tape music",
     "kind": "Studio gear",
+    "maker": [],
     "when": "1940s on",
     "def": "Magnetic tape can be cut, reversed, slowed down or joined into a loop that repeats, which turned a recording machine into an instrument.",
     "sources": [
@@ -5941,6 +6109,9 @@
     "name": "Tascam Portastudio",
     "aka": "four-track · 4-track · cassette recorder · TEAC 144",
     "kind": "Studio gear",
+    "maker": [
+      "Tascam"
+    ],
     "when": "1979",
     "def": "A multitrack recorder and mixer in one box that ran on ordinary cassettes. It made recording at home affordable.",
     "sources": [
@@ -6038,6 +6209,7 @@
     "name": "Bitcrusher",
     "aka": "bit reduction",
     "kind": "Effect",
+    "maker": [],
     "when": "Digital era",
     "def": "An effect that lowers the resolution of digital sound until it turns harsh and grainy.",
     "sources": [
@@ -6066,6 +6238,7 @@
     "name": "Ribbon microphone",
     "aka": "RCA 44 · RCA 77",
     "kind": "Microphone",
+    "maker": [],
     "when": "1920s on; RCA 44, 1931",
     "def": "A microphone with a thin metal ribbon between the poles of a magnet. It hears equally well front and back, and its sound is smooth.",
     "sources": [
@@ -6110,6 +6283,9 @@
     "name": "Shure Green Bullet",
     "aka": "Shure 520 · harp mic · bullet mic",
     "kind": "Microphone",
+    "maker": [
+      "Shure"
+    ],
     "when": "1949",
     "def": "A bullet-shaped microphone small enough to cup in the hands with a harmonica. Through a guitar amp it distorts, with a punchy midrange.",
     "sources": [
@@ -6143,6 +6319,9 @@
     "name": "Sony C-800G",
     "aka": "tube vocal microphone",
     "kind": "Microphone",
+    "maker": [
+      "Sony"
+    ],
     "when": "1992",
     "def": "An expensive valve studio microphone with a cooling fin on its back, made for clear, detailed vocals.",
     "sources": [
@@ -6182,6 +6361,7 @@
     "name": "Contact microphone",
     "aka": "piezo",
     "kind": "Microphone",
+    "maker": [],
     "when": "20th century on",
     "def": "A microphone that picks up vibration through a solid object rather than through the air.",
     "sources": [
@@ -6226,6 +6406,10 @@
     "name": "Roland Juno-60 and Juno-106",
     "aka": "Juno-6",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
+    "line": "Juno series",
     "when": "1982 on",
     "def": "Affordable analog polyphonic synthesizers with steady tuning and a built-in chorus that thickens the sound.",
     "sources": [
@@ -6313,6 +6497,10 @@
     "name": "Roland Jupiter-8",
     "aka": "JP-8",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
+    "line": "Jupiter series",
     "when": "1981",
     "def": "Roland's flagship of the early 1980s, an eight-voice analog synthesizer.",
     "sources": [
@@ -6340,6 +6528,9 @@
     "id": "sh101",
     "name": "Roland SH-101",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
     "when": "1982",
     "def": "A small one-voice analog synthesizer. It was no great commercial success when new and became a dance-music staple in the 1990s.",
     "sources": [
@@ -6395,6 +6586,10 @@
     "name": "Prophet-5",
     "aka": "Sequential Circuits",
     "kind": "Synthesizer",
+    "maker": [
+      "Sequential"
+    ],
+    "line": "Prophet series",
     "when": "1977",
     "def": "The first polyphonic synthesizer whose sounds could be fully stored and recalled at the press of a button.",
     "sources": [
@@ -6434,6 +6629,9 @@
     "name": "Oberheim OB-X",
     "aka": "OB-Xa",
     "kind": "Synthesizer",
+    "maker": [
+      "Oberheim"
+    ],
     "when": "1979",
     "def": "A polyphonic analog synthesizer built to compete with the Prophet-5.",
     "sources": [
@@ -6462,6 +6660,9 @@
     "name": "Moog modular synthesizer",
     "aka": "Moog",
     "kind": "Synthesizer",
+    "maker": [
+      "Moog"
+    ],
     "when": "1964",
     "def": "The first commercial synthesizer: separate modules patched together with cables, played one note at a time.",
     "sources": [
@@ -6523,6 +6724,9 @@
     "name": "Moog Taurus",
     "aka": "bass pedals",
     "kind": "Synthesizer",
+    "maker": [
+      "Moog"
+    ],
     "when": "1975",
     "def": "An analog bass synthesizer played with the feet, on pedals like an organ's.",
     "sources": [
@@ -6550,6 +6754,9 @@
     "id": "odyssey",
     "name": "ARP Odyssey",
     "kind": "Synthesizer",
+    "maker": [
+      "ARP"
+    ],
     "when": "1972",
     "def": "A portable analog synthesizer built as a rival to the Minimoog, and one of the first that could play two notes at once.",
     "sources": [
@@ -6594,6 +6801,10 @@
     "name": "Solina String Ensemble",
     "aka": "ARP String Ensemble · string machine",
     "kind": "Synthesizer",
+    "maker": [
+      "Eminent",
+      "ARP"
+    ],
     "when": "1974",
     "def": "A keyboard that imitates a string section, with a built-in chorus that gives it a distinctive shimmer.",
     "sources": [
@@ -6627,6 +6838,9 @@
     "name": "EMS VCS 3",
     "aka": "Synthi A · The Putney",
     "kind": "Synthesizer",
+    "maker": [
+      "EMS"
+    ],
     "when": "1969",
     "def": "A small British synthesizer, patched with pins on a grid instead of cables and often used for effects and strange textures.",
     "sources": [
@@ -6687,6 +6901,9 @@
     "name": "Korg M1",
     "aka": "M1 piano · M1 organ",
     "kind": "Synthesizer",
+    "maker": [
+      "Korg"
+    ],
     "when": "1988",
     "def": "A keyboard with sampled sounds, effects and a sequencer in one box, and one of the best-selling synthesizers ever made.",
     "sources": [
@@ -6714,6 +6931,9 @@
     "id": "ms20",
     "name": "Korg MS-20",
     "kind": "Synthesizer",
+    "maker": [
+      "Korg"
+    ],
     "when": "1978",
     "def": "A small one-voice analog synthesizer with a patch panel.",
     "sources": [
@@ -6868,6 +7088,10 @@
     "id": "cs80",
     "name": "Yamaha CS-80",
     "kind": "Synthesizer",
+    "maker": [
+      "Yamaha"
+    ],
+    "line": "CS series",
     "when": "1977",
     "def": "A large eight-voice analog synthesizer with two layers of sound behind every note.",
     "sources": [
@@ -6896,6 +7120,9 @@
     "name": "Casio CZ series",
     "aka": "CZ-101 · CZ-1000",
     "kind": "Synthesizer",
+    "maker": [
+      "Casio"
+    ],
     "when": "1984",
     "def": "Low-cost digital synthesizers that bend simple waves into brighter ones, a method called phase distortion.",
     "sources": [
@@ -6951,6 +7178,10 @@
     "name": "Roland Alpha Juno",
     "aka": "hoover · mentasm",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
+    "line": "Juno series",
     "when": "1985",
     "def": "An analog synthesizer remembered for one factory preset, the thick, swirling \"hoover\", named for its likeness to a vacuum cleaner.",
     "sources": [
@@ -7005,6 +7236,9 @@
     "id": "triton",
     "name": "Korg Triton",
     "kind": "Synthesizer",
+    "maker": [
+      "Korg"
+    ],
     "when": "1999",
     "def": "A keyboard with sampled sounds, effects and a sequencer in one box, successor to the Korg Trinity.",
     "sources": [
@@ -7048,6 +7282,7 @@
     "id": "theremin",
     "name": "Theremin",
     "kind": "Synthesizer",
+    "maker": [],
     "when": "1920",
     "def": "An early electronic instrument played without touching it: one hand near an antenna sets the pitch, the other the volume.",
     "sources": [
@@ -7086,6 +7321,7 @@
     "id": "ondes",
     "name": "Ondes Martenot",
     "kind": "Synthesizer",
+    "maker": [],
     "when": "1928",
     "def": "An early electronic instrument played with a ring on a wire or from a keyboard, so that notes can slide and tremble like a voice or a cello.",
     "sources": [
@@ -7125,6 +7361,9 @@
     "name": "Linn LM-1 and LinnDrum",
     "aka": "LM-1 · LinnDrum · Linn",
     "kind": "Drum machine",
+    "maker": [
+      "Linn"
+    ],
     "when": "1980 on",
     "def": "The first drum machine to use recordings of real drums. The LinnDrum of 1982 was its cheaper, more common successor.",
     "sources": [
@@ -7190,6 +7429,9 @@
     "name": "Oberheim DMX",
     "aka": "Oberheim DX",
     "kind": "Drum machine",
+    "maker": [
+      "Oberheim"
+    ],
     "when": "1980",
     "def": "A digital drum machine with punchy, realistic sounds. The smaller DX followed.",
     "sources": [
@@ -7267,6 +7509,9 @@
     "name": "Roland CR-78",
     "aka": "CompuRhythm",
     "kind": "Drum machine",
+    "maker": [
+      "Roland"
+    ],
     "when": "1978",
     "def": "A rhythm box with preset beats, and the first drum machine on which users could write and save their own.",
     "sources": [
@@ -7343,6 +7588,9 @@
     "name": "Boss Dr. Rhythm DR-55",
     "aka": "Doctor Rhythm",
     "kind": "Drum machine",
+    "maker": [
+      "Boss"
+    ],
     "when": "1980",
     "def": "A small, battery-powered drum machine with four plain sounds, and one of the first on which users could write their own patterns.",
     "sources": [
@@ -7414,6 +7662,10 @@
     "name": "Roland TR-707",
     "aka": "TR-727",
     "kind": "Drum machine",
+    "maker": [
+      "Roland"
+    ],
+    "line": "TR drum machines",
     "when": "1985",
     "def": "A drum machine that plays recorded drum sounds. Its sister, the TR-727, has Latin percussion.",
     "sources": [
@@ -7453,6 +7705,10 @@
     "name": "Roland TR-606",
     "aka": "Drumatix",
     "kind": "Drum machine",
+    "maker": [
+      "Roland"
+    ],
+    "line": "TR drum machines",
     "when": "1981",
     "def": "A small analog drum machine made as a partner for the TB-303, with metallic hi-hats.",
     "sources": [
@@ -7502,6 +7758,9 @@
     "name": "Simmons drums",
     "aka": "SDS-V · hexagonal pads · electronic drums",
     "kind": "Drum machine",
+    "maker": [
+      "Simmons"
+    ],
     "when": "1978 on",
     "def": "Electronic drums played with sticks, made in Britain. The six-sided pads of the SDS-V, from 1981, are the best-known design.",
     "sources": [
@@ -7546,6 +7805,9 @@
     "name": "Casio MT-40",
     "aka": "Casiotone · Sleng Teng",
     "kind": "Keyboard",
+    "maker": [
+      "Casio"
+    ],
     "when": "1981",
     "def": "A small home keyboard with preset rhythms. One of them, labelled \"rock\", became the most famous backing track in Jamaican music.",
     "sources": [
@@ -7590,6 +7852,9 @@
     "name": "Akai S series",
     "aka": "S900 · S950 · S1000",
     "kind": "Sampler",
+    "maker": [
+      "Akai"
+    ],
     "when": "1986 on",
     "def": "Rack samplers that were standard studio equipment from the mid-1980s to the mid-1990s.",
     "sources": [
@@ -7692,6 +7957,9 @@
     "name": "Fairlight CMI",
     "aka": "orchestra hit · ORCH5",
     "kind": "Sampler",
+    "maker": [
+      "Fairlight"
+    ],
     "when": "1979",
     "def": "An Australian computer instrument, among the first with a sampler built in. Its orchestra-hit preset became one of the best-known sounds in pop.",
     "sources": [
@@ -7741,6 +8009,9 @@
     "name": "Ensoniq ASR-10",
     "aka": "EPS · EPS-16 Plus",
     "kind": "Sampler",
+    "maker": [
+      "Ensoniq"
+    ],
     "when": "1988 on",
     "def": "Keyboard samplers with a sequencer and, on the later models, built-in effects: a whole studio for one producer.",
     "sources": [
@@ -7785,6 +8056,9 @@
     "name": "E-mu Emulator",
     "aka": "Emulator II",
     "kind": "Sampler",
+    "maker": [
+      "E-mu"
+    ],
     "when": "1981 on",
     "def": "A keyboard sampler that stored its sounds on floppy disks.",
     "sources": [
@@ -7812,6 +8086,9 @@
     "id": "clavinet",
     "name": "Hohner Clavinet",
     "kind": "Keyboard",
+    "maker": [
+      "Hohner"
+    ],
     "when": "1964",
     "def": "An electric clavichord: each key strikes a string, and pickups send it to an amp. It sounds percussive, close to a muted electric guitar.",
     "sources": [
@@ -7872,6 +8149,9 @@
     "name": "Wurlitzer electric piano",
     "aka": "Wurli",
     "kind": "Keyboard",
+    "maker": [
+      "Wurlitzer"
+    ],
     "when": "1954",
     "def": "An electric piano whose hammers strike metal reeds. A relative of the Rhodes, with a different sound.",
     "sources": [
@@ -7911,6 +8191,9 @@
     "name": "Farfisa organ",
     "aka": "combo organ · Farfisa Compact",
     "kind": "Keyboard",
+    "maker": [
+      "Farfisa"
+    ],
     "when": "1960s",
     "def": "A compact electronic organ from Italy, light enough to take on stage.",
     "sources": [
@@ -8021,6 +8304,9 @@
     "name": "Vox Continental",
     "aka": "combo organ",
     "kind": "Keyboard",
+    "maker": [
+      "Vox"
+    ],
     "when": "1962",
     "def": "A transistor organ with drawbars like a Hammond's and the colours of its keys reversed.",
     "sources": [
@@ -8070,6 +8356,7 @@
     "id": "harpsichord",
     "name": "Harpsichord",
     "kind": "Keyboard",
+    "maker": [],
     "when": "Late 14th century on",
     "def": "A keyboard instrument that plucks its strings, where a piano strikes them.",
     "sources": [
@@ -8108,6 +8395,7 @@
     "id": "sitar",
     "name": "Sitar",
     "kind": "Instrument",
+    "maker": [],
     "when": "18th century on",
     "def": "A long-necked plucked instrument from the Indian subcontinent. Extra strings ring in sympathy with the melody.",
     "sources": [
@@ -8146,6 +8434,7 @@
     "id": "melodica",
     "name": "Melodica",
     "kind": "Instrument",
+    "maker": [],
     "when": "1950s on",
     "def": "A small keyboard blown through a mouthpiece, with reeds like a harmonica's.",
     "sources": [
@@ -8173,6 +8462,7 @@
     "id": "accordion",
     "name": "Accordion",
     "kind": "Instrument",
+    "maker": [],
     "when": "1820s on",
     "def": "A box of reeds sounded by bellows and played with keys or buttons.",
     "sources": [
@@ -8201,6 +8491,9 @@
     "name": "Steinberg Cubase",
     "aka": "Atari ST",
     "kind": "Software",
+    "maker": [
+      "Steinberg"
+    ],
     "when": "1989",
     "def": "A sequencer, later a full recording program. It started on the Atari ST, a home computer with MIDI ports built in.",
     "sources": [
@@ -8240,6 +8533,9 @@
     "name": "Max/MSP",
     "aka": "Max · Cycling '74",
     "kind": "Software",
+    "maker": [
+      "Cycling '74"
+    ],
     "when": "1985 on",
     "def": "A visual programming language for music: instruments and effects are built by joining boxes on a screen.",
     "sources": [
@@ -8295,6 +8591,7 @@
     "name": "Music trackers",
     "aka": "Renoise · Jeskola Buzz · ProTracker",
     "kind": "Software",
+    "maker": [],
     "when": "1987 on",
     "def": "Sequencers in which a song runs down the screen along a vertical timeline. The kind began on the Commodore Amiga.",
     "sources": [
@@ -8328,6 +8625,10 @@
     "name": "Roland MicroComposer",
     "aka": "MC-4 · MC-8 · sequencer",
     "kind": "Studio gear",
+    "maker": [
+      "Roland"
+    ],
+    "line": "MicroComposers",
     "when": "1977 (MC-8) · 1981 (MC-4)",
     "def": "Among the first sequencers built around a microprocessor. Notes were typed in as numbers on a keypad, and the box then played the synthesizers wired to it.",
     "sources": [
@@ -8366,6 +8667,9 @@
     "name": "Roland System 100, 100M and 700",
     "aka": "System-100 · System-100M · System-700 · modular synthesizer",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
     "when": "1975 on (System 100)",
     "def": "Analog synthesizers built from separate units joined by patch cables. The System 100 came partly wired; the System 100M and the large System 700 are fully modular.",
     "sources": [
@@ -8449,6 +8753,10 @@
     "name": "Roland Jupiter-4 and Promars",
     "aka": "JP-4 · Promars",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
+    "line": "Jupiter series",
     "when": "1978",
     "def": "Roland's first self-contained synthesizer that could play chords, with four voices. The Promars of 1979 is often considered its one-note version.",
     "sources": [
@@ -8502,6 +8810,7 @@
     "name": "UMI sequencer",
     "aka": "UMI-2B · BBC Micro · MIDI sequencer",
     "kind": "Software",
+    "maker": [],
     "when": "1980s",
     "def": "A MIDI sequencer for the BBC Micro, a British home computer. The UMI-2B version recorded 16 tracks.",
     "sources": [
@@ -8555,6 +8864,9 @@
     "name": "Movement Drum Computer",
     "aka": "MCS Percussion Computer",
     "kind": "Drum machine",
+    "maker": [
+      "Movement"
+    ],
     "when": "1981",
     "def": "A rare British drum machine that looks like a computer, with a screen showing its patterns. It mixes synthesized drums with short digital samples.",
     "sources": [
@@ -8607,6 +8919,9 @@
     "id": "arp2600",
     "name": "ARP 2600",
     "kind": "Synthesizer",
+    "maker": [
+      "ARP"
+    ],
     "when": "1971",
     "def": "An analog synthesizer whose parts are already wired together inside, though patch cords can change the connections.",
     "sources": [
@@ -8645,6 +8960,9 @@
     "name": "EMG active pickups",
     "aka": "EMG 81 · active humbucker",
     "kind": "Guitar",
+    "maker": [
+      "EMG"
+    ],
     "when": "1970s on",
     "def": "Guitar pickups with a small preamplifier on board. Their high output and low noise make it easy to drive an amplifier into distortion.",
     "sources": [
@@ -8678,6 +8996,9 @@
     "name": "Flying V guitar",
     "aka": "Gibson Flying V · V-shaped guitar",
     "kind": "Guitar",
+    "maker": [
+      "Gibson"
+    ],
     "when": "1958",
     "def": "A solid-body electric guitar in the shape of a V, introduced by Gibson. Fewer than 100 of the first run were made, and it caught on years later.",
     "sources": [
@@ -8710,6 +9031,9 @@
     "id": "whitefalcon",
     "name": "Gretsch White Falcon",
     "kind": "Guitar",
+    "maker": [
+      "Gretsch"
+    ],
     "when": "1954",
     "def": "A wide hollow-body electric guitar in white and gold. Gretsch made it as a showpiece for a trade show, then put it into production.",
     "sources": [
@@ -8757,6 +9081,9 @@
     "name": "Ampeg SVT",
     "aka": "SVT · bass amp · 8x10",
     "kind": "Amplifier",
+    "maker": [
+      "Ampeg"
+    ],
     "when": "1969",
     "def": "A 300-watt valve head for bass guitar, usually set on one or two large cabinets of eight ten-inch speakers.",
     "sources": [
@@ -8790,6 +9117,10 @@
     "name": "Gibson Les Paul Junior",
     "aka": "LP Junior · P-90",
     "kind": "Guitar",
+    "maker": [
+      "Gibson"
+    ],
+    "line": "Les Paul models",
     "when": "1954",
     "def": "The affordable, entry-level Les Paul: a flat mahogany body, one P-90 pickup, one volume knob and one tone knob.",
     "sources": [
@@ -8828,6 +9159,9 @@
     "name": "Gibson SG",
     "aka": "SG",
     "kind": "Guitar",
+    "maker": [
+      "Gibson"
+    ],
     "when": "1961",
     "def": "A solid-body electric guitar with a thin mahogany body and two horns, which make the highest frets easy to reach. SG stands for \"solid guitar\".",
     "sources": [
@@ -8866,6 +9200,9 @@
     "name": "Peavey Mark IV",
     "aka": "MKIV · Mark 4 · bass amp",
     "kind": "Amplifier",
+    "maker": [
+      "Peavey"
+    ],
     "when": "1981",
     "def": "A powerful head for bass guitar from an American maker, giving about 300 watts.",
     "sources": [
@@ -8904,6 +9241,7 @@
     "name": "Aluminium-neck guitar",
     "aka": "aluminum-neck guitar · Travis Bean · Kramer",
     "kind": "Guitar",
+    "maker": [],
     "when": "1970s on",
     "def": "An electric guitar whose neck is machined from aluminium in place of wood. Travis Bean and Kramer made them in the 1970s.",
     "sources": [
@@ -8942,6 +9280,7 @@
     "name": "Alternate tunings",
     "aka": "open tuning · alternative tuning",
     "kind": "Technique",
+    "maker": [],
     "when": "traditional",
     "def": "Tuning a guitar's open strings to other notes than the standard ones, for deeper or ringing sounds and new chord shapes.",
     "sources": [
@@ -9070,6 +9409,9 @@
     "name": "Boss RV-3",
     "aka": "digital reverb/delay",
     "kind": "Pedal",
+    "maker": [
+      "Boss"
+    ],
     "when": "1994",
     "def": "A pedal that gives digital reverb, delay, or both at once. Boss no longer makes it.",
     "sources": [
@@ -9135,6 +9477,9 @@
     "name": "Line 6 DL4",
     "aka": "Delay Modeler · delay · looper",
     "kind": "Pedal",
+    "maker": [
+      "Line 6"
+    ],
     "when": "1999",
     "def": "A digital delay pedal that imitates 16 older delay units, tape echoes among them. It can also loop a phrase.",
     "sources": [
@@ -9199,6 +9544,7 @@
     "name": "Sampler",
     "aka": "digital sampler · sampling",
     "kind": "Sampler",
+    "maker": [],
     "when": "1970s on",
     "def": "An electronic instrument that records pieces of sound and plays them back. This entry covers samplers in general; some models have their own.",
     "sources": [
@@ -9360,6 +9706,9 @@
     "name": "EBow",
     "aka": "E-Bow · electronic bow",
     "kind": "Effect",
+    "maker": [
+      "Heet"
+    ],
     "when": "1976",
     "def": "A hand-held device that keeps a guitar string vibrating with a magnetic field, without touching it, so a note can last as long as the player likes.",
     "sources": [
@@ -9398,6 +9747,7 @@
     "name": "Scrap metal percussion",
     "aka": "metal percussion · found objects",
     "kind": "Technique",
+    "maker": [],
     "when": "1980s on",
     "def": "Striking metal objects that were never meant as instruments, from scrapyard finds to building tools, in place of drums or beside them.",
     "sources": [
@@ -9436,6 +9786,9 @@
     "name": "E-mu Emax",
     "aka": "Emax II",
     "kind": "Sampler",
+    "maker": [
+      "E-mu"
+    ],
     "when": "1986",
     "def": "A line of samplers sold as a cheaper version of the Emulator II. The Emax II replaced it in 1989.",
     "sources": [
@@ -9507,6 +9860,9 @@
     "name": "Eventide Harmonizer",
     "aka": "H910 · H949 · H3000 · pitch shifter",
     "kind": "Studio gear",
+    "maker": [
+      "Eventide"
+    ],
     "when": "1975",
     "def": "A studio unit that shifts the pitch of a sound as it is played, with delay and feedback. The H3000 of the late 1980s followed the first model, the H910.",
     "sources": [
@@ -9609,6 +9965,7 @@
     "name": "Organ rhythm box",
     "aka": "rhythm machine · preset drum machine · Elka Drummer One · Ace Tone Rhythm Ace",
     "kind": "Drum machine",
+    "maker": [],
     "when": "1960s on",
     "def": "A small machine with preset rhythms, made to accompany a home organ and sometimes built into one. It came before the programmable drum machine.",
     "sources": [
@@ -9647,6 +10004,9 @@
     "name": "Casio FZ-1 and FZ-10M",
     "aka": "FZ-1 · FZ-10M · Hohner HS-1",
     "kind": "Sampler",
+    "maker": [
+      "Casio"
+    ],
     "when": "1987",
     "def": "A 16-bit sampler with eight voices and analogue-style filters, made as a keyboard (FZ-1) and as a rack unit (FZ-10M).",
     "sources": [
@@ -9711,6 +10071,9 @@
     "name": "Reaktor",
     "aka": "Native Instruments Reaktor · Generator",
     "kind": "Software",
+    "maker": [
+      "Native Instruments"
+    ],
     "when": "1990s on",
     "def": "Software for building instruments, samplers and effects out of modules. It grew out of Generator, a modular synthesizer for the PC.",
     "sources": [
@@ -9754,6 +10117,10 @@
     "name": "Roland MC-202",
     "aka": "MC-202 · 202 · MicroComposer",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
+    "line": "MicroComposers",
     "when": "1983",
     "def": "A portable one-voice analogue synthesizer with a two-track sequencer built in. Its circuit is close to the SH-101.",
     "sources": [
@@ -9807,6 +10174,9 @@
     "name": "Access Virus",
     "aka": "Virus · virtual analogue",
     "kind": "Synthesizer",
+    "maker": [
+      "Access"
+    ],
     "when": "1997",
     "def": "A series of German digital synthesizers that imitate analogue ones.",
     "sources": [
@@ -9850,6 +10220,9 @@
     "name": "Nord Lead",
     "aka": "Clavia Nord Lead · Nord Rack · virtual analogue",
     "kind": "Synthesizer",
+    "maker": [
+      "Clavia"
+    ],
     "when": "1995",
     "def": "A red digital synthesizer covered in knobs, made in the image of the analogue ones. It made the term \"virtual analogue\" popular.",
     "sources": [
@@ -9888,6 +10261,9 @@
     "name": "Vox Super Beatle",
     "aka": "Vox Beatle · Thomas Organ Vox",
     "kind": "Amplifier",
+    "maker": [
+      "Vox"
+    ],
     "when": "mid-1960s",
     "def": "A tall transistor guitar amplifier sold in the United States under the Vox name, to profit from the Beatles' link with the brand.",
     "sources": [
@@ -9971,6 +10347,7 @@
     "name": "Appalachian dulcimer",
     "aka": "mountain dulcimer · lap dulcimer",
     "kind": "Instrument",
+    "maker": [],
     "when": "traditional",
     "def": "A long, fretted zither with three or four strings, first played in the Appalachian mountains of the United States. Some bands used an electric one.",
     "sources": [
@@ -10035,6 +10412,7 @@
     "id": "autoharp",
     "name": "Autoharp",
     "kind": "Instrument",
+    "maker": [],
     "when": "1880s on",
     "def": "A zither with bars that mute every string outside the chosen chord, so that one hand picks the chord and the other strums.",
     "sources": [
@@ -10082,6 +10460,9 @@
     "name": "Martin acoustic guitar",
     "aka": "Martin flat-top · dreadnought · D-28 · D-18",
     "kind": "Guitar",
+    "maker": [
+      "Martin"
+    ],
     "when": "1920s on (maker since 1833)",
     "def": "A steel-string acoustic guitar from an American maker founded in 1833. Its large dreadnought body dates from 1916.",
     "sources": [
@@ -10136,6 +10517,9 @@
     "name": "AMS DMX 15-80",
     "aka": "AMS digital delay · DMX 15-80S",
     "kind": "Studio gear",
+    "maker": [
+      "AMS"
+    ],
     "when": "1978 on",
     "def": "A digital delay in a studio rack, the first controlled by a microprocessor. Later versions could also shift pitch and capture loops.",
     "sources": [
@@ -10179,6 +10563,9 @@
     "name": "EMT 140 plate reverb",
     "aka": "plate reverb · echo plate",
     "kind": "Studio gear",
+    "maker": [
+      "EMT"
+    ],
     "when": "1957 on",
     "def": "A thin sheet of metal, about one metre by two, hung on springs in a wooden case. The music makes it vibrate, and the vibrations are picked up as a dense reverb.",
     "sources": [
@@ -10227,6 +10614,7 @@
     "name": "DJ mixer",
     "aka": "crossfader · Bozak · UREI 1620",
     "kind": "Instrument",
+    "maker": [],
     "when": "1970s on",
     "def": "A small mixer that blends the sound of two or more record players or cuts between them. The sliding crossfader, on sale from 1977, made the cuts quick.",
     "sources": [
@@ -10281,6 +10669,7 @@
     "name": "Drum triggers",
     "aka": "triggered drums · drum replacement",
     "kind": "Studio gear",
+    "maker": [],
     "when": "widespread from about 1990",
     "def": "A sensor on a drum, or a noise gate on its microphone, that sets off a sampled or electronic sound with every hit.",
     "sources": [
@@ -10324,6 +10713,7 @@
     "name": "Acoustic recording horn",
     "aka": "recording horn · acoustic recording",
     "kind": "Studio gear",
+    "maker": [],
     "when": "1870s to 1920s",
     "def": "A large horn that musicians played into before there were studio microphones. The sound itself drove the needle that cut the record.",
     "sources": [
@@ -10362,6 +10752,9 @@
     "name": "Gibson J-45 and other flat-tops",
     "aka": "J-45 · J-50 · J-200 · Hummingbird · Gibson acoustic",
     "kind": "Guitar",
+    "maker": [
+      "Gibson"
+    ],
     "when": "1942 on (J-45)",
     "def": "Steel-string acoustic guitars from Gibson. The best known, the J-45, has a deep body and rounded, sloping shoulders.",
     "sources": [
@@ -10404,6 +10797,7 @@
     "id": "mandolin",
     "name": "Mandolin",
     "kind": "Instrument",
+    "maker": [],
     "when": "17th century on",
     "def": "A small member of the lute family, played with a pick. Its eight strings run in four pairs, usually tuned like a violin.",
     "sources": [
@@ -10456,6 +10850,9 @@
     "name": "Fender Princeton",
     "aka": "Princeton Reverb",
     "kind": "Amplifier",
+    "maker": [
+      "Fender"
+    ],
     "when": "1946–1979 · reissued since",
     "def": "One of the smallest amplifiers in the Fender line. The Princeton Reverb was reissued in 2008.",
     "sources": [
@@ -10514,6 +10911,9 @@
     "name": "Magnatone amp",
     "aka": "Magnatone Twilighter · Panoramic Stereo",
     "kind": "Amplifier",
+    "maker": [
+      "Magnatone"
+    ],
     "when": "1937–1969 · revived 2013",
     "def": "An American make of guitar amplifier known for its built-in vibrato. The name was revived in 2013 for new amplifiers.",
     "sources": [
@@ -10572,6 +10972,11 @@
     "name": "Kay, Harmony and Silvertone guitars",
     "aka": "catalog guitar · Sears guitar · Stratotone · Bobkat",
     "kind": "Guitar",
+    "maker": [
+      "Kay",
+      "Harmony",
+      "Silvertone"
+    ],
     "when": "to the 1970s",
     "def": "Low-cost American guitars. Silvertone was the brand Sears sold in its stores and catalog, made by Harmony, Kay and other companies.",
     "sources": [
@@ -10641,6 +11046,7 @@
     "name": "Tenor saxophone",
     "aka": "tenor sax · sax · saxophone · horn",
     "kind": "Instrument",
+    "maker": [],
     "when": "1840s on",
     "def": "The medium-sized member of the saxophone family, best known to the public through jazz.",
     "sources": [
@@ -10710,6 +11116,9 @@
     "name": "E-mu Drumulator",
     "aka": "Drumulator",
     "kind": "Drum machine",
+    "maker": [
+      "E-mu"
+    ],
     "when": "1983",
     "def": "A drum machine that plays samples of real drums, and the first programmable one of that kind to cost less than $1,000.",
     "sources": [
@@ -10753,6 +11162,9 @@
     "name": "Guild acoustic guitar",
     "aka": "Guild D-40 · Guild F-30",
     "kind": "Guitar",
+    "maker": [
+      "Guild"
+    ],
     "when": "maker since 1952",
     "def": "A steel-string acoustic guitar from an American maker founded in 1952. Its dreadnoughts competed with Martin's D-18 and D-28.",
     "sources": [
@@ -10812,6 +11224,7 @@
     "name": "Flugelhorn",
     "aka": "flügelhorn · fluegelhorn · horn",
     "kind": "Instrument",
+    "maker": [],
     "when": "19th century on",
     "def": "A brass instrument like a trumpet with a wider bore, which makes it darker and mellower.",
     "sources": [
@@ -10961,6 +11374,7 @@
     "name": "Guitar through a bass amp",
     "aka": "bass cabinet · Ampeg 8x10 · bass amplifier",
     "kind": "Technique",
+    "maker": [],
     "when": "1950s on",
     "def": "Playing an electric guitar through an amplifier or speaker cabinet made for bass, which can give it a heavier low end. Buddy Holly and other early rock and roll guitarists already played through the Fender Bassman.",
     "sources": [
@@ -10999,6 +11413,9 @@
     "name": "Alesis HR-16",
     "aka": "HR-16B",
     "kind": "Drum machine",
+    "maker": [
+      "Alesis"
+    ],
     "when": "1987",
     "def": "A drum machine with 49 sampled 16-bit sounds. A second version, the HR-16B, came in black with a different set.",
     "sources": [
@@ -11037,6 +11454,9 @@
     "name": "ProCo RAT",
     "aka": "RAT 2 · Turbo RAT · distortion",
     "kind": "Pedal",
+    "maker": [
+      "ProCo"
+    ],
     "when": "1978 on",
     "def": "A distortion pedal named after the rat-infested basement in Kalamazoo, Michigan, where it was designed. The RAT 2 followed in 1988.",
     "sources": [
@@ -11136,6 +11556,9 @@
     "name": "Epiphone Casino, Riviera and Sheraton",
     "aka": "hollow-body · semi-hollow · Epiphone Dot",
     "kind": "Guitar",
+    "maker": [
+      "Epiphone"
+    ],
     "when": "1958 on",
     "def": "Three thin-bodied electric guitars from a branch of Gibson. The Casino is fully hollow; the Riviera and Sheraton have a semi-hollow body, like the Gibson ES-335.",
     "sources": [
@@ -11194,6 +11617,9 @@
     "name": "GarageBand",
     "aka": "Garage Band · Apple",
     "kind": "Software",
+    "maker": [
+      "Apple"
+    ],
     "when": "2004",
     "def": "Apple's recording software for Mac, iPhone and iPad, a lighter version of Logic Pro meant for amateurs. It comes with software instruments and ready-made loops.",
     "sources": [
@@ -11258,6 +11684,7 @@
     "name": "USB microphone",
     "aka": "USB mic · Samson Q1U",
     "kind": "Microphone",
+    "maker": [],
     "when": "about 2005 on",
     "def": "A microphone with its own preamp and converter that plugs straight into a computer, with no other recording gear.",
     "sources": [
@@ -11296,6 +11723,9 @@
     "name": "Focusrite Scarlett",
     "aka": "audio interface · Scarlett 2i2 · Scarlett Solo",
     "kind": "Studio gear",
+    "maker": [
+      "Focusrite"
+    ],
     "when": "2011 on",
     "def": "A range of red boxes that connect microphones and instruments to a computer by USB. In 2023 its makers thought there were more than six million of them.",
     "sources": [
@@ -11354,6 +11784,9 @@
     "name": "LennarDigital Sylenth1",
     "aka": "Sylenth · soft synth · plug-in",
     "kind": "Software",
+    "maker": [
+      "LennarDigital"
+    ],
     "when": "by 2007",
     "def": "A software synthesizer that imitates an analog one, reviewed in 2007 as \"rich, detailed and full of analogue-style warmth\".",
     "sources": [
@@ -11551,6 +11984,7 @@
     "name": "Sausage Fattener",
     "aka": "Dada Life plug-in · compressor · saturation",
     "kind": "Software",
+    "maker": [],
     "when": "2011",
     "def": "A plug-in with two knobs, Fatness and Color, that goes from heavy compression to full distortion. The dance duo Dada Life made it with the developer Tailored Noise.",
     "sources": [
@@ -11598,6 +12032,10 @@
     "name": "Dave Smith Prophet '08",
     "aka": "Prophet 08 · DSI · Sequential",
     "kind": "Synthesizer",
+    "maker": [
+      "Sequential"
+    ],
+    "line": "Prophet series",
     "when": "2007",
     "def": "An analog synthesizer with eight voices. It works much like the Prophet-5, by the same designer. The Prophet Rev2 took its place in 2017.",
     "sources": [
@@ -11656,6 +12094,10 @@
     "name": "Moog Voyager",
     "aka": "Minimoog Voyager",
     "kind": "Synthesizer",
+    "maker": [
+      "Moog"
+    ],
+    "line": "Minimoogs",
     "when": "2002",
     "def": "A one-voice analog synthesizer by Robert Moog, modelled on the Minimoog and meant as its successor.",
     "sources": [
@@ -11703,6 +12145,10 @@
     "name": "Yamaha CS-60 and CS-50",
     "aka": "CS60 · CS50",
     "kind": "Synthesizer",
+    "maker": [
+      "Yamaha"
+    ],
+    "line": "CS series",
     "when": "1977 (CS-60)",
     "def": "Smaller analog relatives of the CS-80. The CS-60 has eight voices like the CS-80 but is cheaper and lacks its polyphonic aftertouch; the CS-50 has four.",
     "sources": [
@@ -11761,6 +12207,9 @@
     "name": "Reason",
     "aka": "Propellerhead · Reason Studios · DAW",
     "kind": "Software",
+    "maker": [
+      "Reason Studios"
+    ],
     "when": "2000",
     "def": "A studio in software that looks like a rack of hardware: virtual instruments, effects and mixers joined by virtual cables. Early versions could not record audio.",
     "sources": [
@@ -11813,6 +12262,9 @@
     "name": "reFX Nexus",
     "aka": "Nexus2 · ROMpler · plug-in",
     "kind": "Software",
+    "maker": [
+      "reFX"
+    ],
     "when": "by 2008",
     "def": "A software instrument that plays ready-made sounds, for people who do not want to spend time programming their own. Version 2 came out in 2008.",
     "sources": [
@@ -11901,6 +12353,7 @@
     "name": "Cowbell",
     "aka": "percussion",
     "kind": "Instrument",
+    "maker": [],
     "when": "traditional",
     "def": "A hand percussion instrument, first made of metal and named after the bell herdsmen use to keep track of their cows. Latin music and rock both use it.",
     "sources": [
@@ -11944,6 +12397,7 @@
     "name": "Slowed-down samples",
     "aka": "screwed · pitched down · chopped and screwed",
     "kind": "Technique",
+    "maker": [],
     "when": "1990s on (as a style)",
     "def": "A recording played back more slowly, which also lowers its pitch. DJ Screw pioneered a whole style built on it.",
     "sources": [
@@ -11993,6 +12447,9 @@
     "name": "u-he Diva",
     "aka": "soft synth · plug-in · VST",
     "kind": "Software",
+    "maker": [
+      "u-he"
+    ],
     "when": "2011",
     "def": "A software synthesizer whose oscillators, filters and envelopes closely model parts of great analog synths.",
     "sources": [
@@ -12021,6 +12478,9 @@
     "name": "Moog Sub 37 and Subsequent 37",
     "aka": "Sub37",
     "kind": "Synthesizer",
+    "maker": [
+      "Moog"
+    ],
     "when": "2014",
     "def": "An analog synthesizer that plays one note at a time, or two in its duophonic mode. The Subsequent 37 replaced it in 2017.",
     "sources": [
@@ -12091,6 +12551,10 @@
     "name": "Sequential Prophet-6",
     "aka": "Prophet 6 · Dave Smith Instruments · DSI",
     "kind": "Synthesizer",
+    "maker": [
+      "Sequential"
+    ],
+    "line": "Prophet series",
     "when": "2015",
     "def": "An analog synthesizer with six voices, the first released under the Sequential name after Dave Smith got it back from Yamaha.",
     "sources": [
@@ -12150,6 +12614,10 @@
     "name": "Oberheim and Dave Smith OB-6",
     "aka": "OB6 · Sequential · DSI",
     "kind": "Synthesizer",
+    "maker": [
+      "Sequential",
+      "Oberheim"
+    ],
     "when": "2016",
     "def": "An analog synthesizer with six voices, by Tom Oberheim and Dave Smith together. It has the body and effects of the Prophet-6, with voice circuits based on Oberheim's SEM.",
     "sources": [
@@ -12214,6 +12682,9 @@
     "name": "Soundtoys plug-ins",
     "aka": "EchoBoy · Decapitator · Crystallizer · plug-in",
     "kind": "Software",
+    "maker": [
+      "Soundtoys"
+    ],
     "when": "by 2006",
     "def": "Effects in software that imitate analog classics and add tricks of their own. EchoBoy is a delay and Decapitator a distortion.",
     "sources": [
@@ -12296,6 +12767,7 @@
     "name": "Laptop",
     "aka": "computer · PowerBook · MacBook · bedroom studio",
     "kind": "Studio gear",
+    "maker": [],
     "when": "about 2000 on (as a studio)",
     "def": "A portable computer. With the right software it can be a whole studio, which has let many more people make electronic music at home.",
     "sources": [
@@ -12339,6 +12811,7 @@
     "name": "Trumpet",
     "aka": "cornet · horn · brass",
     "kind": "Instrument",
+    "maker": [],
     "when": "in music since about 1400",
     "def": "A brass instrument. Modern ones generally have three valves, which change the pitch.",
     "sources": [
@@ -12404,6 +12877,9 @@
     "name": "Native Instruments FM8",
     "aka": "FM8 · FM7 · FM synthesis · soft synth · plug-in",
     "kind": "Software",
+    "maker": [
+      "Native Instruments"
+    ],
     "when": "2006",
     "def": "A software synthesizer that works by frequency modulation, the method of the Yamaha DX7. It replaced FM7, Native Instruments' emulation of that keyboard.",
     "sources": [
@@ -12457,6 +12933,7 @@
     "name": "OTT compression",
     "aka": "OTT · Xfer OTT · Multiband Dynamics · multiband compressor",
     "kind": "Software",
+    "maker": [],
     "when": "2009 (preset) · 2012 (plug-in)",
     "def": "An extreme multiband compressor setting that pushes loud sounds down and quiet ones up in the lows, mids and highs alike. It began as a preset in Ableton Live 8, and Xfer Records copied it in a free plug-in.",
     "sources": [
@@ -12500,6 +12977,7 @@
     "name": "Vocal chops",
     "aka": "chopped vocals · vocal chopping · pitched vocals",
     "kind": "Technique",
+    "maker": [],
     "when": "1980s on",
     "def": "A recorded vocal is cut into short pieces, which are rearranged, and can be re-pitched, into a new melody or rhythm.",
     "sources": [
@@ -12543,6 +13021,7 @@
     "name": "Micro-sampling",
     "aka": "microsampling · micro-samples",
     "kind": "Technique",
+    "maker": [],
     "when": "by 2002",
     "def": "Building a track from extremely short samples, arranged into new melodies and patterns.",
     "sources": [
@@ -12581,6 +13060,10 @@
     "name": "Roland SP-404 and SP-303",
     "aka": "Boss SP-303 Dr. Sample · SP-404SX · SP-404MKII",
     "kind": "Sampler",
+    "maker": [
+      "Roland",
+      "Boss"
+    ],
     "when": "2001 (SP-303); 2005 (SP-404)",
     "def": "Samplers played from a grid of pads, with effects built in, among them one that imitates vinyl. The SP-303 was sold under the Boss name.",
     "sources": [
@@ -12629,6 +13112,7 @@
     "name": "Added vinyl crackle",
     "aka": "vinyl simulation · vinyl noise · iZotope Vinyl",
     "kind": "Technique",
+    "maker": [],
     "when": "1990s on",
     "def": "The pops, crackle and hum of a record, sampled or made digitally, laid under digital music so that it sounds as if it came from vinyl.",
     "sources": [
@@ -12667,6 +13151,9 @@
     "name": "Roland D-50",
     "aka": "D50 · D-550 · linear arithmetic synthesis · LA synthesis",
     "kind": "Synthesizer",
+    "maker": [
+      "Roland"
+    ],
     "when": "1987",
     "def": "A digital synthesizer that starts a note with a short recorded sample and sustains it with ordinary subtractive synthesis. Its factory presets are on many records of the late 1980s.",
     "sources": [
@@ -12715,6 +13202,9 @@
     "name": "Korg miniKORG 700 and 800DV",
     "aka": "Mini Korg 700 · 700S · Maxi-Korg 800DV",
     "kind": "Synthesizer",
+    "maker": [
+      "Korg"
+    ],
     "when": "1973",
     "def": "Korg's first mass-produced synthesizer, a small one-note-at-a-time analogue keyboard with its controls below the keys. The 800DV of 1974 is in essence two of the improved 700S in one case.",
     "sources": [
@@ -12768,6 +13258,7 @@
     "name": "Singing bowl",
     "aka": "Tibetan singing bowl · standing bell · Himalayan bowl",
     "kind": "Instrument",
+    "maker": [],
     "when": "1970s in the West",
     "def": "A bowl-shaped bell that rests with its rim upward. Rubbing a covered mallet around the rim draws out a sustained note; it can also be struck.",
     "sources": [
@@ -12806,6 +13297,9 @@
     "name": "Lowrey organ",
     "aka": "Lowrey Holiday Deluxe · Lowery",
     "kind": "Keyboard",
+    "maker": [
+      "Lowrey"
+    ],
     "when": "1955",
     "def": "An American electronic organ intended at first for the home. It made its tones entirely electronically, where the Hammond of its day used spinning tonewheels.",
     "sources": [
@@ -12854,6 +13348,7 @@
     "name": "Glissando guitar",
     "aka": "gliss guitar",
     "kind": "Technique",
+    "maker": [],
     "when": "late 1960s on",
     "def": "Stroking an electric guitar's strings up and down with a metal rod, through an echo unit, for long sustained notes.",
     "sources": [
@@ -12907,6 +13402,7 @@
     "name": "Tapping",
     "aka": "finger tapping · two-hand tapping · two-handed tapping",
     "kind": "Technique",
+    "maker": [],
     "when": "early 20th century on; popularized in the late 1970s",
     "def": "Sounding a string by striking it against the fingerboard with a finger of either hand, so that notes run smoothly into each other without a pick.",
     "sources": [
@@ -12950,6 +13446,7 @@
     "name": "Signal generator",
     "aka": "sine wave generator · audio generator · audio oscillator · test oscillator",
     "kind": "Studio gear",
+    "maker": [],
     "when": "1928 on",
     "def": "A piece of test equipment that puts out a steady electrical signal, most often a sine wave. It is made for testing and repairing electronics, and has artistic uses as well.",
     "sources": [
@@ -13014,6 +13511,9 @@
     "name": "ARP 2500",
     "aka": "ARP2500 · ARP modular",
     "kind": "Synthesizer",
+    "maker": [
+      "ARP"
+    ],
     "when": "1970–1981",
     "def": "The first product of ARP Instruments: a modular synthesizer programmed with rows of matrix switches instead of patch cables. Only about 100 were made.",
     "sources": [
@@ -13057,6 +13557,9 @@
     "name": "Sunn Model T",
     "aka": "Sunn amp · Sunn amplifier",
     "kind": "Amplifier",
+    "maker": [
+      "Sunn"
+    ],
     "when": "1973 on",
     "def": "A loud, powerful valve amplifier head from the American maker Sunn, built to give more power with less distortion.",
     "sources": [
@@ -13100,6 +13603,7 @@
     "name": "Tremolo",
     "aka": "tremolo pedal · amp tremolo",
     "kind": "Effect",
+    "maker": [],
     "when": "1941",
     "def": "An effect that makes the volume of a sound rise and fall in quick, regular pulses. It is built into many old guitar amplifiers and also made as a pedal.",
     "sources": [
@@ -13143,6 +13647,7 @@
     "name": "Field recordings",
     "aka": "field recording · location recordings · environmental recordings",
     "kind": "Technique",
+    "maker": [],
     "when": "widespread since the early 1960s",
     "def": "Sound recorded outside the studio, natural or made by people, and used as musical material.",
     "sources": [
@@ -13186,6 +13691,7 @@
     "name": "Double-tracked and layered vocals",
     "aka": "double tracking · vocal overdubs · vocal layering · multitracked vocals",
     "kind": "Technique",
+    "maker": [],
     "when": "by the late 1950s",
     "def": "Singing along with a recording of oneself, once or many times over, usually for a bigger sound than one voice can give.",
     "sources": [
