@@ -1284,6 +1284,44 @@
           }
         ]
       }
+    ],
+    "used": [
+      {
+        "id": "electrohouse",
+        "by": [
+          {
+            "a": "MSTRKRFT",
+            "t": "MusicRadar: Classic album: MSTRKRFT on Fist of God",
+            "u": "https://www.musicradar.com/news/classic-album-mstrkrft-on-fist-of-god-we-paid-chris-cornell-with-a-belt-buckle-and-a-bottle-of-crown-royal",
+            "q": "Jesse and I designed all the melodies and harmonies on a synth with the most basic mouth shapes doing the words through a vocoder."
+          },
+          {
+            "a": "Vitalic",
+            "t": "MusicRadar: Vitalic studio tour and interview",
+            "u": "https://www.musicradar.com/news/tech/vitalic-video-studio-tour-and-interview-580912",
+            "q": "they were made with vocoders or distorted"
+          },
+          {
+            "a": "Boys Noize",
+            "t": "MusicRadar: Classic album: Boys Noize on Out of the Black",
+            "u": "https://www.musicradar.com/news/classic-album-boys-noize-out-of-the-black",
+            "q": "Daft Punk-inspired. Some vocoder."
+          },
+          {
+            "a": "Fedde le Grand",
+            "t": "MusicRadar: Fedde le Grand",
+            "u": "https://www.musicradar.com/news/tech/fedde-le-grand-talks-prog-rock-remixing-and-strictly-come-dancing-630779",
+            "q": "I think the very first plugin I got was the Orange Vocoder, because I wanted to make a record that sounded like Daft Punk."
+          },
+          {
+            "a": "Zedd",
+            "t": "Sound on Sound: Producing EDM",
+            "u": "https://www.soundonsound.com/people/producing-edm",
+            "q": "you only have the lead vocal and the vocoder vocals in the chorus"
+          }
+        ],
+        "elsewhere": 6
+      }
     ]
   },
   {
@@ -1617,6 +1655,27 @@
             "q": "was one of the formative influences in the creation of Southern rock"
           }
         ]
+      },
+      {
+        "id": "bluesrock",
+        "note": "Many young blues rock guitarists took it up in the late 1960s, inspired above all by Elmore James. Duane Allman used a glass medicine bottle.",
+        "sources": [
+          {
+            "t": "NPR: Slide Guitar, Past and Present",
+            "u": "https://www.npr.org/2009/04/14/103034365/slide-guitar-past-and-present",
+            "q": "A resurgence of slide guitar occurred in the late 1960s, when many young blues-rock guitarists began employing the technique."
+          },
+          {
+            "t": "NPR: Slide Guitar, Past and Present",
+            "u": "https://www.npr.org/2009/04/14/103034365/slide-guitar-past-and-present",
+            "q": "it was Elmore James who provided the most inspiration to the first generation of blues-rock slide-guitar players"
+          },
+          {
+            "t": "Guitar Player: Classic Tones: Statesboro Blues",
+            "u": "https://www.guitarplayer.com/players/classic-tones-statesboro-blues-the-allman-brothers",
+            "q": "Allman playing his 60s Gibson SG with a glass slide made from a Coricidin cold medicine bottle"
+          }
+        ]
       }
     ]
   },
@@ -1894,6 +1953,50 @@
             "q": "FL Studio continues to be a staple in hip-hop, rage, EDM, and grime production"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "electrohouse",
+        "by": [
+          {
+            "a": "Avicii",
+            "t": "MusicRadar: Avicii's Stockholm studio",
+            "u": "https://www.musicradar.com/news/tech/in-pictures-aviciis-stockholm-studio-508635",
+            "q": "As he works completely from within FL Studio, hardware is a new experience"
+          },
+          {
+            "a": "Porter Robinson",
+            "t": "Salacious Sound: Porter Robinson",
+            "u": "https://salacioussound.com/?p=12358",
+            "q": "I switched to Image-Line's FL Studio and very quickly fell in love."
+          },
+          {
+            "a": "Madeon",
+            "t": "MusicRadar: Madeon",
+            "u": "https://www.musicradar.com/news/tech/madeon-the-electro-house-prodigy-585822",
+            "q": "I'm not a fan of Windows computers but I use them because of FL Studio."
+          },
+          {
+            "a": "Martin Garrix",
+            "t": "MusicRadar: Martin Garrix talks Animals",
+            "u": "https://www.musicradar.com/news/tech/martin-garrix-talks-animals-collaboration-and-djing-in-the-usa-590679",
+            "q": "he shows you how he created the track in FL Studio"
+          },
+          {
+            "a": "Feed Me",
+            "t": "MusicRadar: Feed Me",
+            "u": "https://www.musicradar.com/news/feed-me-i-put-some-stuff-online-the-next-morning-i-had-a-message-from-deadmau5",
+            "q": "Now known, of course, as FL Studio, it's remained his DAW of choice ever since."
+          },
+          {
+            "a": "Afrojack",
+            "t": "Image-Line: Afrojack",
+            "u": "https://www.image-line.com/artists/afrojack/",
+            "q": "All my tracks are 100% FL Studio"
+          }
+        ],
+        "elsewhere": 9
       }
     ]
   },
@@ -2690,6 +2793,22 @@
             "q": "that Les Paul would become the basis of the Sex Pistols sound. In the process, it also became a template for punk sound"
           }
         ]
+      },
+      {
+        "id": "bluesrock",
+        "note": "Eric Clapton played one through a Marshall on his 1966 album with John Mayall. That made the pair the rig to have in blues rock.",
+        "sources": [
+          {
+            "t": "Classic Rock: The Making of 'the Beano album'",
+            "u": "https://www.loudersound.com/features/john-mayall-s-bluesbreakers-and-the-making-of-the-beano",
+            "q": "Eric revitalised the fortunes of Gibson guitars and made the Gibson/Marshall combo the de rigeur blues rock rig"
+          },
+          {
+            "t": "Wikipedia: Marshall Amplification",
+            "u": "https://en.wikipedia.org/wiki/Marshall_Amplification",
+            "q": "Clapton used this amplifier, along with his 1960 Gibson Les Paul Standard (the \"Beano\"), on the John Mayall & the Bluesbreakers' 1966 album"
+          }
+        ]
       }
     ],
     "used": [
@@ -3281,6 +3400,27 @@
             "q": "I introduced drop D and that became our standard"
           }
         ]
+      },
+      {
+        "id": "desertrock",
+        "note": "Josh Homme tuned down to C in Kyuss because he wanted a sound of his own. Guitar World says he was \"down-tuning a whole genre into existence\".",
+        "sources": [
+          {
+            "t": "Guitar World: Josh Homme",
+            "u": "https://www.guitarworld.com/artists/guitarists/josh-homme-qotsa-tone-peavey-decade-too",
+            "q": "While he was down-tuning a whole genre into existence with Kyuss"
+          },
+          {
+            "t": "Guitar.com: Why Josh Homme began downtuning",
+            "u": "https://guitar.com/news/gear-news/josh-homme-explains-why-began-downtuning-guitar/",
+            "q": "one of the reasons [why] I wanted to detune is because I wanted something that was mine, and there was no example of tuning down to B, and C"
+          },
+          {
+            "t": "Wikipedia: Kyuss",
+            "u": "https://en.wikipedia.org/wiki/Kyuss",
+            "q": "Guitarist Josh Homme used C tuning and played his guitar through a bass cabinet"
+          }
+        ]
       }
     ]
   },
@@ -3398,6 +3538,22 @@
             "t": "Guitar World: punk's most iconic guitars and amps",
             "u": "https://www.guitarworld.com/gear/punk-rock-most-iconic-guitars-and-the-amps-and-effects-behind-the-tone",
             "q": "Minor Threat and their early 80s contemporaries leaned hard on the JCM800"
+          }
+        ]
+      },
+      {
+        "id": "bluesrock",
+        "note": "The Bluesbreaker combo, nicknamed after Eric Clapton's use of it with John Mayall, is credited with \"the sound that launched British blues-rock\". Free used Marshall stacks on stage and in the studio.",
+        "sources": [
+          {
+            "t": "Wikipedia: Marshall Bluesbreaker",
+            "u": "https://en.wikipedia.org/wiki/Marshall_Bluesbreaker",
+            "q": "is credited with delivering \"the sound that launched British blues-rock in the mid-1960s.\""
+          },
+          {
+            "t": "Wikipedia: Marshall Amplification",
+            "u": "https://en.wikipedia.org/wiki/Marshall_Amplification",
+            "q": "Jimi Hendrix, Eric Clapton, and other blues rock-based bands from the late 1960s such as Free used Marshall stacks both in the studio and on stage"
           }
         ]
       }
@@ -3861,6 +4017,42 @@
             "q": "little bit nasty\" Fender Blues Deville amp"
           }
         ]
+      },
+      {
+        "id": "postpunkrevival",
+        "by": [
+          {
+            "a": "The Strokes",
+            "t": "Guitar.com: The genius of Is This It",
+            "u": "https://guitar.com/reviews/the-genius-of-is-this-it-by-the-strokes/",
+            "q": "Both guitarists went through 2×12 Fender Hot Rod Devilles"
+          },
+          {
+            "a": "The Killers",
+            "t": "Guitar Player: Dave Keuning's career-defining tracks",
+            "u": "https://www.guitarplayer.com/players/dave-keunings-top-five-career-defining-tracks",
+            "q": "90 percent of our debut album, Hot Fuss, was my Ibanez Destroyer into a Fender Hot Rod DeVille"
+          },
+          {
+            "a": "Interpol",
+            "t": "Mixdown: Interpol gear rundown",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-interpol/",
+            "q": "photos of his rig showing a Pro Reverb and a Hot Rod DeVille 212 through the early years"
+          },
+          {
+            "a": "Yeah Yeah Yeahs",
+            "t": "Premier Guitar: Nick Zinner rig rundown",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-the-yeah-yeah-yeahs-nick-zinner",
+            "q": "Fender Deville 4x10 (set darker) combine for his main guitar sound"
+          },
+          {
+            "a": "Glasvegas",
+            "t": "Uberproaudio: Glasvegas gear",
+            "u": "https://www.uberproaudio.com/who-plays-what/466-glasvegas-rab-allan-guitar-rig-gear-and-equipment",
+            "q": "Fender Blues DeVille 410 - Fender Hot Rod Deville"
+          }
+        ],
+        "elsewhere": 5
       }
     ]
   },
@@ -4389,6 +4581,38 @@
             "q": "It's an essential effect for psych bands, goth, and new wave"
           }
         ]
+      }
+    ],
+    "used": [
+      {
+        "id": "bedroompop",
+        "by": [
+          {
+            "a": "Mac DeMarco",
+            "t": "Mixdown: Rig Rundown: Mac DeMarco",
+            "u": "https://mixdownmag.com.au/features/rig-rundown-mac-demarco/",
+            "q": "his pedalboard consisted of a MXR Micro-Amp, Boss CE-3 Chorus"
+          },
+          {
+            "a": "Claud",
+            "t": "Mixdown: Claud on Supermodels",
+            "u": "https://mixdownmag.com.au/features/gear-talks-claud-on-their-album-supermodels-creative-process-and-go-to-gear/",
+            "q": "My guitar runs through a pedal board that has chorus, reverb, and Boss Super Overdrive pedal"
+          },
+          {
+            "a": "Hannah Jadagu",
+            "t": "Guitar World: Hannah Jadagu",
+            "u": "https://www.guitarworld.com/features/hannah-jadagu-aperture-sub-pop",
+            "q": "an MXR Analog Chorus and a Z.Vex Instant Lo-Fi Junky"
+          },
+          {
+            "a": "Mk.gee",
+            "t": "Gearnews: the Mk.gee guitar tone",
+            "u": "https://www.gearnews.com/the-mk-gee-guitar-tone-perfect-match/",
+            "q": "Waza Craft pedal CE-2W is on his board"
+          }
+        ],
+        "elsewhere": 12
       }
     ]
   },
@@ -4987,6 +5211,22 @@
             "t": "Wikipedia: Uplifting trance",
             "u": "https://en.wikipedia.org/wiki/Uplifting_trance",
             "q": "Uplifting trance very commonly employs side-chain compression, a modern production technique"
+          }
+        ]
+      },
+      {
+        "id": "electrohouse",
+        "note": "Benny Benassi's signature \"side-chain\" came out of experiments with compressors during the making of \"Satisfaction\" (2002). That track is considered the forerunner of electro house.",
+        "sources": [
+          {
+            "t": "6AM: Electro house music guide",
+            "u": "https://6amgroup.com/articles/all/electro-house-music-guide-history-artists-tracks",
+            "q": "At the same time he was experimenting with compressors and came up with what became our signature sound. The typical Benassi so-called \"side-chain\""
+          },
+          {
+            "t": "Wikipedia: Satisfaction (Benny Benassi song)",
+            "u": "https://en.wikipedia.org/wiki/Satisfaction_(Benny_Benassi_song)",
+            "q": "The track is considered to be the forerunner of electro house that brought the genre into the mainstream"
           }
         ]
       }
@@ -8206,6 +8446,22 @@
             "q": "fusing elements of industrial, funk, noise, new wave, electro, and rock music and making innovative use of sampling"
           }
         ]
+      },
+      {
+        "id": "industrialmetal",
+        "note": "Sampling is one of the genre's typical elements, with repeating metal riffs and sequencer lines. KMFDM would sample a great riff and loop it over and over.",
+        "sources": [
+          {
+            "t": "Wikipedia: Industrial metal",
+            "u": "https://en.wikipedia.org/wiki/Industrial_metal",
+            "q": "typically employing repeating metal guitar riffs, sampling, synthesizer or sequencer lines, and distorted vocals"
+          },
+          {
+            "t": "Wikipedia: KMFDM",
+            "u": "https://en.wikipedia.org/wiki/KMFDM",
+            "q": "to sample a great riff, loop it, and play it over and over again"
+          }
+        ]
       }
     ]
   },
@@ -9721,6 +9977,515 @@
           }
         ],
         "elsewhere": 6
+      }
+    ]
+  },
+  {
+    "id": "guitarbassamp",
+    "name": "Guitar through a bass amp",
+    "aka": "bass cabinet · Ampeg 8x10 · bass amplifier",
+    "kind": "Technique",
+    "when": "1950s on",
+    "def": "Playing an electric guitar through an amplifier or speaker cabinet made for bass, which can give it a heavier low end. Buddy Holly and other early rock and roll guitarists already played through the Fender Bassman.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Bassman",
+        "u": "https://en.wikipedia.org/wiki/Fender_Bassman",
+        "q": "Despite its initial purpose as a bass amp, the Bassman's increased power attracted many early rock and roll guitarists, such as Buddy Holly"
+      },
+      {
+        "t": "Wikipedia: Kyuss",
+        "u": "https://en.wikipedia.org/wiki/Kyuss",
+        "q": "his convention of playing electric guitars through bass guitar amplifiers to create a bass-heavy sound"
+      }
+    ],
+    "genres": [
+      {
+        "id": "desertrock",
+        "note": "Josh Homme of Kyuss played this way for a bass-heavy sound. It deepened the \"throbbing bottom end\" of Blues for the Red Sun (1992), an album that \"sounded utterly unique\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Kyuss",
+            "u": "https://en.wikipedia.org/wiki/Kyuss",
+            "q": "his convention of playing electric guitars through bass guitar amplifiers to create a bass-heavy sound"
+          },
+          {
+            "t": "Classic Rock / Louder: the inside story of Blues for the Red Sun",
+            "u": "https://www.loudersound.com/features/we-didnt-want-to-be-some-huge-rocknroll-band-we-wanted-to-make-music-for-the-people-the-inside-story-of-kyuss-blues-for-the-red-sun-the-classic-album-that-changed-the-course-of-stoner-rock",
+            "q": "Combined with the throbbing bottom end of Chris's production, which was greatly enhanced by Josh's widely reported insistence on playing his guitar through a bass amplifier, the album sounded utterly unique"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hr16",
+    "name": "Alesis HR-16",
+    "aka": "HR-16B",
+    "kind": "Drum machine",
+    "when": "1987",
+    "def": "A drum machine with 49 sampled 16-bit sounds. A second version, the HR-16B, came in black with a different set.",
+    "sources": [
+      {
+        "t": "Wikipedia: Alesis",
+        "u": "https://en.wikipedia.org/wiki/Alesis",
+        "q": "the very successful HR-16 drum machine in 1987"
+      },
+      {
+        "t": "Sound Programming: Alesis HR-16",
+        "u": "https://soundprogramming.net/drum-machines/alesis/alesis-hr-16/",
+        "q": "The HR-16 was also available in an HR-16B variant with a black case and different sound set"
+      },
+      {
+        "t": "Sound Programming: Alesis HR-16",
+        "u": "https://soundprogramming.net/drum-machines/alesis/alesis-hr-16/",
+        "q": "ROM Size: 49 16-bit drum waveforms"
+      }
+    ],
+    "genres": [
+      {
+        "id": "industrialmetal",
+        "note": "Godflesh turned to it because the beats Justin Broadrick wanted were too difficult to play on real drums. The decision proved defining for industrial metal at large.",
+        "sources": [
+          {
+            "t": "Wikipedia: Godflesh",
+            "u": "https://en.wikipedia.org/wiki/Godflesh",
+            "q": "the beats he desired were too difficult to play acoustically, so he instead used an Alesis HR-16 drum machine; this decision would prove defining for both Godflesh and for industrial metal at large"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rat",
+    "name": "ProCo RAT",
+    "aka": "RAT 2 · Turbo RAT · distortion",
+    "kind": "Pedal",
+    "when": "1978 on",
+    "def": "A distortion pedal named after the rat-infested basement in Kalamazoo, Michigan, where it was designed. The RAT 2 followed in 1988.",
+    "sources": [
+      {
+        "t": "Wikipedia: ProCo Rat",
+        "u": "https://en.wikipedia.org/wiki/ProCo_Rat",
+        "q": "The ProCo RAT is a distortion pedal produced by ProCo Sound for use with electric guitar"
+      },
+      {
+        "t": "Wikipedia: ProCo Rat",
+        "u": "https://en.wikipedia.org/wiki/ProCo_Rat",
+        "q": "named for the rodent-infested basement of the ProCo facility in Kalamazoo, Michigan it was designed in"
+      },
+      {
+        "t": "Wikipedia: ProCo Rat",
+        "u": "https://en.wikipedia.org/wiki/ProCo_Rat",
+        "q": "the RAT2, was released in 1988"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "postpunkrevival",
+        "by": [
+          {
+            "a": "The Strokes",
+            "t": "Wikipedia: Is This It",
+            "u": "https://en.wikipedia.org/wiki/Is_This_It",
+            "q": "RAT effects pedals and overdriving amplifiers were used at times"
+          },
+          {
+            "a": "Arctic Monkeys",
+            "t": "Mixdown: Alex Turner gear rundown",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-alex-turner/",
+            "q": "using two ProCo RAT 2 Distortion pedals and a BOSS TU-2 tuner to their maximum effect"
+          },
+          {
+            "a": "Yeah Yeah Yeahs",
+            "t": "Premier Guitar: Nick Zinner rig rundown",
+            "u": "https://www.premierguitar.com/gear/rig-rundown-the-yeah-yeah-yeahs-nick-zinner",
+            "q": "ProCo DeuceTone RAT (his primary fuzz tones)"
+          },
+          {
+            "a": "Interpol",
+            "t": "Mixdown: Interpol gear rundown",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-interpol/",
+            "q": "has been seen over the years with a Pro Co RAT 2 distortion"
+          },
+          {
+            "a": "The Raveonettes",
+            "t": "Premier Guitar: The Raveonettes",
+            "u": "https://www.premierguitar.com/artists/raveonettes-grave-pop-serenades",
+            "q": "we actually only use one distortion pedal, and it’s a Pro Co RAT"
+          },
+          {
+            "a": "The National",
+            "t": "Premier Guitar: The National",
+            "u": "https://www.premierguitar.com/the-national-playing-with-metaphors",
+            "q": "Line 6 DL4 Delay Modeler, Pro Co RAT, Heet Sound EBow"
+          },
+          {
+            "a": "Bloc Party",
+            "t": "Uberproaudio: Bloc Party gear",
+            "u": "https://www.uberproaudio.com/who-plays-what/339-bloc-party-russell-lissack-guitar-gear-rig-and-equipment",
+            "q": "DigiTech Whammy - Pro Co Rat - E-Bow"
+          },
+          {
+            "a": "Hot Hot Heat",
+            "t": "Uberproaudio: Hot Hot Heat gear",
+            "u": "https://www.uberproaudio.com/who-plays-what/419-hot-hot-heat-luke-paquin-guitar-gear-rig-and-equipment",
+            "q": "ProCo Rat-2 distortion pedal"
+          }
+        ],
+        "elsewhere": 10
+      }
+    ]
+  },
+  {
+    "id": "epiphonethinline",
+    "name": "Epiphone Casino, Riviera and Sheraton",
+    "aka": "hollow-body · semi-hollow · Epiphone Dot",
+    "kind": "Guitar",
+    "when": "1958 on",
+    "def": "Three thin-bodied electric guitars from a branch of Gibson. The Casino is fully hollow; the Riviera and Sheraton have a semi-hollow body, like the Gibson ES-335.",
+    "sources": [
+      {
+        "t": "Wikipedia: Epiphone Casino",
+        "u": "https://en.wikipedia.org/wiki/Epiphone_Casino",
+        "q": "The Epiphone Casino is a thinline hollow body electric guitar manufactured by Epiphone, a branch of Gibson"
+      },
+      {
+        "t": "Wikipedia: Epiphone Sheraton",
+        "u": "https://en.wikipedia.org/wiki/Epiphone_Sheraton",
+        "q": "The Epiphone Sheraton is a thinline semi-hollow body electric guitar"
+      },
+      {
+        "t": "Wikipedia: Epiphone",
+        "u": "https://en.wikipedia.org/wiki/Epiphone",
+        "q": "the Riviera and Casino were very similar to the Gibson ES-335 and ES-330, respectively"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "postpunkrevival",
+        "by": [
+          {
+            "a": "Interpol",
+            "t": "Guitar World: Daniel Kessler on Antics",
+            "u": "https://www.guitarworld.com/artists/guitarists/interpol-daniel-kessler-looks-back-on-antics",
+            "q": "I used an Epiphone Casino for both Turn On The Bright Lights and Antics"
+          },
+          {
+            "a": "The Strokes",
+            "t": "Guitar.com: The genius of Is This It",
+            "u": "https://guitar.com/reviews/the-genius-of-is-this-it-by-the-strokes/",
+            "q": "Valensi played a 1995 Epiphone Riviera"
+          },
+          {
+            "a": "Kings of Leon",
+            "t": "Premier Guitar: Kings of Leon",
+            "u": "https://www.premierguitar.com/artists/kings-of-leon-royalty-on-the-rocks",
+            "q": "then I went to the Epiphone Sheraton for about three or four years"
+          },
+          {
+            "a": "The National",
+            "t": "Premier Guitar: The National",
+            "u": "https://www.premierguitar.com/the-national-playing-with-metaphors",
+            "q": "Aaron’s main guitar is a 1979 Epiphone Sheraton"
+          }
+        ],
+        "elsewhere": 4
+      }
+    ]
+  },
+  {
+    "id": "garageband",
+    "name": "GarageBand",
+    "aka": "Garage Band · Apple",
+    "kind": "Software",
+    "when": "2004",
+    "def": "Apple's recording software for Mac, iPhone and iPad, a lighter version of Logic Pro meant for amateurs. It comes with software instruments and ready-made loops.",
+    "sources": [
+      {
+        "t": "Wikipedia: GarageBand",
+        "u": "https://en.wikipedia.org/wiki/GarageBand",
+        "q": "is a digital audio workstation software application by Apple for macOS, iPadOS, and iOS devices that allows users to create music or podcasts"
+      },
+      {
+        "t": "Wikipedia: GarageBand",
+        "u": "https://en.wikipedia.org/wiki/GarageBand",
+        "q": "It is a lighter, amateur-oriented offshoot of the more professional-oriented Logic Pro"
+      },
+      {
+        "t": "Wikipedia: GarageBand",
+        "u": "https://en.wikipedia.org/wiki/GarageBand",
+        "q": "GarageBand was originally released for macOS in 2004"
+      }
+    ],
+    "genres": [
+      {
+        "id": "bedroompop",
+        "note": "One account says that anyone with a laptop and GarageBand can create music, and that this is the ideology behind the genre. Clairo's lo-fi GarageBand production on \"Pretty Girl\" (2017) led to the song being deemed bedroom pop.",
+        "sources": [
+          {
+            "t": "WERS: The Rise of Bedroom Pop and DIY Artists",
+            "u": "https://wers.org/?p=55279",
+            "q": "Anyone with a laptop and GarageBand can create music, and that's the ideology behind bedroom pop."
+          },
+          {
+            "t": "Wikipedia: Pretty Girl (Clairo song)",
+            "u": "https://en.wikipedia.org/wiki/Pretty_Girl_(Clairo_song)",
+            "q": "its lo-fi GarageBand production, consisting of a drum machine and synths, ultimately led to the song being deemed bedroom pop."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "usbmic",
+    "name": "USB microphone",
+    "aka": "USB mic · Samson Q1U",
+    "kind": "Microphone",
+    "when": "about 2005 on",
+    "def": "A microphone with its own preamp and converter that plugs straight into a computer, with no other recording gear.",
+    "sources": [
+      {
+        "t": "Wikipedia: Microphone",
+        "u": "https://en.wikipedia.org/wiki/Microphone",
+        "q": "Since 2005, professional-quality microphones with USB connections have begun to appear, designed for direct recording into computer-based software"
+      },
+      {
+        "t": "Samson: What's In The Box? Understanding USB Audio Devices",
+        "u": "https://samsontech.com/blog/whats-in-the-box-understanding-usb-audio-devices",
+        "q": "the USB microphone, which is the ultimate consolidation of these functions – transducer, amplifier, converter, and interface – into one handy package"
+      }
+    ],
+    "genres": [
+      {
+        "id": "bedroompop",
+        "note": "A cheap one and GarageBand were first a necessity and later a stylistic choice. girl in red began by recording songs that way.",
+        "sources": [
+          {
+            "t": "Atwood Magazine: A Bedroom Pop Retrospective",
+            "u": "https://atwoodmagazine.com/bedroom-pop-retrospective-music-essay-bedbug-2024/",
+            "q": "Why spend money on fancy stuff when a USB microphone and Garageband can do the trick? In the early days, this was a necessity. Later, it became a stylistic choice"
+          },
+          {
+            "t": "Highsnobiety: girl in red",
+            "u": "https://www.highsnobiety.com/p/girl-in-red-interview/",
+            "q": "With a cheap USB microphone, she began to record her own songs in Norwegian on GarageBand"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scarlett",
+    "name": "Focusrite Scarlett",
+    "aka": "audio interface · Scarlett 2i2 · Scarlett Solo",
+    "kind": "Studio gear",
+    "when": "2011 on",
+    "def": "A range of red boxes that connect microphones and instruments to a computer by USB. Its makers count more than six million of them.",
+    "sources": [
+      {
+        "t": "Focusrite: Ten years of making records",
+        "u": "https://focusrite.com/articles/ten-years-of-making-records/",
+        "q": "In 2011, Focusrite introduced the world to the Scarlett 2i2"
+      },
+      {
+        "t": "Focusrite: Our Story",
+        "u": "https://focusrite.com/about-us/40-years-of-focusrite",
+        "q": "With bold, red enclosures, USB connectivity, and trusted Focusrite preamps"
+      },
+      {
+        "t": "MusicTech: The Scarlett 4th Gen story",
+        "u": "https://musictech.com/features/interviews/focusrite-scarlett-4th-gen-story/",
+        "q": "I think we’ve got over six million Scarletts out in the world now"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "bedroompop",
+        "by": [
+          {
+            "a": "Clairo",
+            "t": "Mixdown: Gear Rundown: Clairo",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-clairo/",
+            "q": "a Focusrite Scarlet 2i2 interface, and GarageBand"
+          },
+          {
+            "a": "awfultune",
+            "t": "Splice: awfultune",
+            "u": "https://splice.com/blog/awfultune-finding-your-own-sound/",
+            "q": "my little red Focusrite Scarlett Solo as my interface"
+          },
+          {
+            "a": "Toro y Moi",
+            "t": "MusicRadar: Toro y Moi interview",
+            "u": "https://www.musicradar.com/news/toro-y-moi-interview",
+            "q": "I still have the same Focusrite Scarlett 18i20, or whatever it is."
+          },
+          {
+            "a": "Billie Eilish",
+            "t": "Mixdown: Gear Rundown: Finneas O'Connell",
+            "u": "https://mixdownmag.com.au/features/gear-rundown-finneas-oconnell/",
+            "q": "Finneas uses this from his home studio in combination with the a Focusrite Scarlett 18i20"
+          }
+        ],
+        "elsewhere": 2
+      }
+    ]
+  },
+  {
+    "id": "sylenth1",
+    "name": "LennarDigital Sylenth1",
+    "aka": "Sylenth · soft synth · plug-in",
+    "kind": "Software",
+    "when": "by 2007",
+    "def": "A software synthesizer that imitates an analog one, reviewed in 2007 as \"rich, detailed and full of analogue-style warmth\".",
+    "sources": [
+      {
+        "t": "LennarDigital: Sylenth1",
+        "u": "https://www.lennardigital.com/sylenth1/",
+        "q": "Sylenth1 is a virtual analog VSTi synthesizer"
+      },
+      {
+        "t": "MusicRadar: Lennardigital Sylenth1 review",
+        "u": "https://www.musicradar.com/reviews/tech/lennardigital-sylenth1-22935",
+        "q": "Sylenth1 sounds absolutely incredible; it's rich, detailed and full of analogue-style warmth"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "electrohouse",
+        "by": [
+          {
+            "a": "Tocadisco",
+            "t": "MusicRadar: Tocadisco's Cologne studio",
+            "u": "https://www.musicradar.com/news/tech/in-pictures-tocadiscos-cologne-studio-221635",
+            "q": "Boër is more enthusiastic when it comes to discussing Lennardigital's Sylenth1"
+          },
+          {
+            "a": "Fedde le Grand",
+            "t": "MusicRadar: Interview: Fedde le Grand",
+            "u": "https://www.musicradar.com/news/tech/interview-fedde-le-grand-513940",
+            "q": "Sylenth: it's highly editable; it's got an easy interface and good sound quality"
+          },
+          {
+            "a": "Skrillex",
+            "t": "MusicRadar: Interview: Skrillex",
+            "u": "https://www.musicradar.com/news/tech/interview-skrillex-on-ableton-live-plug-ins-production-and-more-510973",
+            "q": "I also really like Sylenth1, my Tone2 Gladiator and some other granular soft synths"
+          },
+          {
+            "a": "Porter Robinson",
+            "t": "Salacious Sound: Porter Robinson",
+            "u": "https://salacioussound.com/?p=12358",
+            "q": "I'm huge on Sylenth1. Its unison detune is absolutely spectacular sounding."
+          },
+          {
+            "a": "Sander van Doorn",
+            "t": "MusicRadar: Sander van Doorn interview",
+            "u": "https://www.musicradar.com/news/dj/sander-van-doorn-interview-and-studio-video-566692",
+            "q": "I'm still doing a lot with the Sylenth because it has such a wide range of possibilities"
+          },
+          {
+            "a": "Madeon",
+            "t": "MusicRadar: Madeon",
+            "u": "https://www.musicradar.com/news/tech/madeon-the-electro-house-prodigy-585822",
+            "q": "I also use Sylenth1, FabFilter Twin and u-he DIVA."
+          },
+          {
+            "a": "The Chainsmokers",
+            "t": "MusicRadar: The Chainsmokers' favourite music software",
+            "u": "https://www.musicradar.com/news/tech/the-chainsmokers-favourite-music-software-612047",
+            "q": "The bass in #Selfie came from Sylenth1"
+          },
+          {
+            "a": "A-Trak",
+            "t": "MusicRadar: A-Trak",
+            "u": "https://www.musicradar.com/news/tech/a-trak-on-making-the-transition-from-turntablist-to-producer-and-remixer-634918",
+            "q": "one tool that I can use, alongside Massive and Sylenth and Battery"
+          },
+          {
+            "a": "EDX",
+            "t": "MusicRadar: EDX's favourite music software",
+            "u": "https://www.musicradar.com/news/edxs-favourite-music-software",
+            "q": "That's when I fell in love with Sylenth."
+          },
+          {
+            "a": "Zedd",
+            "t": "Sound on Sound: Producing EDM",
+            "u": "https://www.soundonsound.com/people/producing-edm",
+            "q": "I also love Tone2's Gladiator, Lennar Digital's Sylenth, and Native Instruments' Damage"
+          },
+          {
+            "a": "David Guetta",
+            "t": "Sound on Sound: David Guetta",
+            "u": "https://www.soundonsound.com/people/david-guetta",
+            "q": "The basic synths are Lennardigital's Sylenth"
+          },
+          {
+            "a": "Martin Garrix",
+            "t": "Sound on Sound: Martin Garrix",
+            "u": "https://www.soundonsound.com/people/martin-garrix-superstar-dj",
+            "q": "I still use Lennar Digital's Sylenth a lot"
+          },
+          {
+            "a": "Afrojack",
+            "t": "Image-Line: Afrojack",
+            "u": "https://www.image-line.com/artists/afrojack/",
+            "q": "My synths mainly come out of Sylenth1"
+          }
+        ],
+        "elsewhere": 28
+      }
+    ]
+  },
+  {
+    "id": "sausagefattener",
+    "name": "Sausage Fattener",
+    "aka": "Dada Life plug-in · compressor · saturation",
+    "kind": "Software",
+    "when": "2011",
+    "def": "A plug-in with two knobs, Fatness and Color, that goes from heavy compression to full distortion. The dance duo Dada Life made it with the developer Tailored Noise.",
+    "sources": [
+      {
+        "t": "MusicRadar: Dada Life Sausage Fattener review",
+        "u": "https://www.musicradar.com/reviews/tech/dada-life-sausage-fattener-490089",
+        "q": "Sausage Fattener is a multi-purpose plug-in that offers fat compression at one end of the scale and full-on distortion at the other"
+      },
+      {
+        "t": "MusicRadar: Dada Life Sausage Fattener review",
+        "u": "https://www.musicradar.com/reviews/tech/dada-life-sausage-fattener-490089",
+        "q": "renowned dance production duo Dada Life teamed up with developer Tailored Noise to offer their sound in a plug-in called Sausage Fattener"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "electrohouse",
+        "by": [
+          {
+            "a": "Dada Life",
+            "t": "MusicRadar: Dada Life's Stockholm studio",
+            "u": "https://www.musicradar.com/news/tech/in-pictures-dada-lifes-stockholm-studio-522696",
+            "q": "The Sausage Fattener is basically like this in the background but with a really simple interface."
+          },
+          {
+            "a": "Felguk",
+            "t": "MusicRadar: Me in my studio: Felguk",
+            "u": "https://www.musicradar.com/news/tech/me-in-my-studio-felguk-536814",
+            "q": "The yellow plug-in with the smiley sausage is the acclaimed Sausage Fattener made by fellow DJs and producers, Dada Life."
+          },
+          {
+            "a": "John Dahlbäck",
+            "t": "MusicRadar: John Dahlbäck and his software studio",
+            "u": "https://www.musicradar.com/news/tech/in-pictures-john-dahlback-and-his-software-studio-517954",
+            "q": "Dada Life's Sausage Fattener is really cool"
+          }
+        ],
+        "elsewhere": 3
       }
     ]
   }
