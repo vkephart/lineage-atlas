@@ -57,7 +57,6 @@
     "countryrock",
     "dancehall",
     "dancepunk",
-    "darkambient",
     "darkpostpunk",
     "darkwave",
     "death",
@@ -106,7 +105,6 @@
     "futurepop",
     "futurerave",
     "glammetal",
-    "glamrock",
     "glitch",
     "goatrance",
     "gospel",
@@ -119,15 +117,12 @@
     "hardtrance",
     "heartland",
     "heavymetal",
-    "heavypsych",
     "heavypsychrevival",
     "highlife",
     "hindustani",
     "hiphop",
     "hyperpop",
     "indiedance",
-    "indiefolk",
-    "industrialrock",
     "insthiphop",
     "japanesepsych",
     "jazzfunk",
@@ -220,7 +215,6 @@
     "son",
     "soul",
     "southernrock",
-    "spacerock",
     "spiritual",
     "spirituals",
     "sprechgesang",
@@ -1222,6 +1216,190 @@
         }
       ],
       "note": "Arto Lindsay's Danelectro 12-string and Ikue Mori's drum kit were looked for and no readable page tied either to the sound. No count was tried: too few of the scene's acts describe their gear. Lindsay tunes for tension and not to notes, which is no alternate tuning."
+    },
+    "spacerock": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Wah-wah pedal",
+          "why": "Pages mention it with Spacemen 3 and Loop, but as one effect among several. Fuzz and tremolo are the two called key to the sound."
+        },
+        {
+          "gear": "Binson Echorec",
+          "why": "It is heard on \"Astronomy Domine\" and \"Interstellar Overdrive\", but the page is about Pink Floyd's use of it, not the genre. Echo is listed under Delay."
+        },
+        {
+          "gear": "Phaser",
+          "why": "Jason Pierce counts \"phase tones\" as part of the Spiritualized sound, but on \"Pure Phase\" that came from a separate mix in each stereo channel, not from the effect. No page confirmed one on \"Silver Machine\"."
+        },
+        {
+          "gear": "Farfisa organ",
+          "why": "Spiritualized's sound of the 1990s is said to have been built around Kate Radley's Farfisa and Vox organs. That is one band, and no page read ties the organ to another act of the genre."
+        },
+        {
+          "gear": "Rickenbacker bass",
+          "why": "A search found no page that says Lemmy's bass shaped the sound of Hawkwind."
+        }
+      ],
+      "note": "Also looked at, not filed: Hawkwind's ring modulators and Watkins Copicat echo, and the Vox guitar of Spacemen 3. Few of its artists have gear interviews, so no count was made."
+    },
+    "industrialrock": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Digidesign Turbosynth",
+          "why": "MusicRadar says it interested industrial musicians, but only Nine Inch Nails are named as using it."
+        },
+        {
+          "gear": "Akai S series",
+          "why": "Nine Inch Nails, Ministry and KMFDM all had them, but the pages list them as equipment and don't tie them to the genre's sound."
+        },
+        {
+          "gear": "Marshall JMP-1",
+          "why": "Nine Inch Nails, Ministry and KMFDM all used this preamp. Trent Reznor likens the sound he got from it to Pantera, which is metal rather than this genre."
+        },
+        {
+          "gear": "Pro Tools",
+          "why": "\"The Downward Spiral\" was recorded and arranged in it. The pages describe a way of working more than a sound."
+        },
+        {
+          "gear": "Prophet VS",
+          "why": "Used on \"Pretty Hate Machine\" and \"The Downward Spiral\". No page ties it to any other band of the genre."
+        },
+        {
+          "gear": "Fairlight CMI",
+          "why": "Ministry did all their sequencing, mixing and sampling on one, and a 1990s article calls it \"the window in their wall of sound\". That is one band, and no other act of the genre was found with one."
+        },
+        {
+          "gear": "E-mu Emax",
+          "why": "Trent Reznor used one on \"Pretty Hate Machine\" for the buzz it gave when a sound was transposed down. That is one album; the page on the Emax only lists the other bands who had one. The sampler as such is filed."
+        }
+      ],
+      "note": "Searches on Filter and Marilyn Manson turned up no usable page on their equipment. No count of artists was made."
+    },
+    "heavypsych": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Wah-wah pedal",
+          "why": "Wikipedia's Acid rock page, where \"heavy psych\" leads too, names it with fuzz among what defines the style. The atlas keeps the two genres apart, and no page that could be read ties it to a heavy psych act's sound."
+        },
+        {
+          "gear": "Vox Continental",
+          "why": "Heard on Iron Butterfly's \"In-A-Gadda-Da-Vida\". The pages only list it among the hits that used the organ and do not say it shaped the style."
+        },
+        {
+          "gear": "Hammond organ",
+          "why": "Vanilla Fudge's organ-heavy sound is described as an influence on Deep Purple, in hard rock. No page found ties the Hammond to heavy psych."
+        },
+        {
+          "gear": "Gibson SG",
+          "why": "Only Leigh Stephens of Blue Cheer turned up as a player, on a Vintage Guitar page that refuses automated visits. No page says it shaped the sound."
+        }
+      ],
+      "note": "The Mosrite Fuzzrite is widely believed to be on \"In-A-Gadda-Da-Vida\", but Mixdown says that was never documented with certainty. Nothing on gear was found for Leaf Hound or Sir Lord Baltimore. No count was tried: too few acts of the style describe their gear."
+    },
+    "glamrock": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Flanger",
+          "why": "Tony Visconti flanged and phased many instruments on T. Rex's Electric Warrior with tape machines. That is one album: no page found says it marks glam as a whole."
+        },
+        {
+          "gear": "EMS VCS 3",
+          "why": "Brian Eno treated Phil Manzanera's guitar with his on Roxy Music's first two albums. That is one band, as much art rock as glam, and no page ties the synthesizer to the genre."
+        },
+        {
+          "gear": "Tape recorder and tape loops",
+          "why": "Mike Leander looped his own drumming for the Glitter records, John Rossall recalls in The Quietus, and Electric Warrior has tape loops. Neither page says loops shaped the genre."
+        },
+        {
+          "gear": "Two drum kits",
+          "why": "Part of Mike Leander's Glitter Band sound, with a drone guitar and brass. The pages describe that one act's sound, not the genre's."
+        },
+        {
+          "gear": "Tenor saxophone",
+          "why": "\"Get It On\" has baritone and alto saxophones, not tenor, and only an essay on Substack names the saxophone among glam's typical sounds."
+        },
+        {
+          "gear": "Hollow-body electric guitar",
+          "why": "Andy Scott's Gibson ES-335 is on the Sweet's hits of the early 1970s. One player, and the page does not say what it did for the sound."
+        },
+        {
+          "gear": "Treble booster",
+          "why": "Marc Bolan and Andy Scott of the Sweet both used one. The pages list it among their equipment and do not say what it gave the genre."
+        }
+      ],
+      "note": "Visconti's string sections were a signature of T. Rex, but the page sets them apart from other glam acts and a string section is not a piece of gear here. Nothing on Slade's recording gear was found. No count was tried: too few glam acts describe their gear of the time."
+    },
+    "darkambient": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Digital reverb",
+          "why": "Wikipedia says Lustmord uses reverb and similar effects to evoke cosmic horror, and a 1990s essay gives isolationist ambient a cavernous, metallic echo, but neither says what kind of reverb, and no page read ties digital units to the genre."
+        },
+        {
+          "gear": "Contact microphone",
+          "why": "The genre's Wikipedia page names one work built on telegraph wires recorded this way, Alan Lamb's Primal Image. That is one act's example, not a trait of the genre."
+        },
+        {
+          "gear": "Effects units in a feedback loop",
+          "why": "The only sound source of Nurse With Wound's Soliloquy for Lilith (1988), but that is one album, known as a drone record."
+        },
+        {
+          "gear": "EMS VCS 3",
+          "why": "Lustmord's first synthesizer, chosen because it made noise. By Heresy, their best-known record, they worked with a sampler and a computer."
+        },
+        {
+          "gear": "Slowed-down samples",
+          "why": "Looked for in interviews with Lustmord; none of the pages read says that recordings were slowed or pitched down."
+        },
+        {
+          "gear": "Tape recorder and tape loops",
+          "why": "Zoviet France worked with cheap old tape recorders and simple loops, and raison d'être often mixes in tapes of Gregorian chant. No page read says tape shaped the genre."
+        }
+      ],
+      "note": "Also read: interviews with Peter Andersson and Simon Heath (Atrium Carceri), and a round-table of dark ambient musicians who each name different synthesizers and software. No count was tried: too few acts describe their gear."
+    },
+    "indiefolk": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Resonator guitar",
+          "why": "A 1930s National Duolian gave Bon Iver's \"Skinny Love\" its brittle sound, but that is one act on a few songs."
+        },
+        {
+          "gear": "Alternate tunings",
+          "why": "Bon Iver used open tunings on three songs of For Emma, Forever Ago, and Adrianne Lenker of Big Thief says more than half of her songs are in them, but no page read ties them to the genre."
+        },
+        {
+          "gear": "EMT 140 plate reverb",
+          "why": "Producer Phil Ek says the vocal reverb on Fleet Foxes' Helplessness Blues was mostly an EMT plate: one act and its second album."
+        },
+        {
+          "gear": "Auto-Tune",
+          "why": "Justin Vernon used it on Bon Iver's dense vocal harmonies; no other act of the genre was found doing so."
+        },
+        {
+          "gear": "Mandolin",
+          "why": "Wikipedia counts it, with the ukulele, among the instruments most often used in the genre, and Fleet Foxes named it with guitars and banjos on their debut. No page read says what it does for the sound, and no act was found that is known for it."
+        },
+        {
+          "gear": "Twelve-string guitar",
+          "why": "Robin Pecknold of Fleet Foxes wanted a 12-string sound for Helplessness Blues and played a 1960s Martin on it; that is one act and one album."
+        },
+        {
+          "gear": "Shure SM57",
+          "why": "MusicRadar says Bon Iver's \"For Emma, Forever Ago\" was made with a single one, and Sufjan Stevens had two for \"Michigan\". Both pages treat it as a limit the artist worked around, and neither ties it to the genre."
+        },
+        {
+          "gear": "Silvertone guitar",
+          "why": "A 1960s one was used on almost every song of Bon Iver's \"For Emma, Forever Ago\". That is one act and one album."
+        }
+      ],
+      "note": "No page read says that glockenspiel or harmonium shaped the genre; they turn up in album credits. No count was tried: hardly any of its acts have gear pages in the project's list."
     }
   }
 }
