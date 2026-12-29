@@ -5453,5 +5453,66 @@
   ],
   "Motorbass": [
     "frenchtouch"
+  ],
+  "CHVRCHES": [
+    "electropop",
+    "synthpop",
+    "indietronica"
+  ],
+  "Ladytron": [
+    "synthpop",
+    "electropop",
+    "electroclash"
+  ],
+  "Goldfrapp": [
+    "electroclash",
+    "triphop",
+    "synthpop"
+  ],
+  "The Knife": [
+    "synthpop"
+  ],
+  "Little Boots": [
+    "electropop",
+    "synthpop"
+  ],
+  "Ladyhawke": [
+    "synthpop",
+    "newwave"
+  ],
+  "Hurts": [
+    "synthpop",
+    "electropop"
+  ],
+  "Future Islands": [
+    "synthpop",
+    "newwave"
+  ],
+  "Empire of the Sun": [
+    "electropop",
+    "synthpop"
+  ],
+  "Metric": [
+    "indie",
+    "postpunkrevival",
+    "synthpop"
+  ],
+  "Purity Ring": [
+    "witchhouse",
+    "synthpop",
+    "dreampop"
+  ],
+  "Junior Boys": [
+    "indietronica",
+    "electropop",
+    "synthpop"
+  ],
+  "Nation of Language": [
+    "synthpop",
+    "postpunk"
+  ],
+  "Magdalena Bay": [
+    "electropop",
+    "synthpop"
   ]
 }
