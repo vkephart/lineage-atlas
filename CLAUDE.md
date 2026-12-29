@@ -15,12 +15,16 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `data/artist-index.json` | Artist name → genre ids, most specific first. Drives artist search. |
 | `data/gear.json` | Guitars, amps, pedals, studio gear, microphones, synthesizers, software and techniques, each with the genres it shaped. Not part of the map's layout. |
 | `data/gear-survey.json` | Per genre, the artists whose gear was looked up and what they are compared with: the basis of the "often used" counts. |
+| `data/gear-review.json` | Per genre, when its gear was looked for, and what was left out and why. |
+| `docs/gear-research.md` | How a genre's gear is searched, counted and filed. Read before doing it. |
 | `src/Atlas.tsx` | The whole interactive component (map, panels, search, journeys, gestures). |
 | `src/atlas.css` | Global styles, keyframes, hover states, the title-card styles and the `max-width:720px` mobile rules. |
 | `src/titleStyles.ts` | Which title-card style each genre's panel uses (family default plus per-genre exceptions). |
 | `src/data/types.ts` | TypeScript types for every data record. |
 | `scripts/validate-data.ts` | Data integrity check. `npm run validate`. Runs in CI and before every build. |
-| `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + edits) to `data/`. |
+| `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + gear + edits) to `data/`. |
+| `scripts/gear.mjs` | Which genres have had their gear searched (`status`), and the steps of a search. |
+| `scripts/gear-pages.json` | Addresses of pages on about 2,000 artists' gear, for that script. |
 | `scripts/suggest-links.mjs` | Suggests links that may be missing, with evidence; changes nothing. `node scripts/suggest-links.mjs [genre]`, usage in its header. |
 | `scripts/wikidata-genre-links.json` | Wikidata's links between the atlas's genres, for that script. Rewritten by its `--refresh-wikidata`. |
 | `scripts/check-sources.mjs` | Opens the pages recorded as `sources` and checks that each quoted passage is on them. |
@@ -82,15 +86,18 @@ npm run build        # validate + typecheck + production build into dist/
    Never add a second edge with the same `from`/`to`; edit the existing one instead.
 4. **Index the artists** in `data/artist-index.json` (specific genre first, then parents/roll-ups), including
    well-known acts whose micro-genre is not a node.
-5. **Run `npm run validate`.** Fix every error; read the warnings (journeys whose consecutive steps have no
+5. **Look for its gear** (`docs/gear-research.md`), and record the search in `data/gear-review.json` even when it found nothing:
+   the validator fails on a new genre without it. The same goes for a genre whose definition, date or artists you rework:
+   `node scripts/gear.mjs status <id>` says whether it was searched, what is filed and what was left out.
+6. **Run `npm run validate`.** Fix every error; read the warnings (journeys whose consecutive steps have no
    edge will not light up, backwards-in-time influences, orphans).
-6. Optional: add a journey in `data/journeys.json` when a lineage tells a story (6–10 steps, each step a genre id
+7. Optional: add a journey in `data/journeys.json` when a lineage tells a story (6–10 steps, each step a genre id
    plus 1–2 sentences). Consecutive steps must be connected by an edge.
-7. Commit on a branch (not `main`) with a message like
+8. Commit on a branch (not `main`) with a message like
    `data: add Country Rock, Soft Rock; re-date New Post-Punk to 2017`, push it, and **open a pull request into
    `main`**. The PR body lists what changed, which facts were verified by search vs. from memory, and the results
    of the checks below.
-8. **Have a second agent verify the PR** before it is merged (see *Verifying a pull request*). The author's own
+9. **Have a second agent verify the PR** before it is merged (see *Verifying a pull request*). The author's own
    checks don't count as the verification. Merging to `main` is the owner's call; GitHub Pages redeploys about a
    minute after the merge.
 
@@ -106,17 +113,15 @@ or, for a rig diagram that is only a picture, what it shows (`pic`), and `elsewh
 it. The artists looked up, users or not, and the comparison group (who, how counted, who was left out)
 stand once per genre in `data/gear-survey.json`. The
 validator holds the rule: at least 3 artists, and at least twice the rate elsewhere. A genre is under `genres` or `used`, never both.
-To survey a genre: gather interviews and rig pages for its artists (Guitar.com, Premier Guitar, Guitar World, MusicRadar,
-Attack, MusicTech), drop artists with fewer than two pieces named, and compare with artists of the same years where you can
-(1990s shoegaze against today's rigs made every rack unit look special). A script may find candidates but not entries: in the
-December 2026 pilot about a quarter of its matches were wrong (sidebar links, someone else's guitar), so read every one. New Post-Punk's comparison
-side was counted by script and not read; shoegaze's was. Check the comparison group for acts of the genre itself (15 of the 74 first gathered
-for post-punk were) and leave them out. For the 1980s, mu:zines (muzines.co.uk) has players describing their gear at the time: its terms allow short
-credited quotes but not crawling it. One magazine page can cover several players, so check whose section a passage is in (`check-sources`
-cannot), and search for model numbers too: "555" is a Roland tape echo. For bands still playing, count the gear of the period, not today's pedalboard.
-Equipboard refuses automated visits; do not work around that.
+New Post-Punk's comparison side was counted by script and not read.
 
-For a batch of several genres, write one additions JSON (see the header comment in
+**Searched or not** (`data/gear-review.json`): per genre, the day its gear was looked for (`on`), what was left out and why
+(`leftOut`), and what else the next search should know (`note`, needed when nothing was filed). It is not shown on the site. The
+validator holds the number of genres without one (`UNREVIEWED`) and it only goes down. The method, the tools and what has
+gone wrong before are in `docs/gear-research.md`: read it before searching. Some sites, Equipboard among them, refuse automated visits;
+do not work around that.
+
+For a batch, or a genre with its gear, write one additions JSON (see the header comment in
 `scripts/merge-additions.mjs` for the shape) and run `node scripts/merge-additions.mjs file.json`.
 
 ## Editorial tone
@@ -278,7 +283,7 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   the genres share a tool, not a lineage. Some gear reaches from the first row to the last, so its frame may go as far
   out as the whole-map fit (0.085 on a phone, 0.105 wider), and lit names are drawn at the landmarks' size (`.gx-gear`).
   All of them are lit whatever the tier, so `computeLod` does not keep them apart: `gearNames` moves one that would run into another
-  sideways, lower or above its disc. `node scripts/check-gear-names.cjs all` opens every piece and fails on an overlap.
+  sideways, beside, below or above its disc. `node scripts/check-gear-names.cjs all` opens every piece and fails on an overlap.
   On a tablet held upright the open legend is folded, for there is no room between it and the panel. A phone held
   sideways is too short for the widest-reaching gear: some of its genres are a pan away.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
@@ -335,8 +340,8 @@ them on the PR branch and reports back (as a PR comment) before merge:
 5. **Data review**: each new genre follows *Adding or changing a genre* and *Editorial tone*. Check the
    date is the first canonical record, there are exactly 3 tracks, the edges are plausible with no duplicate
    `from`/`to`, and the artist-index entries are correct. Run `node scripts/check-sources.mjs --since origin/main`
-   (exit 0, and open by hand any page it could not read), then read each new note against its passages and
-   pages: a claim that is on none of the cited pages is a finding. Spot-check the rest by search, and flag anything
+   (exit 0, and open by hand any page it could not read), `node scripts/gear.mjs status --since origin/main` (a changed genre without a gear search needs
+   a reason), then read each new note against its passages and pages: a claim that is on none of the cited pages is a finding. Spot-check the rest by search, and flag anything
    doubtful rather than silently fixing it.
 
 The verifier reports each check as passed or failed with evidence (command output, screenshots). It does not

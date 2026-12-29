@@ -1,6 +1,11 @@
 // Merge an "additions" JSON file into data/. Used for batch research drops (e.g. from a Claude session
 // that prepared several genres at once). Shape:
-// { genres:[Genre], edges:[Edge], artistIndex:{name:[ids]}, modify:[{id, field, value}] }
+// { genres:[Genre], edges:[Edge], artistIndex:{name:[ids]}, modify:[{id, field, value}],
+//   gear:[Gear], gearKey:[{gear, id, note, sources}], gearUsed:[{gear, id, by, elsewhere}],
+//   gearSurvey:{genre:{artists, elsewhere}}, gearReview:{genre:{on, leftOut, note}} }
+//   Every new genre needs its entry in gearReview, with or without gear (see "Gear" in CLAUDE.md); `gear.mjs file` writes
+//   gearUsed, gearSurvey and gearReview. In gearKey and gearUsed, `gear` is a gear id and `id` a genre id. A new piece goes under
+//   `gear` with `genres: []`, and its genres under gearKey and gearUsed. A second gearReview entry for a genre adds to the first.
 //   modify.id = genre id → set `field` (or "traits[Key]" to replace one trait by key) to `value`
 //   modify.id = "artistIndex" → field is the artist name; value ids are PREPENDED when the reason says
 //   "prepend", otherwise appended.
@@ -22,6 +27,7 @@ const genresByFam = Object.fromEntries(families.map((f) => [f.id, rd(`genres/${f
 const edges = rd('edges.json');
 const artistIndex = rd('artist-index.json');
 const allIds = new Set(Object.values(genresByFam).flat().map((g) => g.id));
+const gear = rd('gear.json'), gearSurvey = rd('gear-survey.json'), gearReview = rd('gear-review.json');
 const touched = new Set();
 
 for (const g of add.genres || []) {
@@ -55,7 +61,42 @@ for (const m of add.modify || []) {
   else g[m.field] = m.value;
   console.log(`~ ${m.id}.${m.field}`);
 }
+// ── gear ──
+for (const x of add.gear || []) {
+  if (gear.some((g) => g.id === x.id)) { console.warn(`skip gear ${x.id}: already exists`); continue; }
+  gear.push({ ...x, genres: x.genres || [] }); console.log(`+ gear ${x.id}`);
+}
+const piece = (l) => { const x = gear.find((g) => g.id === l.gear); if (!x) throw new Error(`gear ${l.gear}: no such piece; add its record under "gear"`); if (!allIds.has(l.id)) throw new Error(`gear ${l.gear}: unknown genre ${l.id}`); return x; };
+for (const l of add.gearKey || []) {
+  const x = piece(l), was = x.used?.findIndex((u) => u.id === l.id) ?? -1;
+  if (x.genres.some((g) => g.id === l.id)) { console.warn(`skip ${l.gear} → ${l.id}: already Key Gear`); continue; }
+  if (was >= 0) { x.used.splice(was, 1); if (!x.used.length) delete x.used; console.log(`~ ${l.gear} → ${l.id}: from often used to Key Gear`); }
+  x.genres.push({ id: l.id, note: l.note, sources: l.sources }); console.log(`+ ${l.gear} → ${l.id} (Key Gear)`);
+}
+for (const l of add.gearUsed || []) {
+  const x = piece(l);
+  if (x.genres.some((g) => g.id === l.id)) { console.warn(`skip ${l.gear} → ${l.id}: already Key Gear, which says more`); continue; }
+  const entry = { id: l.id, by: l.by, elsewhere: l.elsewhere }, was = x.used?.findIndex((u) => u.id === l.id) ?? -1;
+  if (was >= 0) x.used[was] = entry; else (x.used ??= []).push(entry);
+  console.log(`${was >= 0 ? '~' : '+'} ${l.gear} → ${l.id} (often used)`);
+}
+for (const [id, s] of Object.entries(add.gearSurvey || {})) {
+  // counts filed earlier belong to the survey they were made in: a new one has to bring them all again
+  if (gearSurvey[id]) {
+    const old = gear.filter((x) => x.used?.some((u) => u.id === id) && !(add.gearUsed || []).some((l) => l.gear === x.id && l.id === id)).map((x) => x.id);
+    if (old.length) throw new Error(`gearSurvey ${id}: a survey is on file, and ${old.join(', ')} was counted in it. Count it again in the new one, or take it out first`);
+  }
+  gearSurvey[id] = s; console.log(`+ gear survey ${id}`);
+}
+for (const [id, r] of Object.entries(add.gearReview || {})) {
+  if (!allIds.has(id)) throw new Error(`gearReview: unknown genre ${id}`);
+  const was = gearReview[id] || {}, left = [...(was.leftOut || []).filter((l) => !(r.leftOut || []).some((n) => n.gear === l.gear)), ...(r.leftOut || [])], note = [was.note, r.note].filter((n, i, a) => n && a.indexOf(n) === i).join(' ');
+  gearReview[id] = { ...(r.on || was.on ? { on: r.on || was.on } : {}), ...(left.length ? { leftOut: left } : {}), ...(note ? { note } : {}) };
+  console.log(`${was.on || was.leftOut ? '~' : '+'} gear review ${id}`);
+}
+
 for (const f of touched) wr(`genres/${f}.json`, genresByFam[f]);
 wr('edges.json', edges);
 wr('artist-index.json', Object.fromEntries(Object.entries(artistIndex)));
+wr('gear.json', gear); wr('gear-survey.json', gearSurvey); wr('gear-review.json', gearReview);
 console.log('merged. Now run: npm run validate');
