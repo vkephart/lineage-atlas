@@ -32,9 +32,6 @@ const MIN_YEAR = -380;
 const MAX_YEAR = 2027;
 /** Records from before sources were kept (December 2026). A new genre or link needs `sources`, so these only go down. */
 const UNSOURCED = { genres: 1, links: 1055 };
-/** Genres from before gear was part of adding one, whose gear has not been searched. A new genre needs an entry in
- *  data/gear-review.json, so this only goes down. */
-const UNREVIEWED = 260;
 
 const checkSources = (where: string, list: Source[] | undefined) => {
   if (list === undefined) return;
@@ -221,22 +218,32 @@ Object.entries(survey).forEach(([id, sv]) => {
 });
 
 // ── gear review: every genre added since December 2026 has had its gear looked for ─────────────────────────────
-const hasGear = new Set(gear.flatMap((x) => [...(x.genres || []), ...(x.used || [])].map((l) => l.id)));
-Object.entries(review).forEach(([id, r]) => {
+const filed = new Map<string, Set<string>>();
+gear.forEach((x) => [...(x.genres || []), ...(x.used || [])].forEach((l) => filed.set(l.id, (filed.get(l.id) ?? new Set()).add(x.name))));
+const isDay = (d: string) => /^\d{4}-\d\d-\d\d$/.test(d) && new Date(`${d}T00:00:00Z`).toJSON()?.slice(0, 10) === d && d >= '2026-12-01' && Date.parse(d) < Date.now() + 864e5;
+Object.entries(review.genres).forEach(([id, r]) => {
   const at = `gear review ${id}`;
   if (!byId.has(id)) err(`${at}: unknown genre`);
-  if (r.on !== undefined && !/^20\d\d-[01]\d-[0-3]\d$/.test(r.on)) err(`${at}: on must be a date, YYYY-MM-DD`);
-  if (r.on && !hasGear.has(id) && (r.note ?? '').length < 25) err(`${at}: no gear is filed there, so the note must say what was searched and why nothing was`);
-  if (!r.on && !r.leftOut?.length) err(`${at}: needs the day it was searched (on) or what was left out (leftOut)`);
-  (r.leftOut || []).forEach((l) => { if (!l.gear || (l.why ?? '').length < 15) err(`${at}: "${l.gear}" needs a reason (why)`); });
+  if (r.on !== undefined && !isDay(r.on)) err(`${at}: on must be the day it was searched, YYYY-MM-DD, and not in the future`);
+  if (r.on && !filed.has(id) && (r.note ?? '').length < 25) err(`${at}: no gear is filed there, so the note must say what was searched and why nothing was`);
+  if (r.on === undefined && !r.leftOut?.length) err(`${at}: needs the day it was searched (on) or what was left out (leftOut)`);
+  (r.leftOut || []).forEach((l) => {
+    if (!l.gear || (l.why ?? '').length < 15) err(`${at}: "${l.gear}" needs a reason (why)`);
+    if (filed.get(id)?.has(l.gear)) err(`${at}: ${l.gear} is filed for this genre, so it cannot also be left out`);
+  });
   if (r.leftOut && new Set(r.leftOut.map((l) => l.gear)).size !== r.leftOut.length) err(`${at}: a piece is left out twice`);
 });
-Object.keys(survey).forEach((id) => { if (!review[id]?.on) err(`gear survey ${id}: needs the day it was done, in gear-review.json`); });
-{
-  const open = genres.filter((g) => !review[g.id]?.on).length;
-  if (open > UNREVIEWED) err(`${open} genres have not had their gear looked for, ${open - UNREVIEWED} more than the ${UNREVIEWED} from before that was part of adding one: see "Gear" in CLAUDE.md, then record it in data/gear-review.json`);
-  else if (open < UNREVIEWED) warn(`${open} genres have not had their gear looked for: lower UNREVIEWED in scripts/validate-data.ts from ${UNREVIEWED} to ${open}`);
-}
+Object.keys(survey).forEach((id) => { if (!review.genres[id]?.on) err(`gear survey ${id}: needs the day it was done, in gear-review.json`); });
+/** Genres on that list when it was made. */
+const NOT_SEARCHED = 260;
+if (review.notSearched.length > NOT_SEARCHED) err(`gear-review.json: notSearched is for genres from before December 2026 and only gets shorter; search the gear of a new genre instead`);
+if (new Set(review.notSearched).size !== review.notSearched.length) err('gear-review.json: a genre is twice in notSearched');
+review.notSearched.forEach((id) => { if (!byId.has(id)) err(`gear-review.json: notSearched names an unknown genre "${id}"`); });
+genres.forEach((g) => {
+  const waits = review.notSearched.includes(g.id), done = !!review.genres[g.id]?.on;
+  if (!waits && !done) err(`genre ${g.id}: its gear has not been looked for. Do it now (docs/gear-research.md) and record it in data/gear-review.json, also if nothing was found`);
+  if (waits && done) err(`genre ${g.id}: its gear was searched on ${review.genres[g.id].on}, so take it off notSearched in data/gear-review.json`);
+});
 
 // ── sources ───────────────────────────────────────────────────────────────
 const bare = { genres: genres.filter((g) => !g.sources).length, links: edges.filter((e) => !e.sources).length };
@@ -246,7 +253,7 @@ const bare = { genres: genres.filter((g) => !g.sources).length, links: edges.fil
 });
 
 // ── report ────────────────────────────────────────────────────────────────
-const summary = `${families.length} families · ${genres.length} genres · ${edges.length} edges · ${journeys.length} journeys · ${Object.keys(artistIndex).length} indexed artists · ${gear.length} gear · gear searched in ${genres.filter((g) => review[g.id]?.on).length} genres · sources on ${genres.length - bare.genres} genres, ${edges.length - bare.links} links`;
+const summary = `${families.length} families · ${genres.length} genres · ${edges.length} edges · ${journeys.length} journeys · ${Object.keys(artistIndex).length} indexed artists · ${gear.length} gear · gear searched in ${genres.filter((g) => review.genres[g.id]?.on).length} genres · sources on ${genres.length - bare.genres} genres, ${edges.length - bare.links} links`;
 if (warnings.length && process.env.QUIET !== '1') {
   console.log(`\n${warnings.length} warning(s):`);
   warnings.forEach((w) => console.log('  ⚠ ' + w));

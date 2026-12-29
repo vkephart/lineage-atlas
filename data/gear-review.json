@@ -1,636 +1,899 @@
 {
-  "rnb": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Echo chamber",
-        "why": "One label, no dates, and it may well mean later R&B. The atlas already uses this page for Soul."
-      },
-      {
-        "gear": "Overdriven amp",
-        "why": "This is about one Louis Jordan record, not the genre."
-      }
-    ],
-    "note": "Also looked at, not filed: the electric guitar and the piano. Wikipedia names both as lead instruments, but the atlas has no entry for either and they are too general. The Hammond organ and Wurlitzer piano belong more to the years after."
-  },
-  "soul": {
-    "leftOut": [
-      {
-        "gear": "Universal Audio desk",
-        "why": "One engineer describing the vocals from one studio, Muscle Shoals. They do not say soul."
-      }
-    ]
-  },
-  "sophistipop": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Fretless bass",
-        "why": "The atlas's own definition of the genre mentions it, but no page was found that does. The count is shaky too: two missed users turned up elsewhere at once (XTC and Gary Numan), and five would sink it.",
-        "count": "5 of 27, against 9 of 55 elsewhere"
-      },
-      {
-        "gear": "Nylon-string guitar",
-        "why": "Only Working Week and Prefab Sprout are firm. The other two are a guest on one song each.",
-        "count": "4 of 27, against 7 of 55 elsewhere"
-      },
-      {
-        "gear": "Rhodes electric piano",
-        "why": "It passes only because many of the other acts had no keyboards to report.",
-        "count": "5 of 27, against 10 of 55 elsewhere"
-      },
-      {
-        "gear": "Trumpet",
-        "why": "Right on the line: one more user elsewhere and it fails.",
-        "count": "19 of 27, against 19 of 55 elsewhere"
-      },
-      {
-        "gear": "Trombone",
-        "why": "It fails when counting only one album for each act.",
-        "count": "12 of 27, against 10 of 55 elsewhere"
-      },
-      {
-        "gear": "Congas",
-        "why": "Most credits only say \"percussion\", so the count can't be trusted.",
-        "count": "6 of 27, against 4 of 55 elsewhere"
-      },
-      {
-        "gear": "Flute",
-        "why": "Approved, then dropped: 9 of 27, against 14 of 55 elsewhere once nearly every album of 1982 to 1990 was read."
-      }
-    ],
-    "note": "Also looked at, not filed: the DX7, Jupiter-8, Fairlight, Synclavier and LinnDrum. All of 1980s pop used them just as much."
-  },
-  "garage": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Vox guitars (Phantom, Teardrop)",
-        "why": "The page says garage bands wanted them, not that they made the sound. Only three bands had one, and two of those had a deal with Vox."
-      },
-      {
-        "gear": "Mosrite guitar",
-        "why": "A good quote, but only one band was found that really used it, and the page may mean later garage bands."
-      }
-    ],
-    "note": "Also looked at, not filed: Danelectro guitars, the Fender Mustang and slashed speakers, each too few or just as common elsewhere. A page about the Mosrite Fuzzrite calls it a staple of garage rock, which the Fuzz pedal entry already covers."
-  },
-  "yachtrock": {
-    "on": "2026-12-29",
-    "note": "Also looked at, not filed: the Clavinet, the Yamaha CS-80, the Oberheim synths and the Gibson ES-335, each too few or as common elsewhere."
-  },
-  "grunge": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Fender Twin Reverb",
-        "why": "Wikipedia says so, but among these bands it could be confirmed only for Nirvana."
-      },
-      {
-        "gear": "Ampeg SVT",
-        "why": "Wikipedia lists it for four grunge bassists. There were too few other bassists from those years to compare, and it is a common bass amp everywhere."
-      }
-    ],
-    "note": "Also looked at, not filed: Tube Screamer, phaser, RAT and Gibson SG. Most of those matches were today's pedalboards or links to other articles."
-  },
-  "punk": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Mosrite guitar",
-        "why": "Johnny Ramone's guitar and nobody else's here. The page describes the Ramones' sound, not punk's."
-      },
-      {
-        "gear": "Portastudio",
-        "why": "\"Sometimes\" is all the page says, and the first Portastudio came out in 1979, after the first punk records."
-      }
-    ],
-    "note": "Also looked at, not filed: Hiwatt and Music Man amps, too few users. Cheap copy guitars were common, but that's a price range rather than one piece. The Fender Twin Reverb is on Never Mind the Bollocks, but everybody had one."
-  },
-  "newwave": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Vox AC30",
-        "why": "Only two clear cases. The Knack's model isn't named, and Wall of Voodoo ran synths through theirs.",
-        "count": "4 of 19, against 3 of 76 elsewhere"
-      },
-      {
-        "gear": "Fender Twin Reverb",
-        "why": "A standard amp everywhere. Against guitar bands alone, it falls just short of twice the rate.",
-        "count": "4 of 19, against 5 of 76 elsewhere"
-      },
-      {
-        "gear": "Gated reverb",
-        "why": "That sentence is about the producer Steve Lillywhite and does not mention the effect. Other pages say he used gated reverb, but none makes the whole link."
-      },
-      {
-        "gear": "MXR Dyna Comp",
-        "why": "Approved, then dropped by the independent check, with the owner's agreement."
-      }
-    ],
-    "note": "Also looked at, not filed: the Telecaster, Rickenbacker, Precision Bass and Steinberger bass, all nearly as common among other guitar bands."
-  },
-  "noiserock": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Harmonic Percolator",
-        "why": "Steve Albini's rare fuzz pedal. The page ties it to noise rock, but he's the only user found."
-      }
-    ],
-    "note": "Also looked at, not filed: Hiwatt amps, the Rat pedal and G&L guitars, too few or just as common elsewhere. Swans, Unsane and Pussy Galore had too little in print to count."
-  },
-  "indie": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Fender Mustang",
-        "why": "It just passes, but The Breeders bought theirs after making Last Splash, and one more user elsewhere would nearly sink it.",
-        "count": "3 of 17, against 2 of 36 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the Rat pedal, four bands here but six elsewhere. Too little was found on Archers of Loaf, Polvo, Modest Mouse and Sleater-Kinney to count them."
-  },
-  "postrock": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Bowed guitar",
-        "why": "Sigur Rós's signature. Three bands is the minimum, and Bark Psychosis's was a guest player.",
-        "count": "3 of 16, against 0 of 76 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: Vibraphone (Tortoise and Stereolab, who shared a player), the Memory Man and the Fab Tone. Too little was found on Slint and Do Make Say Think to count them."
-  },
-  "hardcore": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Ampeg Dan Armstrong clear guitar",
-        "why": "Greg Ginn's guitar in Black Flag. It made that band's sound, but he's the only user found."
-      }
-    ],
-    "note": "Also looked at, not filed: the MXR Distortion+ pedal, with two bands (Hüsker Dü and the Misfits), one short."
-  },
-  "britpop": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Vox AC30",
-        "why": "It only just passes, and it fails without The Verve, whose source is a fan's blog.",
-        "count": "6 of 16, against 9 of 53 elsewhere"
-      },
-      {
-        "gear": "Fender Twin Reverb",
-        "why": "All four users come from that one MusicRadar list.",
-        "count": "4 of 16, against 4 of 53 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: Rickenbackers and Gretsches, three bands each, and the Telecaster, which was nearly as common elsewhere. Too little was found on Elastica, Sleeper, Echobelly and Gene to count them."
-  },
-  "folkrock": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Guild guitars",
-        "why": "It passes the count, but these are five different guitars that share a brand.",
-        "count": "5 of 18, against 6 of 75 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the harpsichord, played mostly by session musicians and just as common elsewhere, and the sitar, just as common in psychedelic bands."
-  },
-  "synthpop": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "PPG Wave",
-        "why": "The most users of anything here, but it was popular elsewhere too. Without a-ha's, which their producers played, it falls short of twice the rate.",
-        "count": "7 of 24, against 5 of 32 elsewhere"
-      },
-      {
-        "gear": "E-mu Drumulator",
-        "why": "Three acts against one. It just passes, but Tears for Fears called it badly thought out, and one more user elsewhere would sink it.",
-        "count": "3 of 24, against 1 of 32 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: Simmons drums, 7 of 24 here but 6 of 32 elsewhere. The LinnDrum, Emulator and Synclavier were just as common outside the genre."
-  },
-  "janglepop": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Vox AC30",
-        "why": "The same article names it, but it could not be confirmed that Johnny Marr or Peter Buck used one in those years."
-      }
-    ],
-    "note": "Also looked at, not filed: the Telecaster and semi-acoustic guitars, which were nearly as common elsewhere, and chorus pedals, which everybody had. Too little was found on Felt, The La's and The Primitives to count them."
-  },
-  "indiepop": {
-    "on": "2026-12-29",
-    "note": "Also looked at, not filed: Fender's Jazzmaster and Jaguar (they fail once more 1990s bands are counted), the melodica (under twice the rate), and the Rickenbacker and twelve-string (no page names them for this genre)."
-  },
-  "indietronica": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Casio home keyboards",
-        "why": "Three acts is the minimum, and more pages were read for this genre's acts than for the others, so the gap is not to be trusted.",
-        "count": "3 of 17, against 11 of 164 elsewhere"
-      },
-      {
-        "gear": "Acid and Sound Forge",
-        "why": "Only Caribou and The Books are sure. For Hot Chip it was a home experiment before the band's records.",
-        "count": "3 of 17, against 2 of 164 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the Roland Juno and Cubase (under or barely at twice the rate), the SH-101 (two acts), and the Farfisa organ (only Stereolab)."
-  },
-  "dancepunkrevival": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Prophet-5",
-        "why": "Three acts is the minimum, and all three are from the same DFA circle.",
-        "count": "3 of 15, against 9 of 277 elsewhere"
-      },
-      {
-        "gear": "Korg MS-20",
-        "why": "Three acts is the minimum, and for one it's a single song's intro.",
-        "count": "3 of 15, against 20 of 277 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the Roland Juno (under twice the rate), and the EMS synths, SH-101 and Simmons drums (one or two acts each)."
-  },
-  "bedroompop": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Chorus pedal",
-        "why": "The genre's wobbly guitar sound, but the page is a promotion company's blog, and one of the four uses the pedal for vibrato.",
-        "count": "4 of 18, against 12 of 167 elsewhere"
-      },
-      {
-        "gear": "Ukulele",
-        "why": "Three acts is the minimum, and for Cavetown the page says only that they took it up.",
-        "count": "3 of 18, against 0 of 167 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: Logic, the Jazzmaster, the Mustang, the Roland Juno, cassette recorders and toy keyboards, all as common elsewhere or down to two acts."
-  },
-  "hypnagogic": {
-    "on": "2026-12-29",
-    "note": "Also looked at, not filed: the Roland Juno-60 (only Oneohtrix Point Never), Casio keyboards and GarageBand (only James Ferraro), and mouth-made drums (only Ariel Pink)."
-  },
-  "chillwave": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Dave Smith Prophet ’08",
-        "why": "It passes here, but against indie and synth-pop acts alone it only just does.",
-        "count": "3 of 11, against 13 of 238 elsewhere"
-      },
-      {
-        "gear": "Digital reverb",
-        "why": "The page only says \"especially reverb\", in a list of general features."
-      }
-    ],
-    "note": "Also looked at, not filed: the Roland Juno (under twice the rate), the Boss SP-404 and tape machines (only one act that is certain for each)."
-  },
-  "bluesrock": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Gibson ES-335",
-        "why": "The page is about two players, Clapton and Alvin Lee, and the count fails."
-      },
-      {
-        "gear": "Ibanez Tube Screamer",
-        "why": "It says blues rock players made the pedal popular, not that the pedal shaped the genre. And it only came out in the late 1970s."
-      }
-    ],
-    "note": "Also looked at, not filed: Harmonica and the treble booster Rory Gallagher used (no page ties them to the genre), wah, fuzz and the Stratocaster (as common elsewhere)."
-  },
-  "thrash": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Jackson guitars",
-        "why": "It looks strong, but Jackson and Charvel came from the same workshop. Count Charvels too and other metal bands catch up.",
-        "count": "8 of 15, against 7 of 36 elsewhere"
-      },
-      {
-        "gear": "Mesa/Boogie Mark series",
-        "why": "Only three bands. The pages credit it with Metallica's Master of Puppets and heavy metal in general, not thrash.",
-        "count": "3 of 15, against 3 of 36 elsewhere"
-      },
-      {
-        "gear": "ADA MP-1 preamp",
-        "why": "Three bands is the minimum, and Sepultura's source gives no date.",
-        "count": "3 of 15, against 3 of 36 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: B.C. Rich guitars, Tube Screamers and Kahler tremolos, all about as common in other 1980s metal. Too little was found on Sodom, Destruction or Dark Angel to count them."
-  },
-  "desertrock": {
-    "on": "2026-12-29",
-    "note": "Also looked at, not filed: Fuzz pedals (one page says Josh Homme used none in Kyuss), his Ovation guitar, and the party generators, which are scene and not sound."
-  },
-  "industrialmetal": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Drum triggers",
-        "why": "It says triggers were unusual in metal at the time, not what they did for the sound. The atlas has them under Death Metal."
-      },
-      {
-        "gear": "Tech 21 SansAmp",
-        "why": "It passed at first, then fell just under twice the rate when more pages were read.",
-        "count": "3 of 17, against 7 of 78 elsewhere"
-      },
-      {
-        "gear": "Marshall Valvestate amp",
-        "why": "Only two certain bands. The page on Fear Factory's classic album names a different Marshall.",
-        "count": "2 of 17, against 3 of 78 elsewhere"
-      },
-      {
-        "gear": "Akai S-series sampler",
-        "why": "Four bands had one, but the other bands' pages are about guitars and wouldn't mention a sampler, so the count isn't fair."
-      }
-    ],
-    "note": "Also looked at, not filed: Seven-string guitars, noise gates and rack preamps, all common across metal."
-  },
-  "postpunk": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Eventide Harmonizer",
-        "why": "The closest it came to David Bowie's Low. Joy Division asked for that drum sound, and their producer Martin Hannett liked the unit. But no page says the Harmonizer shaped post-punk."
-      },
-      {
-        "gear": "Vox AC30",
-        "why": "Only just passes, and Killing Joke gave theirs up as soon as they moved to London."
-      },
-      {
-        "gear": "Roland Space Echo",
-        "why": "Approved, then dropped by the independent check: one quote belonged to another musician, and at least eight comparison acts used one."
-      }
-    ]
-  },
-  "gothrock": {
-    "on": "2026-12-28",
-    "note": "Also looked at, not filed: Drum machines. They clearly matter to goth, but the page that says so names no model, and only The Sisters of Mercy and the Banshees say which one they used."
-  },
-  "industrial": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Oberheim Xpander",
-        "why": "Four users, but on magazine pages only it's just two. Nitzer Ebb called theirs fundamental to their sound.",
-        "count": "4 of 23, against 3 of 85 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the EMS synths, the EDP Wasp and the Emulator, all too common elsewhere. Tape is in Key Gear already."
-  },
-  "dreampop": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Roland Space Echo",
-        "why": "It could be confirmed only for A.R. Kane, and the delay entry covers the point."
-      }
-    ],
-    "note": "Also looked at, not filed: 12-string guitars, Gretsch guitars and rack pitch shifters, which everyone used, and the Jazzmaster, with only two confirmed players."
-  },
-  "shoegaze": {
-    "on": "2026-12-27"
-  },
-  "newpostpunk": {
-    "on": "2026-12-27",
-    "note": "Also looked at, not filed: the Fender Jazzmaster, used by 4 of 17 but also by 34 of 205 elsewhere."
-  },
-  "postpunkrevival": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Electro-Harmonix Memory Man",
-        "why": "An echo pedal. One more user elsewhere and it fails, and five of the six rest on one site's lists.",
-        "count": "6 of 20, against 10 of 71 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the Line 6 delay, Telecaster, Rickenbacker, Jaguar and Vox AC30, all as common in other bands."
-  },
-  "krautrock": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Schaller effects pedals",
-        "why": "Nobody elsewhere was found with one, but these are four different pedals. It says German bands bought a German brand, more than it says anything about the sound.",
-        "count": "4 of 18, against 0 of 96 elsewhere"
-      },
-      {
-        "gear": "Schulte phaser",
-        "why": "One magazine line calls it a favourite. Kraftwerk are the only act found using one."
-      }
-    ],
-    "note": "Also looked at, not filed: the EMS VCS 3 synth and Revox tape machines, both nearly as common in other 1970s bands. Cluster and Faust built their own electronics, but that's two acts and no single piece."
-  },
-  "ambient": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Eventide Harmonizer",
-        "why": "It falls just short with the widest count. All seven worked with Eno or Lanois, and only three name an Eventide.",
-        "count": "7 of 20, against 13 of 71 elsewhere"
-      },
-      {
-        "gear": "Serge modular synth",
-        "why": "Nobody elsewhere was found with one, but two of the four shared a studio, one had his before he made records, and no page links it to the ambient sound.",
-        "count": "4 of 20, against 0 of 71 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the Yamaha CS-80, because all four users were playing the same one in Daniel Lanois's studio, and the Electro-Harmonix 16-second delay, with two sure users."
-  },
-  "house": {
-    "on": "2026-12-27",
-    "leftOut": [
-      {
-        "gear": "DJ mixer",
-        "why": "It says which mixer house DJs chose, not what it did to the sound."
-      },
-      {
-        "gear": "Roland TB-303",
-        "why": "It passes the count, but its sound belongs to Acid House, where the atlas already has it."
-      }
-    ]
-  },
-  "trance": {
-    "on": "2026-12-28",
-    "note": "Also looked at, not filed: the TR-909, SH-101 and Roland JV synths, no more common than elsewhere. Nothing usable was found on Robert Miles or Ferry Corsten's own studio."
-  },
-  "idm": {
-    "on": "2026-12-28",
-    "leftOut": [
-      {
-        "gear": "Yamaha FS1R",
-        "why": "Four users, but for two of them the evidence is from years later.",
-        "count": "4 of 18, against 0 of 69 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the TB-303, SH-101 and R-8, all nearly as common in dance music generally. The Akai and Ensoniq samplers and the Nord Lead were everywhere too."
-  },
-  "melodictechno": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Arturia software synths",
-        "why": "A big bundle that's common everywhere.",
-        "count": "6 of 17, against 54 of 385 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: Ableton Live and the Roland Juno (as common elsewhere), the Access Virus and Moog Voyager (two certain acts for each)."
-  },
-  "italodisco": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Oberheim DMX",
-        "why": "The same sentence and the same guide, with only two acts."
-      },
-      {
-        "gear": "Oberheim OB-X and OB-Xa",
-        "why": "One name in a long list of what was in the studios."
-      }
-    ],
-    "note": "Also looked at, not filed (named only in one long list): the Elka Synthex, Jupiter-8, Prophet-5, PPG Wave and early samplers."
-  },
-  "electropop": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Korg MS-20",
-        "why": "Three acts, all from 2012 or later, after the genre had taken shape.",
-        "count": "3 of 14, against 19 of 273 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the Roland Juno (under twice the rate), and the SH-101, Korg Polysix, Moog Little Phatty and microKorg (one or two acts each)."
-  },
-  "hauntology": {
-    "on": "2026-12-29",
-    "note": "Also looked at, not filed: the Mellotron and MiniDisc (two acts at most), and the EMS VCS 3 (no page ties it to these artists)."
-  },
-  "electroclash": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Roland MC-505",
-        "why": "Peaches made her first album on this alone, but she's the only act that is certain."
-      }
-    ],
-    "note": "Also looked at, not filed: the Ensoniq Mirage sampler (two acts), the Sequential Pro-One, and Roland's SH and Juno synths, which everyone had."
-  },
-  "vaporwave": {
-    "on": "2026-12-29",
-    "note": "Also looked at, not filed: GarageBand (only James Ferraro), GoldWave (only Chuck Person), and the DX7 and Korg M1 (no page ties them to the genre)."
-  },
-  "electrohouse": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "reFX Nexus",
-        "why": "It passes, but only two of the five pages are from the genre's years.",
-        "count": "5 of 35, against 3 of 206 elsewhere"
-      },
-      {
-        "gear": "Roland Alpha Juno",
-        "why": "Exactly three acts, and one says only \"Juno 2\".",
-        "count": "3 of 35, against 3 of 206 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: Massive, the Access Virus and Kontakt, each at or just under twice the rate."
-  },
-  "bigroom": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Roland JP-8000 (supersaw)",
-        "why": "The page is about the sound, which these acts made in software, not with the Roland."
-      },
-      {
-        "gear": "Native Instruments Massive",
-        "why": "Without the borderline acts it only just passes.",
-        "count": "7 of 20, against 26 of 215 elsewhere"
-      },
-      {
-        "gear": "Reveal Sound Spire",
-        "why": "Only two acts from the genre's years. The other two are from 2023 and 2024.",
-        "count": "2 of 20, against 5 of 215 elsewhere"
-      },
-      {
-        "gear": "iZotope Ozone",
-        "why": "A mastering tool. The big room pages talk about mastering and most of the others don't, so the count isn't fair.",
-        "count": "5 of 20, against 9 of 215 elsewhere"
-      },
-      {
-        "gear": "Access Virus",
-        "why": "Take one act away and it fails, and two of the four are weakly sourced.",
-        "count": "4 of 20, against 17 of 215 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: Serum (it came out too late for a fair count), the OTT plug-in (two acts) and Vengeance sample packs (only their maker says so)."
-  },
-  "altdance": {
-    "on": "2026-12-29",
-    "note": "Also looked at, not filed: the Akai samplers, Atari ST, SH-101 and TR-808 (as common elsewhere), New Order's Oberheim DMX (one record) and Peter Hook's high bass lines (one player)."
-  },
-  "americana": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Fender Telecaster",
-        "why": "A favourite, the page says, but not what it did to the sound. It is just as much a favourite elsewhere, so the count fails too."
-      },
-      {
-        "gear": "Gibson Les Paul Junior",
-        "why": "Three acts, and one of them only from a gear list.",
-        "count": "3 of 17, against 4 of 122 elsewhere"
-      }
-    ],
-    "note": "Also looked at, not filed: the Fender Jazzmaster, tweed amps, resonator and lap steel, all too common elsewhere. No page was found tying recording round a single microphone to the genre."
-  },
-  "singersongwriter": {
-    "on": "2026-12-29",
-    "leftOut": [
-      {
-        "gear": "Appalachian dulcimer",
-        "why": "Only Joni Mitchell's is certain. The other two credits don't say which kind of dulcimer, and there are two.",
-        "count": "3 of 38, against 0 of 120 elsewhere"
-      },
-      {
-        "gear": "Alternate tunings",
-        "why": "The page calls the result folk rock, where the atlas already has them."
-      },
-      {
-        "gear": "Martin acoustic guitars",
-        "why": "Approved, then dropped: with missed users elsewhere counted, it fell under twice the rate."
-      },
-      {
-        "gear": "Classical guitar",
-        "why": "Approved, then dropped: with missed users elsewhere counted, it fell under twice the rate."
-      },
-      {
-        "gear": "Resonator guitar",
-        "why": "Approved, then dropped: with missed users elsewhere counted, it fell under twice the rate."
-      }
-    ],
-    "note": "Also looked at, not filed: the pedal steel, banjo and congas, which passed only because hard rock bands are in the comparison. Gibson acoustics were too common elsewhere."
-  },
-  "contempornb": {
-    "leftOut": [
-      {
-        "gear": "SSL desk and its compressor",
-        "why": "An engineer who loves the desk, talking about Teddy Riley's new jack swing. It reads like publicity, and no second page was found."
-      }
-    ]
+  "notSearched": [
+    "acid",
+    "acidrock",
+    "afrobeat",
+    "afrobeats",
+    "afrofunk",
+    "afrohouse",
+    "afrorock",
+    "aggrotech",
+    "alternative",
+    "altpop",
+    "altrnb",
+    "amapiano",
+    "ambientjazz",
+    "ambientpostrock",
+    "ambienttechno",
+    "anatolian",
+    "ancientgreek",
+    "arenarock",
+    "artpop",
+    "artrock",
+    "avantprog",
+    "bailefunk",
+    "baroquepop",
+    "beat",
+    "bebop",
+    "bigbeat",
+    "black",
+    "blackgaze",
+    "bloghouse",
+    "bluegrass",
+    "blues",
+    "bomba",
+    "boogie",
+    "bossanova",
+    "breakbeathardcore",
+    "brostep",
+    "brphonk",
+    "bubblegum",
+    "burundi",
+    "canterbury",
+    "canzone",
+    "chanson",
+    "chicago",
+    "citypop",
+    "classical",
+    "cloudrap",
+    "coldwave",
+    "computermusic",
+    "concrete",
+    "contempornb",
+    "cool",
+    "corridostumbados",
+    "cosmicamerican",
+    "cosmiccountry",
+    "cosmicdisco",
+    "country",
+    "countrygaze",
+    "countryrock",
+    "dancehall",
+    "dancepunk",
+    "darkambient",
+    "darkpostpunk",
+    "darkwave",
+    "death",
+    "deepfunk",
+    "deephouse",
+    "delta",
+    "desertblues",
+    "desertpunk",
+    "detroit",
+    "disco",
+    "doom",
+    "doowop",
+    "drill",
+    "drone",
+    "drumandbass",
+    "dub",
+    "dubstep",
+    "dubtechno",
+    "ebm",
+    "ebmrevival",
+    "edmtrap",
+    "elecrock",
+    "electro",
+    "electroacoustic",
+    "electroclashrevival",
+    "electrocorridos",
+    "electroindustrial",
+    "emo",
+    "emocore",
+    "emorevival",
+    "ethereal",
+    "ethiojazz",
+    "eurodance",
+    "experimental",
+    "festivaltechhouse",
+    "filmscore",
+    "flamenco",
+    "flamencourbano",
+    "folk",
+    "freakfolk",
+    "free",
+    "frenchtouch",
+    "funk",
+    "funkrock",
+    "fusion",
+    "futurebass",
+    "futurefunk",
+    "futurehouse",
+    "futurepop",
+    "futurerave",
+    "glammetal",
+    "glamrock",
+    "glitch",
+    "goatrance",
+    "gospel",
+    "gospelrock",
+    "grime",
+    "grungegaze",
+    "handsup",
+    "hardrock",
+    "hardstyle",
+    "hardtrance",
+    "heartland",
+    "heavymetal",
+    "heavypsych",
+    "heavypsychrevival",
+    "highlife",
+    "hindustani",
+    "hiphop",
+    "hyperpop",
+    "indiedance",
+    "indiefolk",
+    "industrialrock",
+    "insthiphop",
+    "japanesepsych",
+    "jazzfunk",
+    "jazzrock",
+    "jerk",
+    "jerseyclub",
+    "jungle",
+    "kosmische",
+    "kpop",
+    "latinboogaloo",
+    "latinpsych",
+    "libraryfunk",
+    "lofi",
+    "lofihiphop",
+    "madchester",
+    "mandelao",
+    "mathcore",
+    "mathpop",
+    "mathrock",
+    "melodicdubstep",
+    "metalcore",
+    "miamibass",
+    "microhouse",
+    "midwestemo",
+    "minimalism",
+    "minimaltechno",
+    "modal",
+    "modernclassical",
+    "moombahton",
+    "ndh",
+    "neopsych",
+    "newage",
+    "newbeat",
+    "newmetalcore",
+    "newrave",
+    "noircrooner",
+    "noisepop",
+    "noladixie",
+    "norteno",
+    "nouvellechanson",
+    "nowave",
+    "nudisco",
+    "nuevoflamenco",
+    "nugaze",
+    "nuyacht",
+    "oldtime",
+    "opera",
+    "organichouse",
+    "ozpubpunk",
+    "phillysoul",
+    "phonk",
+    "plainchant",
+    "plena",
+    "plugg",
+    "plunderphonics",
+    "poppunk",
+    "postdubstep",
+    "posthardcore",
+    "postmetal",
+    "powerpop",
+    "powerpoprevival",
+    "proghouse",
+    "progmetal",
+    "progrock",
+    "protohouse",
+    "protopunk",
+    "psybient",
+    "psych",
+    "psychfolk",
+    "psychfunk",
+    "psychobilly",
+    "psychrevival",
+    "psychsoul",
+    "psytrance",
+    "pubrock",
+    "rage",
+    "ragtime",
+    "reggae",
+    "reggaeton",
+    "renpoly",
+    "rockabilly",
+    "rocknroll",
+    "salsa",
+    "screamo",
+    "screwed",
+    "sexydrill",
+    "ska",
+    "skapunk",
+    "skatepunk",
+    "skinnytie",
+    "slackerrock",
+    "slaphouse",
+    "slowcore",
+    "sludge",
+    "softrock",
+    "son",
+    "soul",
+    "southernrock",
+    "spacerock",
+    "spiritual",
+    "spirituals",
+    "sprechgesang",
+    "stompholler",
+    "stonerrock",
+    "stride",
+    "sunshinepop",
+    "surfrock",
+    "swing",
+    "synthwave",
+    "techhouse",
+    "techno",
+    "threestep",
+    "tradpop",
+    "trap",
+    "triphop",
+    "tropicalhouse",
+    "twostep",
+    "twotone",
+    "ukgarage",
+    "ukjazz",
+    "windmill",
+    "witchhouse",
+    "y2kdance",
+    "yeye",
+    "zamrock",
+    "zoomergaze"
+  ],
+  "genres": {
+    "rnb": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Echo chamber",
+          "why": "One label, no dates, and it may well mean later R&B. The atlas already uses this page for Soul."
+        },
+        {
+          "gear": "Overdriven amp",
+          "why": "This is about one Louis Jordan record, not the genre."
+        }
+      ],
+      "note": "Also looked at, not filed: the electric guitar and the piano. Wikipedia names both as lead instruments, but the atlas has no entry for either and they are too general. The Hammond organ and Wurlitzer piano belong more to the years after."
+    },
+    "soul": {
+      "leftOut": [
+        {
+          "gear": "Universal Audio desk",
+          "why": "One engineer describing the vocals from one studio, Muscle Shoals. They do not say soul."
+        }
+      ]
+    },
+    "sophistipop": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Fretless bass",
+          "why": "The atlas's own definition of the genre mentions it, but no page was found that does. The count is shaky too: two missed users turned up elsewhere at once (XTC and Gary Numan), and five would sink it.",
+          "count": "5 of 27, against 9 of 55 elsewhere"
+        },
+        {
+          "gear": "Nylon-string guitar",
+          "why": "Only Working Week and Prefab Sprout are firm. The other two are a guest on one song each.",
+          "count": "4 of 27, against 7 of 55 elsewhere"
+        },
+        {
+          "gear": "Rhodes electric piano",
+          "why": "It passes only because many of the other acts had no keyboards to report.",
+          "count": "5 of 27, against 10 of 55 elsewhere"
+        },
+        {
+          "gear": "Trumpet",
+          "why": "Right on the line: one more user elsewhere and it fails.",
+          "count": "19 of 27, against 19 of 55 elsewhere"
+        },
+        {
+          "gear": "Trombone",
+          "why": "It fails when counting only one album for each act.",
+          "count": "12 of 27, against 10 of 55 elsewhere"
+        },
+        {
+          "gear": "Congas",
+          "why": "Most credits only say \"percussion\", so the count can't be trusted.",
+          "count": "6 of 27, against 4 of 55 elsewhere"
+        },
+        {
+          "gear": "Flute",
+          "why": "Approved, then dropped: 9 of 27, against 14 of 55 elsewhere once nearly every album of 1982 to 1990 was read."
+        }
+      ],
+      "note": "Also looked at, not filed: the DX7, Jupiter-8, Fairlight, Synclavier and LinnDrum. All of 1980s pop used them just as much."
+    },
+    "garage": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Vox guitars (Phantom, Teardrop)",
+          "why": "The page says garage bands wanted them, not that they made the sound. Only three bands had one, and two of those had a deal with Vox."
+        },
+        {
+          "gear": "Mosrite guitar",
+          "why": "A good quote, but only one band was found that really used it, and the page may mean later garage bands."
+        }
+      ],
+      "note": "Also looked at, not filed: Danelectro guitars, the Fender Mustang and slashed speakers, each too few or just as common elsewhere. A page about the Mosrite Fuzzrite calls it a staple of garage rock, which the Fuzz pedal entry already covers."
+    },
+    "yachtrock": {
+      "on": "2026-12-29",
+      "note": "Also looked at, not filed: the Clavinet, the Yamaha CS-80, the Oberheim synths and the Gibson ES-335, each too few or as common elsewhere."
+    },
+    "grunge": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Fender Twin Reverb",
+          "why": "Wikipedia says so, but among these bands it could be confirmed only for Nirvana."
+        },
+        {
+          "gear": "Ampeg SVT",
+          "why": "Wikipedia lists it for four grunge bassists. There were too few other bassists from those years to compare, and it is a common bass amp everywhere."
+        }
+      ],
+      "note": "Also looked at, not filed: Tube Screamer, phaser, RAT and Gibson SG. Most of those matches were today's pedalboards or links to other articles."
+    },
+    "punk": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Mosrite guitar",
+          "why": "Johnny Ramone's guitar and nobody else's here. The page describes the Ramones' sound, not punk's."
+        },
+        {
+          "gear": "Portastudio",
+          "why": "\"Sometimes\" is all the page says, and the first Portastudio came out in 1979, after the first punk records."
+        }
+      ],
+      "note": "Also looked at, not filed: Hiwatt and Music Man amps, too few users. Cheap copy guitars were common, but that's a price range rather than one piece. The Fender Twin Reverb is on Never Mind the Bollocks, but everybody had one."
+    },
+    "newwave": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Vox AC30",
+          "why": "Only two clear cases. The Knack's model isn't named, and Wall of Voodoo ran synths through theirs.",
+          "count": "4 of 19, against 3 of 76 elsewhere"
+        },
+        {
+          "gear": "Fender Twin Reverb",
+          "why": "A standard amp everywhere. Against guitar bands alone, it falls just short of twice the rate.",
+          "count": "4 of 19, against 5 of 76 elsewhere"
+        },
+        {
+          "gear": "Gated reverb",
+          "why": "The passage found is about the producer Steve Lillywhite and does not mention the effect. Other pages say he used gated reverb, but none makes the whole link."
+        },
+        {
+          "gear": "MXR Dyna Comp",
+          "why": "Approved, then dropped by the independent check, with the owner's agreement."
+        }
+      ],
+      "note": "Also looked at, not filed: the Telecaster, Rickenbacker, Precision Bass and Steinberger bass, all nearly as common among other guitar bands."
+    },
+    "noiserock": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Harmonic Percolator",
+          "why": "Steve Albini's rare fuzz pedal. The page ties it to noise rock, but he's the only user found."
+        }
+      ],
+      "note": "Also looked at, not filed: Hiwatt amps, the Rat pedal and G&L guitars, too few or just as common elsewhere. Swans, Unsane and Pussy Galore had too little in print to count."
+    },
+    "indie": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Fender Mustang",
+          "why": "It just passes, but The Breeders bought theirs after making Last Splash, and one more user elsewhere would nearly sink it.",
+          "count": "3 of 17, against 2 of 36 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the Rat pedal, four bands here but six elsewhere. Too little was found on Archers of Loaf, Polvo, Modest Mouse and Sleater-Kinney to count them."
+    },
+    "postrock": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Bowed guitar",
+          "why": "Sigur Rós's signature. Three bands is the minimum, and Bark Psychosis's was a guest player.",
+          "count": "3 of 16, against 0 of 76 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: Vibraphone (Tortoise and Stereolab, who shared a player), the Memory Man and the Fab Tone. Too little was found on Slint and Do Make Say Think to count them."
+    },
+    "hardcore": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Ampeg Dan Armstrong clear guitar",
+          "why": "Greg Ginn's guitar in Black Flag. It made that band's sound, but he's the only user found."
+        }
+      ],
+      "note": "Also looked at, not filed: the MXR Distortion+ pedal, with two bands (Hüsker Dü and the Misfits), one short."
+    },
+    "britpop": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Vox AC30",
+          "why": "It only just passes, and it fails without The Verve, whose source is a fan's blog.",
+          "count": "6 of 16, against 9 of 53 elsewhere"
+        },
+        {
+          "gear": "Fender Twin Reverb",
+          "why": "All four users come from one MusicRadar list (\"20 Britpop guitar gods\").",
+          "count": "4 of 16, against 4 of 53 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: Rickenbackers and Gretsches, three bands each, and the Telecaster, which was nearly as common elsewhere. Too little was found on Elastica, Sleeper, Echobelly and Gene to count them."
+    },
+    "folkrock": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Guild guitars",
+          "why": "It passes the count, but these are five different guitars that share a brand.",
+          "count": "5 of 18, against 6 of 75 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the harpsichord, played mostly by session musicians and just as common elsewhere, and the sitar, just as common in psychedelic bands."
+    },
+    "synthpop": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "PPG Wave",
+          "why": "The most users of anything here, but it was popular elsewhere too. Without a-ha's, which their producers played, it falls short of twice the rate.",
+          "count": "7 of 24, against 5 of 32 elsewhere"
+        },
+        {
+          "gear": "E-mu Drumulator",
+          "why": "Three acts against one. It just passes, but Tears for Fears called it badly thought out, and one more user elsewhere would sink it.",
+          "count": "3 of 24, against 1 of 32 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: Simmons drums, 7 of 24 here but 6 of 32 elsewhere. The Emulator and Synclavier were just as common outside the genre, and so was the LinnDrum by count; it is Key Gear on the word of a page."
+    },
+    "janglepop": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Vox AC30",
+          "why": "An article names it for the genre, but it could not be confirmed that Johnny Marr or Peter Buck used one in those years."
+        }
+      ],
+      "note": "Also looked at, not filed: the Telecaster and semi-acoustic guitars, which were nearly as common elsewhere, and chorus pedals, which everybody had. Too little was found on Felt, The La's and The Primitives to count them."
+    },
+    "indiepop": {
+      "on": "2026-12-29",
+      "note": "Also looked at, not filed: Fender's Jazzmaster and Jaguar (they fail once more 1990s bands are counted), the melodica (under twice the rate), and the Rickenbacker and twelve-string (no page names them for this genre)."
+    },
+    "indietronica": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Casio home keyboards",
+          "why": "Three acts is the minimum, and more pages were read for this genre's acts than for the others, so the gap is not to be trusted.",
+          "count": "3 of 17, against 11 of 164 elsewhere"
+        },
+        {
+          "gear": "Acid and Sound Forge",
+          "why": "Only Caribou and The Books are sure. For Hot Chip it was a home experiment before the band's records.",
+          "count": "3 of 17, against 2 of 164 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the Roland Juno and Cubase (under or barely at twice the rate), the SH-101 (two acts), and the Farfisa organ (only Stereolab)."
+    },
+    "dancepunkrevival": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Prophet-5",
+          "why": "Three acts is the minimum, and all three are from the same DFA circle.",
+          "count": "3 of 15, against 9 of 276 elsewhere"
+        },
+        {
+          "gear": "Korg MS-20",
+          "why": "Three acts is the minimum, and for one it's a single song's intro.",
+          "count": "3 of 15, against 20 of 276 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the Roland Juno (under twice the rate), and the EMS synths, SH-101 and Simmons drums (one or two acts each)."
+    },
+    "bedroompop": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Chorus pedal",
+          "why": "The genre's wobbly guitar sound, but the page is a promotion company's blog, and one of the four uses the pedal for vibrato.",
+          "count": "4 of 18, against 12 of 167 elsewhere"
+        },
+        {
+          "gear": "Ukulele",
+          "why": "Three acts is the minimum, and for Cavetown the page says only that they took it up.",
+          "count": "3 of 18, against 0 of 167 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: Logic, the Jazzmaster, the Mustang, the Roland Juno, cassette recorders and toy keyboards, all as common elsewhere or down to two acts."
+    },
+    "hypnagogic": {
+      "on": "2026-12-29",
+      "note": "Also looked at, not filed: the Roland Juno-60 (only Oneohtrix Point Never), Casio keyboards and GarageBand (only James Ferraro), and mouth-made drums (only Ariel Pink)."
+    },
+    "chillwave": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Dave Smith Prophet ’08",
+          "why": "It passes here, but against indie and synth-pop acts alone it only just does.",
+          "count": "3 of 11, against 13 of 238 elsewhere"
+        },
+        {
+          "gear": "Digital reverb",
+          "why": "The page only says \"especially reverb\", in a list of general features."
+        }
+      ],
+      "note": "Also looked at, not filed: the Roland Juno (under twice the rate), the Boss SP-404 and tape machines (only one act that is certain for each)."
+    },
+    "bluesrock": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Gibson ES-335",
+          "why": "The page is about two players, Clapton and Alvin Lee, and the count fails."
+        },
+        {
+          "gear": "Ibanez Tube Screamer",
+          "why": "It says blues rock players made the pedal popular, not that the pedal shaped the genre. And it only came out in the late 1970s."
+        }
+      ],
+      "note": "Also looked at, not filed: Harmonica and the treble booster Rory Gallagher used (no page ties them to the genre), wah, fuzz and the Stratocaster (as common elsewhere)."
+    },
+    "thrash": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Jackson guitars",
+          "why": "It looks strong, but Jackson and Charvel came from the same workshop. Count Charvels too and other metal bands catch up.",
+          "count": "8 of 15, against 7 of 36 elsewhere"
+        },
+        {
+          "gear": "Mesa/Boogie Mark series",
+          "why": "Only three bands. The pages credit it with Metallica's Master of Puppets and heavy metal in general, not thrash.",
+          "count": "3 of 15, against 3 of 36 elsewhere"
+        },
+        {
+          "gear": "ADA MP-1 preamp",
+          "why": "Three bands is the minimum, and Sepultura's source gives no date.",
+          "count": "3 of 15, against 3 of 36 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: B.C. Rich guitars, Tube Screamers and Kahler tremolos, all about as common in other 1980s metal. Too little was found on Sodom, Destruction or Dark Angel to count them."
+    },
+    "desertrock": {
+      "on": "2026-12-29",
+      "note": "Also looked at, not filed: Fuzz pedals (one page says Josh Homme used none in Kyuss), his Ovation guitar, and the party generators, which are scene and not sound."
+    },
+    "industrialmetal": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Drum triggers",
+          "why": "It says triggers were unusual in metal at the time, not what they did for the sound. The atlas has them under Death Metal."
+        },
+        {
+          "gear": "Tech 21 SansAmp",
+          "why": "It passed at first, then fell just under twice the rate when more pages were read.",
+          "count": "3 of 17, against 7 of 78 elsewhere"
+        },
+        {
+          "gear": "Marshall Valvestate amp",
+          "why": "Only two certain bands. The page on Fear Factory's classic album names a different Marshall.",
+          "count": "2 of 17, against 3 of 78 elsewhere"
+        },
+        {
+          "gear": "Akai S-series sampler",
+          "why": "Four bands had one, but the other bands' pages are about guitars and wouldn't mention a sampler, so the count isn't fair."
+        }
+      ],
+      "note": "Also looked at, not filed: Seven-string guitars, noise gates and rack preamps, all common across metal."
+    },
+    "postpunk": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Eventide Harmonizer",
+          "why": "The closest it came to David Bowie's Low. Joy Division asked for that drum sound, and their producer Martin Hannett liked the unit. But no page says the Harmonizer shaped post-punk."
+        },
+        {
+          "gear": "Vox AC30",
+          "why": "Only just passes, and Killing Joke gave theirs up as soon as they moved to London."
+        },
+        {
+          "gear": "Roland Space Echo",
+          "why": "Approved, then dropped by the independent check: one quote belonged to another musician, and at least eight comparison acts used one."
+        }
+      ]
+    },
+    "gothrock": {
+      "on": "2026-12-28",
+      "note": "Also looked at, not filed: Drum machines. They clearly matter to goth, but the page that says so names no model, and only The Sisters of Mercy and the Banshees say which one they used."
+    },
+    "industrial": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Oberheim Xpander",
+          "why": "Four users, but on magazine pages only it's just two. Nitzer Ebb called theirs fundamental to their sound.",
+          "count": "4 of 23, against 3 of 85 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the EMS synths, the EDP Wasp and the Emulator, all too common elsewhere. Tape is in Key Gear already."
+    },
+    "dreampop": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Roland Space Echo",
+          "why": "It could be confirmed only for A.R. Kane, and the delay entry covers the point."
+        }
+      ],
+      "note": "Also looked at, not filed: 12-string guitars, Gretsch guitars and rack pitch shifters, which everyone used, and the Jazzmaster, with only two confirmed players."
+    },
+    "shoegaze": {
+      "on": "2026-12-27"
+    },
+    "newpostpunk": {
+      "on": "2026-12-27"
+    },
+    "postpunkrevival": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Electro-Harmonix Memory Man",
+          "why": "An echo pedal. One more user elsewhere and it fails, and five of the six rest on one site's lists.",
+          "count": "6 of 20, against 10 of 71 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the Line 6 delay, Telecaster, Rickenbacker, Jaguar and Vox AC30, all as common in other bands."
+    },
+    "krautrock": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Schaller effects pedals",
+          "why": "Nobody elsewhere was found with one, but these are four different pedals. It says German bands bought a German brand, more than it says anything about the sound.",
+          "count": "4 of 18, against 0 of 96 elsewhere"
+        },
+        {
+          "gear": "Schulte phaser",
+          "why": "One magazine line calls it a favourite. Kraftwerk are the only act found using one."
+        }
+      ],
+      "note": "Also looked at, not filed: the EMS VCS 3 synth and Revox tape machines, both nearly as common in other 1970s bands. Cluster and Faust built their own electronics, but that's two acts and no single piece."
+    },
+    "ambient": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Eventide Harmonizer",
+          "why": "It falls just short with the widest count. All seven worked with Eno or Lanois, and only three name an Eventide.",
+          "count": "7 of 20, against 13 of 71 elsewhere"
+        },
+        {
+          "gear": "Serge modular synth",
+          "why": "Nobody elsewhere was found with one, but two of the four shared a studio, one had his before he made records, and no page links it to the ambient sound.",
+          "count": "4 of 20, against 0 of 71 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the Yamaha CS-80, because all four users were playing the same one in Daniel Lanois's studio, and the Electro-Harmonix 16-second delay, with two sure users."
+    },
+    "house": {
+      "on": "2026-12-27",
+      "leftOut": [
+        {
+          "gear": "DJ mixer",
+          "why": "It says which mixer house DJs chose, not what it did to the sound."
+        },
+        {
+          "gear": "Roland TB-303",
+          "why": "It passes the count, but its sound belongs to Acid House, where the atlas already has it."
+        }
+      ]
+    },
+    "trance": {
+      "on": "2026-12-28",
+      "note": "Also looked at, not filed: the TR-909, SH-101 and Roland JV synths, no more common than elsewhere. Nothing usable was found on Robert Miles or Ferry Corsten's own studio."
+    },
+    "idm": {
+      "on": "2026-12-28",
+      "leftOut": [
+        {
+          "gear": "Yamaha FS1R",
+          "why": "Four users, but for two of them the evidence is from years later.",
+          "count": "4 of 18, against 0 of 69 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the TB-303, SH-101 and R-8, all nearly as common in dance music generally. The Akai and Ensoniq samplers and the Nord Lead were everywhere too."
+    },
+    "melodictechno": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Arturia software synths",
+          "why": "A big bundle that's common everywhere.",
+          "count": "6 of 17, against 54 of 384 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: Ableton Live and the Roland Juno (as common elsewhere), the Access Virus and Moog Voyager (two certain acts for each)."
+    },
+    "italodisco": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Oberheim DMX",
+          "why": "The pages that name it (Bonedo and MusicRadar guides) tie it to only two acts."
+        },
+        {
+          "gear": "Oberheim OB-X and OB-Xa",
+          "why": "One name in a long list of what was in the studios."
+        }
+      ],
+      "note": "Also looked at, not filed (named only in one long list): the Elka Synthex, Jupiter-8, Prophet-5, PPG Wave and early samplers."
+    },
+    "electropop": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Korg MS-20",
+          "why": "Three acts, all from 2012 or later, after the genre had taken shape.",
+          "count": "3 of 14, against 19 of 270 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the Roland Juno (under twice the rate), and the SH-101, Korg Polysix, Moog Little Phatty and microKorg (one or two acts each)."
+    },
+    "hauntology": {
+      "on": "2026-12-29",
+      "note": "Also looked at, not filed: the Mellotron and MiniDisc (two acts at most), and the EMS VCS 3 (no page ties it to these artists)."
+    },
+    "electroclash": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Roland MC-505",
+          "why": "Peaches made her first album on this alone, but she's the only act that is certain."
+        }
+      ],
+      "note": "Also looked at, not filed: the Ensoniq Mirage sampler (two acts), the Sequential Pro-One, and Roland's SH and Juno synths, which everyone had."
+    },
+    "vaporwave": {
+      "on": "2026-12-29",
+      "note": "Also looked at, not filed: GarageBand (only James Ferraro), GoldWave (only Chuck Person), and the DX7 and Korg M1 (no page ties them to the genre)."
+    },
+    "electrohouse": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "reFX Nexus",
+          "why": "It passes, but only two of the five pages are from the genre's years.",
+          "count": "5 of 35, against 3 of 206 elsewhere"
+        },
+        {
+          "gear": "Roland Alpha Juno",
+          "why": "Exactly three acts, and one says only \"Juno 2\".",
+          "count": "3 of 35, against 3 of 206 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: Massive, the Access Virus and Kontakt, each at or just under twice the rate."
+    },
+    "bigroom": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Roland JP-8000 (supersaw)",
+          "why": "The page is about the sound, which these acts made in software, not with the Roland."
+        },
+        {
+          "gear": "Native Instruments Massive",
+          "why": "Without the borderline acts it only just passes.",
+          "count": "7 of 20, against 26 of 215 elsewhere"
+        },
+        {
+          "gear": "Reveal Sound Spire",
+          "why": "Only two acts from the genre's years. The other two are from 2023 and 2024.",
+          "count": "2 of 20, against 5 of 215 elsewhere"
+        },
+        {
+          "gear": "iZotope Ozone",
+          "why": "A mastering tool. The big room pages talk about mastering and most of the others don't, so the count isn't fair.",
+          "count": "5 of 20, against 9 of 215 elsewhere"
+        },
+        {
+          "gear": "Access Virus",
+          "why": "Take one act away and it fails, and two of the four are weakly sourced.",
+          "count": "4 of 20, against 17 of 215 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: Serum (it came out too late for a fair count), the OTT plug-in (two acts) and Vengeance sample packs (only their maker says so)."
+    },
+    "altdance": {
+      "on": "2026-12-29",
+      "note": "Also looked at, not filed: the Akai samplers, Atari ST, SH-101 and TR-808 (as common elsewhere), New Order's Oberheim DMX (one record) and Peter Hook's high bass lines (one player)."
+    },
+    "americana": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Fender Telecaster",
+          "why": "A favourite, the page says, but not what it did to the sound. It is just as much a favourite elsewhere, so the count fails too."
+        },
+        {
+          "gear": "Gibson Les Paul Junior",
+          "why": "Three acts, and one of them only from a gear list.",
+          "count": "3 of 17, against 4 of 122 elsewhere"
+        }
+      ],
+      "note": "Also looked at, not filed: the Fender Jazzmaster, tweed amps, resonator and lap steel, all too common elsewhere. No page was found tying recording round a single microphone to the genre."
+    },
+    "singersongwriter": {
+      "on": "2026-12-29",
+      "leftOut": [
+        {
+          "gear": "Appalachian dulcimer",
+          "why": "Only Joni Mitchell's is certain. The other two credits don't say which kind of dulcimer, and there are two.",
+          "count": "3 of 38, against 0 of 120 elsewhere"
+        },
+        {
+          "gear": "Alternate tunings",
+          "why": "The page calls the result folk rock, where the atlas already has them."
+        },
+        {
+          "gear": "Martin acoustic guitars",
+          "why": "Approved, then dropped: with missed users elsewhere counted, it fell under twice the rate."
+        },
+        {
+          "gear": "Classical guitar",
+          "why": "Approved, then dropped: with missed users elsewhere counted, it fell under twice the rate."
+        },
+        {
+          "gear": "Resonator guitar",
+          "why": "Approved, then dropped: with missed users elsewhere counted, it fell under twice the rate."
+        }
+      ],
+      "note": "Also looked at, not filed: the pedal steel, banjo and congas, which passed only because hard rock bands are in the comparison. Gibson acoustics were too common elsewhere."
+    },
+    "contempornb": {
+      "leftOut": [
+        {
+          "gear": "SSL desk and its compressor",
+          "why": "An engineer who loves the desk, talking about Teddy Riley's new jack swing. It reads like publicity, and no second page was found."
+        }
+      ]
+    }
   }
 }

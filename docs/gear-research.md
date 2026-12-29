@@ -6,7 +6,7 @@ has got wrong before. The tool is `scripts/gear.mjs` (usage in its header).
 ## When
 
 - **A new genre:** always, in the same pull request. `npm run validate` fails without its entry in `data/gear-review.json`.
-- **A genre whose definition, date, artists or place changes:** look at `node scripts/gear.mjs status <id>`. If its gear was never
+- **A genre whose definition, date, artists or family changes:** look at `node scripts/gear.mjs status <id>`. If its gear was never
   searched, search it now; if it was, check that what is filed still fits. `status --since origin/main` lists the genres a branch
   changed that have not been searched.
 - **The genres from before December 2026:** `node scripts/gear.mjs status` says how many are left and which are best linked. They are
@@ -29,8 +29,9 @@ An honest "nothing found" is a result. It is recorded with what was searched, so
    node scripts/gear.mjs read <folder> <gear>       # every match in context: judge each one
    node scripts/gear.mjs file <folder>              # additions.json, for scripts/merge-additions.mjs
    ```
-   `scripts/gear-pages.json` holds addresses for about 2,000 artists from earlier surveys. They were found by script, by the artist's name:
-   leads, not sources. Add the good pages you find.
+   `scripts/gear-pages.json` holds addresses for about 1,800 artists from earlier surveys. They were found by script, by the artist's name:
+   leads, not sources, and some are about someone else of that name. Add the good pages you find.
+   `words <gear>` shows what a piece is looked for by. When you add a piece, see that its bare model name is there (`MORE` in the script).
 4. **File** what passes: `merge-additions.mjs` takes gear with genres and links in one file. Then `npm run validate` and
    `node scripts/check-sources.mjs --since origin/main`.
 5. For a batch, show the owner the shortlist before filing: what each piece rests on, and what you would leave out.
@@ -45,7 +46,9 @@ An honest "nothing found" is a result. It is recorded with what was searched, so
 - **With album credits, read all the albums.** Flute passed for Sophisti-Pop on two albums an act (9 of 27 against 7 of 55) and failed
   on nearly all of them (14 of 55).
 - Take acts of the genre out of the comparison: check Wikipedia's page and list, and `data/artist-index.json`. Write down who was left out.
-- Count the gear of the genre's own years, not today's pedalboard, and compare with acts of the same years.
+  Of the 74 acts first gathered for Post-Punk, 15 were post-punk themselves.
+- Count the gear of the genre's own years, not today's pedalboard, and compare with acts of the same years:
+  1990s shoegaze against today's rigs made every rack unit look special.
 - A count that would fail with one or two more users elsewhere is not finished. Search again before showing it.
 
 ## What goes wrong when reading

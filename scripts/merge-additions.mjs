@@ -90,9 +90,16 @@ for (const [id, s] of Object.entries(add.gearSurvey || {})) {
 }
 for (const [id, r] of Object.entries(add.gearReview || {})) {
   if (!allIds.has(id)) throw new Error(`gearReview: unknown genre ${id}`);
-  const was = gearReview[id] || {}, left = [...(was.leftOut || []).filter((l) => !(r.leftOut || []).some((n) => n.gear === l.gear)), ...(r.leftOut || [])], note = [was.note, r.note].filter((n, i, a) => n && a.indexOf(n) === i).join(' ');
-  gearReview[id] = { ...(r.on || was.on ? { on: r.on || was.on } : {}), ...(left.length ? { leftOut: left } : {}), ...(note ? { note } : {}) };
+  const was = gearReview.genres[id] || {}, left = [...(was.leftOut || []).filter((l) => !(r.leftOut || []).some((n) => n.gear === l.gear)), ...(r.leftOut || [])], note = [was.note, r.note].filter((n, i, a) => n && a.indexOf(n) === i).join(' ');
+  gearReview.genres[id] = { ...(r.on || was.on ? { on: r.on || was.on } : {}), ...(left.length ? { leftOut: left } : {}), ...(note ? { note } : {}) };
+  if (gearReview.genres[id].on) gearReview.notSearched = gearReview.notSearched.filter((g) => g !== id);
   console.log(`${was.on || was.leftOut ? '~' : '+'} gear review ${id}`);
+}
+// what is filed is no longer left out
+for (const l of [...(add.gearKey || []), ...(add.gearUsed || [])]) {
+  const r = gearReview.genres[l.id], name = piece(l).name; if (!r?.leftOut?.some((o) => o.gear === name)) continue;
+  r.leftOut = r.leftOut.filter((o) => o.gear !== name); if (!r.leftOut.length) delete r.leftOut; if (!r.on && !r.leftOut) delete gearReview.genres[l.id];
+  console.log(`~ ${l.gear} is no longer left out of ${l.id}`);
 }
 
 for (const f of touched) wr(`genres/${f}.json`, genresByFam[f]);

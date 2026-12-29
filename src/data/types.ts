@@ -140,10 +140,14 @@ export interface GearUse {
  *  words (shown on the gear's page), how they were counted and, where recorded, their names and who was left out. */
 export type GearSurvey = Record<string, { artists: string[]; elsewhere: { of: number; what: string; how: string; artists?: string[]; leftOut?: string[] } }>;
 
-/** Genre id → what was found when its gear was looked for. `on`: the day the genre itself was searched (left out where
+/** `notSearched`: the genres from before gear was part of adding one (December 2026) whose gear has not been looked for; the
+ *  list only gets shorter. `genres`: genre id → what was found when its gear was looked for. `on`: the day the genre itself was searched (left out where
  *  gear only reached it from a search for a piece). `leftOut`: pieces looked at and not filed, and why, so they are not
  *  proposed again. `note`: whatever else the next search should know; needed where no gear was filed. Not shown on the site. */
-export type GearReview = Record<string, { on?: string; leftOut?: { gear: string; why: string; count?: string }[]; note?: string }>;
+export interface GearReview {
+  notSearched: string[];
+  genres: Record<string, { on?: string; leftOut?: { gear: string; why: string; count?: string }[]; note?: string }>;
+}
 
 export interface AtlasData {
   families: Family[];

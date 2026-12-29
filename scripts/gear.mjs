@@ -11,6 +11,7 @@
 //   node scripts/gear.mjs scan <folder>           counts every piece of gear in the atlas over those pages: candidates only
 //   node scripts/gear.mjs read <folder> <gear>    writes every match, in its context, to folder/read-<gear>.json, to be judged
 //   node scripts/gear.mjs read <folder> <id> "<words>"   the same for a piece the atlas lacks, or with more words (a regex)
+//   node scripts/gear.mjs words [gear]            the words by which a piece is looked for on a page
 //   node scripts/gear.mjs file <folder>           turns the judged matches into folder/additions.json for merge-additions.mjs
 //
 // The folder is a workspace outside the repository: pages are not ours to publish. Only `status` works without one, and
@@ -30,7 +31,7 @@ const die = (m) => { console.error(m); process.exit(2); };
 const families = rd('families.json');
 const genres = readdirSync(path.join(root, 'data/genres')).flatMap((f) => rd(`genres/${f}`));
 const byId = new Map(genres.map((g) => [g.id, g]));
-const edges = rd('edges.json'), gear = rd('gear.json'), survey = rd('gear-survey.json'), review = rd('gear-review.json');
+const edges = rd('edges.json'), gear = rd('gear.json'), survey = rd('gear-survey.json'), review = rd('gear-review.json').genres;
 const [cmd, a1, a2, a3] = process.argv.slice(2);
 
 const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[‘’]/g, "'").replace(/[‐-―]/g, '-');
@@ -44,7 +45,7 @@ function status(what, fam) {
     if (!fam) die('--since needs a git ref');
     const show = (f) => { try { return JSON.parse(execFileSync('git', ['show', `${fam}:data/genres/${f}`], { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['ignore', 'pipe', 'ignore'] })); } catch { return die(`no git ref "${fam}", or no data in it`); } };
     const then = new Map(readdirSync(path.join(root, 'data/genres')).flatMap(show).map((g) => [g.id, g]));
-    const sig = (g) => g && JSON.stringify([g.name, g.year, g.def, g.why, g.traits, g.artists]);
+    const sig = (g) => g && JSON.stringify([g.name, g.fam, g.fam2, g.year, g.def, g.why, g.traits, g.artists]);
     const changed = genres.filter((g) => sig(g) !== sig(then.get(g.id))), open = changed.filter((g) => !review[g.id]?.on);
     console.log(`${changed.length} genres new or changed since ${fam}, ${open.length} without a gear search`);
     open.forEach((g) => console.log(`  ${g.id.padEnd(20)} ${g.name}${then.has(g.id) ? '' : ' (new)'}`));
@@ -108,7 +109,7 @@ const text = (h) => h.replace(/<!--[\s\S]*?-->/g, ' ').replace(/<(script|style|n
 
 async function fetchAll(dir) {
   const s = S(dir), hosts = new Map(), bad = [];
-  for (const [k] of SIDES) for (const l of Object.values(s[k])) for (const u of l) { const h = new URL(u).host; if (!hosts.has(h)) hosts.set(h, new Set()); hosts.get(h).add(u); }
+  for (const [k] of SIDES) for (const l of Object.values(s[k])) for (const u of l) { const h = new URL(u).host.replace(/^www\./, ''); if (!hosts.has(h)) hosts.set(h, new Set()); hosts.get(h).add(u); }
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   await Promise.all([...hosts].map(async ([h, list]) => { // sites side by side, one page at a time on each
     if (REFUSES.test(h)) { bad.push(`${h} refuses automated visits: ${list.size} page(s) skipped`); return; }
@@ -118,7 +119,8 @@ async function fetchAll(dir) {
       for (let i = 0; i < 3; i++) {
         try {
           const r = await fetch(u, { signal: AbortSignal.timeout(25000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; source-check)' } });
-          if (r.ok) { const h2 = await r.text(), title = text((h2.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ''])[1]).replace(/\s+/g, ' '); writeFileSync(pageFile(dir, u), `${title}\n${text(h2)}`); why = ''; break; }
+          if (r.ok && REFUSES.test(new URL(r.url).host)) { why = 'leads to a site that refuses automated visits:'; break; }
+          if (r.ok) { const h2 = await r.text(), title = text((h2.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ''])[1]).replace(/\s+/g, ' '), body = text(h2); if (body.length < 400 || /just a moment|are you (a )?human|attention required|access denied/i.test(title)) { why = 'no article on it, perhaps a robot check:'; break; } writeFileSync(pageFile(dir, u), `${title}\n${body}`); why = ''; break; }
           why = `HTTP ${r.status}`;
           if (r.status !== 429 && r.status < 500) break;
           await wait(20000);
@@ -140,17 +142,41 @@ function thin(dir, s) {
 }
 
 // ── matching ──────────────────────────────────────────────────────────────
-const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const words = (x) => [x.name, ...(x.aka || '').split(' · ')].map((w) => fold(w).trim()).filter((w) => w.length > 2)
-  .map((w) => esc(w).replace(/[\s-]+/g, '[\\s-]*')).join('|'); // "TR-808" also finds "TR808" and "TR 808"
-const finder = (re) => new RegExp(`(?<![a-z0-9])(?:${re})(?![a-z0-9])`, 'g');
-const sidesOf = (dir, s) => SIDES.map(([k]) => Object.entries(s[k]).map(([a, l]) => ({ a, pages: load(dir, l).map((p) => ({ ...p, f: fold(p.body) })) })).filter((x) => x.pages.length));
+// How a page names a piece: its name and aliases, and each of them without the maker ("Stratocaster") or the kind of
+// thing it is ("Farfisa"). Hyphens, spaces and a plural are optional: "TR-808" finds "TR808", "TR 808s". `words <gear>`
+// shows what is looked for. What this cannot know goes in MORE (a regex); a word that says nothing alone goes in BROAD.
+const MAKERS = /^(roland|yamaha|korg|akai|e-mu|fender|gibson|gretsch|epiphone|marshall|vox|laney|peavey|ampeg|ibanez|boss|electro-harmonix|eventide|ams|emt|alesis|tascam|shure|sony|oberheim( and dave smith)?|moog|arp|ems|casio|linn|simmons|ensoniq|hohner|steinberg|dave smith|sequential( circuits)?|clavia|native instruments|proco|focusrite|lennardigital|refx|u-he|line 6|emg|access|mesa\/boogie|rca|technics|lexicon|propellerhead|strymon) (?=\S)/;
+const KIND = / (electric guitar|acoustic guitar|guitars?|organ|electric piano|piano|pedals?|speaker|amp|amplifiers|stack|microphone|synthesizer|drums|percussion|active pickups|sequencer|drum computer|plug-ins|live|series|machine|deck)$/;
+const BROAD = new Set('acoustic,active,alternate,analog delay,apple,bass,bass amp,bass amplifier,brass,catalog,chopped,classical,combo,compressor,computer,contact,daw,delay modeler,digital,distortion,drop d and lower tunings,dsi,electric,electronic,envelope,faders,flamenco,fm synthesis,found objects,fuzz-tone,generator,hawaiian,hollow-body,horn,hybrid,kay, harmony and silvertone,loop,lower tunings,mandolins,max,metal,mixer,moog,national,octave,organ,overdriven valve,percussion,plug-in,pumping,ribbon,sequencer,sequential,six-string,slide,soft synth,spanish,steel,studio,tape,tape loops,triggers,tube,usb,vst,330,360,505,700,studios,chorus,sub,compact,wah,small,modular,baritone,offset,vi,popping,slapping,stack,amp,amplifiers,mark,overdrive,rotary,heavy metal,echo,250,44,77,520,81,tube vocal,circuits,string,drums,midi,rhythm,preset drum,triggered,v-shaped,instruments,saturation,oberheim,harmony,sears,beatle,virtual analogue,martin,guild,screwed,sampling,seven-,modular synthesizer,eps,acoustic recording,electric'.split(','));
+// everyday words that are also a piece's name: only counted with a capital
+const CASED = /^(reason|massive|nexus|diva|voyager|virus|continental|odyssey|mustang|jaguar|boogie|supergroup|rat|kramer|esquire|emulator|tele|marshall|mesa|guild|linn|triton|precision|taurus|decapitator|hummingbird|strat|twin|casino|riviera|sheraton|princeton|movement|scarlett|solina|lexicon|bozak|clav|rhodes)s?$/;
+const MORE = {
+  minimoog: 'mini[\\s-]*moog|model[\\s-]*d', prophet5: 'prophet[\\s-]*(?:five|v|t8)?', mpc: 'mpc[\\s-]*\\d+\\w*', spaceecho: 're[\\s-]*(?:150|501|555)|roland (?:301|501|555)|555|301 echo unit', marshall: 'jtm[\\s-]*45|plexi|valvestate|silver jubilee',
+  mesaboogie: 'mesa|rectifier', hammond: 'c[\\s-]*3|[bc][\\s-]*3 organ', pbass: 'precision', jazzchorus: 'jc[\\s-]*(?:55|77|120)|jazz chorus', farfisa: 'farfisia', vcs3: 'synthi', clavinet: 'clav', jp8000: 'jp[\\s-]*8080', juno: 'juno', ableton: 'ableton', nordlead: 'nord (?:lead|rack|modular|wave|stage|electro)',
+  martinacoustic: 'martin (?:acoustic|guitars?|flat|dreadnought|0+-?\\d+|d-?\\d+)', guildacoustic: 'guild (?:acoustic|[dfm]-?\\d+)', wah: 'wah', fuzz: 'fuzz', twelvestring: '(?:twelve|12)[\\s-]*strings?', rickenbacker: 'rickenbacker|rickenbackers', moogmodular: 'modular moog|moog modular|moog (?:55|35|iii|3)', turntable: 'sl[\\s-]*1200|1210s?', tubeamp: 'valve amps?|tube amps?',
+  emulator: 'emulator (?:i|ii|iii|2|3)', akais: 's[\\s-]*(?:612|700|900|950|1000|1100|2000|3000)', simmons: 'simmons|sds[\\s-]*\\w+', lm1: 'linn(?:[\\s-]*drum)?', delay: 'delays?', tape: 'tape (?:loops?|machine|recorder|deck)|reel[\\s-]to[\\s-]reel|revox', slide: 'slide guitar|bottleneck', extendedrange: '(?:seven|eight|7|8)[\\s-]*strings?', resonator: 'dobro|national (?:steel|guitar|resonator)|resonator', hollowbody: 'es[\\s-]*(?:125|175|225|295)|hollow[\\s-]*body', mellotron: 'mellotron|chamberlin', chorus: 'chorus pedal|ce[\\s-]*2|small clone', catalogueguitar: 'silvertone|harmony (?:guitar|stratotone|rocket|sovereign|bobkat)|kay (?:guitar|bass)', usbmic: 'usb mic(?:rophone)?', platereverb: 'emt[\\s-]*140|plate reverb', ds1: 'ds[\\s-]*[12]', cs60: 'cs[\\s-]*[56]0',
+};
+const flat = (s) => s.replace(/[^\x00-\x7f]/g, (c) => { const f = fold(c); return f.length === 1 ? f : c; }).toLowerCase(); // like fold, but every character keeps its place
+const names = (x) => {
+  const out = new Set(), put = (w) => { w = w.trim(); if (w.length > 1 && !BROAD.has(w)) out.add(w); };
+  [x.name, ...(x.aka || '').split(' · ')].filter(Boolean).map((w) => fold(w).trim()).forEach((w) => {
+    const maker = (w.match(MAKERS) || [''])[0];
+    [w, ...w.split(/,? and |, /).map((p, i) => (i && maker && !MAKERS.test(p) ? maker + p : p))].forEach((p) => { [p, p.replace(MAKERS, ''), p.replace(KIND, ''), p.replace(MAKERS, '').replace(KIND, '')].forEach(put); });
+  });
+  return [...out];
+};
+const pattern = (w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[\s-]+/g, '[\\s-]*').replace(/(?<=[a-z])(?=\d)/g, '[\\s-]*') + "(?:'?s)?";
+const words = (x) => [...names(x).map(pattern), MORE[x.id]].filter(Boolean).join('|');
+const finder = (re) => { try { return new RegExp(`(?<![a-z0-9])(?:${re})(?![a-z0-9])`, 'gi'); } catch (e) { return die(`not a regex: ${e.message}`); } };
+/** Where a piece is named on a page. `more`: words the caller gave, which are taken as they are. */
+const spots = (re, p) => [...p.f.matchAll(re)].filter((m) => !CASED.test(m[0]) || /[A-Z0-9]/.test(p.body[m.index]));
+const sidesOf = (dir, s) => SIDES.map(([k]) => Object.entries(s[k]).map(([a, l]) => ({ a, pages: load(dir, l).map((p) => ({ ...p, f: flat(p.body) })) })).filter((x) => x.pages.length));
 
 function scan(dir) {
   const s = S(dir), [mine, other] = sidesOf(dir, s), pieces = new Map([...mine, ...other].map((x) => [x.a, 0]));
   if (!mine.length) die('no pages yet: run `fetch`');
   const rows = gear.map((x) => {
-    const re = finder(words(x)), hit = (l) => l.filter((o) => o.pages.some((p) => { re.lastIndex = 0; return re.test(p.f); })).map((o) => { pieces.set(o.a, pieces.get(o.a) + 1); return o.a; });
+    const re = finder(words(x)), hit = (l) => l.filter((o) => o.pages.some((p) => spots(re, p).length)).map((o) => { pieces.set(o.a, pieces.get(o.a) + 1); return o.a; });
     const k = hit(mine), m = hit(other); return { x, k, r: (k.length / mine.length) / ((m.length || 0.5) / (other.length || 1)), m };
   }).filter((r) => r.k.length >= 2).sort((a, b) => b.r - a.r);
   const filed = new Set(gearOf(s.genre).map((o) => o.x.id));
@@ -161,28 +187,33 @@ function scan(dir) {
   thin(dir, s);
 }
 
-function read(dir, id, more) {
-  const s = S(dir), x = gear.find((g) => g.id === id);
+/** Every place a piece is named on the pages of the acts now in the survey, with the judgements already made. A judgement
+ *  is dropped only where the page now names the piece somewhere it had not been read. */
+function match(dir, s, id, more, old) {
+  const x = gear.find((g) => g.id === id);
   if (!x && !more) die(`no gear "${id}": give the words to look for as well`);
-  const re = finder([x && words(x), more].filter(Boolean).join('|')), f = path.join(dir, `read-${id}.json`), old = existsSync(f) ? json(f) : null;
-  const [mine, other] = sidesOf(dir, s), res = { gear: id };
-  [mine, other].forEach((side, i) => {
+  const re = finder([x && words(x), more].filter(Boolean).join('|')), res = { gear: id, ...(more ? { more } : {}) };
+  sidesOf(dir, s).forEach((side, i) => {
     const key = SIDES[i][0]; res[key] = {};
     side.forEach(({ a, pages }) => {
       const seen = [];
       pages.forEach((p) => {
-        let last = -999;
-        for (const m of p.f.matchAll(re)) {
-          if (m.index - last < 250) continue; last = m.index;
-          // folding can shift a few characters, so the passage is cut with room to spare and is for reading
-          const around = p.body.slice(Math.max(0, m.index - 220), m.index + m[0].length + 220).replace(/\n/g, ' ¶ ');
-          const was = old?.[key]?.[a]?.find((o) => o.u === p.u && o.around === around);
-          seen.push({ u: p.u, t: p.title, around, use: was ? was.use : null });
-        }
+        const groups = [];
+        spots(re, p).forEach((m) => { const g = groups.at(-1); if (g && m.index - g[0].index < 250) g.push(m); else groups.push([m]); });
+        // an act may have moved from one side of the survey to the other since it was read
+        const was = SIDES.flatMap(([k]) => old?.[k]?.[a] || []).filter((o) => o.u === p.u), refused = new Set(was.filter((o) => o.use === false).flatMap((o) => o.at));
+        groups.forEach((g) => {
+          const at = g.map((m) => m.index), end = g.at(-1), yes = was.find((o) => o.use && o.at.some((n) => at.includes(n)));
+          seen.push({ u: p.u, t: p.title, at, around: p.body.slice(Math.max(0, at[0] - 220), end.index + end[0].length + 220).replace(/\n/g, ' ¶ '), use: yes ? yes.use : at.every((n) => refused.has(n)) ? false : null });
+        });
       });
       if (seen.length) res[key][a] = seen;
     });
   });
+  return res;
+}
+function read(dir, id, more) {
+  const s = S(dir), f = path.join(dir, `read-${id}.json`), old = existsSync(f) ? json(f) : null, res = match(dir, s, id, more || old?.more, old);
   save(f, res);
   const st = tally(dir, s, res);
   console.log(`${f}: ${Object.keys(res.artists).length} acts of the genre and ${Object.keys(res.elsewhere).length} elsewhere match, ${st.unread} matches unread`);
@@ -195,21 +226,31 @@ function tally(dir, s, r) {
   return { n, users, unread: SIDES.flatMap(([k]) => Object.values(r[k])).flat().filter((m) => m.use === null).length };
 }
 function report({ n, users, unread }) {
-  const [k, m] = users.map((u) => u.length), limit = Math.floor((k / (n[0] || 1)) * n[1] / 2 + 1e-9), ok = k >= 3 && m <= limit;
+  const [k, m] = users.map((u) => u.length), limit = Math.floor((k / (n[0] || 1)) * n[1] / 2 + 1e-9), ok = k >= 3 && n[1] > 0 && m <= limit;
   console.log(`${unread ? 'so far' : 'read'}: ${k} of ${n[0]}, against ${m} of ${n[1]} elsewhere · ${ok ? `passes; fails at ${limit + 1} elsewhere${limit - m < 3 ? ' (close: search both sides again)' : ''}` : 'does not pass'}`);
   return ok;
 }
 
 function file(dir) {
   const s = S(dir), out = { gearUsed: [], gearSurvey: {}, gearReview: {} }, left = [...(s.review?.leftOut || [])], g = byId.get(s.genre);
+  const key = new Set(gear.filter((x) => x.genres.some((l) => l.id === s.genre)).map((x) => x.id)), plain = (t) => fold(t).replace(/\s+/g, ' ');
   const seenOn = (l) => Object.keys(l).filter((a) => load(dir, l[a]).length), mine = seenOn(s.artists), other = seenOn(s.elsewhere);
+  if (!other.length) die('nobody to compare with: no act under `elsewhere` has a page');
+  if (other.length < 30) console.log(`⚠ only ${other.length} acts to compare with; 30 or more make a fair count`);
   for (const f of readdirSync(dir).filter((n) => /^read-.*\.json$/.test(n))) {
-    const r = json(path.join(dir, f)), st = tally(dir, s, r);
+    // matched afresh: the survey or its pages may have changed since the matches were judged
+    const was = json(path.join(dir, f)), r = match(dir, s, was.gear, was.more, was), st = tally(dir, s, r);
     console.log(`${r.gear}`);
-    if (st.unread) die(`  ${st.unread} matches unread: judge them all first`);
+    if (st.unread) { save(path.join(dir, f), r); die(`  ${st.unread} matches unread: judge them all first (${f})`); }
+    if (key.has(r.gear)) { console.log('  already Key Gear there, which says more: nothing to file'); continue; }
     const ok = report(st), by = Object.entries(r.artists).filter(([, l]) => l.some((m) => m.use)).map(([a, l]) => { const m = l.find((o) => o.use); return { a, t: m.t, u: m.u, q: m.use }; });
     const odd = by.filter((b) => typeof b.q !== 'string' || b.q.length < 25 || b.q.length > 300);
     if (ok && odd.length) die(`  needs the passage, 25 to 300 characters, for ${odd.map((b) => b.a).join(', ')}`);
+    if (ok) for (const b of by) {
+      const p = load(dir, [b.u])[0], x = gear.find((g) => g.id === r.gear);
+      if (!plain(p.body).includes(plain(b.q))) die(`  the passage for ${b.a} is not on ${b.u} word for word: "${b.q}"`);
+      if (!spots(finder([x && words(x), r.more].filter(Boolean).join('|')), { f: flat(b.q), body: b.q }).length) console.log(`  ⚠ the passage for ${b.a} does not name the piece: "${b.q}"`);
+    }
     if (ok) out.gearUsed.push({ gear: r.gear, id: s.genre, by, elsewhere: st.users[1].length });
     else if (st.users[0].length > 1) left.push({ gear: gear.find((x) => x.id === r.gear)?.name || r.gear, why: 'Counted: not at twice the rate elsewhere, or fewer than three acts.', count: `${st.users[0].length} of ${st.n[0]}, against ${st.users[1].length} of ${st.n[1]} elsewhere` });
   }
@@ -229,4 +270,5 @@ else if (cmd === 'fetch') await fetchAll(a1);
 else if (cmd === 'scan') scan(a1);
 else if (cmd === 'read') read(a1, a2, a3);
 else if (cmd === 'file') file(a1);
+else if (cmd === 'words') gear.filter((x) => !a1 || x.id === a1).forEach((x) => console.log(`${x.id}: ${names(x).join(' · ')}${MORE[x.id] ? ` · /${MORE[x.id]}/` : ''}`));
 else die('usage: node scripts/gear.mjs status | start | fetch | scan | read | file   (see the header of this script)');

@@ -24,7 +24,8 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `scripts/validate-data.ts` | Data integrity check. `npm run validate`. Runs in CI and before every build. |
 | `scripts/merge-additions.mjs` | Applies a batch additions JSON (genres + edges + artists + gear + edits) to `data/`. |
 | `scripts/gear.mjs` | Which genres have had their gear searched (`status`), and the steps of a search. |
-| `scripts/gear-pages.json` | Addresses of pages on about 2,000 artists' gear, for that script. |
+| `scripts/check-gear-tool.mjs` | Tests that script on invented pages. Run it after changing it. |
+| `scripts/gear-pages.json` | Addresses of pages on about 1,800 artists' gear, for that script. |
 | `scripts/suggest-links.mjs` | Suggests links that may be missing, with evidence; changes nothing. `node scripts/suggest-links.mjs [genre]`, usage in its header. |
 | `scripts/wikidata-genre-links.json` | Wikidata's links between the atlas's genres, for that script. Rewritten by its `--refresh-wikidata`. |
 | `scripts/check-sources.mjs` | Opens the pages recorded as `sources` and checks that each quoted passage is on them. |
@@ -113,11 +114,12 @@ or, for a rig diagram that is only a picture, what it shows (`pic`), and `elsewh
 it. The artists looked up, users or not, and the comparison group (who, how counted, who was left out)
 stand once per genre in `data/gear-survey.json`. The
 validator holds the rule: at least 3 artists, and at least twice the rate elsewhere. A genre is under `genres` or `used`, never both.
-New Post-Punk's comparison side was counted by script and not read.
+New Post-Punk's comparison side was counted by script and not read; shoegaze's was.
 
 **Searched or not** (`data/gear-review.json`): per genre, the day its gear was looked for (`on`), what was left out and why
 (`leftOut`), and what else the next search should know (`note`, needed when nothing was filed). It is not shown on the site. The
-validator holds the number of genres without one (`UNREVIEWED`) and it only goes down. The method, the tools and what has
+genres from before December 2026 whose gear nobody has looked for are listed there too (`notSearched`): the list only gets shorter, and the
+validator fails on any genre that is in neither. The method, the tools and what has
 gone wrong before are in `docs/gear-research.md`: read it before searching. Some sites, Equipboard among them, refuse automated visits;
 do not work around that.
 
