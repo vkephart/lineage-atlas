@@ -1230,11 +1230,11 @@
         },
         {
           "gear": "Phaser",
-          "why": "Jason Pierce counts \"phase tones\" as part of the Spiritualized sound, but the phasing on \"Pure Phase\" came from two mixes drifting apart, not from the effect. No page confirmed one on \"Silver Machine\"."
+          "why": "Jason Pierce counts \"phase tones\" as part of the Spiritualized sound, but on \"Pure Phase\" that came from a separate mix in each stereo channel, not from the effect. No page confirmed one on \"Silver Machine\"."
         },
         {
           "gear": "Farfisa organ",
-          "why": "Jason Pierce of Spiritualized says he loves the sound of one. That does not say it shaped the genre."
+          "why": "Spiritualized's sound of the 1990s is said to have been built around Kate Radley's Farfisa and Vox organs. That is one band, and no page read ties the organ to another act of the genre."
         },
         {
           "gear": "Rickenbacker bass",
@@ -1268,7 +1268,11 @@
         },
         {
           "gear": "Fairlight CMI",
-          "why": "Ministry did all their sequencing, mixing and sampling on one around \"Psalm 69\". That is one band, and the page does not say what it did for the sound."
+          "why": "Ministry did all their sequencing, mixing and sampling on one, and a 1990s article calls it \"the window in their wall of sound\". That is one band, and no other act of the genre was found with one."
+        },
+        {
+          "gear": "E-mu Emax",
+          "why": "Trent Reznor used one on \"Pretty Hate Machine\" for the buzz it gave when a sound was transposed down. That is one album; the page on the Emax only lists the other bands who had one. The sampler as such is filed."
         }
       ],
       "note": "Searches on Filter and Marilyn Manson turned up no usable page on their equipment. No count of artists was made."
@@ -1278,7 +1282,7 @@
       "leftOut": [
         {
           "gear": "Wah-wah pedal",
-          "why": "Wikipedia's Acid rock page names it beside fuzz among what defines acid rock, which has its own place in the atlas. No page that could be read ties it to a heavy psych act's sound."
+          "why": "Wikipedia's Acid rock page, where \"heavy psych\" leads too, names it with fuzz among what defines the style. The atlas keeps the two genres apart, and no page that could be read ties it to a heavy psych act's sound."
         },
         {
           "gear": "Vox Continental",
@@ -1346,11 +1350,15 @@
         },
         {
           "gear": "EMS VCS 3",
-          "why": "Lustmord's first synthesizer, chosen because it made noise; a computer took over by Heresy, the record that defined the genre."
+          "why": "Lustmord's first synthesizer, chosen because it made noise. By Heresy, their best-known record, they worked with a sampler and a computer."
         },
         {
           "gear": "Slowed-down samples",
           "why": "Looked for in interviews with Lustmord; none of the pages read says that recordings were slowed or pitched down."
+        },
+        {
+          "gear": "Tape recorder and tape loops",
+          "why": "Zoviet France worked with cheap old tape recorders and simple loops, and raison d'être often mixes in tapes of Gregorian chant. No page read says tape shaped the genre."
         }
       ],
       "note": "Also read: interviews with Peter Andersson and Simon Heath (Atrium Carceri), and a round-table of dark ambient musicians who each name different synthesizers and software. No count was tried: too few acts describe their gear."
@@ -1376,7 +1384,7 @@
         },
         {
           "gear": "Mandolin",
-          "why": "Fleet Foxes named it with guitars and banjos as filling the melodic spaces on their debut; no page read gives it a role beyond that band."
+          "why": "Wikipedia counts it, with the ukulele, among the instruments most often used in the genre, and Fleet Foxes named it with guitars and banjos on their debut. No page read says what it does for the sound, and no act was found that is known for it."
         },
         {
           "gear": "Twelve-string guitar",
@@ -1391,7 +1399,7 @@
           "why": "A 1960s one was used on almost every song of Bon Iver's \"For Emma, Forever Ago\". That is one act and one album."
         }
       ],
-      "note": "No page read says that glockenspiel, ukulele or harmonium shaped the genre; they turn up in album credits. No count was tried: hardly any of its acts have gear pages in the project's list."
+      "note": "No page read says that glockenspiel or harmonium shaped the genre; they turn up in album credits. No count was tried: hardly any of its acts have gear pages in the project's list."
     }
   }
 }

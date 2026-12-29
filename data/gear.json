@@ -1209,7 +1209,7 @@
       },
       {
         "id": "glamrock",
-        "note": "Sound on Sound describes glam as pop melodies melded with crunching, fuzzy guitars and heavy drums. Marc Bolan used a Fuzz Face on \"Get It On\", and Mick Ronson a Tone Bender on David Bowie's \"Moonage Daydream\".",
+        "note": "Sound on Sound describes the glam of the Sweet, Suzi Quatro and Mud as pop melodies melded with crunching, fuzzy guitars and heavy drums. Marc Bolan used a Fuzz Face on \"Get It On\", and Mick Ronson a Tone Bender on David Bowie's \"Moonage Daydream\".",
         "sources": [
           {
             "t": "Sound on Sound: Classic Tracks, Blondie's Hanging On The Telephone (Mike Chapman)",
@@ -1756,8 +1756,13 @@
       },
       {
         "id": "indiefolk",
-        "note": "Sufjan Stevens is known for playing it often, and it became synonymous with Mumford & Sons. Fleet Foxes set out to fill the melodic spaces of their debut with guitars, mandolins and banjos.",
+        "note": "Wikipedia counts it among the instruments most often used in the genre. Sufjan Stevens is known for playing it often, and it became synonymous with Mumford & Sons.",
         "sources": [
+          {
+            "t": "Wikipedia: Indie folk",
+            "u": "https://en.wikipedia.org/wiki/Indie_folk",
+            "q": "the instruments most frequently used in the genre include guitar, banjo, mandolin, and ukulele"
+          },
           {
             "t": "Wikipedia: Sufjan Stevens",
             "u": "https://en.wikipedia.org/wiki/Sufjan_Stevens",
@@ -1767,11 +1772,6 @@
             "t": "Wikipedia: Mumford & Sons",
             "u": "https://en.wikipedia.org/wiki/Mumford_%26_Sons",
             "q": "Banjo, an instrument that had become synonymous with the band"
-          },
-          {
-            "t": "Wikipedia: Fleet Foxes (album)",
-            "u": "https://en.wikipedia.org/wiki/Fleet_Foxes_(album)",
-            "q": "we would try and use guitars and mandolins and banjos and other little guys to fill the melodic spaces in the music"
           }
         ]
       }
@@ -5933,27 +5933,6 @@
             "q": "However she produced her long tones, they would be recorded to reel-to-reel tapes and then slowly cross-faded together"
           }
         ]
-      },
-      {
-        "id": "darkambient",
-        "note": "Zoviet France, one of the first acts to make consistently dark ambient music, worked with cheap old tape recorders and simple looping devices. Peter Andersson of raison d'être often mixes tapes of Gregorian chant with his own keyboards and percussion.",
-        "sources": [
-          {
-            "t": "Forma: :zoviet*france:",
-            "u": "https://forma.org.uk/artists/zoviet-france",
-            "q": "have developed a radical relationship with the cheap technologies of old-fashioned tape recorders, homemade acoustic instruments, primitive looping and sampling devices"
-          },
-          {
-            "t": "Wikipedia: Dark ambient",
-            "u": "https://en.wikipedia.org/wiki/Dark_ambient",
-            "q": "were some of the earliest artists to create consistently dark ambient music"
-          },
-          {
-            "t": "Wikipedia: Raison d'être (band)",
-            "u": "https://en.wikipedia.org/wiki/Raison_d'%C3%AAtre_(band)",
-            "q": "Andersson often mixes tapes of Gregorian chant with his own keyboard and percussion playing"
-          }
-        ]
       }
     ]
   },
@@ -7497,7 +7476,7 @@
       },
       {
         "id": "industrialrock",
-        "note": "Big Black's insistent drum machine rhythms were a major part of the blueprint for the genre. Steve Albini made the band's early drum sound with a TR-606.",
+        "note": "Michael Azerrad counts Big Black's insistent drum machine rhythms, with their abrasive textures and repeated riffs, as a major part of the blueprint for the genre. Steve Albini made the band's early drum sound with a TR-606.",
         "sources": [
           {
             "t": "Wikipedia: Big Black",
@@ -9355,7 +9334,7 @@
       },
       {
         "id": "darkambient",
-        "note": "Lustmord made Heresy with a sampler and an Atari computer, and no sample could be longer than a few seconds. Found sounds in the style are often processed until the original sample cannot be recognized.",
+        "note": "Lustmord made Heresy with a sampler and an Atari computer, and recalls that a sample could last about three seconds. Found sounds in the style are often processed until the original sample cannot be recognized.",
         "sources": [
           {
             "t": "Ableton: Lustmord on layers of meaning",
@@ -9471,24 +9450,7 @@
         "q": "The Emax was replaced in Fall 1989 by the Emax II and Emax II Turbo"
       }
     ],
-    "genres": [
-      {
-        "id": "industrialrock",
-        "note": "Trent Reznor used one on Nine Inch Nails' \"Pretty Hate Machine\" because it gave a high buzzing noise when a sound was transposed down.",
-        "sources": [
-          {
-            "t": "Wikipedia: Pretty Hate Machine",
-            "u": "https://en.wikipedia.org/wiki/Pretty_Hate_Machine",
-            "q": "He used an E-mu Emax because it produced a high-end buzzing noise when transposing down sounds."
-          },
-          {
-            "t": "Wikipedia: E-mu Emax",
-            "u": "https://en.wikipedia.org/wiki/E-mu_Emax",
-            "q": "used an Emax SE extensively on their 1989 album Pretty Hate Machine"
-          }
-        ]
-      }
-    ],
+    "genres": [],
     "used": [
       {
         "id": "industrial",
@@ -13203,7 +13165,7 @@
     "genres": [
       {
         "id": "darkambient",
-        "note": "Lustmord's Heresy uses recordings made in crypts, caverns, mines and catacombs. Skadi, another act in the style, calls field recordings quite important to dark ambient, though not required.",
+        "note": "Lustmord's Heresy uses recordings made in crypts, caverns, mines and catacombs. protoU, another act in the style, calls field recordings the essence of the realistic atmosphere dark ambient wants to convey.",
         "sources": [
           {
             "t": "Wikipedia: Heresy (Lustmord album), quoting the liner notes",
@@ -13211,9 +13173,9 @@
             "q": "utilizes subterranean location recordings originated within crypts, caverns, mines, deep shelters and catacombs"
           },
           {
-            "t": "This Is Darkness: Dark Ambient 101 (Skadi and other musicians)",
+            "t": "This Is Darkness: Dark Ambient 101 (protoU and other musicians)",
             "u": "https://www.thisisdarkness.com/tag/dark-ambient-101/",
-            "q": "field recordings are quite important to dark ambient music but not required"
+            "q": "Field recordings are the essence of the realistic atmosphere we want to convey in dark ambient"
           }
         ]
       }
@@ -13224,7 +13186,7 @@
     "name": "Double-tracked and layered vocals",
     "aka": "double tracking · vocal overdubs · vocal layering · multitracked vocals",
     "kind": "Technique",
-    "when": "by the early 1960s",
+    "when": "by the late 1950s",
     "def": "Singing along with a recording of oneself, once or many times over, usually for a bigger sound than one voice can give.",
     "sources": [
       {
@@ -13235,7 +13197,7 @@
       {
         "t": "Wikipedia: Double tracking",
         "u": "https://en.wikipedia.org/wiki/Double_tracking",
-        "q": "It was an integral part of The Four Seasons' signature sound in the early 1960s"
+        "q": "Double tracking was pioneered by Buddy Holly."
       }
     ],
     "genres": [
