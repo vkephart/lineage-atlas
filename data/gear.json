@@ -1387,6 +1387,22 @@
             "q": "brash synth melodies, Auto-Tuned \"earworm\" vocals"
           }
         ]
+      },
+      {
+        "id": "electropop",
+        "note": "Dazed says it was used for \"electro-pop flourishes\", its robotic sound adding \"a kind of glistening futurism\". Kesha's vocals on \"Tik Tok\" are heavily enhanced by it.",
+        "sources": [
+          {
+            "t": "Dazed: How Auto-Tune changed the sound of music forever",
+            "u": "https://www.dazeddigital.com/music/article/29983/1/how-auto-tune-changed-the-sound-of-music-forever",
+            "q": "Outside of hip hop, Auto-Tune has been used for electro-pop flourishes, its sweetly-rounded robotic sound adding a kind of glistening futurism."
+          },
+          {
+            "t": "Wikipedia: Tik Tok (song)",
+            "u": "https://en.wikipedia.org/wiki/Tik_Tok_(song)",
+            "q": "Throughout the song Kesha's vocals are heavily enhanced by Auto-Tune."
+          }
+        ]
       }
     ]
   },
@@ -1997,6 +2013,36 @@
           }
         ],
         "elsewhere": 10
+      },
+      {
+        "id": "bigroom",
+        "by": [
+          {
+            "a": "Avicii",
+            "t": "MusicRadar: Avicii (2011 interview quoted)",
+            "u": "https://www.musicradar.com/artists/im-not-the-technical-producer-ive-learned-how-to-use-a-compressor-but-i-havent-learned-why-it-does-what-it-does-revisiting-the-intuitive-production-skills-that-made-avicii-a-superstar",
+            "q": "“All I’ve ever needed is my laptop or a computer running FL Studio, Sylenth and some other VSTs,” Bergling told the magazine. “The studio is slowly taking shape – we just got the awesome new chairs in."
+          },
+          {
+            "a": "Martin Garrix",
+            "t": "Sound on Sound: Martin Garrix",
+            "u": "https://www.soundonsound.com/people/martin-garrix-superstar-dj",
+            "q": "throughout, FL Studio has remained at the heart of what I do. I made it my own from day one, and I now have a very fast workflow in it. When I have an idea in my head, I can work it out immediately in FL Studio. It’s just a really enjoyable way of working!”"
+          },
+          {
+            "a": "Afrojack",
+            "t": "Sound on Sound: Afrojack",
+            "u": "https://www.soundonsound.com/people/afrojack",
+            "q": "Twenty‑three years after discovering FL Studio, van de Wall continues to make music in the DAW. “I also use Ableton, for DJ’ing. Ableton has killer time‑stretching and very good processing. But for production, the problem for me is that you cannot see everything at the same time."
+          },
+          {
+            "a": "Oliver Heldens",
+            "t": "Sound on Sound: Oliver Heldens",
+            "u": "https://www.soundonsound.com/people/oliver-heldens-dj-producer",
+            "q": "I still use Fruity Loops. I am very happy with it, though I saw some other people using PreSonus Studio One, and that appeared to me like the future of music software."
+          }
+        ],
+        "elsewhere": 14
       }
     ]
   },
@@ -4739,6 +4785,27 @@
             "q": "loops set up on long delays, at the time the Electro-Harmonix 16-second delay, I would play into it and loop it"
           }
         ]
+      },
+      {
+        "id": "vaporwave",
+        "note": "Eccojams, the early form of the genre that Daniel Lopatin released as Chuck Person, began with it. Lopatin describes slowing down a phrase from a track and \"putting a load of echo on it\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Vaporwave",
+            "u": "https://en.wikipedia.org/wiki/Vaporwave",
+            "q": "Eccojams (also known as echo jams) is a microgenre and early progenitor of vaporwave originally coined by musician Daniel Lopatin with the release of Chuck Person's Eccojams Vol. 1 (2010)"
+          },
+          {
+            "t": "Wikipedia: Vaporwave",
+            "u": "https://en.wikipedia.org/wiki/Vaporwave",
+            "q": "According to Lopatin, the style began as a simple exercise in looping a slowed-down segment of a song while adding vibrating echoes."
+          },
+          {
+            "t": "ASAP/Journal: interview with Strawberry Illuminati",
+            "u": "https://asapjournal.com/turning-trash-into-mantras-an-interview-with-vaporwave-producer-strawberry-illuminati-ross-cole/",
+            "q": "grabbing a phrase from a track, slowing it down, and putting a load of echo on it"
+          }
+        ]
       }
     ]
   },
@@ -5023,6 +5090,28 @@
             "q": "Der edle Reverb des Lexicon 224 und die kleinere Version PCM70 waren praktisch im Dauereinsatz."
           }
         ]
+      },
+      {
+        "id": "vaporwave",
+        "note": "Heavy reverb is one of the means, with repetition and chopped and screwed techniques, by which it reworks dance music of the 1980s and early 1990s.",
+        "sources": [
+          {
+            "t": "Wikipedia: Vaporwave",
+            "u": "https://en.wikipedia.org/wiki/Vaporwave",
+            "q": "vaporwave reconfigures dance music from the 1980s and early 1990s through the use of chopped and screwed techniques, repetition, and heavy reverb"
+          }
+        ]
+      },
+      {
+        "id": "bigroom",
+        "note": "The genre is fairly minimal, and \"large-hall\" reverb effects enhance the sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: Big room house",
+            "u": "https://en.wikipedia.org/wiki/Big_room_house",
+            "q": "Big room features relative minimalism, with the sound enhanced by 'large-hall' reverb effects."
+          }
+        ]
       }
     ]
   },
@@ -5195,6 +5284,28 @@
             "t": "Wikipedia: Satisfaction (Benny Benassi song)",
             "u": "https://en.wikipedia.org/wiki/Satisfaction_(Benny_Benassi_song)",
             "q": "The track is considered to be the forerunner of electro house that brought the genre into the mainstream"
+          }
+        ]
+      },
+      {
+        "id": "chillwave",
+        "note": "Its beats are often heavily compressed, and often by a sidechain compressor that the kick triggers.",
+        "sources": [
+          {
+            "t": "Attack Magazine: Upbeat Chillwave",
+            "u": "https://www.attackmagazine.com/technique/beat-dissected/upbeat-chillwave/",
+            "q": "chillwave beats are frequently heavily compressed, often with a sidechain compressor triggered by the kick"
+          }
+        ]
+      },
+      {
+        "id": "bigroom",
+        "note": "Big room artists routinely use it on most channels of a track, if not every one.",
+        "sources": [
+          {
+            "t": "MusicRadar: 10 ways to create monstrous big room synth sounds",
+            "u": "https://www.musicradar.com/tuition/tech/10-ways-to-create-monstrous-big-room-synth-sounds-646799",
+            "q": "Big room artists routinely use sidechain compression on most - if not every - channel in a production."
           }
         ]
       }
@@ -8430,6 +8541,33 @@
             "q": "to sample a great riff, loop it, and play it over and over again"
           }
         ]
+      },
+      {
+        "id": "chillwave",
+        "note": "Stereogum recalls that most of its artists made their music alone in a bedroom on samplers and synthesizers.",
+        "sources": [
+          {
+            "t": "Stereogum: chillwave retrospective",
+            "u": "https://www.stereogum.com/2045339",
+            "q": "Most chillwave artists were quite literally a dude making music in his bedroom on samplers and synthesizers"
+          }
+        ]
+      },
+      {
+        "id": "altdance",
+        "note": "Bands of the 1990 summer such as Pop Will Eat Itself, Jesus Jones and the Shamen were \"crashing guitars and samplers together in the studio\". Jesus Jones had been writing guitar songs when they got a sampler, and it seemed natural to use it with the guitars.",
+        "sources": [
+          {
+            "t": "Yahoo News: The baggy, brilliant indie-rave summer of 1990",
+            "u": "https://ca.news.yahoo.com/twisting-melon-man-baggy-brilliant-050004421.html",
+            "q": "crashing guitars and samplers together in the studio"
+          },
+          {
+            "t": "Music Technology: The Gospel According To Jesus Jones",
+            "u": "https://www.muzines.co.uk/articles/the-gospel-according-to-jesus-jones/283",
+            "q": "I'd just got this sampler and thought it might be a good idea if I could start using it with the guitars. It really wasn't calculated at all - it seemed very natural to me."
+          }
+        ]
       }
     ]
   },
@@ -10407,6 +10545,96 @@
           }
         ],
         "elsewhere": 28
+      },
+      {
+        "id": "bigroom",
+        "by": [
+          {
+            "a": "Avicii",
+            "t": "MusicRadar: Avicii (2011 interview quoted)",
+            "u": "https://www.musicradar.com/artists/im-not-the-technical-producer-ive-learned-how-to-use-a-compressor-but-i-havent-learned-why-it-does-what-it-does-revisiting-the-intuitive-production-skills-that-made-avicii-a-superstar",
+            "q": "“All I’ve ever needed is my laptop or a computer running FL Studio, Sylenth and some other VSTs,” Bergling told the magazine. “The studio is slowly taking shape – we just got the awesome new chairs in."
+          },
+          {
+            "a": "Hardwell",
+            "t": "DJ TechTools: gear of top producers",
+            "u": "https://djtechtools.com/2015/03/30/what-unique-gear-do-top-producers-use",
+            "q": "Go to synths – Virus TI, Sylenth, Nexus, BazziSM for designing kicks in every track"
+          },
+          {
+            "a": "Martin Garrix",
+            "t": "Sound on Sound: Martin Garrix",
+            "u": "https://www.soundonsound.com/people/martin-garrix-superstar-dj",
+            "q": "I still use Lennar Digital’s Sylenth a lot."
+          },
+          {
+            "a": "W&W",
+            "t": "Splice: W&W",
+            "u": "https://splice.com/blog/ww-hardwell-blasterjaxx-collaboration/",
+            "q": "Willem: Sylenth is mostly the top lead, the main lead, because it is in your face."
+          },
+          {
+            "a": "KSHMR",
+            "t": "Sound on Sound: KSHMR",
+            "u": "https://www.soundonsound.com/people/kshmr-producing-edm",
+            "q": "With regards to synths, I use Sylenth, Reveal Sound’s Spire, reFX’s Nexus for leads, and Xfer Records’ Serum, which has a distinct character that I tend to use for bass sounds."
+          },
+          {
+            "a": "Nicky Romero",
+            "t": "MusicRadar: Nicky Romero",
+            "u": "https://www.musicradar.com/news/tech/inside-nicky-romeros-stunning-protocol-recording-studios-644056",
+            "q": "“I use Serum a lot and Sylenth. Then there’s Massive, which is an easy tool to get nice thick, fat-sounding sounds like bass and mid-bass. I always use a lot of UAD software; the Brainworx stuff is doing great and of course my own software, Kickstart, for kick drums.”"
+          },
+          {
+            "a": "Jordy Dazz",
+            "t": "Splice: Jordy Dazz",
+            "u": "https://splice.com/blog/jordy-dazz-announces-splice-logic-beta-speaks-workflow-collaboration/",
+            "q": "Obviously Sylenth1, Nexus2, and all Native Instruments (Komplete) are my go-to plugins for synthesis. I use the Universal Audio (UAD) Satellite for mastering (can’t live with out it anymore, it’s amazing). But I also love little plugins from “smaller” companies."
+          },
+          {
+            "a": "David Guetta",
+            "t": "Sound on Sound: David Guetta",
+            "u": "https://www.soundonsound.com/people/david-guetta",
+            "q": "“The basic synths are Lennardigital’s Sylenth, and other stuff that’s very common, like reFX Nexus, for when you want to be fast and efficient. Then there’s Native Instruments’ Massive, but now I use reFX’s Serum a lot. I really love Serum."
+          },
+          {
+            "a": "Zedd",
+            "t": "Sound on Sound: Zedd",
+            "u": "https://www.soundonsound.com/people/producing-edm",
+            "q": "I also love Tone2’s Gladiator, Lennar Digital’s Sylenth, and Native Instruments’ Damage, the latter for more cinematic sounds. I also use the reFX Nexus plug-in for my piano sounds. It’s kind of incredible that a $20 plug-in sounds so good."
+          },
+          {
+            "a": "Afrojack",
+            "t": "Image-Line: Afrojack",
+            "u": "https://www.image-line.com/artists/afrojack",
+            "q": "My synths mainly come out of Sylenth1,\" he notes. That hybrid approach lets Afrojack work fast, catching an idea wherever he happens to be, with the deeper sound design tools waiting when he needs them."
+          },
+          {
+            "a": "Vicetone",
+            "t": "MusicRadar: Vicetone",
+            "u": "https://www.musicradar.com/news/vicetones-favourite-music-software",
+            "q": "make sure you investigate Sylenth.”"
+          },
+          {
+            "a": "Sunnery James & Ryan Marciano",
+            "t": "Splice: Sunnery and Ryan",
+            "u": "https://splice.com/blog/sunnery-and-ryan-ableton-live-collaboration/",
+            "q": "I love ReFX Nexus. It’s quite easy to create a great sound, and Nexus combined with Sylenth1 is amazing. We also use Native Instruments Massive a lot."
+          },
+          {
+            "a": "Syn Cole",
+            "t": "Splice: Syn Cole",
+            "u": "https://splice.com/blog/syn-cole/",
+            "q": "I use Omnisphere and Nexus somewhat rarely, but Sylenth is my main thing. Lots of processing with Sylenth. I use it for all bass lines and leads."
+          },
+          {
+            "a": "Oliver Heldens",
+            "t": "Sound on Sound: Oliver Heldens",
+            "u": "https://www.soundonsound.com/people/oliver-heldens-dj-producer",
+            "q": "I still use the three synths I mentioned above — Sylenth, Massive and Nexus — but at the moment I also love Xfer's Serum, and Native Instruments' Kontakt for more organic sounds."
+          }
+        ],
+        "elsewhere": 35
       }
     ]
   },
@@ -10454,6 +10682,401 @@
           }
         ],
         "elsewhere": 3
+      }
+    ]
+  },
+  {
+    "id": "prophet08",
+    "name": "Dave Smith Prophet '08",
+    "aka": "Prophet 08 · DSI · Sequential",
+    "kind": "Synthesizer",
+    "when": "2007",
+    "def": "An analog synthesizer with eight voices. It works much like the Prophet-5, by the same designer. The Prophet Rev2 took its place in 2017.",
+    "sources": [
+      {
+        "t": "Wikipedia: Prophet '08",
+        "u": "https://en.wikipedia.org/wiki/Prophet_%2708",
+        "q": "is a polyphonic analog synthesizer released by Dave Smith Instruments (DSI) in 2007"
+      },
+      {
+        "t": "Wikipedia: Prophet '08",
+        "u": "https://en.wikipedia.org/wiki/Prophet_%2708",
+        "q": "Similar in functionality to the renowned Sequential Circuits Prophet-5 popularized in the 1970s (also designed by Dave Smith)"
+      },
+      {
+        "t": "Wikipedia: Prophet '08",
+        "u": "https://en.wikipedia.org/wiki/Prophet_%2708",
+        "q": "In 2017, the Prophet '08 was superseded by the Prophet Rev2, which is available in 8-voice and 16-voice versions"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "electropop",
+        "by": [
+          {
+            "a": "CHVRCHES",
+            "t": "Sound on Sound: Chvrches",
+            "u": "https://www.soundonsound.com/people/chvrches",
+            "q": "We had two synths at the time, the Moog Voyager and the Prophet 08"
+          },
+          {
+            "a": "Little Boots",
+            "t": "Tom Tom Magazine: Little Boots",
+            "u": "https://tomtommag.com/?p=16887",
+            "q": "Moog Little Phatty, Moog Sub Phatty, Prophet 08, Korg MS20 mini"
+          },
+          {
+            "a": "Ellie Goulding",
+            "t": "MusicRadar: Starsmith's home studio",
+            "u": "https://www.musicradar.com/news/tech/in-pictures-starsmiths-home-studio-309152",
+            "q": "Dave Smith Instruments Prophet '08 Dave Smith’s flagship synth is popular with many a big-name producer, and Starsmith is a big fan of its flexibility"
+          },
+          {
+            "a": "Chromeo",
+            "t": "MusicRadar: Chromeo's studio",
+            "u": "https://www.musicradar.com/news/tech/in-pictures-chromeos-synth-stuffed-studio-448278",
+            "q": "the Prophet ’08, which bears his name. “This is serial number 9, which is important,” laughs Patrick"
+          }
+        ],
+        "elsewhere": 8
+      }
+    ]
+  },
+  {
+    "id": "voyager",
+    "name": "Moog Voyager",
+    "aka": "Minimoog Voyager",
+    "kind": "Synthesizer",
+    "when": "2002",
+    "def": "A one-voice analog synthesizer by Robert Moog, modelled on the Minimoog and meant as its successor.",
+    "sources": [
+      {
+        "t": "Wikipedia: Minimoog Voyager",
+        "u": "https://en.wikipedia.org/wiki/Minimoog_Voyager",
+        "q": "is a monophonic analog synthesizer, designed by Robert Moog and released in 2002"
+      },
+      {
+        "t": "Wikipedia: Minimoog Voyager",
+        "u": "https://en.wikipedia.org/wiki/Minimoog_Voyager",
+        "q": "The Voyager was modeled after the classic Minimoog synthesizer that was popular in the 1970s, and is meant to be a successor to that instrument"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "electropop",
+        "by": [
+          {
+            "a": "CHVRCHES",
+            "t": "Sound on Sound: Chvrches",
+            "u": "https://www.soundonsound.com/people/chvrches",
+            "q": "On the first one, we only had those three synths — the Voyager, the Prophet 08 and a Juno 106"
+          },
+          {
+            "a": "MNDR",
+            "t": "The Fader: In the studio with MNDR",
+            "u": "https://www.thefader.com/2012/09/06/how-to-be-a-gearhead-in-the-studio-with-mndr",
+            "q": "The Holy Grail: Moog Voyager This has made such a difference in my live show and my records"
+          },
+          {
+            "a": "Owl City",
+            "t": "Sound on Sound: Owl City",
+            "u": "https://www.soundonsound.com/people/owl-city",
+            "q": "His Moog Voyager synth drives major bass grooves and, in the past, lead synth lines."
+          }
+        ],
+        "elsewhere": 20
+      }
+    ]
+  },
+  {
+    "id": "cs60",
+    "name": "Yamaha CS-60 and CS-50",
+    "aka": "CS60 · CS50",
+    "kind": "Synthesizer",
+    "when": "1977 (CS-60)",
+    "def": "Smaller analog relatives of the CS-80. The CS-60 has eight voices like the CS-80 but is cheaper and lacks its polyphonic aftertouch; the CS-50 has four.",
+    "sources": [
+      {
+        "t": "Wikipedia: Yamaha CS-60",
+        "u": "https://en.wikipedia.org/wiki/Yamaha_CS-60",
+        "q": "and is the smaller and cheaper version of the popular Yamaha CS-80"
+      },
+      {
+        "t": "Wikipedia: Yamaha CS-60",
+        "u": "https://en.wikipedia.org/wiki/Yamaha_CS-60",
+        "q": "The CS-60 lacks the polyphonic aftertouch of the CS-80"
+      },
+      {
+        "t": "Yamaha: The CS series analogue synthesisers",
+        "u": "https://usa.yamaha.com/business/audio/resources/self-training/micro-tutorial/20170525/",
+        "q": "This makes the polyphonic CS50 (4-voice), CS60 and CS80 (8-voice) all the more exceptional"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "dancepunkrevival",
+        "by": [
+          {
+            "a": "LCD Soundsystem",
+            "t": "Mixdown: Rig rundown, LCD Soundsystem",
+            "u": "https://mixdownmag.com.au/features/rig-rundown-lcd-soundsystem/",
+            "q": "Murphy has also has made good use of the Yamaha CS60, which has featured prominently on several tracks."
+          },
+          {
+            "a": "Holy Ghost!",
+            "t": "MusicRadar: Classic album, Holy Ghost!",
+            "u": "https://www.musicradar.com/news/classic-album-holy-ghost-holy-ghost",
+            "q": "A Yamaha CS60 for bass and big swells in Do It Again."
+          },
+          {
+            "a": "The Juan MacLean",
+            "t": "Attack: My Studio, Juan MacLean",
+            "u": "https://www.attackmagazine.com/features/my-studio/juan-maclean/",
+            "q": "the intro synth stabs are filtered through the filter section of the CS50"
+          },
+          {
+            "a": "Cut Copy",
+            "t": "Amateur Chemist: Cut Copy",
+            "u": "https://amateurchemist.blogspot.com/2008/03/cut-copy-interview-with-tim-hoey.html",
+            "q": "TH: Prophet 5, Jupiter 8, Moog Prodigy, CS 50."
+          }
+        ],
+        "elsewhere": 4
+      }
+    ]
+  },
+  {
+    "id": "reason",
+    "name": "Reason",
+    "aka": "Propellerhead · Reason Studios · DAW",
+    "kind": "Software",
+    "when": "2000",
+    "def": "A studio in software that looks like a rack of hardware: virtual instruments, effects and mixers joined by virtual cables. Early versions could not record audio.",
+    "sources": [
+      {
+        "t": "Wikipedia: Reason (software)",
+        "u": "https://en.wikipedia.org/wiki/Reason_(software)",
+        "q": "Its interface is based on a virtual rack of hardware-style instruments, effects and mixers that are linked with virtual cables"
+      },
+      {
+        "t": "Wikipedia: Reason (software)",
+        "u": "https://en.wikipedia.org/wiki/Reason_(software)",
+        "q": "Reason was first released in November 2000"
+      },
+      {
+        "t": "Wikipedia: Reason (software)",
+        "u": "https://en.wikipedia.org/wiki/Reason_(software)",
+        "q": "Early versions could not record audio"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "chillwave",
+        "by": [
+          {
+            "a": "Washed Out",
+            "t": "American Songwriter: Washed Out interview",
+            "u": "https://americansongwriter.com/washed-out-interview-nbn-2010/",
+            "q": "I had a MIDI controller, an old Dell desktop, and Reason and Cubase SE from 2003 or 2004."
+          },
+          {
+            "a": "Toro y Moi",
+            "t": "Red Bull Music Academy: Toro y Moi",
+            "u": "https://www.redbullmusicacademy.com/lectures/toro-y-moi",
+            "q": "ended up getting Fruity Loops and then I moved on to Reason"
+          },
+          {
+            "a": "Com Truise",
+            "t": "MusicRadar: Com Truise",
+            "u": "https://musicradar.com/news/tech/com-truise-talks-80s-inspiration-outboard-reason-and-remixing-613476",
+            "q": "I record everything in Ableton and sequence in Reason."
+          }
+        ],
+        "elsewhere": 23
+      }
+    ]
+  },
+  {
+    "id": "nexus",
+    "name": "reFX Nexus",
+    "aka": "Nexus2 · ROMpler · plug-in",
+    "kind": "Software",
+    "when": "by 2008",
+    "def": "A software instrument that plays ready-made sounds, for people who do not want to spend time programming their own. Version 2 came out in 2008.",
+    "sources": [
+      {
+        "t": "MusicRadar: reFX Nexus2 review",
+        "u": "https://www.musicradar.com/reviews/tech/refx-nexus2-173279",
+        "q": "it's a ROMpler rammed full of inspirational, pro-quality sounds"
+      },
+      {
+        "t": "MusicRadar: reFX Nexus2 review",
+        "u": "https://www.musicradar.com/reviews/tech/refx-nexus2-173279",
+        "q": "the kind of instrument that you go to when you don't want to spend time programming"
+      },
+      {
+        "t": "Rekkerd: reFX releases NEXUS v2.0",
+        "u": "https://rekkerd.org/?p=4212",
+        "q": "reFX has released version 2.0 of NEXUS"
+      }
+    ],
+    "genres": [],
+    "used": [
+      {
+        "id": "bigroom",
+        "by": [
+          {
+            "a": "KSHMR",
+            "t": "Sound on Sound: KSHMR",
+            "u": "https://www.soundonsound.com/people/kshmr-producing-edm",
+            "q": "With regards to synths, I use Sylenth, Reveal Sound’s Spire, reFX’s Nexus for leads, and Xfer Records’ Serum, which has a distinct character that I tend to use for bass sounds."
+          },
+          {
+            "a": "David Guetta",
+            "t": "Sound on Sound: David Guetta",
+            "u": "https://www.soundonsound.com/people/david-guetta",
+            "q": "“The basic synths are Lennardigital’s Sylenth, and other stuff that’s very common, like reFX Nexus, for when you want to be fast and efficient. Then there’s Native Instruments’ Massive, but now I use reFX’s Serum a lot. I really love Serum."
+          },
+          {
+            "a": "Zedd",
+            "t": "Sound on Sound: Zedd",
+            "u": "https://www.soundonsound.com/people/producing-edm",
+            "q": "I also use the reFX Nexus plug-in for my piano sounds. It’s kind of incredible that a $20 plug-in sounds so good. All my drum sounds are one-shots [as opposed to loops], so essentially a bunch of individual sounds that I place in the timeline."
+          },
+          {
+            "a": "Jordy Dazz",
+            "t": "Splice: Jordy Dazz",
+            "u": "https://splice.com/blog/jordy-dazz-announces-splice-logic-beta-speaks-workflow-collaboration/",
+            "q": "Obviously Sylenth1, Nexus2, and all Native Instruments (Komplete) are my go-to plugins for synthesis. I use the Universal Audio (UAD) Satellite for mastering (can’t live with out it anymore, it’s amazing). But I also love little plugins from “smaller” companies."
+          },
+          {
+            "a": "Hardwell",
+            "t": "DJ TechTools: gear of top producers",
+            "u": "https://djtechtools.com/2015/03/30/what-unique-gear-do-top-producers-use",
+            "q": "Go to synths – Virus TI, Sylenth, Nexus, BazziSM for designing kicks in every track"
+          },
+          {
+            "a": "Martin Garrix",
+            "t": "DJ TechTools: gear of top producers",
+            "u": "https://djtechtools.com/2015/03/30/what-unique-gear-do-top-producers-use",
+            "q": "Go to synths – Ozone (Multiband compression and the maximizer), Sylenth, Nexus, Massive"
+          },
+          {
+            "a": "Sunnery James & Ryan Marciano",
+            "t": "Splice: Sunnery and Ryan",
+            "u": "https://splice.com/blog/sunnery-and-ryan-ableton-live-collaboration/",
+            "q": "I love ReFX Nexus. It’s quite easy to create a great sound, and Nexus combined with Sylenth1 is amazing. We also use Native Instruments Massive a lot."
+          },
+          {
+            "a": "Syn Cole",
+            "t": "Splice: Syn Cole",
+            "u": "https://splice.com/blog/syn-cole/",
+            "q": "I use Omnisphere and Nexus somewhat rarely, but Sylenth is my main thing. Lots of processing with Sylenth. I use it for all bass lines and leads."
+          },
+          {
+            "a": "Oliver Heldens",
+            "t": "Sound on Sound: Oliver Heldens",
+            "u": "https://www.soundonsound.com/people/oliver-heldens-dj-producer",
+            "q": "I still use the three synths I mentioned above — Sylenth, Massive and Nexus — but at the moment I also love Xfer's Serum, and Native Instruments' Kontakt for more organic sounds."
+          }
+        ],
+        "elsewhere": 5
+      }
+    ]
+  },
+  {
+    "id": "cowbell",
+    "name": "Cowbell",
+    "aka": "percussion",
+    "kind": "Instrument",
+    "when": "traditional",
+    "def": "A hand percussion instrument, first made of metal and named after the bell herdsmen use to keep track of their cows. Latin music and rock both use it.",
+    "sources": [
+      {
+        "t": "Wikipedia: Cowbell (instrument)",
+        "u": "https://en.wikipedia.org/wiki/Cowbell_(instrument)",
+        "q": "The cowbell is an idiophone hand percussion instrument used in various styles of music, such as Latin and rock"
+      },
+      {
+        "t": "Wikipedia: Cowbell (instrument)",
+        "u": "https://en.wikipedia.org/wiki/Cowbell_(instrument)",
+        "q": "It is named after the similar bell used by herdsmen to keep track of the whereabouts of cows"
+      }
+    ],
+    "genres": [
+      {
+        "id": "dancepunkrevival",
+        "note": "The drummer on The Rapture's \"House of Jealous Lovers\" came up with the cowbell, which became a kind of trademark of the DFA productions. The A.V. Club says its prevalence in the scene \"probably deserves its own minifeature\".",
+        "sources": [
+          {
+            "t": "Simon Reynolds: ReynoldsRetro, 2009",
+            "u": "https://reynoldsretro.blogspot.com/2009/",
+            "q": "The drummer himself came up with the cowbell, which eventually became a kind of DFA trademark."
+          },
+          {
+            "t": "The A.V. Club: The albums that define the 00s dance-punk",
+            "u": "https://www.avclub.com/all-that-sass-the-albums-that-define-the-00s-dance-pu-1798248825",
+            "q": "the prevalence of cowbell in the scene probably deserves its own minifeature"
+          },
+          {
+            "t": "The Irish Times: LCD Soundsystem at Electric Picnic",
+            "u": "https://www.irishtimes.com/culture/music/lcd-soundsystem-disco-ball-breakers-at-electric-picnic-1.2775903",
+            "q": "enough cowbell to make Christopher Walken weak at the knees – modern dance-punk grabbed the indie landscape and shook it up"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "slowedsamples",
+    "name": "Slowed-down samples",
+    "aka": "screwed · pitched down · chopped and screwed",
+    "kind": "Technique",
+    "when": "1990s on (as a style)",
+    "def": "A recording played back more slowly, which also lowers its pitch. DJ Screw pioneered a whole style built on it.",
+    "sources": [
+      {
+        "t": "Wikipedia: Audio time stretching and pitch scaling",
+        "u": "https://en.wikipedia.org/wiki/Audio_time_stretching_and_pitch_scaling",
+        "q": "Slowing down the recording to increase duration also lowers the pitch"
+      },
+      {
+        "t": "Wikipedia: Chopped and screwed",
+        "u": "https://en.wikipedia.org/wiki/Chopped_and_screwed",
+        "q": "It was pioneered by DJ Screw, and became a staple in the Houston hip-hop scene in the 1990s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "vaporwave",
+        "note": "The genre is defined partly by slowed-down samples of smooth jazz, elevator music, R&B and lounge music. Slowing them or lowering the pitch makes them strange and uncanny.",
+        "sources": [
+          {
+            "t": "Wikipedia: Vaporwave",
+            "u": "https://en.wikipedia.org/wiki/Vaporwave",
+            "q": "It is defined partly by its slowed-down, chopped and screwed samples of smooth jazz, elevator music, R&B, and lounge music from the 1980s and 1990s."
+          },
+          {
+            "t": "Dummy: Adam Harper on vaporwave",
+            "u": "https://www.dummymag.com/news/adam-harper-vaporwave",
+            "q": "manipulate their material to defamiliarise it and give it a sense of the uncanny, such as slowing it down and/or lowering the pitch"
+          }
+        ]
+      },
+      {
+        "id": "screwed",
+        "note": "The technique that made the genre. A song is slowed to between 60 and 70 beats a minute, then chopped up with skipped beats and record scratching.",
+        "sources": [
+          {
+            "t": "Wikipedia: Chopped and screwed",
+            "u": "https://en.wikipedia.org/wiki/Chopped_and_screwed",
+            "q": "The screwed technique involves slowing the tempo of a song down to 60 and 70 quarter-note beats per minute and applying techniques such as skipping beats, record scratching, stop-time"
+          }
+        ]
       }
     ]
   }
