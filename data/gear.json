@@ -1750,12 +1750,6 @@
             "q": "Gibson Les Paul Junior for open tuning and slide, Jerry Jones Neptune 12-string, a unique Jerry Jones"
           },
           {
-            "a": "Buddy Miller",
-            "t": "Premier Guitar: Rig Rundown: Buddy Miller",
-            "u": "https://www.premierguitar.com/gear/rig-rundown-buddy-miller",
-            "q": "This 12-string Veillette Avante Gryphon came from the famed guitar dealer George Gruhn."
-          },
-          {
             "a": "Steve Earle",
             "t": "Premier Guitar: Rig Rundown: Steve Earle and the Dukes",
             "u": "https://www.premierguitar.com/videos/rig-rundown/steve-earle",
@@ -3004,74 +2998,6 @@
           }
         ]
       }
-    ],
-    "used": [
-      {
-        "id": "singersongwriter",
-        "by": [
-          {
-            "a": "Neil Young",
-            "t": "Wikipedia: Harvest (Neil Young album)",
-            "u": "https://en.wikipedia.org/wiki/Harvest_(Neil_Young_album)",
-            "q": "Neil Young – guitar, harmonica, vocal; Ben Keith – dobro; John Harris – piano"
-          },
-          {
-            "a": "Gordon Lightfoot",
-            "t": "Wikipedia: Sundown (Gordon Lightfoot album)",
-            "u": "https://en.wikipedia.org/wiki/Sundown_(Gordon_Lightfoot_album)",
-            "q": "Red Shea – electric, acoustic and classical guitars, dobro, slide dobro"
-          },
-          {
-            "a": "John Denver",
-            "t": "Wikipedia: Back Home Again (John Denver album)",
-            "u": "https://en.wikipedia.org/wiki/Back_Home_Again_(John_Denver_album)",
-            "q": "Steve Weisberg – acoustic guitar, dulcimer, dobro, backing vocals"
-          },
-          {
-            "a": "Townes Van Zandt",
-            "t": "Wikipedia: Our Mother the Mountain",
-            "u": "https://en.wikipedia.org/wiki/Our_Mother_the_Mountain",
-            "q": "Ben Bernay - harmonica James Burton - Dobro, guitar"
-          },
-          {
-            "a": "John Prine",
-            "t": "Wikipedia: Sweet Revenge (John Prine album)",
-            "u": "https://en.wikipedia.org/wiki/Sweet_Revenge_(John_Prine_album)",
-            "q": "Ralph MacDonald – percussion Grady Martin – guitar, dobro"
-          },
-          {
-            "a": "Don McLean",
-            "t": "Wikipedia: Tapestry (Don McLean album)",
-            "u": "https://en.wikipedia.org/wiki/Tapestry_(Don_McLean_album)",
-            "q": "Richard Turner – guitar, bass guitar Peter Childs – dobro, bass guitar"
-          },
-          {
-            "a": "Al Stewart",
-            "t": "Wikipedia: Modern Times (Al Stewart album)",
-            "u": "https://en.wikipedia.org/wiki/Modern_Times_(Al_Stewart_album)",
-            "q": "Gerry Conway - drums Stuart Cowell - dobro, electric guitar"
-          },
-          {
-            "a": "Graham Nash",
-            "t": "Wikipedia: Wild Tales (album)",
-            "u": "https://en.wikipedia.org/wiki/Wild_Tales_(album)",
-            "q": "\"And So it Goes\" and \"On the Line\"; dobro on \"Another Sleep Song\""
-          },
-          {
-            "a": "Kris Kristofferson",
-            "t": "Wikipedia: The Silver Tongued Devil and I",
-            "u": "https://en.wikipedia.org/wiki/The_Silver_Tongued_Devil_and_I",
-            "q": "Norman Blake – Dobro Charlie McCoy – harmonica, vibraphone"
-          },
-          {
-            "a": "Loudon Wainwright III",
-            "t": "Wikipedia: Album III",
-            "u": "https://en.wikipedia.org/wiki/Album_III",
-            "q": "Bob Schmidt – harmonica Eric Weissberg – dobro, guitar"
-          }
-        ],
-        "elsewhere": 14
-      }
     ]
   },
   {
@@ -3175,56 +3101,6 @@
             "q": "Bossa nova is most commonly performed on the nylon-string classical guitar, played with the fingers rather than with a pick"
           }
         ]
-      }
-    ],
-    "used": [
-      {
-        "id": "singersongwriter",
-        "by": [
-          {
-            "a": "Leonard Cohen",
-            "t": "Wikipedia: Songs from a Room",
-            "u": "https://en.wikipedia.org/wiki/Songs_from_a_Room",
-            "q": "Leonard Cohen – vocals, classical guitar, Jew's harp"
-          },
-          {
-            "a": "Van Morrison",
-            "t": "Wikipedia: Astral Weeks",
-            "u": "https://en.wikipedia.org/wiki/Astral_Weeks",
-            "q": "\"I played a lot of classical guitar on those sessions"
-          },
-          {
-            "a": "Paul Simon",
-            "t": "Mixdown: Gear Rundown, Paul Simon",
-            "u": "https://mixdownmag.com.au/features/gear-rundown/gear-rundown-paul-simon/",
-            "q": "which you can hear in the nylon-string chords of “So Long, Frank Lloyd Wright.”"
-          },
-          {
-            "a": "Al Stewart",
-            "t": "Wikipedia: Year of the Cat (album)",
-            "u": "https://en.wikipedia.org/wiki/Year_of_the_Cat_(album)",
-            "q": "Peter White - acoustic guitar & spanish guitar solos"
-          },
-          {
-            "a": "Gordon Lightfoot",
-            "t": "Wikipedia: Sundown (Gordon Lightfoot album)",
-            "u": "https://en.wikipedia.org/wiki/Sundown_(Gordon_Lightfoot_album)",
-            "q": "Red Shea – electric, acoustic and classical guitars, dobro"
-          },
-          {
-            "a": "John Prine",
-            "t": "Wikipedia: Sweet Revenge (John Prine album)",
-            "u": "https://en.wikipedia.org/wiki/Sweet_Revenge_(John_Prine_album)",
-            "q": "Raun MacKinnon – harmony vocals, gut-string guitar"
-          },
-          {
-            "a": "Elton John",
-            "t": "Wikipedia: Elton John (album)",
-            "u": "https://en.wikipedia.org/wiki/Elton_John_(album)",
-            "q": "Colin Green – additional guitar (1, 7), Spanish guitar (6)"
-          }
-        ],
-        "elsewhere": 10
       }
     ]
   },
@@ -6087,7 +5963,7 @@
             "q": "found a discarded MS20 synthesiser in a bin in Piccadilly Circus"
           }
         ],
-        "elsewhere": 2
+        "elsewhere": 3
       }
     ]
   },
@@ -9107,62 +8983,6 @@
           }
         ]
       }
-    ],
-    "used": [
-      {
-        "id": "singersongwriter",
-        "by": [
-          {
-            "a": "Joni Mitchell",
-            "t": "Guitar Player: Joni Mitchell on the guitar behind her earliest hits",
-            "u": "https://www.guitarplayer.com/guitarists/joni-mitchell-on-the-guitar-behind-her-earliest-hits",
-            "q": "Mitchell said her 1956 Martin D-28 helped create ‘Blue’ and her most beloved songs."
-          },
-          {
-            "a": "Neil Young",
-            "t": "Guitar.com: The guitar gear used by Neil Young on his Harvest album",
-            "u": "https://guitar.com/features/artist-rigs/the-guitar-gear-used-by-neil-young-on-his-harvest-album/",
-            "q": "The main acoustic used on Harvest was a Martin D-45. That guitar was used on songs like Old Man."
-          },
-          {
-            "a": "Don McLean",
-            "t": "Guitar.com: Guitar Don McLean used to write and record Vincent",
-            "u": "https://guitar.com/news/gear-news/guitar-don-mclean-used-to-write-record-vincent-auction-american-pie-album/",
-            "q": "the 1969 Martin 00-21 acoustic was also used by McLean to record a handful of other songs"
-          },
-          {
-            "a": "John Prine",
-            "t": "Premier Guitar: John Prine's Souvenirs",
-            "u": "https://www.premierguitar.com/artists/john-prines-souvenirs",
-            "q": "his most prized possession is the 1968 Martin D-28 he’s played throughout his career"
-          },
-          {
-            "a": "Jim Croce",
-            "t": "Wikipedia: Maury Muehleisen",
-            "u": "https://en.wikipedia.org/wiki/Maury_Muehleisen",
-            "q": "used a Martin D-18 and D-35 in his studio recordings, both on Gingerbreadd and on Jim Croce's three albums"
-          },
-          {
-            "a": "Graham Nash",
-            "t": "Guitar.com: Graham Nash is auctioning off 19 guitars",
-            "u": "https://guitar.com/news/graham-nash-guitars-heritage-auctions/",
-            "q": "The first is Nash’s 1969 Martin D-45 which he played at Woodstock."
-          },
-          {
-            "a": "David Crosby",
-            "t": "Guitar World: David Crosby interview, 2021",
-            "u": "https://www.guitarworld.com/features/david-crosby-2021-guitar-interview",
-            "q": "you were all playing Martin D-45s around the Woodstock era… “Yes, And we loved them. I have three 1969 D-45s."
-          },
-          {
-            "a": "James Taylor",
-            "t": "Martin Guitar: James Taylor's 1937 D-18 in the Martin Museum",
-            "u": "https://www.martinguitar.com/blog-categories/from-the-factory/blog-101525-james-taylor-1937-d18-martin-museum.html",
-            "q": "James Taylor’s 1937 D-18 falls into the latter category. He toured with the guitar for just a couple of years in the early 1970s"
-          }
-        ],
-        "elsewhere": 9
-      }
     ]
   },
   {
@@ -9666,7 +9486,7 @@
             "q": "Cunningham’s friend and longtime collaborator Tyler Chester lent her this Silvertone acoustic, which had been fixed up with a rubber bridge"
           }
         ],
-        "elsewhere": 15
+        "elsewhere": 14
       }
     ]
   },
@@ -9811,7 +9631,7 @@
             "q": "Denver utilized several Guild 12 string models throughout the 1970’s"
           }
         ],
-        "elsewhere": 3
+        "elsewhere": 4
       }
     ]
   },
