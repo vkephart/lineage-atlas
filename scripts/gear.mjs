@@ -262,6 +262,8 @@ function file(dir) {
     if (!s.what || !s.how) die('survey.json: say who the others are (what) and how they were counted (how)');
     out.gearSurvey[s.genre] = { artists: mine, elsewhere: { of: other.length, what: s.what, how: s.how, artists: other, ...(s.leftOut?.length ? { leftOut: s.leftOut } : {}) } };
   }
+  const index = rd('artist-index.json'), fresh = out.gearUsed.length ? mine.filter((a) => !index[a]) : [];
+  if (fresh.length) { out.artistIndex = Object.fromEntries(fresh.map((a) => [a, [s.genre]])); console.log(`\nnot in the artist index yet, added under ${g.name} (put a better fitting genre first where there is one): ${fresh.join(', ')}`); }
   out.gearReview[s.genre] = { on: new Date().toISOString().slice(0, 10), ...(left.length ? { leftOut: left } : {}), ...(s.review?.note ? { note: s.review.note } : {}) };
   save(path.join(dir, 'additions.json'), out);
   const lacks = out.gearUsed.filter((u) => !gear.some((x) => x.id === u.gear)).map((u) => u.gear);

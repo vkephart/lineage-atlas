@@ -16,6 +16,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `data/gear.json` | Guitars, amps, pedals, studio gear, microphones, synthesizers, software and techniques, each with the genres it shaped. Not part of the map's layout. |
 | `data/gear-survey.json` | Per genre, the artists whose gear was looked up and what they are compared with: the basis of the "often used" counts. |
 | `data/gear-review.json` | Per genre, when its gear was looked for, and what was left out and why. |
+| `data/ids.json` | Every genre and gear id ever published. The validator fails if one disappears. |
 | `docs/gear-research.md` | How a genre's gear is searched, counted and filed. Read before doing it. |
 | `src/Atlas.tsx` | The whole interactive component (map, panels, search, journeys, gestures). |
 | `src/atlas.css` | Global styles, keyframes, hover states, the title-card styles and the `max-width:720px` mobile rules. |
@@ -32,6 +33,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `scripts/check-layout.cjs` | Layout regression check in Chromium (see *Verifying a pull request*). |
 | `scripts/webkit-check.cjs` | Runs the atlas in WebKit, iPhone Safari's engine family, and exercises zooming. |
 | `scripts/check-gear-names.cjs` | Opens every piece of gear at phone and wide sizes and fails where the names of its genres overlap on the map. |
+| `scripts/check-addresses.cjs` | Opens addresses of genres and gear at phone and wide sizes and checks what they show. |
 | `scripts/check-journeys.cjs` | Walks every journey step at phone and wide sizes and fails where the step's genre is hidden. |
 | `design-handoff/` | The original Claude Design export (prototype HTML, dataset, 50 chat transcripts). Reference only; never edited. |
 
@@ -108,10 +110,17 @@ where a page says the gear shaped its sound, not that someone once used it. Neve
 sets a genre's disc size, name rank and seat, so it would move the map. `node scripts/check-sources.mjs tr808` checks one.
 Famous gear is missing where its pages only list users: the SM57, the U47. Add it when a page ties it to a genre's sound.
 
+**Ids are for good.** Every genre and piece of gear has a web address made of its id (`#/genre/shoegaze`, `#/gear/jazzmaster`), and the
+owner means to link to them from elsewhere (a gear map, their own gear and songs). So an id is never renamed, reused or dropped:
+`data/ids.json` lists every one published, `merge-additions.mjs` adds new ones, and one that has to go moves to `retired`, with the id
+that takes its place, which its old address then opens (`rectifier` leads to `mesaboogie`). Changing a `name` is free. The address
+follows what is open by replacing the history entry, so Back still leaves the atlas (`writeAddress`, `readAddress` in `src/Atlas.tsx`).
+
 **Often used gear** (`used` on a gear record) is the second list, for gear that many of a genre's artists play but no page says
 shaped its sound. It is a count: `{id, elsewhere, by}`, where `by` names each artist with a source and either the passage (`q`)
 or, for a rig diagram that is only a picture, what it shows (`pic`), and `elsewhere` is how many of the comparison artists use
-it. The artists looked up, users or not, and the comparison group (who, how counted, who was left out)
+it. Everyone surveyed for a genre is in `data/artist-index.json` (the
+validator checks), so gear, artist and genre hold together. The artists looked up, users or not, and the comparison group (who, how counted, who was left out)
 stand once per genre in `data/gear-survey.json`. The
 validator holds the rule: at least 3 artists, and at least twice the rate elsewhere. A genre is under `genres` or `used`, never both.
 New Post-Punk's comparison side was counted by script and not read; shoegaze's was.

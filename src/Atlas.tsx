@@ -1175,6 +1175,27 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     const e = this.EDGES.find((x) => x._i === i);
     if (e) { const a = this.byId[e.from], b = this.byId[e.to]; requestAnimationFrame(() => { this.centerOnNode({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, Math.max(this.view.k, 0.8), true); }); }
   }
+  /** A genre and a piece of gear each have an address, #/genre/shoegaze and #/gear/jazzmaster, which holds for good: ids
+   *  are never reused, and a retired one leads to what took its place (data/ids.json). */
+  private readAddress() {
+    const m = /^#\/(genre|gear)\/([a-z0-9]+)$/.exec(window.location.hash); if (!m) return null;
+    const gear = m[1] === 'gear', out = atlasData.retired[gear ? 'gear' : 'genres'], id = out[m[2]] ?? m[2];
+    return (gear ? this.gearById[id] : this.byId[id]) ? { gear, id } : null;
+  }
+  /** Open what the address names, if it is not open already. */
+  private followAddress = () => {
+    const a = this.readAddress(); if (!a) { this.writeAddress(); return; }
+    if (a.gear ? this.state.gearId === a.id : this.state.selectedNodeId === a.id) { this.writeAddress(); return; }
+    if (a.gear) this.selectGear(a.id); else this.selectNode(a.id, false);
+  };
+  /** The address follows what is open. It replaces the entry in the history: Back leaves the atlas, as it always did. */
+  private writeAddress() {
+    const s = this.state, x = s.gearId ? this.gearById[s.gearId] : s.selectedNodeId ? this.byId[s.selectedNodeId] : null;
+    const at = x ? '#/' + (s.gearId ? 'gear/' : 'genre/') + x.id : '';
+    document.title = (x ? x.name + ' · ' : '') + 'The Music Genre Lineage Atlas';
+    if (window.location.hash === at) return;
+    try { window.history.replaceState(null, '', at || window.location.pathname + window.location.search); } catch { /* Safari refuses more than 100 of these in 30 seconds */ }
+  }
   /** Every genre on a piece of gear's page: those it shaped, then those whose artists often use it. */
   gearGenres(x: Gear) { return [...x.genres, ...(x.used || [])].map((l) => l.id); }
   /** Open a piece of gear: its page in the panel, its genres lit on the map and brought into view. */
@@ -1427,7 +1448,11 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     requestAnimationFrame(() => { this.doFit(); });
     setTimeout(() => { this.doFit(); }, 120);
     setTimeout(() => { this.doFit(); }, 360);
+    // after the last of those, which would undo the framing of what the address opens
+    if (this.readAddress()) this._addrT = window.setTimeout(this.followAddress, 380); else this.writeAddress();
+    window.addEventListener('hashchange', this.followAddress);
   }
+  private _addrT = 0;
 
   /** The collapsed phone sheet is as tall as its content (a genre's title card varies by style and by web-font load),
    *  and so is a journey's card, so the height is measured and published as --peek-h for the controls above it. */
@@ -1447,6 +1472,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   componentDidUpdate(_p: unknown, prev: State) {
     this.syncPeek();
+    if (prev.selectedNodeId !== this.state.selectedNodeId || prev.gearId !== this.state.gearId) this.writeAddress();
     if (this.state.isMobile && this.overlayUp(prev) && !this.overlayUp(this.state)) requestAnimationFrame(() => { this.settleOut(); });
     this.followFocus(prev);
     // a lineage trail too long for its room scrolls sideways (.gx-crumb): show its newest step, not its first
@@ -1461,6 +1487,7 @@ export class Atlas extends React.Component<Record<string, never>, State> {
 
   componentWillUnmount() {
     clearInterval(this._t); clearTimeout(this._hoverT); this._stopGlide(); clearInterval(this._focusTick);
+    clearTimeout(this._addrT); window.removeEventListener('hashchange', this.followAddress);
     if (this._insetProbe) { this._insetProbe.remove(); this._insetProbe = null; }
     if (this._peekRO) { this._peekRO.disconnect(); this._peekRO = null; } this._peekEl = null;
     if (this._lodT) { clearTimeout(this._lodT); this._lodT = null; }
