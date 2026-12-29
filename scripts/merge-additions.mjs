@@ -105,5 +105,8 @@ for (const l of [...(add.gearKey || []), ...(add.gearUsed || [])]) {
 for (const f of touched) wr(`genres/${f}.json`, genresByFam[f]);
 wr('edges.json', edges);
 wr('artist-index.json', Object.fromEntries(Object.entries(artistIndex)));
-wr('gear.json', gear); wr('gear-survey.json', gearSurvey); wr('gear-review.json', gearReview);
+// published ids are kept in one list, so that none is lost or used twice (see IdLedger in src/data/types.ts)
+const ids = rd('ids.json');
+[['genres', [...allIds]], ['gear', gear.map((x) => x.id)]].forEach(([k, now]) => { ids[k] = [...new Set([...ids[k], ...now])].sort(); });
+wr('ids.json', ids); wr('gear.json', gear); wr('gear-survey.json', gearSurvey); wr('gear-review.json', gearReview);
 console.log('merged. Now run: npm run validate');

@@ -32,9 +32,11 @@ An honest "nothing found" is a result. It is recorded with what was searched, so
    `scripts/gear-pages.json` holds addresses for about 1,800 artists from earlier surveys. They were found by script, by the artist's name:
    leads, not sources, and some are about someone else of that name. Add the good pages you find.
    `words <gear>` shows what a piece is looked for by. When you add a piece, see that its bare model name is there (`MORE` in the script).
-4. **File** what passes: `merge-additions.mjs` takes gear with genres and links in one file. Then `npm run validate` and
+4. **Index the artists.** Everyone surveyed for the genre needs an entry in `data/artist-index.json` (`artistIndex` in the additions file);
+   `file` adds those who have none. The comparison artists do not.
+5. **File** what passes: `merge-additions.mjs` takes gear with genres and links in one file. Then `npm run validate` and
    `node scripts/check-sources.mjs --since origin/main`.
-5. For a batch, show the owner the shortlist before filing: what each piece rests on, and what you would leave out.
+6. For a batch, show the owner the shortlist before filing: what each piece rests on, and what you would leave out.
 
 ## What makes a count fair
 

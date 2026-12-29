@@ -5,7 +5,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { Edge, Family, Genre, Journey, ArtistIndex, Gear, GearReview, GearSurvey, Rel, Role, Source } from '../src/data/types';
+import type { Edge, Family, Genre, Journey, ArtistIndex, Gear, GearReview, GearSurvey, IdLedger, Rel, Role, Source } from '../src/data/types';
 import { GEAR_KINDS } from '../src/data/types';
 import { BY_STYLE } from '../src/titleStyles';
 
@@ -20,6 +20,7 @@ const survey = read<GearSurvey>('gear-survey.json');
 const review = read<GearReview>('gear-review.json');
 const journeys = read<Journey[]>('journeys.json');
 const artistIndex = read<ArtistIndex>('artist-index.json');
+const ledger = read<IdLedger>('ids.json');
 
 const errors: string[] = [];
 const warnings: string[] = [];
@@ -208,13 +209,32 @@ gear.forEach((x, i) => {
   });
 });
 
+// A surveyed artist is an entry in the artist index, so gear, artist and genre hold together. A note in brackets or two
+// names for one act are allowed: "Vince Clarke (Yazoo, Erasure)" is Vince Clarke, "Joy Division / New Order" both.
+const indexed = (a: string) => !!artistIndex[a] || a.replace(/\s*\([^)]*\)/g, '').split(' / ').every((n) => artistIndex[n.trim()]);
+
 Object.entries(survey).forEach(([id, sv]) => {
+  sv.artists.filter((a) => !indexed(a)).forEach((a) => err(`gear survey ${id}: ${a} is not in data/artist-index.json; add them under their genre`));
   if (!genres.some((g) => g.id === id)) err(`gear survey ${id}: unknown genre`);
   if (!(sv.elsewhere?.of > 0) || !sv.elsewhere.what || !sv.elsewhere.how) err(`gear survey ${id}: needs what it was compared with (elsewhere: of, what, how)`);
   const names = sv.elsewhere.artists, all = [...sv.artists, ...(names || []), ...(sv.elsewhere.leftOut || [])];
   if (new Set(all).size !== all.length) err(`gear survey ${id}: an artist is listed twice`);
   if (names && names.length !== sv.elsewhere.of) err(`gear survey ${id}: names ${names.length} other artists, not ${sv.elsewhere.of}`);
   if (!gear.some((x) => x.used?.some((l) => l.id === id))) warn(`gear survey ${id}: no gear is listed as often used there`);
+});
+
+// ── ids: they are addresses, so none may vanish or change hands ─────────────
+(['genres', 'gear'] as const).forEach((kind) => {
+  const now = new Set((kind === 'genres' ? genres : gear).map((x) => x.id)), out = ledger.retired[kind], one = kind === 'genres' ? 'genre' : 'gear';
+  const known = new Set([...ledger[kind], ...Object.keys(out)]);
+  now.forEach((id) => {
+    if (!/^[a-z0-9]+$/.test(id)) err(`${one} ${id}: an id is lowercase letters and digits only, it is part of a web address`);
+    if (id in out) err(`${one} ${id}: this id was retired and cannot be used again`);
+    else if (!known.has(id)) err(`${one} ${id}: new id, add it to "${kind}" in data/ids.json (merge-additions.mjs does)`);
+  });
+  ledger[kind].forEach((id) => { if (!now.has(id)) err(`${one} ${id}: this id has been published and is gone. Put it back, or move it to "retired" in data/ids.json with the id that takes its place (null if none does)`); });
+  if (new Set(ledger[kind]).size !== ledger[kind].length) err(`data/ids.json: an id is twice in "${kind}"`);
+  Object.entries(out).forEach(([id, to]) => { if (to !== null && !now.has(to)) err(`${one} ${id}: retired in favour of "${to}", which does not exist`); });
 });
 
 // ── gear review: every genre added since December 2026 has had its gear looked for ─────────────────────────────

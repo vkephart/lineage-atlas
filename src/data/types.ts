@@ -149,6 +149,15 @@ export interface GearReview {
   genres: Record<string, { on?: string; leftOut?: { gear: string; why: string; count?: string }[]; note?: string }>;
 }
 
+/** Every genre and gear id ever published (data/ids.json). They are web addresses (#/genre/shoegaze, #/gear/jazzmaster)
+ *  and what anything outside the atlas links to, so an id is never renamed or given to something else. One that has to go
+ *  moves to `retired`, with the id that takes its place, or null. */
+export interface IdLedger {
+  genres: string[];
+  gear: string[];
+  retired: { genres: Record<string, string | null>; gear: Record<string, string | null> };
+}
+
 export interface AtlasData {
   families: Family[];
   genres: Genre[];
@@ -157,4 +166,5 @@ export interface AtlasData {
   artistIndex: ArtistIndex;
   gear: Gear[];
   gearSurvey: GearSurvey;
+  retired: IdLedger['retired'];
 }

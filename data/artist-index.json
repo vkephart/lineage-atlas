@@ -192,7 +192,8 @@
   ],
   "Bob Dylan": [
     "folk",
-    "rocknroll"
+    "rocknroll",
+    "folkrock"
   ],
   "Big Star": [
     "powerpop"
@@ -212,7 +213,8 @@
     "arenarock"
   ],
   "The Knack": [
-    "skinnytie"
+    "skinnytie",
+    "newwave"
   ],
   "The Records": [
     "skinnytie"
@@ -296,7 +298,8 @@
   ],
   "Elton John": [
     "rocknroll",
-    "arenarock"
+    "arenarock",
+    "singersongwriter"
   ],
   "Fleetwood Mac": [
     "softrock",
@@ -512,7 +515,8 @@
   ],
   "Orange Juice": [
     "janglepop",
-    "indiepop"
+    "indiepop",
+    "postpunk"
   ],
   "The Smiths": [
     "janglepop",
@@ -554,7 +558,8 @@
   ],
   "The Sisters of Mercy": [
     "gothrock",
-    "darkwave"
+    "darkwave",
+    "postpunk"
   ],
   "Nine Inch Nails": [
     "industrial",
@@ -578,7 +583,8 @@
     "gospelrock",
     "madchester",
     "altdance",
-    "psych"
+    "psych",
+    "janglepop"
   ],
   "The Band": [
     "gospelrock",
@@ -768,13 +774,15 @@
   "black midi": [
     "windmill",
     "mathrock",
-    "experimental"
+    "experimental",
+    "newpostpunk"
   ],
   "Black Country, New Road": [
     "windmill",
     "experimental",
     "postrock",
-    "emorevival"
+    "emorevival",
+    "newpostpunk"
   ],
   "Tame Impala": [
     "psychrevival",
@@ -806,7 +814,8 @@
   ],
   "Alvvays": [
     "nugaze",
-    "janglepop"
+    "janglepop",
+    "dreampop"
   ],
   "Wednesday": [
     "countrygaze",
@@ -1758,11 +1767,13 @@
   "Joni Mitchell": [
     "singersongwriter",
     "folk",
-    "jazzrock"
+    "jazzrock",
+    "folkrock"
   ],
   "Nick Drake": [
     "singersongwriter",
-    "folk"
+    "folk",
+    "folkrock"
   ],
   "Johnny Cash": [
     "country",
@@ -1800,7 +1811,8 @@
   ],
   "Sturgill Simpson": [
     "cosmiccountry",
-    "country"
+    "country",
+    "americana"
   ],
   "Kacey Musgraves": [
     "cosmiccountry",
@@ -2023,7 +2035,8 @@
   ],
   "Roxy Music": [
     "artrock",
-    "glamrock"
+    "glamrock",
+    "sophistipop"
   ],
   "Silver Apples": [
     "elecrock"
@@ -2041,7 +2054,8 @@
   ],
   "KMFDM": [
     "industrialrock",
-    "industrialmetal"
+    "industrialmetal",
+    "industrial"
   ],
   "The Postal Service": [
     "indietronica"
@@ -2056,7 +2070,8 @@
   "Simian Mobile Disco": [
     "bloghouse",
     "house",
-    "electroclash"
+    "electroclash",
+    "electrohouse"
   ],
   "DNA": [
     "nowave"
@@ -2158,7 +2173,8 @@
   ],
   "Bloc Party": [
     "postpunkrevival",
-    "indie"
+    "indie",
+    "dancepunkrevival"
   ],
   "Editors": [
     "postpunkrevival",
@@ -3259,7 +3275,8 @@
   "Boys Noize": [
     "bloghouse",
     "techno",
-    "acid"
+    "acid",
+    "electrohouse"
   ],
   "Temper City": [
     "alternative"
@@ -3286,7 +3303,8 @@
   "The Chainsmokers": [
     "futurebass",
     "electropop",
-    "house"
+    "house",
+    "electrohouse"
   ],
   "Clipse": [
     "hiphop"
@@ -3438,7 +3456,8 @@
   "Avicii": [
     "bigroom",
     "proghouse",
-    "house"
+    "house",
+    "electrohouse"
   ],
   "Hardwell": [
     "bigroom",
@@ -3464,11 +3483,13 @@
   ],
   "Alesso": [
     "bigroom",
-    "proghouse"
+    "proghouse",
+    "electrohouse"
   ],
   "Showtek": [
     "hardstyle",
-    "bigroom"
+    "bigroom",
+    "electrohouse"
   ],
   "Kaskade": [
     "proghouse",
@@ -3639,7 +3660,8 @@
   ],
   "Oliver Heldens": [
     "futurehouse",
-    "house"
+    "house",
+    "bigroom"
   ],
   "Don Diablo": [
     "futurehouse",
@@ -4208,11 +4230,13 @@
   ],
   "Donovan": [
     "psychfolk",
-    "folk"
+    "folk",
+    "folkrock"
   ],
   "The Incredible String Band": [
     "psychfolk",
-    "folk"
+    "folk",
+    "folkrock"
   ],
   "Pearls Before Swine": [
     "psychfolk"
@@ -5084,7 +5108,8 @@
   ],
   "Erol Alkan": [
     "bloghouse",
-    "electroclash"
+    "electroclash",
+    "electrohouse"
   ],
   "Chromeo": [
     "electropop",
@@ -5514,5 +5539,1187 @@
   "Magdalena Bay": [
     "electropop",
     "synthpop"
+  ],
+  "My Bloody Valentine": [
+    "shoegaze"
+  ],
+  "Slowdive": [
+    "shoegaze",
+    "dreampop"
+  ],
+  "Ride": [
+    "shoegaze"
+  ],
+  "Lush": [
+    "shoegaze",
+    "dreampop",
+    "britpop"
+  ],
+  "Alison's Halo": [
+    "shoegaze",
+    "dreampop"
+  ],
+  "Chapterhouse": [
+    "shoegaze"
+  ],
+  "Half String": [
+    "shoegaze"
+  ],
+  "Catherine Wheel": [
+    "shoegaze"
+  ],
+  "Pale Saints": [
+    "shoegaze"
+  ],
+  "Closedown": [
+    "shoegaze"
+  ],
+  "Adorable": [
+    "shoegaze"
+  ],
+  "The Curtain Society": [
+    "shoegaze"
+  ],
+  "Loveliescrushing": [
+    "shoegaze"
+  ],
+  "The Murder Capital": [
+    "newpostpunk"
+  ],
+  "Yard Act": [
+    "sprechgesang",
+    "newpostpunk"
+  ],
+  "Wet Leg": [
+    "newpostpunk"
+  ],
+  "English Teacher": [
+    "newpostpunk"
+  ],
+  "The Lounge Society": [
+    "newpostpunk"
+  ],
+  "Nirvana": [
+    "grunge",
+    "alternative"
+  ],
+  "Soundgarden": [
+    "grunge"
+  ],
+  "Mudhoney": [
+    "grunge"
+  ],
+  "Melvins": [
+    "sludge",
+    "grunge"
+  ],
+  "Hole": [
+    "grunge"
+  ],
+  "L7": [
+    "grunge"
+  ],
+  "Bush": [
+    "grunge",
+    "alternative"
+  ],
+  "Candlebox": [
+    "grunge",
+    "alternative"
+  ],
+  "Skin Yard": [
+    "grunge"
+  ],
+  "Joy Division": [
+    "postpunk",
+    "gothrock"
+  ],
+  "The Comsat Angels": [
+    "postpunk"
+  ],
+  "Simple Minds": [
+    "postpunk",
+    "newwave",
+    "synthpop"
+  ],
+  "Shriekback": [
+    "postpunk"
+  ],
+  "The Cult": [
+    "gothrock",
+    "postpunk",
+    "hardrock"
+  ],
+  "Wire": [
+    "postpunk",
+    "punk"
+  ],
+  "Bauhaus": [
+    "gothrock",
+    "postpunk"
+  ],
+  "The Chameleons": [
+    "postpunk"
+  ],
+  "Talking Heads": [
+    "newwave",
+    "artrock",
+    "postpunk"
+  ],
+  "Devo": [
+    "newwave",
+    "postpunk",
+    "synthpop"
+  ],
+  "Modern English": [
+    "postpunk",
+    "newwave"
+  ],
+  "Magazine": [
+    "postpunk"
+  ],
+  "Pere Ubu": [
+    "postpunk"
+  ],
+  "Cocteau Twins": [
+    "dreampop",
+    "ethereal",
+    "gothrock"
+  ],
+  "A.R. Kane": [
+    "dreampop",
+    "shoegaze"
+  ],
+  "Galaxie 500": [
+    "dreampop"
+  ],
+  "Wild Nothing": [
+    "dreampop"
+  ],
+  "Warpaint": [
+    "dreampop"
+  ],
+  "Japanese Breakfast": [
+    "dreampop"
+  ],
+  "Still Corners": [
+    "dreampop"
+  ],
+  "The xx": [
+    "dreampop"
+  ],
+  "Blonde Redhead": [
+    "noiserock",
+    "indie",
+    "dreampop",
+    "shoegaze"
+  ],
+  "Heaven 17": [
+    "synthpop"
+  ],
+  "Vince Clarke": [
+    "synthpop"
+  ],
+  "Thompson Twins": [
+    "synthpop"
+  ],
+  "Blancmange": [
+    "synthpop"
+  ],
+  "Eurythmics": [
+    "synthpop"
+  ],
+  "Thomas Dolby": [
+    "synthpop",
+    "newwave"
+  ],
+  "Howard Jones": [
+    "synthpop"
+  ],
+  "OMD": [
+    "synthpop"
+  ],
+  "Ultravox": [
+    "synthpop",
+    "newwave"
+  ],
+  "Talk Talk": [
+    "synthpop",
+    "postrock",
+    "sophistipop"
+  ],
+  "Landscape": [
+    "synthpop"
+  ],
+  "Re-Flex": [
+    "synthpop"
+  ],
+  "Kajagoogoo": [
+    "synthpop"
+  ],
+  "Soft Cell": [
+    "synthpop"
+  ],
+  "a-ha": [
+    "synthpop"
+  ],
+  "John Foxx": [
+    "synthpop"
+  ],
+  "Yello": [
+    "synthpop",
+    "electropop"
+  ],
+  "Bronski Beat": [
+    "synthpop"
+  ],
+  "The Communards": [
+    "synthpop"
+  ],
+  "The Cars": [
+    "newwave"
+  ],
+  "Squeeze": [
+    "newwave"
+  ],
+  "The Police": [
+    "newwave"
+  ],
+  "Blondie": [
+    "newwave",
+    "punk"
+  ],
+  "XTC": [
+    "newwave"
+  ],
+  "Elvis Costello & the Attractions": [
+    "newwave"
+  ],
+  "Pretenders": [
+    "newwave"
+  ],
+  "The Go-Go's": [
+    "newwave"
+  ],
+  "Joe Jackson": [
+    "newwave",
+    "sophistipop"
+  ],
+  "INXS": [
+    "newwave"
+  ],
+  "The Stranglers": [
+    "newwave",
+    "punk"
+  ],
+  "The Fixx": [
+    "newwave"
+  ],
+  "The B-52's": [
+    "newwave"
+  ],
+  "A Flock of Seagulls": [
+    "newwave",
+    "synthpop"
+  ],
+  "Wall of Voodoo": [
+    "newwave"
+  ],
+  "All About Eve": [
+    "gothrock"
+  ],
+  "The Mission": [
+    "gothrock"
+  ],
+  "Flesh for Lulu": [
+    "gothrock"
+  ],
+  "Fields of the Nephilim": [
+    "gothrock"
+  ],
+  "Alien Sex Fiend": [
+    "gothrock"
+  ],
+  "Clan of Xymox": [
+    "darkwave",
+    "gothrock"
+  ],
+  "Rosetta Stone": [
+    "gothrock"
+  ],
+  "R.E.M.": [
+    "alternative",
+    "janglepop"
+  ],
+  "The Go-Betweens": [
+    "janglepop"
+  ],
+  "The Bangles": [
+    "janglepop",
+    "newwave"
+  ],
+  "The Church": [
+    "janglepop"
+  ],
+  "Let's Active": [
+    "janglepop"
+  ],
+  "The Feelies": [
+    "janglepop"
+  ],
+  "Lloyd Cole and the Commotions": [
+    "janglepop",
+    "sophistipop"
+  ],
+  "The Housemartins": [
+    "janglepop"
+  ],
+  "The Long Ryders": [
+    "janglepop",
+    "neopsych"
+  ],
+  "The Dream Syndicate": [
+    "janglepop",
+    "neopsych"
+  ],
+  "Ash": [
+    "britpop"
+  ],
+  "Ocean Colour Scene": [
+    "britpop"
+  ],
+  "The Bluetones": [
+    "britpop"
+  ],
+  "Kula Shaker": [
+    "britpop"
+  ],
+  "Cast": [
+    "britpop"
+  ],
+  "The Verve": [
+    "britpop"
+  ],
+  "Dodgy": [
+    "britpop"
+  ],
+  "The Charlatans": [
+    "madchester",
+    "britpop"
+  ],
+  "Longpigs": [
+    "britpop"
+  ],
+  "Mansun": [
+    "britpop"
+  ],
+  "Tortoise": [
+    "postrock"
+  ],
+  "Godspeed You! Black Emperor": [
+    "postrock"
+  ],
+  "Explosions in the Sky": [
+    "postrock"
+  ],
+  "Mono": [
+    "postrock"
+  ],
+  "Sigur Rós": [
+    "postrock"
+  ],
+  "Mogwai": [
+    "postrock"
+  ],
+  "Isis": [
+    "postmetal",
+    "postrock"
+  ],
+  "Russian Circles": [
+    "postmetal",
+    "postrock"
+  ],
+  "Pelican": [
+    "postmetal",
+    "postrock"
+  ],
+  "Caspian": [
+    "postrock"
+  ],
+  "Bark Psychosis": [
+    "postrock"
+  ],
+  "Stereolab": [
+    "postrock",
+    "indiepop"
+  ],
+  "Seefeel": [
+    "postrock",
+    "shoegaze",
+    "idm"
+  ],
+  "This Will Destroy You": [
+    "ambientpostrock",
+    "postrock"
+  ],
+  "Red Sparowes": [
+    "postrock",
+    "postmetal"
+  ],
+  "God Is an Astronaut": [
+    "postrock"
+  ],
+  "Throbbing Gristle": [
+    "industrial"
+  ],
+  "Chris & Cosey": [
+    "industrial"
+  ],
+  "SPK": [
+    "industrial"
+  ],
+  "Psychic TV": [
+    "industrial"
+  ],
+  "Coil": [
+    "industrial"
+  ],
+  "Foetus": [
+    "industrial"
+  ],
+  "Meat Beat Manifesto": [
+    "industrial"
+  ],
+  "Severed Heads": [
+    "industrial"
+  ],
+  "Clock DVA": [
+    "industrial"
+  ],
+  "Test Dept": [
+    "industrial"
+  ],
+  "Einstürzende Neubauten": [
+    "industrial"
+  ],
+  "The Young Gods": [
+    "industrial"
+  ],
+  "In the Nursery": [
+    "industrial"
+  ],
+  "Can": [
+    "krautrock"
+  ],
+  "Neu!": [
+    "krautrock"
+  ],
+  "Cluster": [
+    "krautrock",
+    "kosmische",
+    "ambient"
+  ],
+  "Harmonia": [
+    "krautrock"
+  ],
+  "Faust": [
+    "krautrock"
+  ],
+  "Amon Düül II": [
+    "krautrock"
+  ],
+  "Ash Ra Tempel": [
+    "krautrock",
+    "spacerock"
+  ],
+  "Popol Vuh": [
+    "krautrock",
+    "ambient"
+  ],
+  "Guru Guru": [
+    "krautrock"
+  ],
+  "Agitation Free": [
+    "krautrock"
+  ],
+  "Kraan": [
+    "krautrock"
+  ],
+  "Gila": [
+    "krautrock"
+  ],
+  "Brainticket": [
+    "krautrock"
+  ],
+  "Xhol Caravan": [
+    "krautrock"
+  ],
+  "Tritonus": [
+    "krautrock"
+  ],
+  "Embryo": [
+    "krautrock"
+  ],
+  "LFO": [
+    "idm"
+  ],
+  "Speedy J": [
+    "idm",
+    "techno"
+  ],
+  "The Black Dog": [
+    "ambienttechno",
+    "idm"
+  ],
+  "Plaid": [
+    "idm"
+  ],
+  "µ-Ziq": [
+    "idm"
+  ],
+  "Mouse on Mars": [
+    "idm"
+  ],
+  "Luke Vibert": [
+    "idm"
+  ],
+  "Mark Pritchard": [
+    "idm"
+  ],
+  "B12": [
+    "idm",
+    "techno"
+  ],
+  "Richard Devine": [
+    "idm"
+  ],
+  "Bola": [
+    "idm"
+  ],
+  "Arovane": [
+    "idm"
+  ],
+  "Clark": [
+    "idm"
+  ],
+  "The Seeds": [
+    "garage",
+    "psych"
+  ],
+  "The Standells": [
+    "garage"
+  ],
+  "Paul Revere & the Raiders": [
+    "garage"
+  ],
+  "The 13th Floor Elevators": [
+    "psych",
+    "garage"
+  ],
+  "The Sonics": [
+    "garage"
+  ],
+  "The Electric Prunes": [
+    "garage",
+    "psych"
+  ],
+  "The Music Machine": [
+    "garage"
+  ],
+  "The Chocolate Watchband": [
+    "garage"
+  ],
+  "The Moving Sidewalks": [
+    "garage"
+  ],
+  "The Monks": [
+    "garage"
+  ],
+  "The Velvet Illusions": [
+    "garage"
+  ],
+  "The Bachs": [
+    "garage"
+  ],
+  "The Cave Men": [
+    "garage"
+  ],
+  "The Gentlemen": [
+    "garage"
+  ],
+  "The Index": [
+    "garage"
+  ],
+  "Velvet Haze": [
+    "garage"
+  ],
+  "The Omens": [
+    "garage"
+  ],
+  "The Modds": [
+    "garage"
+  ],
+  "The Whatt Four": [
+    "garage"
+  ],
+  "The Ruins": [
+    "garage"
+  ],
+  "The Contents Are": [
+    "garage"
+  ],
+  "Love": [
+    "psych",
+    "folkrock"
+  ],
+  "The Lovin' Spoonful": [
+    "folkrock"
+  ],
+  "Pentangle": [
+    "folkrock"
+  ],
+  "Steeleye Span": [
+    "folkrock"
+  ],
+  "The Grass Roots": [
+    "folkrock"
+  ],
+  "Strawbs": [
+    "folkrock"
+  ],
+  "The Stone Poneys": [
+    "folkrock"
+  ],
+  "Richard & Mimi Fariña": [
+    "folkrock"
+  ],
+  "Buddy Miller": [
+    "americana"
+  ],
+  "Drive-By Truckers": [
+    "americana"
+  ],
+  "Lucinda Williams": [
+    "americana"
+  ],
+  "Steve Earle": [
+    "americana",
+    "country"
+  ],
+  "Shovels & Rope": [
+    "americana"
+  ],
+  "Deer Tick": [
+    "americana"
+  ],
+  "Lucero": [
+    "americana"
+  ],
+  "The Wood Brothers": [
+    "americana"
+  ],
+  "Madison Cunningham": [
+    "americana"
+  ],
+  "Shakey Graves": [
+    "americana"
+  ],
+  "Lukas Nelson": [
+    "americana"
+  ],
+  "Miss Kittin & The Hacker": [
+    "electroclash"
+  ],
+  "Vitalic": [
+    "electroclash",
+    "electrohouse"
+  ],
+  "I-F": [
+    "electroclash"
+  ],
+  "DJ Hell": [
+    "electroclash",
+    "techno"
+  ],
+  "Le Tigre": [
+    "electroclash"
+  ],
+  "Add N to (X)": [
+    "electroclash"
+  ],
+  "Scissor Sisters": [
+    "electroclash"
+  ],
+  "Felix da Housecat": [
+    "electroclash",
+    "electrohouse"
+  ],
+  "Alter Ego": [
+    "electroclash"
+  ],
+  "Peaches": [
+    "electroclash"
+  ],
+  "Cat Stevens": [
+    "singersongwriter"
+  ],
+  "Paul Simon": [
+    "singersongwriter",
+    "folkrock"
+  ],
+  "Gordon Lightfoot": [
+    "singersongwriter"
+  ],
+  "Carly Simon": [
+    "singersongwriter"
+  ],
+  "John Denver": [
+    "singersongwriter"
+  ],
+  "Laura Nyro": [
+    "singersongwriter"
+  ],
+  "Tim Buckley": [
+    "singersongwriter",
+    "folk"
+  ],
+  "Townes Van Zandt": [
+    "singersongwriter",
+    "country",
+    "folk"
+  ],
+  "John Prine": [
+    "singersongwriter"
+  ],
+  "Judee Sill": [
+    "singersongwriter",
+    "folk"
+  ],
+  "Randy Newman": [
+    "singersongwriter"
+  ],
+  "Harry Chapin": [
+    "singersongwriter"
+  ],
+  "Jim Croce": [
+    "singersongwriter"
+  ],
+  "Don McLean": [
+    "singersongwriter"
+  ],
+  "Tom Waits": [
+    "singersongwriter"
+  ],
+  "Van Morrison": [
+    "singersongwriter",
+    "soul"
+  ],
+  "Janis Ian": [
+    "singersongwriter"
+  ],
+  "Joan Armatrading": [
+    "singersongwriter"
+  ],
+  "Al Stewart": [
+    "singersongwriter"
+  ],
+  "Kris Kristofferson": [
+    "singersongwriter",
+    "country"
+  ],
+  "Bruce Cockburn": [
+    "singersongwriter"
+  ],
+  "John Martyn": [
+    "singersongwriter",
+    "folk"
+  ],
+  "Roy Harper": [
+    "singersongwriter"
+  ],
+  "David Crosby": [
+    "singersongwriter",
+    "folkrock"
+  ],
+  "Graham Nash": [
+    "singersongwriter"
+  ],
+  "Loudon Wainwright III": [
+    "singersongwriter"
+  ],
+  "Tim Hardin": [
+    "singersongwriter"
+  ],
+  "Melanie": [
+    "singersongwriter"
+  ],
+  "Billy Joel": [
+    "singersongwriter"
+  ],
+  "Dory Previn": [
+    "singersongwriter"
+  ],
+  "Steely Dan": [
+    "yachtrock",
+    "jazzrock"
+  ],
+  "The Doobie Brothers": [
+    "yachtrock"
+  ],
+  "Toto": [
+    "yachtrock"
+  ],
+  "Christopher Cross": [
+    "yachtrock"
+  ],
+  "Michael McDonald": [
+    "yachtrock"
+  ],
+  "Kenny Loggins": [
+    "yachtrock"
+  ],
+  "Ambrosia": [
+    "yachtrock"
+  ],
+  "Boz Scaggs": [
+    "yachtrock"
+  ],
+  "Pablo Cruise": [
+    "yachtrock"
+  ],
+  "Rupert Holmes": [
+    "yachtrock"
+  ],
+  "Bobby Caldwell": [
+    "soul",
+    "yachtrock"
+  ],
+  "Little River Band": [
+    "softrock",
+    "yachtrock"
+  ],
+  "Al Jarreau": [
+    "fusion",
+    "yachtrock"
+  ],
+  "Airplay": [
+    "yachtrock"
+  ],
+  "Stephen Bishop": [
+    "yachtrock"
+  ],
+  "Gino Vannelli": [
+    "yachtrock"
+  ],
+  "Donald Fagen": [
+    "yachtrock"
+  ],
+  "Nicolette Larson": [
+    "yachtrock"
+  ],
+  "Bill LaBounty": [
+    "yachtrock"
+  ],
+  "England Dan & John Ford Coley": [
+    "softrock",
+    "yachtrock"
+  ],
+  "Seals and Crofts": [
+    "softrock",
+    "yachtrock"
+  ],
+  "Firefall": [
+    "softrock",
+    "yachtrock"
+  ],
+  "Orleans": [
+    "yachtrock"
+  ],
+  "Captain & Tennille": [
+    "softrock",
+    "yachtrock"
+  ],
+  "Michael Franks": [
+    "fusion",
+    "yachtrock"
+  ],
+  "George Benson": [
+    "jazzfunk",
+    "yachtrock"
+  ],
+  "Ned Doheny": [
+    "yachtrock"
+  ],
+  "Air Supply": [
+    "softrock",
+    "yachtrock"
+  ],
+  "Kings of Leon": [
+    "postpunkrevival"
+  ],
+  "Kaiser Chiefs": [
+    "postpunkrevival"
+  ],
+  "Longwave": [
+    "postpunkrevival"
+  ],
+  "Glasvegas": [
+    "postpunkrevival"
+  ],
+  "The National": [
+    "indie",
+    "postpunkrevival"
+  ],
+  "The Raveonettes": [
+    "postpunkrevival",
+    "noisepop"
+  ],
+  "The Libertines": [
+    "postpunkrevival",
+    "indie",
+    "garage"
+  ],
+  "The Hold Steady": [
+    "indie",
+    "heartland",
+    "postpunkrevival"
+  ],
+  "Two Door Cinema Club": [
+    "postpunkrevival"
+  ],
+  "Black Rebel Motorcycle Club": [
+    "postpunkrevival",
+    "garage",
+    "neopsych"
+  ],
+  "The Hives": [
+    "garage",
+    "postpunkrevival"
+  ],
+  "Clairo": [
+    "bedroompop"
+  ],
+  "girl in red": [
+    "bedroompop"
+  ],
+  "Cavetown": [
+    "bedroompop"
+  ],
+  "mxmtoon": [
+    "bedroompop"
+  ],
+  "Gus Dapperton": [
+    "bedroompop"
+  ],
+  "Claud": [
+    "bedroompop"
+  ],
+  "beabadoobee": [
+    "bedroompop"
+  ],
+  "Eyedress": [
+    "bedroompop"
+  ],
+  "Hannah Jadagu": [
+    "bedroompop"
+  ],
+  "awfultune": [
+    "bedroompop"
+  ],
+  "Bingo Players": [
+    "electrohouse"
+  ],
+  "Dada Life": [
+    "electrohouse"
+  ],
+  "Dirty South (DJ)": [
+    "electrohouse"
+  ],
+  "EDX": [
+    "electrohouse"
+  ],
+  "Fedde le Grand": [
+    "electrohouse"
+  ],
+  "Feed Me": [
+    "electrohouse"
+  ],
+  "Felguk": [
+    "electrohouse"
+  ],
+  "John Dahlbäck": [
+    "electrohouse"
+  ],
+  "Kris Menace": [
+    "electrohouse"
+  ],
+  "Mason": [
+    "electrohouse"
+  ],
+  "Mike Hawkins": [
+    "electrohouse"
+  ],
+  "Morgan Page": [
+    "electrohouse"
+  ],
+  "Sander van Doorn": [
+    "electrohouse"
+  ],
+  "Steve Angello": [
+    "electrohouse",
+    "bigroom",
+    "proghouse"
+  ],
+  "Tocadisco": [
+    "electrohouse"
+  ],
+  "Ellie Goulding": [
+    "electropop"
+  ],
+  "Owl City": [
+    "electropop",
+    "synthpop"
+  ],
+  "MNDR": [
+    "electropop"
+  ],
+  "Kesha": [
+    "electropop"
+  ],
+  "The Juan MacLean": [
+    "dancepunkrevival",
+    "house"
+  ],
+  "The Presets": [
+    "dancepunkrevival",
+    "electroclash"
+  ],
+  "Midnight Juggernauts": [
+    "dancepunkrevival",
+    "bloghouse"
+  ],
+  "!!!": [
+    "dancepunkrevival"
+  ],
+  "Shout Out Out Out Out": [
+    "dancepunkrevival"
+  ],
+  "Brothertiger": [
+    "chillwave"
+  ],
+  "Nite Jewel": [
+    "chillwave"
+  ],
+  "Slow Magic": [
+    "chillwave"
+  ],
+  "Teengirl Fantasy": [
+    "chillwave"
+  ],
+  "KSHMR": [
+    "bigroom"
+  ],
+  "Nicky Romero": [
+    "bigroom"
+  ],
+  "Jordy Dazz": [
+    "bigroom"
+  ],
+  "Vicetone": [
+    "bigroom"
+  ],
+  "Otto Knows": [
+    "bigroom"
+  ],
+  "Sunnery James & Ryan Marciano": [
+    "bigroom"
+  ],
+  "Syn Cole": [
+    "bigroom"
+  ],
+  "Stephan Bodzin": [
+    "melodictechno"
+  ],
+  "Innellea": [
+    "melodictechno"
+  ],
+  "Extrawelt": [
+    "melodictechno",
+    "techno"
+  ],
+  "Rodriguez Jr.": [
+    "melodictechno"
+  ],
+  "Agents of Time": [
+    "melodictechno"
+  ],
+  "Mathame": [
+    "melodictechno"
+  ],
+  "Local Dialect": [
+    "melodictechno"
+  ],
+  "Giorgia Angiuli": [
+    "melodictechno"
+  ],
+  "Patrice Bäumel": [
+    "melodictechno"
+  ],
+  "Hannes Bieger": [
+    "melodictechno"
+  ],
+  "Recondite": [
+    "melodictechno"
+  ],
+  "Lastlings": [
+    "melodictechno"
+  ],
+  "Joris Voorn": [
+    "melodictechno"
+  ],
+  "Joris Delacroix": [
+    "melodictechno"
+  ],
+  "Joachim Pastor": [
+    "melodictechno"
+  ],
+  "Level 42": [
+    "sophistipop",
+    "jazzfunk"
+  ],
+  "The Blow Monkeys": [
+    "sophistipop"
+  ],
+  "Basia": [
+    "sophistipop"
+  ],
+  "Black": [
+    "sophistipop"
+  ],
+  "Hue and Cry": [
+    "sophistipop"
+  ],
+  "Johnny Hates Jazz": [
+    "sophistipop"
+  ],
+  "Matt Bianco": [
+    "sophistipop"
+  ],
+  "Working Week": [
+    "sophistipop"
+  ],
+  "Double": [
+    "sophistipop"
+  ],
+  "Love and Money": [
+    "sophistipop"
+  ],
+  "The Pale Fountains": [
+    "sophistipop"
+  ],
+  "ABC": [
+    "synthpop",
+    "newwave",
+    "sophistipop"
   ]
 }
