@@ -7402,22 +7402,17 @@
       },
       {
         "id": "eurodance",
-        "note": "Snap! had racks of them. In a 1994 interview they called the sampler their main tool: vocals, drums and synthesizer patterns all went through it. Asked what Eurodance was made with in the 1990s, the producer Roby Arduini also names an Akai sampler.",
+        "note": "Snap!'s 1994 equipment list has nine of them. \"We just sample everything as much as we can,\" they said that year: vocals, drums and synthesizer patterns all went through the sampler. Asked what Eurodance was made with in the 1990s, the producer Roby Arduini also names an Akai sampler.",
         "sources": [
           {
             "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
             "u": "https://www.muzines.co.uk/articles/snap-to-tomorrow/8245",
-            "q": "sampling by Akai, and DATs by Tascam - part of the armoury used to create the Snap! sound."
+            "q": "Akai S1100 (x 2) Akai S1000 (x 2) Akai S3200 (x 5)"
           },
           {
             "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
             "u": "https://www.muzines.co.uk/articles/snap-to-tomorrow/8245",
-            "q": "Did Luca and Michael see the sampler as their first musical instrument?"
-          },
-          {
-            "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
-            "u": "https://www.muzines.co.uk/articles/snap-to-tomorrow/8245",
-            "q": "It is our main tool because we believe in keeping everything in one format."
+            "q": "We just sample everything as much as we can."
           },
           {
             "t": "The Mix, November 1994 (mu:zines): SNAP! to tomorrow",
@@ -8790,7 +8785,7 @@
       },
       {
         "id": "nowave",
-        "note": "Mars detuned their guitars, which was hardly related to any rock tradition. Glenn Branca, a driving force behind the genre, was known for alternative tunings.",
+        "note": "Mars detuned their guitars, a decision the critic Byron Coley calls only tangentially related to any known rock tradition. Glenn Branca, a driving force behind the genre, was known for alternative tunings.",
         "sources": [
           {
             "t": "Warped Reality: interview with Byron Coley",
@@ -12767,7 +12762,7 @@
     "genres": [
       {
         "id": "drone",
-        "note": "The core of the sound of Sunn O))), who named themselves after the maker. With no drummer, the duo's music is driven by these amps.",
+        "note": "The core of the sound of Sunn O))), who are named after these amps. With no drummer, the duo's music is driven by them.",
         "sources": [
           {
             "t": "Guitar World: Sunn O))): Black Hole Sunn",
