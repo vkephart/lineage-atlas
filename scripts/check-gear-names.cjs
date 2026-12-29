@@ -2,7 +2,7 @@
 // guarantee does not cover them; gearNames in src/Atlas.tsx moves them apart. Run it after adding gear or genres to gear, or
 // after a change to the layout or the names. The layouts run side by side: two to three minutes for all four.
 //   npm run dev, then: node scripts/check-gear-names.cjs [phone|wide|all] [gear id …]      (ATLAS_URL to use another server)
-// Exits 1 on an overlap. A name that touches another lit genre's disc or is cut off by the side of the screen is listed, not
+// Exits 1 on an overlap. A name that touches another lit genre's disc, stands nearer to it than to its own or is cut off by the side of the screen is listed, not
 // failed: some discs stand too close together for it, and the widest-reaching gear cannot all be framed on a small screen.
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
@@ -29,15 +29,19 @@ const measure = () => {
     return { name: nl.children[0].innerText, lines, disc: [d.left, d.top, d.right, d.bottom] };
   });
   const over = (a, b) => Math.min(Math.min(a[2], b[2]) - Math.max(a[0], b[0]), Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
-  const names = [], discs = [], cut = [];
+  const gap = (a, d) => Math.hypot(Math.max(0, d[0] - a[2], a[0] - d[2]), Math.max(0, d[1] - a[3], a[1] - d[3]));
+  const near = (a, d) => Math.min(...a.lines.map((p) => gap(p, d)));
+  const names = [], discs = [], cut = [], stray = [];
   lit.forEach((a, i) => {
     lit.forEach((b, j) => {
       if (j > i && a.lines.some((p) => b.lines.some((q) => over(p, q) > 1.5))) names.push(a.name + ' / ' + b.name);
       if (j !== i && a.lines.some((p) => over(p, b.disc) > 3)) discs.push(a.name + ' on ' + b.name);
     });
+    const own = near(a, a.disc), other = lit.filter((b) => b !== a && near(a, b.disc) < own - 1).sort((b, c) => near(a, b.disc) - near(a, c.disc))[0];
+    if (other) stray.push(a.name + ' by ' + other.name + ' (' + near(a, other.disc).toFixed(0) + 'px, its own ' + own.toFixed(0) + 'px)');
     if (a.lines.some((p) => p[0] < 0 || p[2] > innerWidth)) cut.push(a.name);
   });
-  return { n: lit.length, names, discs, cut };
+  return { n: lit.length, names, discs, cut, stray };
 };
 
 (async () => {
@@ -66,9 +70,9 @@ const measure = () => {
       await ctx.close();
     }));
     const f = (k) => gear.filter((g) => res[g.id][k].length).map((g) => `  ${g.id}: ${res[g.id][k].join('; ')}`);
-    const o = f('names'), d = f('discs'), c = f('cut'); bad += o.length;
-    console.log(`${name}: ${gear.length} pieces · ${o.length} with overlapping names · ${d.length} with a name on another lit disc · ${c.length} with a name cut off by the screen's side`);
-    [['overlap', o], ['on a disc', d], ['cut off', c]].forEach(([t, l]) => { if (l.length) console.log(` ${t}:\n${l.join('\n')}`); });
+    const o = f('names'), d = f('discs'), c = f('cut'), y = f('stray'); bad += o.length;
+    console.log(`${name}: ${gear.length} pieces · ${o.length} with overlapping names · ${d.length} with a name on another lit disc · ${y.length} with a name nearer to another lit disc than to its own · ${c.length} with a name cut off by the screen's side`);
+    [['overlap', o], ['on a disc', d], ['nearer to another', y], ['cut off', c]].forEach(([t, l]) => { if (l.length) console.log(` ${t}:\n${l.join('\n')}`); });
   }));
   await browser.close();
   process.exit(bad ? 1 : 0);

@@ -506,16 +506,18 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   bandPos: Record<string, { x: number; y: number; s: number; hide: boolean }[]> = {};
   /** Where the names of a piece of gear's genres are drawn. All of them are lit, at the landmarks' size and whatever the
    *  tier, so computeLod's promise that no two names overlap does not cover them. A name keeps its place under its
-   *  disc where it can; one that would run into another lit name or disc is moved sideways, still under its disc, else
-   *  lower or above the disc. Worked out per tier and written as CSS (gearCss), like the lane labels: a pinch only switches
-   *  tier. Returns, per tier, how far each name is moved in map units; one that stays put is left out. */
+   *  disc where it can; one that would run into another lit name or disc is moved sideways, else beside,
+   *  below or above its disc, and not nearer to another lit disc than to its own, or it reads as that one's name.
+   *  Worked out per tier and written as CSS (gearCss), like the lane labels: a pinch only switches tier. Returns, per tier, how far each name is moved in map units; one that stays put is left out. */
   private gearNames(gear: Gear) {
     if (this._gearNames && this._gearNames.id === gear.id) return this._gearNames.at;
     type B = [number, number, number, number];
     const area = (a: B, b: B) => Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
+    const gap = (b: B, d: B) => Math.hypot(Math.max(0, d[0] - b[2], b[0] - d[2]), Math.max(0, d[1] - b[3], b[1] - d[3]));
     const list = this.gearGenres(gear).map((id) => this.byId[id]).sort((a, b) => this.rank[a.id] - this.rank[b.id]).map((g) => {
-      const r = this.nodeR(g), n = this.nameBox[g.id], top = g.y - (2 * r + 8 + n.h + 15) / 2;
-      return { g, r, n, top, ly: top + 2 * r + 8 };
+      // nameBox is on the wide side; here that would leave a name moved sideways short of its disc
+      const r = this.nodeR(g), h = this.nameBox[g.id].h, n = { w: Math.min(this.nameBox[g.id].w, g.name.length * 5.8 + 6), h }, top = g.y - (2 * r + 8 + h + 15) / 2;
+      return { g, r, n, top, ly: top + 2 * r + 8, disc: [g.x - r, top, g.x + r, top + 2 * r] as B };
     });
     const at = LOD_S.map((sc) => {
       const yearH = sc <= LOD_YEAR_MAX_S ? 15 : 0;
@@ -524,29 +526,39 @@ export class Atlas extends React.Component<Record<string, never>, State> {
         const spot = (dx: number, dy: number, c: number) => ({ dx, dy, c, b: [g.x - hw + dx, ly + dy - sc, g.x + hw + dx, ly + dy + h] as B });
         const out = [spot(0, 0, 0)];
         [0.2, 0.4, 0.6, 0.8, 1].forEach((f) => out.push(spot(side * f, 0, f), spot(-side * f, 0, f)));
+        [1, -1].forEach((f) => out.push(spot(f * (hw + r), top + r - ly - h / 2, 1.5))); // beside the disc
         [0, 0.5, -0.5, 1, -1].forEach((f) => out.push(spot(side * f, up, 2 + Math.abs(f)), spot(side * f, h, 3 + Math.abs(f))));
         return out;
       });
       // the frame is often as far out as it goes: a name moved past the first or last genre would be under the ruler or the sheet
       const y0 = Math.min(...list.map((n) => n.top)), y1 = Math.max(...spots.map((o) => o[0].b[3]));
-      const pick = list.map(() => 0);
+      let pick = list.map(() => 0);
       const cost = (i: number, o: number) => {
-        const a = spots[i][o]; let c = a.c * 0.01 + (a.b[1] < y0 - 1 || a.b[3] > y1 + 1 ? 60 : 0);
+        const a = spots[i][o]; let c = a.c * 0.01 + (a.b[1] < y0 - 1 || a.b[3] > y1 + 1 ? 60 : 0), own = gap(a.b, list[i].disc), stray = 0;
         list.forEach((m, j) => {
           if (j === i) return;
-          c += (area(a.b, spots[j][pick[j]].b) + area(a.b, [m.g.x - m.r, m.top, m.g.x + m.r, m.top + 2 * m.r])) / (sc * sc);
+          c += (area(a.b, spots[j][pick[j]].b) + area(a.b, m.disc)) / (sc * sc);
+          const d = gap(a.b, m.disc) - own; if (d < 3 * sc) stray = Math.max(stray, d < 0 ? 40 : 12);
         });
-        return c;
+        return c + stray;
       };
-      // a few rounds: each name in turn takes its best place given where the others stand
-      for (let q = 0, moved = true; moved && q < 6; q++) {
-        moved = false;
-        for (let i = list.length - 1; i >= 0; i--) {
-          let best = pick[i], bc = cost(i, best);
-          spots[i].forEach((_, o) => { const c = cost(i, o); if (c < bc - 1e-6) { best = o; bc = c; } });
-          if (best !== pick[i]) { pick[i] = best; moved = true; }
+      // Each name in turn takes its best place given where the others stand, for a few rounds. Where that ends depends on
+      // who goes first, so it is tried from several of them and the best result kept.
+      const N = list.length; let best = pick, bestC = Infinity;
+      for (let from = 0; from < Math.min(N, 8) && bestC > 0; from++) {
+        pick = list.map(() => 0);
+        for (let q = 0, moved = true; moved && q < 6; q++) {
+          moved = false;
+          for (let n = 0; n < N; n++) {
+            const i = (from + N - 1 - n + N) % N; let to = pick[i], c = cost(i, to);
+            spots[i].forEach((_, o) => { const d = cost(i, o); if (d < c - 1e-6) { to = o; c = d; } });
+            if (to !== pick[i]) { pick[i] = to; moved = true; }
+          }
         }
+        const total = list.reduce((t, _, i) => t + cost(i, pick[i]), 0);
+        if (total < bestC) { bestC = total; best = pick; }
       }
+      pick = best;
       const o: Record<string, { dx: number; dy: number }> = {};
       list.forEach(({ g }, i) => { const p = spots[i][pick[i]]; if (p.dx || p.dy) o[g.id] = { dx: Math.round(p.dx), dy: Math.round(p.dy) }; });
       return o;
