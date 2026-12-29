@@ -4582,38 +4582,6 @@
           }
         ]
       }
-    ],
-    "used": [
-      {
-        "id": "bedroompop",
-        "by": [
-          {
-            "a": "Mac DeMarco",
-            "t": "Mixdown: Rig Rundown: Mac DeMarco",
-            "u": "https://mixdownmag.com.au/features/rig-rundown-mac-demarco/",
-            "q": "his pedalboard consisted of a MXR Micro-Amp, Boss CE-3 Chorus"
-          },
-          {
-            "a": "Claud",
-            "t": "Mixdown: Claud on Supermodels",
-            "u": "https://mixdownmag.com.au/features/gear-talks-claud-on-their-album-supermodels-creative-process-and-go-to-gear/",
-            "q": "My guitar runs through a pedal board that has chorus, reverb, and Boss Super Overdrive pedal"
-          },
-          {
-            "a": "Hannah Jadagu",
-            "t": "Guitar World: Hannah Jadagu",
-            "u": "https://www.guitarworld.com/features/hannah-jadagu-aperture-sub-pop",
-            "q": "an MXR Analog Chorus and a Z.Vex Instant Lo-Fi Junky"
-          },
-          {
-            "a": "Mk.gee",
-            "t": "Gearnews: the Mk.gee guitar tone",
-            "u": "https://www.gearnews.com/the-mk-gee-guitar-tone-perfect-match/",
-            "q": "Waza Craft pedal CE-2W is on his board"
-          }
-        ],
-        "elsewhere": 12
-      }
     ]
   },
   {
