@@ -8100,5 +8100,24 @@
         "q": "is influenced by various genres, from punk, new wave and British pub rock to elements of 1950s rock and roll, R&B and rockabilly"
       }
     ]
+  },
+  {
+    "from": "altdance",
+    "to": "dancepunkrevival",
+    "rel": "stylistic",
+    "strength": 0.45,
+    "note": "New Order's influence runs through the DFA catalogue; LCD Soundsystem's 'Tribulations' has been called 'New Order-esque'.",
+    "sources": [
+      {
+        "t": "Wikipedia: DFA Records",
+        "u": "https://en.wikipedia.org/wiki/DFA_Records",
+        "q": "The influence of musicians and bands like Brian Eno, Talking Heads, Liquid Liquid, ESG, Blondie, Yazoo, New Order, and Chicago house music can be heard throughout the DFA catalog."
+      },
+      {
+        "t": "Phoenix New Times: LCD Soundsystem at 20",
+        "u": "https://www.phoenixnewtimes.com/music/lcd-soundsystem-20-year-anniversary-20901277/",
+        "q": "this dark, New Order-esque jam that earned some airplay and even placements on game and TV soundtracks"
+      }
+    ]
   }
 ]
