@@ -26,6 +26,7 @@ Static site: Vite + React 19 + TypeScript, no backend. Deployed to GitHub Pages 
 | `scripts/check-sources.mjs` | Opens the pages recorded as `sources` and checks that each quoted passage is on them. |
 | `scripts/check-layout.cjs` | Layout regression check in Chromium (see *Verifying a pull request*). |
 | `scripts/webkit-check.cjs` | Runs the atlas in WebKit, iPhone Safari's engine family, and exercises zooming. |
+| `scripts/check-gear-names.cjs` | Opens every piece of gear at phone and wide sizes and fails where the names of its genres overlap on the map. |
 | `scripts/check-journeys.cjs` | Walks every journey step at phone and wide sizes and fails where the step's genre is hidden. |
 | `design-handoff/` | The original Claude Design export (prototype HTML, dataset, 50 chat transcripts). Reference only; never edited. |
 
@@ -276,6 +277,8 @@ genre to its first canonical records, not its naming or commercial peak. Keep "r
   than six, and Often Used by Its Artists, each with its count. A piece's page keeps the two apart as well, and lights both on the map. A search for a kind ("amps", "fx", "rack": `KIND_WORDS` holds the everyday words) lists all of it. Its genres are lit and framed, and no line is lit:
   the genres share a tool, not a lineage. Some gear reaches from the first row to the last, so its frame may go as far
   out as the whole-map fit (0.085 on a phone, 0.105 wider), and lit names are drawn at the landmarks' size (`.gx-gear`).
+  All of them are lit whatever the tier, so `computeLod` does not keep them apart: `gearNames` moves one that would run into another
+  sideways, lower or above its disc. `node scripts/check-gear-names.cjs all` opens every piece and fails on an overlap.
   On a tablet held upright the open legend is folded, for there is no room between it and the panel. A phone held
   sideways is too short for the widest-reaching gear: some of its genres are a pan away.
 - Title cards (the head of a genre's panel) are the one place display faces other than Archivo appear, set in the
