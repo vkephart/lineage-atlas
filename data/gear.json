@@ -1320,7 +1320,7 @@
             "q": "you only have the lead vocal and the vocoder vocals in the chorus"
           }
         ],
-        "elsewhere": 6
+        "elsewhere": 8
       }
     ]
   },
@@ -1996,7 +1996,7 @@
             "q": "All my tracks are 100% FL Studio"
           }
         ],
-        "elsewhere": 9
+        "elsewhere": 10
       }
     ]
   },
@@ -3403,7 +3403,7 @@
       },
       {
         "id": "desertrock",
-        "note": "Josh Homme tuned down to C in Kyuss because he wanted a sound of his own. Guitar World says he was \"down-tuning a whole genre into existence\".",
+        "note": "Josh Homme tuned down to C in Kyuss partly because he wanted a sound of his own. Guitar World says he was \"down-tuning a whole genre into existence\".",
         "sources": [
           {
             "t": "Guitar World: Josh Homme",
@@ -10134,7 +10134,7 @@
             "q": "ProCo Rat-2 distortion pedal"
           }
         ],
-        "elsewhere": 10
+        "elsewhere": 11
       }
     ]
   },
@@ -10192,7 +10192,7 @@
             "q": "Aaron’s main guitar is a 1979 Epiphone Sheraton"
           }
         ],
-        "elsewhere": 4
+        "elsewhere": 6
       }
     ]
   },
@@ -10283,7 +10283,7 @@
     "aka": "audio interface · Scarlett 2i2 · Scarlett Solo",
     "kind": "Studio gear",
     "when": "2011 on",
-    "def": "A range of red boxes that connect microphones and instruments to a computer by USB. Its makers count more than six million of them.",
+    "def": "A range of red boxes that connect microphones and instruments to a computer by USB. In 2023 its makers thought there were more than six million of them.",
     "sources": [
       {
         "t": "Focusrite: Ten years of making records",
