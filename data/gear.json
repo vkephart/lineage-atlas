@@ -1044,6 +1044,27 @@
             "q": "It took four days alone just doing the wah-wah guitar."
           }
         ]
+      },
+      {
+        "id": "glamrock",
+        "note": "Mick Ronson's sound with David Bowie generally came through one, says the engineer Ken Scott: he moved it until the sound was right and left it there. Marc Bolan used a wah on \"Get It On\".",
+        "sources": [
+          {
+            "t": "Guitar.com: Remembering Mick Ronson",
+            "u": "https://guitar.com/features/interviews/remembering-mick-ronson-the-best-guitarist-david-bowie-ever-had",
+            "q": "Mick would start at one end of the wah and slowly work down or come up, he’d hit the sound we wanted, leave it there."
+          },
+          {
+            "t": "Guitar.com: Remembering Mick Ronson",
+            "u": "https://guitar.com/features/interviews/remembering-mick-ronson-the-best-guitarist-david-bowie-ever-had",
+            "q": "Through the Cry Baby is generally how we got his sound"
+          },
+          {
+            "t": "MusicRadar: When T. Rex opened the floodgates of glam rock with Get It On",
+            "u": "https://www.musicradar.com/artists/marc-is-criminally-underrated-as-a-guitarist-all-rock-n-rollers-love-t-rex-and-theres-a-little-bit-of-t-rex-in-every-rock-n-roll-band-when-t-rex-opened-the-floodgates-of-glam-rock-with-the-riff-driven-groove-of-get-it-on",
+            "q": "a wah-wah pedal, a treble booster and a Fuzz Face pedal for distortion"
+          }
+        ]
       }
     ]
   },
@@ -1151,6 +1172,59 @@
             "t": "Wikipedia: In the Land of Grey and Pink",
             "u": "https://en.wikipedia.org/wiki/In_the_Land_of_Grey_and_Pink",
             "q": "David Sinclair played most of the solos on the track, and indeed the entire album, on either fuzztone organ or piano."
+          }
+        ]
+      },
+      {
+        "id": "spacerock",
+        "note": "Fuzz and tremolo, both built into their amplifiers, were key to the signature sound of Spacemen 3. PopMatters hears a \"slow motion fuzz\" in the title track of Loop's \"Fade Out\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Spacemen 3",
+            "u": "https://en.wikipedia.org/wiki/Spacemen_3",
+            "q": "Both of their new amplifiers included distortion/fuzz and tremolo; these two effects were key components of Spacemen 3's signature sound."
+          },
+          {
+            "t": "PopMatters: Loop reissues",
+            "u": "https://popmatters.com/review/165173-loop-reissues-please-see-notes",
+            "q": "the slow motion fuzz of the title track"
+          }
+        ]
+      },
+      {
+        "id": "heavypsych",
+        "note": "Rolling Stone names Blue Cheer's \"corrosive fuzz guitars\" beside their great wall of Marshalls. Wikipedia counts the band, with Iron Butterfly and Vanilla Fudge, among those who made a loud, stripped-down, \"fuzzy\" acid rock or hard rock.",
+        "sources": [
+          {
+            "t": "Rolling Stone: Where Are They Now: Blue Cheer",
+            "u": "https://www.rollingstone.com/music/music-news/where-are-they-now-blue-cheer-44367/",
+            "q": "With its great wall of Marshall amps and its corrosive fuzz guitars, the San Francisco power trio Blue Cheer played heavy metal before there was a name for it."
+          },
+          {
+            "t": "Wikipedia: Acid rock",
+            "u": "https://en.wikipedia.org/wiki/Acid_rock",
+            "q": "creating stripped-downed, loud, intense, and \"fuzzy\" acid rock or hard rock"
+          }
+        ]
+      },
+      {
+        "id": "glamrock",
+        "note": "Sound on Sound describes glam as pop melodies melded with crunching, fuzzy guitars and heavy drums. Marc Bolan used a Fuzz Face on \"Get It On\", and Mick Ronson a Tone Bender on David Bowie's \"Moonage Daydream\".",
+        "sources": [
+          {
+            "t": "Sound on Sound: Classic Tracks, Blondie's Hanging On The Telephone (Mike Chapman)",
+            "u": "https://www.soundonsound.com/techniques/classic-tracks-blondie-hanging-telephone",
+            "q": "the glam music that melded pop melodies with crunching, fuzzy guitars and heavy drums"
+          },
+          {
+            "t": "MusicRadar: When T. Rex opened the floodgates of glam rock with Get It On",
+            "u": "https://www.musicradar.com/artists/marc-is-criminally-underrated-as-a-guitarist-all-rock-n-rollers-love-t-rex-and-theres-a-little-bit-of-t-rex-in-every-rock-n-roll-band-when-t-rex-opened-the-floodgates-of-glam-rock-with-the-riff-driven-groove-of-get-it-on",
+            "q": "a wah-wah pedal, a treble booster and a Fuzz Face pedal for distortion"
+          },
+          {
+            "t": "Premier Guitar: The Story of the Mighty Tone Bender Fuzz",
+            "u": "https://www.premierguitar.com/gear/fifty-years-of-filth-the-story-of-the-mighty-tone-bender-fuzz",
+            "q": "Ronson used the Bender to push his sound through the sonic stratosphere on songs like “Moonage Daydream”"
           }
         ]
       }
@@ -1677,6 +1751,27 @@
             "t": "Americana UK: The Unsung Heroes of Americana, The Banjo",
             "u": "https://americana-uk.com/the-unsung-heroes-of-americana-the-banjo",
             "q": "it remains an important instrument in Americana and is at the root of a lot of seminal recordings"
+          }
+        ]
+      },
+      {
+        "id": "indiefolk",
+        "note": "Sufjan Stevens is known for playing it often, and it became synonymous with Mumford & Sons. Fleet Foxes set out to fill the melodic spaces of their debut with guitars, mandolins and banjos.",
+        "sources": [
+          {
+            "t": "Wikipedia: Sufjan Stevens",
+            "u": "https://en.wikipedia.org/wiki/Sufjan_Stevens",
+            "q": "Stevens is known for his frequent use of the banjo"
+          },
+          {
+            "t": "Wikipedia: Mumford & Sons",
+            "u": "https://en.wikipedia.org/wiki/Mumford_%26_Sons",
+            "q": "Banjo, an instrument that had become synonymous with the band"
+          },
+          {
+            "t": "Wikipedia: Fleet Foxes (album)",
+            "u": "https://en.wikipedia.org/wiki/Fleet_Foxes_(album)",
+            "q": "we would try and use guitars and mandolins and banjos and other little guys to fill the melodic spaces in the music"
           }
         ]
       }
@@ -3035,6 +3130,27 @@
             "q": "Clapton used this amplifier, along with his 1960 Gibson Les Paul Standard (the \"Beano\"), on the John Mayall & the Bluesbreakers' 1966 album"
           }
         ]
+      },
+      {
+        "id": "glamrock",
+        "note": "Mick Ronson's sound with David Bowie was always a Les Paul through a Marshall and a Cry Baby wah, says the engineer Ken Scott. Marc Bolan played lead on one on \"Get It On\".",
+        "sources": [
+          {
+            "t": "Guitar.com: Remembering Mick Ronson",
+            "u": "https://guitar.com/features/interviews/remembering-mick-ronson-the-best-guitarist-david-bowie-ever-had",
+            "q": "it was always the Gibson Les Paul through a Marshall and the Cry Baby wah"
+          },
+          {
+            "t": "MusicRadar: When T. Rex opened the floodgates of glam rock with Get It On",
+            "u": "https://www.musicradar.com/artists/marc-is-criminally-underrated-as-a-guitarist-all-rock-n-rollers-love-t-rex-and-theres-a-little-bit-of-t-rex-in-every-rock-n-roll-band-when-t-rex-opened-the-floodgates-of-glam-rock-with-the-riff-driven-groove-of-get-it-on",
+            "q": "Marc picked up his second guitar - a late-‘60s Les Paul with an orange top"
+          },
+          {
+            "t": "MusicRadar: When T. Rex opened the floodgates of glam rock with Get It On",
+            "u": "https://www.musicradar.com/artists/marc-is-criminally-underrated-as-a-guitarist-all-rock-n-rollers-love-t-rex-and-theres-a-little-bit-of-t-rex-in-every-rock-n-roll-band-when-t-rex-opened-the-floodgates-of-glam-rock-with-the-riff-driven-groove-of-get-it-on",
+            "q": "Marc played lead with it and used some cool guitar effects"
+          }
+        ]
       }
     ],
     "used": [
@@ -3780,6 +3896,38 @@
             "t": "Wikipedia: Marshall Amplification",
             "u": "https://en.wikipedia.org/wiki/Marshall_Amplification",
             "q": "Jimi Hendrix, Eric Clapton, and other blues rock-based bands from the late 1960s such as Free used Marshall stacks both in the studio and on stage"
+          }
+        ]
+      },
+      {
+        "id": "heavypsych",
+        "note": "Blue Cheer played through a great wall of them. AllMusic hears the trio's 1968 debut as rock and roll run through enough Marshalls \"to deafen an army\".",
+        "sources": [
+          {
+            "t": "Rolling Stone: Where Are They Now: Blue Cheer",
+            "u": "https://www.rollingstone.com/music/music-news/where-are-they-now-blue-cheer-44367/",
+            "q": "With its great wall of Marshall amps and its corrosive fuzz guitars, the San Francisco power trio Blue Cheer played heavy metal before there was a name for it."
+          },
+          {
+            "t": "Wikipedia: Vincebus Eruptum",
+            "u": "https://en.wikipedia.org/wiki/Vincebus_Eruptum",
+            "q": "a glorious celebration of rock & roll primitivism run through enough Marshall amps to deafen an army"
+          }
+        ]
+      },
+      {
+        "id": "glamrock",
+        "note": "Mick Ronson's sound with David Bowie was always a Les Paul through a Marshall and a Cry Baby wah, says the engineer Ken Scott. Marc Bolan's live guitar track on \"Get It On\" was recorded from one.",
+        "sources": [
+          {
+            "t": "Guitar.com: Remembering Mick Ronson",
+            "u": "https://guitar.com/features/interviews/remembering-mick-ronson-the-best-guitarist-david-bowie-ever-had",
+            "q": "it was always the Gibson Les Paul through a Marshall and the Cry Baby wah"
+          },
+          {
+            "t": "Mix: Classic Tracks, T. Rex's Bang a Gong (Get It On)",
+            "u": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-t-rexs-bang-gong-get-it-372872",
+            "q": "Marc’s live guitar was recorded to one track from a mic in front of his Marshall."
           }
         ]
       }
@@ -5008,6 +5156,22 @@
             "q": "The result is often a lo-fi, nine-minute long track saturated with echo, delay, smothered guitars and amputated synths"
           }
         ]
+      },
+      {
+        "id": "spacerock",
+        "note": "Dave Brock says space rock came from Hawkwind's electronics and their echo units. Steve Hillage calls the way Tim Blake of Gong used synthesizers with echo \"really innovative\".",
+        "sources": [
+          {
+            "t": "The Quietus: Dave Brock of Hawkwind interviewed",
+            "u": "https://thequietus.com/?p=5509",
+            "q": "And then we went into electronic weirdness with our echo units and there you go, that’s where space rock has come from."
+          },
+          {
+            "t": "Electronic Sound: Steve Hillage",
+            "u": "https://www.electronicsound.co.uk/?p=6132",
+            "q": "but the way he used that set up, with echo delay, was really innovative"
+          }
+        ]
       }
     ]
   },
@@ -5127,6 +5291,22 @@
             "t": "Wikipedia: Echo chamber",
             "u": "https://en.wikipedia.org/wiki/Echo_chamber",
             "q": "is one of the key sonic characteristics of 1950s rock and roll and rockabilly"
+          }
+        ]
+      },
+      {
+        "id": "glamrock",
+        "note": "Mike Chapman, who made glam hits with the Sweet, Suzi Quatro and Mud, says slapback echo combined with very 1970s rock guitars became the genre's blueprint. Tony Visconti made \"tight slapbacks\" with tape recorders for T. Rex.",
+        "sources": [
+          {
+            "t": "Sound on Sound: Classic Tracks, Blondie's Hanging On The Telephone (Mike Chapman)",
+            "u": "https://www.soundonsound.com/techniques/classic-tracks-blondie-hanging-telephone",
+            "q": "There was that kind of slapback echo sound together with very '70s-sounding rock guitars, and it was the combination of those elements that became the blueprint for glam rock"
+          },
+          {
+            "t": "Mix: Classic Tracks, T. Rex's Bang a Gong (Get It On)",
+            "u": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-t-rexs-bang-gong-get-it-372872",
+            "q": "We did our tight slapbacks and phasing with three tape recorders at the mixing stage"
           }
         ]
       }
@@ -5369,7 +5549,7 @@
   {
     "id": "rackfx",
     "name": "Rack multi-effects units",
-    "aka": "Roland GP-16 · Alesis Quadraverb · Alesis MIDIverb · Yamaha FX500",
+    "aka": "Roland GP-16 · Alesis Quadraverb · Alesis MIDIverb · Yamaha FX500 · Zoom 9030",
     "kind": "Studio gear",
     "when": "mid-1980s on",
     "def": "Digital processors in a rack case that hold several effects, such as compression, delay and phasing, in one programmable box.",
@@ -5409,6 +5589,27 @@
             "t": "Guitar World: 5 pedals that offer a shortcut to shoegaze tones",
             "u": "https://www.guitarworld.com/gear/guitar-pedals/these-5-pedals-offer-a-shortcut-to-shoegaze-tones",
             "q": "studio rack processor used heavily on Slowdive's Souvlaki"
+          }
+        ]
+      },
+      {
+        "id": "industrialrock",
+        "note": "Most of Trent Reznor's guitars on Nine Inch Nails' \"The Downward Spiral\" were recorded direct through a Zoom 9030. To him, direct guitars were brighter, harder and more immediate than an amplifier.",
+        "sources": [
+          {
+            "t": "Sound on Sound: Classic Tracks, Nine Inch Nails \"Closer\"",
+            "u": "https://www.soundonsound.com/techniques/classic-tracks-nine-inch-nails-closer",
+            "q": "Most of the time I recorded his guitars direct through the Zoom 9030."
+          },
+          {
+            "t": "Sound on Sound: Classic Tracks, Nine Inch Nails \"Closer\"",
+            "u": "https://www.soundonsound.com/techniques/classic-tracks-nine-inch-nails-closer",
+            "q": "he always preferred the sound of the direct guitars, because to him they had more brightness; they were hard and more immediate"
+          },
+          {
+            "t": "Gearnews: The guitar sounds of 90s-era Nine Inch Nails",
+            "u": "https://www.gearnews.com/the-guitar-sounds-of-90s-era-nine-inch-nails-and-how-to-get-them",
+            "q": "his prime weapon of choice was the unassuming Zoom 9030 effects unit"
           }
         ]
       }
@@ -5732,6 +5933,27 @@
             "q": "However she produced her long tones, they would be recorded to reel-to-reel tapes and then slowly cross-faded together"
           }
         ]
+      },
+      {
+        "id": "darkambient",
+        "note": "Zoviet France, one of the first acts to make consistently dark ambient music, worked with cheap old tape recorders and simple looping devices. Peter Andersson of raison d'être often mixes tapes of Gregorian chant with his own keyboards and percussion.",
+        "sources": [
+          {
+            "t": "Forma: :zoviet*france:",
+            "u": "https://forma.org.uk/artists/zoviet-france",
+            "q": "have developed a radical relationship with the cheap technologies of old-fashioned tape recorders, homemade acoustic instruments, primitive looping and sampling devices"
+          },
+          {
+            "t": "Wikipedia: Dark ambient",
+            "u": "https://en.wikipedia.org/wiki/Dark_ambient",
+            "q": "were some of the earliest artists to create consistently dark ambient music"
+          },
+          {
+            "t": "Wikipedia: Raison d'être (band)",
+            "u": "https://en.wikipedia.org/wiki/Raison_d'%C3%AAtre_(band)",
+            "q": "Andersson often mixes tapes of Gregorian chant with his own keyboard and percussion playing"
+          }
+        ]
       }
     ]
   },
@@ -5811,6 +6033,22 @@
             "t": "Wikipedia: Rock and Roll Night Club",
             "u": "https://en.wikipedia.org/wiki/Rock_and_Roll_Night_Club",
             "q": "Bouncing the tracks degraded the signal resulting in generation loss. This contributed to the sludgy lo-fi sound of the record"
+          }
+        ]
+      },
+      {
+        "id": "indiefolk",
+        "note": "The sparse lo-fi sound of Iron & Wine's The Creek Drank the Cradle is put down to home recording on a four-track. Elliott Smith also recorded Roman Candle on one, with a raw, homemade sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: The Creek Drank the Cradle",
+            "u": "https://en.wikipedia.org/wiki/The_Creek_Drank_the_Cradle",
+            "q": "The sparse lo-fi sound of the album is attributed to Beam recording the tracks at home on a four-track recorder"
+          },
+          {
+            "t": "Wikipedia: Roman Candle (album)",
+            "u": "https://en.wikipedia.org/wiki/Roman_Candle_(album)",
+            "q": "The album has a raw, homemade sound, with Smith playing each instrument and recording it on his four-track recorder"
           }
         ]
       }
@@ -6439,6 +6677,27 @@
             "t": "Wikipedia: Krautrock",
             "u": "https://en.wikipedia.org/wiki/Krautrock",
             "q": "Artists used synthesizers such as the EMS VCS 3 and Moog Modular"
+          }
+        ]
+      },
+      {
+        "id": "spacerock",
+        "note": "Asked where the sound came from, Dave Brock of Hawkwind names the band's EMS synthesizers, audio generator and echo units. Tim Blake of Gong was a frequent user of the VCS 3.",
+        "sources": [
+          {
+            "t": "The Quietus: Dave Brock of Hawkwind interviewed",
+            "u": "https://thequietus.com/?p=5509",
+            "q": "And Dell [Dettmar] had an EMS synthesizer and I used to have one as well."
+          },
+          {
+            "t": "The Quietus: Dave Brock of Hawkwind interviewed",
+            "u": "https://thequietus.com/?p=5509",
+            "q": "And then we went into electronic weirdness with our echo units and there you go, that’s where space rock has come from."
+          },
+          {
+            "t": "Wikipedia: EMS VCS 3",
+            "u": "https://en.wikipedia.org/wiki/EMS_VCS_3",
+            "q": "other frequent users of the instrument include Cabaret Voltaire, Tim Blake & Miquette Giraudy of Gong"
           }
         ]
       }
@@ -7233,6 +7492,27 @@
             "t": "Wikipedia: Roland TR-606",
             "u": "https://en.wikipedia.org/wiki/Roland_TR-606",
             "q": "It is used frequently in IDM"
+          }
+        ]
+      },
+      {
+        "id": "industrialrock",
+        "note": "Big Black's insistent drum machine rhythms were a major part of the blueprint for the genre. Steve Albini made the band's early drum sound with a TR-606.",
+        "sources": [
+          {
+            "t": "Wikipedia: Big Black",
+            "u": "https://en.wikipedia.org/wiki/Big_Black",
+            "q": "Big Black's insistent drum machine rhythms, abrasive textures, and obsessively repeated riffs provided a major part of the blueprint for so-called industrial rock."
+          },
+          {
+            "t": "Wikipedia: Big Black",
+            "u": "https://en.wikipedia.org/wiki/Big_Black",
+            "q": "A Roland TR-606 drum machine, the model Albini used to create Big Black's early drum sound"
+          },
+          {
+            "t": "Roland Articles: Big Black",
+            "u": "https://articles.roland.com/im-a-mess-big-black/",
+            "q": "His approach would heavily influence Trent Reznor and other industrial rock acts over the next decade."
           }
         ]
       }
@@ -9056,6 +9336,43 @@
             "q": "Production often foregrounds the grain of the recording, including vinyl noise and tape hiss derived from the degraded musical or spoken word samples commonly used."
           }
         ]
+      },
+      {
+        "id": "industrialrock",
+        "note": "The Young Gods chose a sampler over electric guitars. KMFDM turned sampled sounds from many sources into \"a thrashing, aggressive dance beat\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Industrial rock",
+            "u": "https://en.wikipedia.org/wiki/Industrial_rock",
+            "q": "The Young Gods, who deliberately eschewed electric guitars in favor of a sampler"
+          },
+          {
+            "t": "Mix: KMFDM, the techno remix titans say \"adios\"",
+            "u": "https://www.mixonline.com/recording/kmfdm-techno-remix-titans-say-adios-373579",
+            "q": "KMFDM are specialists in the art of transforming sampled sounds from a variety of sources into a thrashing, aggressive dance beat"
+          }
+        ]
+      },
+      {
+        "id": "darkambient",
+        "note": "Lustmord made Heresy with a sampler and an Atari computer, and no sample could be longer than a few seconds. Found sounds in the style are often processed until the original sample cannot be recognized.",
+        "sources": [
+          {
+            "t": "Ableton: Lustmord on layers of meaning",
+            "u": "https://www.ableton.com/en/blog/lustmord-layers-meaning/",
+            "q": "I had my own sampler by then and an Atari computer"
+          },
+          {
+            "t": "Ableton: Lustmord on layers of meaning",
+            "u": "https://www.ableton.com/en/blog/lustmord-layers-meaning/",
+            "q": "I think the maximum sample was 3 seconds or something"
+          },
+          {
+            "t": "Wikipedia: Dark ambient",
+            "u": "https://en.wikipedia.org/wiki/Dark_ambient",
+            "q": "other found sounds, often processed to the point where the original sample cannot be recognized"
+          }
+        ]
       }
     ]
   },
@@ -9154,7 +9471,24 @@
         "q": "The Emax was replaced in Fall 1989 by the Emax II and Emax II Turbo"
       }
     ],
-    "genres": [],
+    "genres": [
+      {
+        "id": "industrialrock",
+        "note": "Trent Reznor used one on Nine Inch Nails' \"Pretty Hate Machine\" because it gave a high buzzing noise when a sound was transposed down.",
+        "sources": [
+          {
+            "t": "Wikipedia: Pretty Hate Machine",
+            "u": "https://en.wikipedia.org/wiki/Pretty_Hate_Machine",
+            "q": "He used an E-mu Emax because it produced a high-end buzzing noise when transposing down sounds."
+          },
+          {
+            "t": "Wikipedia: E-mu Emax",
+            "u": "https://en.wikipedia.org/wiki/E-mu_Emax",
+            "q": "used an Emax SE extensively on their 1989 album Pretty Hate Machine"
+          }
+        ]
+      }
+    ],
     "used": [
       {
         "id": "industrial",
@@ -12694,6 +13028,22 @@
             "q": "in 1966 with sine wave generators and Zazeela's lighting"
           }
         ]
+      },
+      {
+        "id": "spacerock",
+        "note": "Dik Mik of Hawkwind played one through an echo unit and pedals. An article written for MOJO calls its whooshes and wails integral to making them the leading \"space age rock band\".",
+        "sources": [
+          {
+            "t": "Days of the Underground: DikMik, from MOJO, November 2019",
+            "u": "https://www.daysoftheunderground.com/post/mojo-out-of-this-world",
+            "q": "primitive signal testing equipment and an oscillator fed through an echo unit and various pedals – were absolutely integral in making Hawkwind the world’s preeminent space age rock band"
+          },
+          {
+            "t": "The Quietus: Dave Brock of Hawkwind interviewed",
+            "u": "https://thequietus.com/?p=5509",
+            "q": "then we got the band together and we had Dik Mik who played audio generator"
+          }
+        ]
       }
     ]
   },
@@ -12778,6 +13128,130 @@
             "t": "Premier Guitar: Drone Alone: The Savage Soundscapes of Sunn O)))",
             "u": "https://www.premierguitar.com/gear/drone-alone-the-savage-soundscapes-of-sunn-o",
             "q": "We use vintage Sunn Model Ts from the early ’70s. They’re a crucial part of the show"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tremolo",
+    "name": "Tremolo",
+    "aka": "tremolo pedal · amp tremolo",
+    "kind": "Effect",
+    "when": "1941",
+    "def": "An effect that makes the volume of a sound rise and fall in quick, regular pulses. It is built into many old guitar amplifiers and also made as a pedal.",
+    "sources": [
+      {
+        "t": "Wikipedia: Effects unit",
+        "u": "https://en.wikipedia.org/wiki/Effects_unit",
+        "q": "A tremolo effect produces a variation in the volume of a signal."
+      },
+      {
+        "t": "Wikipedia: Effects unit",
+        "u": "https://en.wikipedia.org/wiki/Effects_unit",
+        "q": "In 1941, DeArmond released the Model 601 Tremolo Control, the first commercially available stand-alone effects unit."
+      },
+      {
+        "t": "Wikipedia: Effects unit",
+        "u": "https://en.wikipedia.org/wiki/Effects_unit",
+        "q": "Tremolo effects are built-in effects in some vintage guitar amplifiers."
+      }
+    ],
+    "genres": [
+      {
+        "id": "spacerock",
+        "note": "With fuzz, it was key to the signature sound of Spacemen 3. Jason Pierce later named tremolos among the things people recognized as the sound of Spiritualized, his next band.",
+        "sources": [
+          {
+            "t": "Wikipedia: Spacemen 3",
+            "u": "https://en.wikipedia.org/wiki/Spacemen_3",
+            "q": "Both of their new amplifiers included distortion/fuzz and tremolo; these two effects were key components of Spacemen 3's signature sound."
+          },
+          {
+            "t": "Magnet, December 1998: Spacemen 3 and after",
+            "u": "https://spacemen3.co.uk/press/199812magnet/",
+            "q": "“all the things, such as phase tones, drones and tremolos, that people recognise as ‘our’ sound.”"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fieldrecordings",
+    "name": "Field recordings",
+    "aka": "field recording · location recordings · environmental recordings",
+    "kind": "Technique",
+    "when": "widespread since the early 1960s",
+    "def": "Sound recorded outside the studio, natural or made by people, and used as musical material.",
+    "sources": [
+      {
+        "t": "Wikipedia: Field recording",
+        "u": "https://en.wikipedia.org/wiki/Field_recording",
+        "q": "Field recording is the production of audio recordings outside recording studios, and the term applies to recordings of both natural and human-produced sounds"
+      },
+      {
+        "t": "Wikipedia: Field recording",
+        "u": "https://en.wikipedia.org/wiki/Field_recording",
+        "q": "experienced a rapid increase in popularity during the early 1960s, with the introduction of high-quality, portable recording equipment"
+      },
+      {
+        "t": "Wikipedia: Field recording",
+        "u": "https://en.wikipedia.org/wiki/Field_recording",
+        "q": "The use of field recordings in avant-garde, musique concrète, experimental, and, more recently, ambient music"
+      }
+    ],
+    "genres": [
+      {
+        "id": "darkambient",
+        "note": "Lustmord's Heresy uses recordings made in crypts, caverns, mines and catacombs. Skadi, another act in the style, calls field recordings quite important to dark ambient, though not required.",
+        "sources": [
+          {
+            "t": "Wikipedia: Heresy (Lustmord album), quoting the liner notes",
+            "u": "https://en.wikipedia.org/wiki/Heresy_(Lustmord_album)",
+            "q": "utilizes subterranean location recordings originated within crypts, caverns, mines, deep shelters and catacombs"
+          },
+          {
+            "t": "This Is Darkness: Dark Ambient 101 (Skadi and other musicians)",
+            "u": "https://www.thisisdarkness.com/tag/dark-ambient-101/",
+            "q": "field recordings are quite important to dark ambient music but not required"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "layeredvocals",
+    "name": "Double-tracked and layered vocals",
+    "aka": "double tracking · vocal overdubs · vocal layering · multitracked vocals",
+    "kind": "Technique",
+    "when": "by the early 1960s",
+    "def": "Singing along with a recording of oneself, once or many times over, usually for a bigger sound than one voice can give.",
+    "sources": [
+      {
+        "t": "Wikipedia: Double tracking",
+        "u": "https://en.wikipedia.org/wiki/Double_tracking",
+        "q": "is an audio recording technique in which a performer sings or plays along with their own prerecorded performance, usually to produce a stronger or bigger sound than can be obtained with a single voice or instrument"
+      },
+      {
+        "t": "Wikipedia: Double tracking",
+        "u": "https://en.wikipedia.org/wiki/Double_tracking",
+        "q": "It was an integral part of The Four Seasons' signature sound in the early 1960s"
+      }
+    ],
+    "genres": [
+      {
+        "id": "indiefolk",
+        "note": "Double-tracked vocals were part of Elliott Smith's core sound from Roman Candle on. Justin Vernon of Bon Iver layered his voice to imitate a choir.",
+        "sources": [
+          {
+            "t": "Grammy.com: Elliott Smith's Roman Candle at 30",
+            "u": "https://www.grammy.com/news/elliott-smith-debut-album-roman-candle-30th-anniversary",
+            "q": "his core sound was cemented: panned, close-miked, harmonically complex acoustic guitars; double-tracked vocals; a hushed and spectral delivery"
+          },
+          {
+            "t": "Wikipedia: For Emma, Forever Ago",
+            "u": "https://en.wikipedia.org/wiki/For_Emma,_Forever_Ago",
+            "q": "layering his vocals atop more vocals, imitating a choir"
           }
         ]
       }

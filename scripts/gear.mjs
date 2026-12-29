@@ -151,6 +151,7 @@ const BROAD = new Set('acoustic,active,alternate,analog delay,apple,bass,bass am
 // everyday words that are also a piece's name: only counted with a capital
 const CASED = /^(reason|massive|nexus|diva|voyager|virus|continental|odyssey|mustang|jaguar|boogie|supergroup|rat|kramer|esquire|emulator|tele|marshall|mesa|guild|linn|triton|precision|taurus|decapitator|hummingbird|strat|twin|casino|riviera|sheraton|princeton|movement|scarlett|solina|lexicon|bozak|clav|rhodes)s?$/;
 const MORE = {
+  tremolo: 'tremolo(?!s?[\\s-]*(?:arm|bar|system|unit|pick|strum))', layeredvocals: 'double[\\s-]*track(?:ed|ing)? (?:vocals?|voices?)|(?:layered|stacked|multi[\\s-]*tracked) (?:vocals?|voices?|harmonies)', fieldrecordings: 'location recordings?',
   tapping: 'finger[\\s-]*tapp(?:ing|ed)|tapped (?:guitars?|riffs?|notes?|harmonics?)', sunnmodelt: 'sunn (?:amps?|heads?|stacks?)', glissando: 'gliss',
   vinylcrackle: 'vinyl (?:crackle|hiss|dust)', vocalchops: 'vocal[\\s-]*chop(?:ping)?|chopped(?:[\\s-]*up)? vocals?',
   fairlight: 'fairlight', solina: 'solina', slapback: 'slapback', sidechain: 'side[\\s-]*chain(?:ed|ing)?', dr55: 'dr[\\s-]*55|dr\\.? rhythm', phaser: 'phas(?:ing|ed)', autotune: 'auto[\\s-]*tun(?:ed|ing)',
@@ -161,7 +162,7 @@ const MORE = {
   emulator: 'emulator (?:i|ii|iii|2|3)', akais: 's[\\s-]*(?:612|700|900|950|1000|1100|2000|3000)(?:xl|s|i|hd)?', simmons: 'simmons|sds[\\s-]*\\w+', lm1: 'linn(?:[\\s-]*drum)?', delay: 'delays?', tape: 'tape (?:loops?|machine|recorder|deck)|reel[\\s-]to[\\s-]reel|revox', slide: 'slide guitar|bottleneck', extendedrange: '(?:seven|eight|7|8)[\\s-]*strings?', resonator: 'dobro|national (?:steel|guitar|resonator)|resonator', hollowbody: 'es[\\s-]*(?:125|175|225|295)|hollow[\\s-]*body', mellotron: 'mellotron|chamberlin', chorus: 'chorus pedal|ce[\\s-]*2|small clone', catalogueguitar: 'silvertone|harmony (?:guitar|stratotone|rocket|sovereign|bobkat)|kay (?:guitar|bass)', usbmic: 'usb mic(?:rophone)?', platereverb: 'emt[\\s-]*140|plate reverb', ds1: 'ds[\\s-]*[12]', cs60: 'cs[\\s-]*[56]0',
 };
 // aliases that are for the atlas's own search: on a page they are any delay, any interface
-const NOT_FOR = { tapping: ['tapping'], sunnmodelt: ['sunn'], arp2500: ['2500'], dl4: ['delay', 'looper'], dmx1580: ['digital delay'], scarlett: ['audio interface'], jaguar: ['offset guitar'], jazzmaster: ['offset guitar'], voxcontinental: ['combo organ'], farfisa: ['combo organ'] };
+const NOT_FOR = { tremolo: ['tremolo'], tapping: ['tapping'], sunnmodelt: ['sunn'], arp2500: ['2500'], dl4: ['delay', 'looper'], dmx1580: ['digital delay'], scarlett: ['audio interface'], jaguar: ['offset guitar'], jazzmaster: ['offset guitar'], voxcontinental: ['combo organ'], farfisa: ['combo organ'] };
 const flat = (s) => s.replace(/[^\x00-\x7f]/g, (c) => { const f = fold(c); return f.length === 1 ? f : c; }).toLowerCase(); // like fold, but every character keeps its place
 const names = (x) => {
   const out = new Set(), put = (w) => { w = w.trim(); if (w.length > 1 && !BROAD.has(w) && !NOT_FOR[x.id]?.includes(w)) out.add(w); };
