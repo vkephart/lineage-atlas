@@ -118,6 +118,10 @@ export interface Gear {
   /** Alternate names, "·"-separated, searchable */
   aka?: string;
   kind: GearKind;
+  /** Who makes it: several for a record that covers more than one maker's gear, none for a general type (fuzz, banjo) */
+  maker: string[];
+  /** The maker's own family of models it belongs to, where the atlas has two or more of them: "Offset guitars" */
+  line?: string;
   /** Free text, since some have a release year and others only a century: "1980", "17th century" */
   when: string;
   def: string;

@@ -5,7 +5,7 @@
 //   gearSurvey:{genre:{artists, elsewhere}}, gearReview:{genre:{on, leftOut, note}} }
 //   Every new genre needs its entry in gearReview, with or without gear (see "Gear" in CLAUDE.md); `gear.mjs file` writes
 //   gearUsed, gearSurvey and gearReview. In gearKey and gearUsed, `gear` is a gear id and `id` a genre id. A new piece goes under
-//   `gear` with `genres: []`, and its genres under gearKey and gearUsed. A second gearReview entry for a genre adds to the first.
+//   `gear` with its `maker` (`[]` for a general type) and `genres: []`, and its genres under gearKey and gearUsed. A second gearReview entry for a genre adds to the first.
 //   modify.id = genre id → set `field` (or "traits[Key]" to replace one trait by key) to `value`
 //   modify.id = "artistIndex" → field is the artist name; value ids are PREPENDED when the reason says
 //   "prepend", otherwise appended.

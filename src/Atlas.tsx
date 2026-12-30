@@ -48,6 +48,16 @@ interface State {
   sheetFull: boolean;
 }
 
+// Search compares folded text: a phone types curly quotes and long dashes, makes accents awkward and invites leaving
+// punctuation out, while the data holds whichever form the name is printed in ("Guns N' Roses", "Björk", "Hip-Hop",
+// "T. Rex", "Mumford & Sons"). Both sides are folded, so any of those spellings finds the others: accents go (NFD splits
+// an accented letter into the letter and its mark; the dotless i has none), quotes, apostrophes, full stops, commas,
+// "!" and "?" are dropped, hyphens, slashes, colons and brackets become a space, and "&" reads as "and". A name that is nothing but
+// punctuation ("!!!") keeps its plain lower-case form.
+const fold = (t: string) => {
+  const a = t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\u0131/g, 'i').replace(/[\u2018\u2019\u201b\u02bc\u2032\u00b4`]/g, "'").replace(/[\u201c\u201d\u201f\u2033]/g, '"').replace(/[\u2010-\u2015\u2212]/g, '-');
+  return a.replace(/['".!?,]/g, '').replace(/&/g, ' and ').replace(/[-/:()[\]]/g, ' ').replace(/\s+/g, ' ').trim() || a.trim();
+};
 /** Words people search gear by, besides the kinds' own names. */
 const KIND_WORDS = new Map<string, GearKind[]>(Object.entries({
   amp: ['Amplifier'], mic: ['Microphone'], synth: ['Synthesizer'], fx: ['Pedal', 'Effect'], effect: ['Pedal', 'Effect'], 'effects pedal': ['Pedal'], 'guitar pedal': ['Pedal'],
@@ -55,6 +65,29 @@ const KIND_WORDS = new Map<string, GearKind[]>(Object.entries({
 } as Record<string, GearKind[]>));
 /** The kinds of gear a folded query names, singular or plural: "amps", "drum machine". */
 const gearKinds = (q: string): GearKind[] => [q, q.replace(/s$/, '')].map((w) => KIND_WORDS.get(w) || GEAR_KINDS.filter((k) => k.toLowerCase() === w)).find((l) => l.length) || [];
+const MAKERS = [...new Set(atlasData.gear.flatMap((x) => x.maker))].map((name) => ({ name, key: fold(name) }));
+/** Other names people search a maker by. */
+const MAKER_WORDS = new Map<string, string>(Object.entries({ ehx: 'Electro-Harmonix', mesa: 'Mesa/Boogie', boogie: 'Mesa/Boogie', 'dave smith': 'Sequential', 'dave smith instruments': 'Sequential', dsi: 'Sequential', 'sequential circuits': 'Sequential', ni: 'Native Instruments', emu: 'E-mu', nord: 'Clavia', propellerhead: 'Reason Studios' }));
+/** The gear a folded query asks for by its maker, with a kind or without ("fender", "fend", "fender amps", "roland drum
+ *  machines", "fender bass"), or by a family of models ("offset guitars"): a test for one piece, or null where it names neither. */
+const gearFamily = (p: string): ((x: Gear) => boolean) | null => {
+  if (p.length < 2) return null;
+  const named = (w: string) => MAKER_WORDS.get(w) ? [MAKER_WORDS.get(w)!] : MAKERS.filter((m) => m.key === w).map((m) => m.name);
+  const of = (makers: string[], kinds?: GearKind[]) => (x: Gear) => x.maker.some((m) => makers.includes(m)) && (!kinds || kinds.includes(x.kind));
+  if (named(p).length) return of(named(p));
+  for (let i = p.indexOf(' '); i > 0; i = p.indexOf(' ', i + 1)) {
+    const makers = named(p.slice(0, i)), rest = p.slice(i + 1), kinds = gearKinds(rest); if (!makers.length) continue;
+    if (kinds.length) return of(makers, kinds);
+    // any other word after the maker, or the start of one, is looked for in the piece's names, kind and family: "fender bass", "linn drum", "fender am"
+    const by = of(makers), has = (x: Gear) => { const text = ' ' + fold([x.name, x.aka, x.kind, x.line].join(' ')); return by(x) && rest.split(' ').every((w) => text.indexOf(' ' + w) >= 0); };
+    if (atlasData.gear.some(has)) return has;
+  }
+  if (p.length < 3) return null;
+  const makers = MAKERS.filter((m) => m.key.indexOf(p) === 0).map((m) => m.name);
+  if (makers.length) return of(makers);
+  const inLine = (x: Gear) => !!x.line && fold(x.line).indexOf(p) === 0;
+  return atlasData.gear.some(inLine) ? inLine : null;
+};
 /** A genre, a link or a piece of gear is open in the side panel (on a phone, the sheet). */
 const panelOpen = (s: State) => !!(s.selectedNodeId || s.selectedEdgeId || s.gearId);
 
@@ -115,16 +148,6 @@ const ROOT_NAME_W = 96, ROOT_GAP = 320;
  *  few pixels across and has to read as a solid dot of its family colour; close in it thins to tinted glass, so a
  *  crowd of discs does not turn into a wall of colour. (The disc sits on the ground colour: lines stop at its rim.) */
 const DISC_GLASS = [[0.96, 0.6, 0.9], [0.93, 0.5, 0.86], [0.88, 0.4, 0.82], [0.82, 0.3, 0.76], [0.76, 0.22, 0.7], [0.7, 0.16, 0.66], [0.66, 0.13, 0.62], [0.62, 0.11, 0.6]];
-// Search compares folded text: a phone types curly quotes and long dashes, makes accents awkward and invites leaving
-// punctuation out, while the data holds whichever form the name is printed in ("Guns N' Roses", "Björk", "Hip-Hop",
-// "T. Rex", "Mumford & Sons"). Both sides are folded, so any of those spellings finds the others: accents go (NFD splits
-// an accented letter into the letter and its mark; the dotless i has none), quotes, apostrophes, full stops, commas,
-// "!" and "?" are dropped, hyphens, slashes, colons and brackets become a space, and "&" reads as "and". A name that is nothing but
-// punctuation ("!!!") keeps its plain lower-case form.
-const fold = (t: string) => {
-  const a = t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\u0131/g, 'i').replace(/[\u2018\u2019\u201b\u02bc\u2032\u00b4`]/g, "'").replace(/[\u201c\u201d\u201f\u2033]/g, '"').replace(/[\u2010-\u2015\u2212]/g, '-');
-  return a.replace(/['".!?,]/g, '').replace(/&/g, ' and ').replace(/[-/:()[\]]/g, ' ').replace(/\s+/g, ' ').trim() || a.trim();
-};
 const lodFor = (k: number) => { let t = 0; while (t < LOD_LAST && k >= LOD_K[t + 1]) t++; return t; };
 const LOD_CSS = LOD_K.map((_, t) => {
   const hidden = LOD_K.map((__, u) => u).filter((u) => u > t).map((u) => '[data-lod="' + t + '"] [data-lt="' + u + '"]').join(',');
@@ -1199,6 +1222,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
     if (window.location.hash === at) return;
     try { window.history.replaceState(null, '', at || window.location.pathname + window.location.search); } catch { /* Safari refuses more than 100 of these in 30 seconds */ }
   }
+  /** The other gear of a piece's makers, for its page: per maker, its own family of models first, the rest by kind.
+   *  A short list without such a family is one group with no label. */
+  private relatives(x: Gear) {
+    return x.maker.map((maker) => {
+      const all = atlasData.gear.filter((y) => y.id !== x.id && y.maker.includes(maker)), line = all.filter((y) => x.line && y.line === x.line), rest = all.filter((y) => !line.includes(y));
+      const groups = [{ label: x.line || '', list: line }, ...GEAR_KINDS.map((k) => ({ label: k as string, list: rest.filter((y) => y.kind === k) }))].filter((g) => g.list.length);
+      return { maker, groups: line.length || all.length > 6 ? groups : all.length ? [{ label: '', list: groups.flatMap((g) => g.list) }] : [] };
+    }).filter((m) => m.groups.length);
+  }
   /** Every genre on a piece of gear's page: those it shaped, then those whose artists often use it. */
   gearGenres(x: Gear) { return [...x.genres, ...(x.used || [])].map((l) => l.id); }
   /** Open a piece of gear: its page in the panel, its genres lit on the map and brought into view. */
@@ -1477,6 +1509,8 @@ export class Atlas extends React.Component<Record<string, never>, State> {
   componentDidUpdate(_p: unknown, prev: State) {
     this.syncPeek();
     if (prev.selectedNodeId !== this.state.selectedNodeId || prev.gearId !== this.state.gearId) this.writeAddress();
+    // from one piece of gear to another (the maker's list stands at the foot of the page): the new page starts at its top
+    if (prev.gearId && this.state.gearId && prev.gearId !== this.state.gearId) { const e = this.rootRef.current?.querySelector('.gx-panel-gear'); if (e) e.scrollTop = 0; }
     if (this.state.isMobile && this.overlayUp(prev) && !this.overlayUp(this.state)) requestAnimationFrame(() => { this.settleOut(); });
     this.followFocus(prev);
     // a lineage trail too long for its room scrolls sideways (.gx-crumb): show its newest step, not its first
@@ -1584,14 +1618,15 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       scored.sort((a, b) => a.sc - b.sc || a.g.year - b.g.year);
       // Gear by name or alias: a whole name ("808", "m1", and "tr808" or "autotune" for one written with a hyphen or a space)
       // goes just under a genre of that name, the start of a word in one from three letters on ("mell") above the
-      // artists. A kind ("drum machine", "amps", "fx") lists all of its gear, above the artists.
-      const kinds = gearKinds(q);
+      // artists. A kind ("drum machine", "amps", "fx"), a maker ("fender", "roland synths") or a family of models
+      // ("offset guitars") lists all of its gear, above the artists; a maker's gear stands in the order of the kinds.
+      const kinds = gearKinds(q), family = gearFamily(q);
       const gear = q.length < 2 ? [] : Object.values(this.gearById).map((x) => {
         const names = [x.name, ...(x.aka || '').split('·')].map((n) => fold(n.trim()).replace(/-/g, ' '));
         const whole = names.indexOf(q.replace(/-/g, ' ')) >= 0 || names.some((n) => n.split(' ').some((_, i, w) => (i < w.length - 1 || /\d/.test(w[i])) && w.slice(i).join('') === q));
         return { x, via: '', sc: whole ? -0.7 : q.length > 2 && names.some((n) => (' ' + n).indexOf(' ' + q) >= 0) ? 1.5 : kinds.includes(x.kind) ? 1.9 : 99 };
-      }).filter((r) => r.sc < 99);
-      sres = kinds.length ? [...scored.slice(0, 10), ...gear].sort((a, b) => a.sc - b.sc)
+      }).map((r) => family?.(r.x) && r.sc > 0 ? { ...r, sc: 1.5 + GEAR_KINDS.indexOf(r.x.kind) * 0.001 } : r).filter((r) => r.sc < 99);
+      sres = kinds.length || family ? [...scored.slice(0, 10), ...gear].sort((a, b) => a.sc - b.sc)
         : [...scored, ...gear].sort((a, b) => a.sc - b.sc).slice(0, 10);
       noRes = sres.length === 0;
     }
@@ -2133,6 +2168,19 @@ export class Atlas extends React.Component<Record<string, never>, State> {
                     <div style={css('font-size:12px;line-height:1.5;color:#8d877b;')}>A count from interviews and rig diagrams, not a claim that it shaped the sound. Each name opens its source.</div>
                   </>
                 )}
+                {this.relatives(gear).map((m) => (
+                  <div key={m.maker} className="gx-maker" data-maker={m.maker}>
+                    <div style={{ ...sectionHead, margin: '26px 0 11px' }}>More from {m.maker} · tap to explore</div>
+                    {m.groups.map((g, i) => (
+                      <div key={g.label} style={{ marginTop: i ? '12px' : 0 }}>
+                        {g.label && <div className="gx-gear-kind" style={css('font-size:12px;color:#9a958b;margin-bottom:6px;')}>{g.label}</div>}
+                        <div style={css('display:flex;flex-wrap:wrap;gap:8px;')}>
+                          {g.list.map((x) => <button key={x.id} data-gear={x.id} onClick={() => this.selectGear(x.id)} className="hv-bg09" style={gearChip}>{x.name}</button>)}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                ))}
                 {sourceLine([...gear.sources, ...gear.genres.flatMap((l) => l.sources)])}
               </div>
             </div>

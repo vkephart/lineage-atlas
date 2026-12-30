@@ -57,7 +57,7 @@ const measure = () => {
       while (next < gear.length) {
         const g = gear[next++], input = page.locator('input').first();
         await input.fill(g.name);
-        await page.getByText(g.name, { exact: true }).last().click({ timeout: 20000 });
+        await page.locator(`.gx-srch-dd [data-gear="${g.id}"]`).click({ timeout: 20000 }); // in the search list: the open page may name it too
         await page.waitForTimeout(150);
         await page.evaluate(async () => { // the map is put in its new frame after the sheet has been laid out: wait until it stands still
           const at = () => { const b = document.querySelector('.gx-lit .gx-disc').getBoundingClientRect(); return b.left + ',' + b.top + ',' + b.width; };
