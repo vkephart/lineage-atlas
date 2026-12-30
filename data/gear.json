@@ -13945,7 +13945,7 @@
       },
       {
         "id": "flamenco",
-        "note": "A late arrival: it came to flamenco from Peru after 1977, by way of Paco de Lucía. The Peruvian newspaper El Comercio calls it an important part of the sound today.",
+        "note": "A late arrival from Peru. El Comercio, a Peruvian newspaper, credits Paco de Lucía, who bought one in 1977, and calls it an important part of the sound today. Wikipedia says percussion historians credit Pepe Ébano instead.",
         "sources": [
           {
             "t": "El Comercio: how Paco de Lucía took the cajón to Spain",
@@ -13956,6 +13956,11 @@
             "t": "El Comercio: how Paco de Lucía took the cajón to Spain",
             "u": "https://elcomercio.pe/luces/musica/paco-lucia-historia-llevo-cajon-espana-230646-noticia/",
             "q": "aquella noche de 1977 en que el cajón se convirtió en un instrumento universal"
+          },
+          {
+            "t": "Wikipedia: Cajón",
+            "u": "https://en.wikipedia.org/wiki/Caj%C3%B3n",
+            "q": "it was Pepe Ébano who introduced the cajón into Spanish flamenco"
           }
         ]
       }
@@ -14355,7 +14360,7 @@
       },
       {
         "id": "funk",
-        "note": "Opening and closing it for short accents is a key part of funk drumming, as are sixteenth notes played with both hands. Drumeo points to \"Cissy Strut\" and \"Funky Drummer\".",
+        "note": "Opening and closing it for short accents is a key part of funk drumming. Sixteenth notes played on it with both hands are used too. Drumeo points to \"Cissy Strut\" and \"Funky Drummer\".",
         "sources": [
           {
             "t": "Wikipedia: Funk",
@@ -14413,7 +14418,7 @@
       },
       {
         "id": "drill",
-        "note": "Its skippy, syncopated patterns set drill apart from the more rigid beat of trap.",
+        "note": "London producers gave drill complex, skippy hi-hat patterns. The BBC compares their syncopation to the rapid fire of a machine gun.",
         "sources": [
           {
             "t": "Wikipedia: Drill music",
@@ -14571,7 +14576,7 @@
       },
       {
         "id": "bomba",
-        "note": "With the barrel drums and the cuá sticks, one of the instruments the style owes its sonic identity to. Traditionally a single large maraca is played, not a pair.",
+        "note": "With the barrel drums and the cuá sticks, one of the instruments the style owes its sonic identity to. Traditionally one large maraca is played, or two held in one hand.",
         "sources": [
           {
             "t": "Smithsonian Folkways: bomba teacher guide",
@@ -14776,7 +14781,7 @@
     "genres": [
       {
         "id": "rocknroll",
-        "note": "It was made for the bass, but its extra power drew many early rock and roll guitarists. Guitar World says the tweed version was first heard in Buddy Holly's rock 'n' roll.",
+        "note": "It was made for the bass, but its extra power drew many early rock and roll guitarists. Guitar World names Buddy Holly's rock 'n' roll among the places the tweed 4x10 was first heard.",
         "sources": [
           {
             "t": "Wikipedia: Fender Bassman",
@@ -14808,7 +14813,7 @@
       },
       {
         "id": "rockabilly",
-        "note": "MusicRadar says country, blues and rockabilly guitarists fell in love with its sweet, compressed tone when it was turned up.",
+        "note": "MusicRadar says country, blues and rockabilly guitarists fell in love with the sweet, compressed tone of the first, single-speaker version when it was turned up.",
         "sources": [
           {
             "t": "MusicRadar: In praise of the Fender Bassman",
@@ -14863,7 +14868,7 @@
       },
       {
         "id": "funk",
-        "note": "Mixdown says most funk guitar on record is recorded direct, to keep the tone as clean as possible. Guitar.com calls Nile Rodgers's mix of direct and amplified guitar hugely influential in funk, and traces it on through Prince.",
+        "note": "Mixdown says most funk guitar on record is recorded direct, to keep the tone as clean as possible. Guitar.com calls Nile Rodgers's mix of direct and amplified guitar hugely influential in pop and funk, and traces it on through Prince.",
         "sources": [
           {
             "t": "Mixdown: Top tips for funk guitar tone",
@@ -14904,7 +14909,7 @@
     "genres": [
       {
         "id": "indie",
-        "note": "A touring player wrote in 2014 that it had become an ever more frequent part of the typical indie rock band's setup. Electronic Sound says it \"reinserted the electronic sound into rock\".",
+        "note": "A touring player wrote in 2014 that it had become an ever more frequent part of the typical indie rock band's setup. Electronic Sound argues that it \"reinserted the electronic sound into rock\".",
         "sources": [
           {
             "t": "Sonicbids: How the microKORG Became Nearly Every Indie Band's Go-To Synth",
@@ -14928,7 +14933,7 @@
   {
     "id": "steelstring",
     "name": "Steel-string acoustic guitar",
-    "aka": "acoustic guitar · flat-top · folk guitar · dreadnought",
+    "aka": "acoustic guitar · flat-top · dreadnought",
     "kind": "Guitar",
     "maker": [],
     "when": "late 19th century on",
@@ -14953,7 +14958,7 @@
     "genres": [
       {
         "id": "delta",
-        "note": "A history of the style says there was no Delta blues before cheap steel-string guitars, and that their sound is the sound of the Delta.",
+        "note": "An article in Reason magazine says there was no Delta blues before cheap steel-string guitars, and that their sound is the sound of the Delta.",
         "sources": [
           {
             "t": "Reason: Delta Dawn",
@@ -15011,7 +15016,7 @@
       },
       {
         "id": "country",
-        "note": "Country was one of the main kinds of music played on it until the 1960s. Singers wanted the large dreadnought because its sound carried behind a voice.",
+        "note": "Country was among the main styles played on it before the 1960s. After Gene Autry ordered a large Martin dreadnought, other country singers wanted the size too, and its sound proved to carry well behind a voice.",
         "sources": [
           {
             "t": "Wikipedia: Steel-string acoustic guitar",
@@ -15027,6 +15032,11 @@
             "t": "Wikipedia: Dreadnought (guitar type)",
             "u": "https://en.wikipedia.org/wiki/Dreadnought_(guitar_type)",
             "q": "soon other country singers in particular wanted the large size instruments, which proved effective in sound carrying power (particularly for vocal accompaniment)"
+          },
+          {
+            "t": "Wikipedia: Dreadnought (guitar type)",
+            "u": "https://en.wikipedia.org/wiki/Dreadnought_(guitar_type)",
+            "q": "using his special order 1933 Martin D-45 style dreadnought guitar, the first one ever made"
           }
         ]
       }
@@ -15163,7 +15173,7 @@
     "genres": [
       {
         "id": "tradpop",
-        "note": "Its lift in the upper midrange let a singer rise above an orchestra's strings. MusicTech says Nat King Cole and Ella Fitzgerald used it exclusively, and Frank Sinatra made most of his Capitol classics on its near twin, the U 48.",
+        "note": "Its lift in the upper midrange let a singer rise above an orchestra's strings. MusicTech says Nat King Cole and Ella Fitzgerald used it exclusively. Neumann says the one Frank Sinatra used for most of his Capitol classics was its near twin, the U 48.",
         "sources": [
           {
             "t": "MusicTech: Vintage, Neumann U 47",

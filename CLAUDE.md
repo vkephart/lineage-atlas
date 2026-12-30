@@ -110,7 +110,7 @@ where a page says the gear shaped its sound, not that someone once used it. Neve
 sets a genre's disc size, name rank and seat, so it would move the map. `node scripts/check-sources.mjs tr808` checks one.
 Famous gear is missing where its pages only list users, or call it good for everything. Searched on 2026-12-30 without a genre to show for it: the SM57 and SM58,
 Neve and API preamps, the Distressor, Kaoss Pad, Omnichord, Moogerfoogers, volcas, sampling pads (SPD, Octapad, V-Drums), the glockenspiel, the Höfner bass (the Beatles only). Add one when a page ties it to a genre's sound.
-Each hand percussion instrument has `percussion` among its other names, so that a search for the word lists them all.
+Each hand percussion instrument has `percussion` among its other names, so that a search for the word lists them all (a name shared by more than ten pieces is not cut at ten).
 
 `maker` is a list, since one record can cover two makers (HH and Carlsbro), and is `[]` for a general type (fuzz, banjo). `line` names the
 maker's own family of models where the atlas has two or more of them ("Offset guitars": Jazzmaster, Jaguar, Mustang). The maker is who makes or made it,
