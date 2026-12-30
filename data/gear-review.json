@@ -254,6 +254,10 @@
         {
           "gear": "Overdriven valve amp",
           "why": "This is about one Louis Jordan record, not the genre."
+        },
+        {
+          "gear": "Maracas",
+          "why": "Bo Diddley's band only."
         }
       ],
       "note": "Also looked at, not filed: the electric guitar and the piano. Wikipedia names both as lead instruments, but the atlas has no entry for either and they are too general. The Hammond organ and Wurlitzer piano belong more to the years after."
@@ -316,6 +320,10 @@
         {
           "gear": "Mosrite guitar",
           "why": "A good quote, but only one band was found that really used it, and the page may mean later garage bands."
+        },
+        {
+          "gear": "Tambourine",
+          "why": "One page, which only says it was not uncommon."
         }
       ],
       "note": "Also looked at, not filed: Danelectro guitars, the Fender Mustang and slashed speakers, each too few or just as common elsewhere. A page about the Mosrite Fuzzrite calls it a staple of garage rock, which the Fuzz pedal entry already covers."
@@ -348,6 +356,10 @@
         {
           "gear": "Tascam Portastudio",
           "why": "\"Sometimes\" is all the page says, and the first Portastudio came out in 1979, after the first punk records."
+        },
+        {
+          "gear": "Shure SM58",
+          "why": "Shure's own list of users, with nothing about the sound."
         }
       ],
       "note": "Also looked at, not filed: Hiwatt and Music Man amps, too few users. Cheap copy guitars were common, but that's a price range rather than one piece. The Fender Twin Reverb is on Never Mind the Bollocks, but everybody had one."
@@ -404,6 +416,10 @@
           "gear": "Bowed guitar",
           "why": "Sigur Rós's signature. Three bands is the minimum, and Bark Psychosis's was a guest player.",
           "count": "3 of 16, against 0 of 76 elsewhere"
+        },
+        {
+          "gear": "Glockenspiel",
+          "why": "Only lists of who played one."
         }
       ],
       "note": "Also looked at, not filed: Vibraphone (Tortoise and Stereolab, who shared a player), the Memory Man and the Fab Tone. Too little was found on Slint and Do Make Say Think to count them."
@@ -441,6 +457,14 @@
           "gear": "Guild guitars",
           "why": "It passes the count, but these are five different guitars that share a brand.",
           "count": "5 of 18, against 6 of 75 elsewhere"
+        },
+        {
+          "gear": "Tambourine",
+          "why": "One Byrds record, and the title of \"Mr. Tambourine Man\"."
+        },
+        {
+          "gear": "Acoustic guitar pickup",
+          "why": "Bruce Langhorne's amplified Martin, which is already told under Martin acoustic guitar."
         }
       ],
       "note": "Also looked at, not filed: the harpsichord, played mostly by session musicians and just as common elsewhere, and the sitar, just as common in psychedelic bands."
@@ -503,6 +527,10 @@
           "gear": "Korg MS-20",
           "why": "Three acts is the minimum, and for one it's a single song's intro.",
           "count": "3 of 15, against 20 of 276 elsewhere"
+        },
+        {
+          "gear": "Korg microKORG",
+          "why": "LCD Soundsystem only, and the page says \"arguably\"."
         }
       ],
       "note": "Also looked at, not filed: the Roland Juno (under twice the rate), and the EMS synths, SH-101 and Simmons drums (one or two acts each)."
@@ -643,6 +671,10 @@
         {
           "gear": "Roland Space Echo",
           "why": "It could be confirmed only for A.R. Kane, and the delay entry covers the point."
+        },
+        {
+          "gear": "Suzuki Omnichord",
+          "why": "Histories and lists of users. No page ties it to the genre."
         }
       ],
       "note": "Also looked at, not filed: 12-string guitars, Gretsch guitars and rack pitch shifters, which everyone used, and the Jazzmaster, with only two confirmed players."
@@ -865,6 +897,10 @@
         {
           "gear": "Resonator guitar",
           "why": "Approved, then dropped: with missed users elsewhere counted, it fell under twice the rate."
+        },
+        {
+          "gear": "Steel-string acoustic guitar",
+          "why": "The page read says \"acoustic guitar or piano\" and does not say which kind of guitar."
         }
       ],
       "note": "Also looked at, not filed: the pedal steel, banjo and congas, which passed only because hard rock bands are in the comparison. Gibson acoustics were too common elsewhere."
@@ -1400,6 +1436,162 @@
         }
       ],
       "note": "No page read says that glockenspiel or harmonium shaped the genre; they turn up in album credits. No count was tried: hardly any of its acts have gear pages in the project's list."
+    },
+    "fusion": {
+      "leftOut": [
+        {
+          "gear": "Tabla",
+          "why": "One band only: Shakti."
+        },
+        {
+          "gear": "Guitar synthesizer",
+          "why": "Pat Metheny's Roland GR-300 and Allan Holdsworth's SynthAxe are well documented, but no page read says the instrument shaped the genre."
+        }
+      ]
+    },
+    "progrock": {
+      "leftOut": [
+        {
+          "gear": "Guitar synthesizer",
+          "why": "King Crimson's \"Discipline\", and one general sentence on Wikipedia."
+        }
+      ]
+    },
+    "beat": {
+      "leftOut": [
+        {
+          "gear": "Maracas",
+          "why": "Five British bands used them on stage after Bo Diddley's Jerome Green. One page, and nothing on the genre's sound."
+        },
+        {
+          "gear": "Höfner 500/1 violin bass",
+          "why": "Reached only through Paul McCartney and the Beatles."
+        }
+      ]
+    },
+    "latinboogaloo": {
+      "leftOut": [
+        {
+          "gear": "Güiro",
+          "why": "No page that could be read names it. NPR, JAZZ.FM and World Music Central refuse automated visits."
+        }
+      ]
+    },
+    "organichouse": {
+      "leftOut": [
+        {
+          "gear": "Shaker",
+          "why": "The pages read name djembes, bongos and congas, not shakers."
+        }
+      ]
+    },
+    "chicago": {
+      "leftOut": [
+        {
+          "gear": "Acoustic guitar pickup",
+          "why": "One page credits DeArmond pickups for early Muddy Waters and Elmore James records, without naming the genre."
+        },
+        {
+          "gear": "Fender Bassman",
+          "why": "Buddy Guy only. The wider evidence is filed under blues."
+        }
+      ]
+    },
+    "surfrock": {
+      "leftOut": [
+        {
+          "gear": "Fender Bassman",
+          "why": "The pages on surf name the Fender Showman instead."
+        }
+      ]
+    },
+    "bossanova": {
+      "leftOut": [
+        {
+          "gear": "Claves",
+          "why": "One page opens with them, but Wikipedia says the pattern is typically played on the rim of the snare."
+        }
+      ]
+    },
+    "ragtime": {
+      "leftOut": [
+        {
+          "gear": "Woodblock",
+          "why": "Used in ragtime played by bands. The genre is piano music first."
+        }
+      ]
+    },
+    "salsa": {
+      "leftOut": [
+        {
+          "gear": "Woodblock",
+          "why": "One short Wikipedia page says the jam block is often used in it."
+        }
+      ]
+    },
+    "slowcore": {
+      "leftOut": [
+        {
+          "gear": "Brushes",
+          "why": "One band only: Low."
+        }
+      ]
+    },
+    "phillysoul": {
+      "leftOut": [
+        {
+          "gear": "Hi-hat",
+          "why": "Rests on one drummer, Earl Young, whose playing is told under disco."
+        },
+        {
+          "gear": "Glockenspiel",
+          "why": "The pages credit Vince Montana's vibraphone, not a glockenspiel."
+        }
+      ]
+    },
+    "disco": {
+      "leftOut": [
+        {
+          "gear": "Direct recording",
+          "why": "Nile Rodgers of Chic only. It is filed under funk, where pages speak of the genre."
+        },
+        {
+          "gear": "Fender Jazz Bass",
+          "why": "Bernard Edwards of Chic is tied mainly to a Music Man StingRay."
+        }
+      ]
+    },
+    "heavymetal": {
+      "leftOut": [
+        {
+          "gear": "Drum triggers",
+          "why": "The pages mean metal around 1990, not the genre dated here to its first records, and one of them sells triggers."
+        }
+      ]
+    },
+    "black": {
+      "leftOut": [
+        {
+          "gear": "Drum triggers",
+          "why": "One band, Mayhem, in one opinion piece."
+        }
+      ]
+    },
+    "insthiphop": {
+      "leftOut": [
+        {
+          "gear": "Finger drumming",
+          "why": "J Dilla only, and neither page names the genre."
+        }
+      ]
+    },
+    "hiphop": {
+      "leftOut": [
+        {
+          "gear": "Shure SM58",
+          "why": "Shure's own claim about beatboxing."
+        }
+      ]
     }
   }
 }

@@ -10511,6 +10511,22 @@
             "q": "Earle has a long history with Martin Guitars. They released an M-21 Steve Earle Custom Artist Edition a few years ago"
           }
         ]
+      },
+      {
+        "id": "bluegrass",
+        "note": "Its big dreadnoughts were becoming the guitar of choice by the mid-20th century, largely for their booming sound. When Bill Monroe's D-28 was stolen, he reportedly told his band, \"we have lost our sound\".",
+        "sources": [
+          {
+            "t": "No Depression: One Guitar's Journey",
+            "u": "https://nodepression.org/journal-excerpt-one-guitars-journey-from-clarence-white-to-tony-rice-to-billy-strings-and-beyond/",
+            "q": "dreadnoughts were becoming the guitar of choice for bluegrass and country performers, in large part due to their booming sound"
+          },
+          {
+            "t": "Carter Vintage: How Did the D-28 Become the Legendary D-28?",
+            "u": "https://cartervintage.com/blog/how-did-the-d-28-become-the-legendary-d-28",
+            "q": "Monroe allegedly gathered the band together and said, “Boys, we have lost our sound.”"
+          }
+        ]
       }
     ]
   },
@@ -12359,7 +12375,7 @@
     "kind": "Instrument",
     "maker": [],
     "when": "traditional",
-    "def": "A hand percussion instrument, first made of metal and named after the bell herdsmen use to keep track of their cows. Latin music and rock both use it.",
+    "def": "A hand percussion instrument, first made of metal and named after the bell herdsmen use to keep track of their cows. Latin music and rock both use it, and the TR-808 drum machine imitates it.",
     "sources": [
       {
         "t": "Wikipedia: Cowbell (instrument)",
@@ -12370,6 +12386,11 @@
         "t": "Wikipedia: Cowbell (instrument)",
         "u": "https://en.wikipedia.org/wiki/Cowbell_(instrument)",
         "q": "It is named after the similar bell used by herdsmen to keep track of the whereabouts of cows"
+      },
+      {
+        "t": "Wikipedia: Roland TR-808",
+        "u": "https://en.wikipedia.org/wiki/Roland_TR-808",
+        "q": "The 808 imitates acoustic percussion: the bass drum, snare, toms, conga, rimshot, claves, handclap, maraca, cowbell, cymbal and hi-hat"
       }
     ],
     "genres": [
@@ -12391,6 +12412,107 @@
             "t": "The Irish Times: LCD Soundsystem at Electric Picnic",
             "u": "https://www.irishtimes.com/culture/music/lcd-soundsystem-disco-ball-breakers-at-electric-picnic-1.2775903",
             "q": "enough cowbell to make Christopher Walken weak at the knees – modern dance-punk grabbed the indie landscape and shook it up"
+          }
+        ]
+      },
+      {
+        "id": "salsa",
+        "note": "When a song reaches its montuno section, the bongo player switches to a large hand-held cowbell, the bongo bell. With the timbale player's bell it drives the section.",
+        "sources": [
+          {
+            "t": "Wikipedia: Salsa music",
+            "u": "https://en.wikipedia.org/wiki/Salsa_music",
+            "q": "When the song transitions into the montuno section, the bongo player picks up a large hand held cowbell called the bongo bell."
+          },
+          {
+            "t": "Wikipedia: Salsa music",
+            "u": "https://en.wikipedia.org/wiki/Salsa_music",
+            "q": "The interlocking counterpoint of the timbale bell and bongo bell provides a propelling force during the montuno."
+          },
+          {
+            "t": "Salsa Vida: Salsa instruments",
+            "u": "https://www.salsavida.com/articles/salsa-instruments/",
+            "q": "The campana often makes the strong beats, 1, 3, 5, and 7 in a dancer's eight-count, especially clear."
+          }
+        ]
+      },
+      {
+        "id": "son",
+        "note": "Arsenio Rodríguez's conjunto had the bongo player double on a large hand-held cowbell during the montunos.",
+        "sources": [
+          {
+            "t": "Wikipedia: Son montuno",
+            "u": "https://en.wikipedia.org/wiki/Son_montuno",
+            "q": "His bongo player used a large, hand-held cencerro ('cowbell') during montunos"
+          },
+          {
+            "t": "Wikipedia: Bongo drum",
+            "u": "https://en.wikipedia.org/wiki/Bongo_drum",
+            "q": "having the bongosero double on cowbell"
+          }
+        ]
+      },
+      {
+        "id": "hardrock",
+        "note": "By 1976 it was \"thoroughly entrenched as a hard rock instrument\", in the words of the site Grunge. Blue Öyster Cult's \"(Don't Fear) The Reaper\" and Mountain's \"Mississippi Queen\" are its best-known anthems, says Louder.",
+        "sources": [
+          {
+            "t": "Grunge: Classic rock songs with even more cowbell",
+            "u": "https://www.grunge.com/2251485/classic-rock-songs-more-cowbell-dont-fear-the-reaper/",
+            "q": "the cowbell was thoroughly entrenched as a hard rock instrument"
+          },
+          {
+            "t": "Louder: Mountain, Mississippi Queen",
+            "u": "https://www.loudersound.com/features/mississippi-queen-mountain",
+            "q": "is unofficially recognised as the definitive cowbell-infused hard rock anthem. Its only serious rival is Mountain's Mississippi Queen"
+          }
+        ]
+      },
+      {
+        "id": "electro",
+        "note": "The TR-808's cowbell, with its handclap, hi-hats and clave, became integral to the sound.",
+        "sources": [
+          {
+            "t": "Wikipedia: Electro (music)",
+            "u": "https://en.wikipedia.org/wiki/Electro_music",
+            "q": "Its unique percussion sounds like handclaps, open and closed high-hat, clave and cowbell became integral to the electro sound."
+          },
+          {
+            "t": "MusicRadar: How to program a classic electro drum track",
+            "u": "https://www.musicradar.com/how-to/how-to-program-a-classic-electro-drum-track",
+            "q": "we can't resist adding a classic electro cowbell"
+          }
+        ]
+      },
+      {
+        "id": "phonk",
+        "note": "The TR-808's cowbell, usually pitched to play the melody, is prominent in drift phonk, the style that emerged in Russia in the late 2010s. Early phonk does not depend on it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Phonk",
+            "u": "https://en.wikipedia.org/wiki/Phonk",
+            "q": "characterized by faster tempos, prominent cowbell patterns, and aggressive basslines"
+          },
+          {
+            "t": "Beats To Rap On: Phonk Music",
+            "u": "https://beatstorapon.com/blog/phonk-music/",
+            "q": "is usually a pitched 808 cowbell arranged as a melody. It is prominent in drift phonk and related internet variants, but it is not a universal requirement"
+          }
+        ]
+      },
+      {
+        "id": "brphonk",
+        "note": "The style combines funk automotivo with drift phonk's signature TR-808 cowbell, which a Soundtrap guide calls the genre's defining element.",
+        "sources": [
+          {
+            "t": "Wikipedia: Brazilian phonk",
+            "u": "https://en.wikipedia.org/wiki/Brazilian_phonk",
+            "q": "which combines elements of funk automotivo with drift phonk's signature 808 cowbells"
+          },
+          {
+            "t": "Soundtrap: Brazilian Phonk",
+            "u": "https://blog.soundtrap.com/?p=1280",
+            "q": "the genre's defining element: the TR-808 cowbell"
           }
         ]
       }
@@ -13724,6 +13846,1339 @@
             "t": "Wikipedia: For Emma, Forever Ago",
             "u": "https://en.wikipedia.org/wiki/For_Emma,_Forever_Ago",
             "q": "layering his vocals atop more vocals, imitating a choir"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tabla",
+    "name": "Tabla",
+    "aka": "tablas · Indian hand drums · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "by the 18th century",
+    "def": "A pair of hand drums from the Indian subcontinent.",
+    "sources": [
+      {
+        "t": "Wikipedia: Tabla",
+        "u": "https://en.wikipedia.org/wiki/Tabla",
+        "q": "A tabla is a pair of hand drums from the Indian subcontinent. Since the 18th century, it has been the principal percussion instrument in Hindustani classical music"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hindustani",
+        "note": "The tradition's principal percussion instrument since the 18th century, played solo, in ensembles and as accompaniment.",
+        "sources": [
+          {
+            "t": "Wikipedia: Tabla",
+            "u": "https://en.wikipedia.org/wiki/Tabla",
+            "q": "Since the 18th century, it has been the principal percussion instrument in Hindustani classical music, where it may be played solo"
+          },
+          {
+            "t": "PBS NewsHour (AP): Zakir Hussain dies at 73",
+            "u": "https://www.pbs.org/newshour/arts/one-of-indias-most-accomplished-classical-musicians-zakir-hussain-dies-at-73",
+            "q": "a pair of hand drums that is the main percussion instrument in Indian classical music"
+          }
+        ]
+      },
+      {
+        "id": "psych",
+        "note": "Among the Indian classical instruments that mark psychedelic rock, British psychedelia especially. George Harrison wrote the Beatles' \"Love You To\" for sitar and tabla.",
+        "sources": [
+          {
+            "t": "Wikipedia: Psychedelic rock",
+            "u": "https://en.wikipedia.org/wiki/Psychedelic_rock",
+            "q": "non-Western instruments (especially in British psychedelia), specifically those originally used in Indian classical music, such as sitar, tambura and tabla"
+          },
+          {
+            "t": "Wikipedia: Raga rock",
+            "u": "https://en.wikipedia.org/wiki/Raga_rock",
+            "q": "written by George Harrison especially for sitar and tabla interplay"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cajon",
+    "name": "Cajón",
+    "aka": "cajon · box drum · cajón flamenco · Peruvian cajón · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "19th century",
+    "def": "A box-shaped percussion instrument from Peru, played by slapping its thin plywood faces.",
+    "sources": [
+      {
+        "t": "Wikipedia: Cajón",
+        "u": "https://en.wikipedia.org/wiki/Caj%C3%B3n",
+        "q": "is a box-shaped percussion instrument originally from Peru, played by slapping the front or rear faces (generally thin plywood)"
+      },
+      {
+        "t": "Wikipedia: Cajón",
+        "u": "https://en.wikipedia.org/wiki/Caj%C3%B3n",
+        "q": "The instrument reached a peak in popularity by 1850"
+      }
+    ],
+    "genres": [
+      {
+        "id": "nuevoflamenco",
+        "note": "Paco de Lucía brought one back from Peru, where he bought it in 1977 after being struck by its rhythmic possibilities. He gave it to Rubem Dantas, the percussionist of his sextet.",
+        "sources": [
+          {
+            "t": "Wikipedia: Cajón",
+            "u": "https://en.wikipedia.org/wiki/Caj%C3%B3n",
+            "q": "brought a cajón to Spain to use it in his own music, after being impressed by the rhythmic possibilities of the instrument"
+          },
+          {
+            "t": "El Comercio: how Paco de Lucía took the cajón to Spain",
+            "u": "https://elcomercio.pe/luces/musica/paco-lucia-historia-llevo-cajon-espana-230646-noticia/",
+            "q": "Paco se lo dio luego a Rubem Dantas (percusionista de su sexteto)"
+          },
+          {
+            "t": "Wikipedia: New flamenco",
+            "u": "https://en.wikipedia.org/wiki/New_flamenco",
+            "q": "He also introduced new instruments, such as the transverse flute and the Peruvian cajon."
+          }
+        ]
+      },
+      {
+        "id": "flamenco",
+        "note": "A late arrival: it came to flamenco from Peru after 1977, by way of Paco de Lucía. The Peruvian newspaper El Comercio calls it an important part of the sound today.",
+        "sources": [
+          {
+            "t": "El Comercio: how Paco de Lucía took the cajón to Spain",
+            "u": "https://elcomercio.pe/luces/musica/paco-lucia-historia-llevo-cajon-espana-230646-noticia/",
+            "q": "Este instrumento es hoy en día parte importante del sonido de este arte andaluz"
+          },
+          {
+            "t": "El Comercio: how Paco de Lucía took the cajón to Spain",
+            "u": "https://elcomercio.pe/luces/musica/paco-lucia-historia-llevo-cajon-espana-230646-noticia/",
+            "q": "aquella noche de 1977 en que el cajón se convirtió en un instrumento universal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "djembe",
+    "name": "Djembe",
+    "aka": "jembe · djembé · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "known outside its home region since the 1950s",
+    "def": "A rope-tuned, skin-covered goblet drum from West Africa, played with bare hands.",
+    "sources": [
+      {
+        "t": "Wikipedia: Djembe",
+        "u": "https://en.wikipedia.org/wiki/Djembe",
+        "q": "skin-covered goblet drum played with bare hands"
+      },
+      {
+        "t": "Wikipedia: Djembe",
+        "u": "https://en.wikipedia.org/wiki/Djembe",
+        "q": "Prior to the 1950s and the decolonization of West Africa, due to the very limited travel of native Africans outside their own ethnic group, the djembe was known only in its original area"
+      }
+    ],
+    "genres": [
+      {
+        "id": "afrohouse",
+        "note": "One of the traditional drums at the core of its layered percussion. EDMProd says it gives a track a driving motion.",
+        "sources": [
+          {
+            "t": "EDMProd: What is Afro House?",
+            "u": "https://edmprod.com/what-is-afro-house",
+            "q": "In Afro House, the djembe provides a driving motion, moving the track forward between sections."
+          },
+          {
+            "t": "Soundtrap: What is Afro House?",
+            "u": "https://blog.soundtrap.com/what-is-afro-house/",
+            "q": "Drums like the djembe, congas, and talking drums often take center stage"
+          }
+        ]
+      },
+      {
+        "id": "organichouse",
+        "note": "Part of the acoustic percussion the style sets beside synthesizers and drum machines, along with bongos and congas.",
+        "sources": [
+          {
+            "t": "Wikipedia: Organic house",
+            "u": "https://en.wikipedia.org/wiki/Organic_house",
+            "q": "combines synthesisers and drum machines with acoustic instruments such as djembes, bongos and congas, as well as marimbas"
+          },
+          {
+            "t": "Bryzant: Organic house vs deep house",
+            "u": "https://www.bryzant.com/blog/organic-house-vs-deep-house-difference/",
+            "q": "Organic house uses additive layering of real-world recordings: a bird call here, a hand-struck djembe there"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guiro",
+    "name": "Güiro",
+    "aka": "guiro · gourd scraper · scraper · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "traditional",
+    "def": "A hollow gourd with notches cut in one side, played by rubbing a stick along them.",
+    "sources": [
+      {
+        "t": "Wikipedia: Güiro",
+        "u": "https://en.wikipedia.org/wiki/G%C3%BCiro",
+        "q": "is a percussion instrument consisting of an open-ended, hollow gourd with parallel notches cut in one side. It is played by rubbing a stick or tines"
+      }
+    ],
+    "genres": [
+      {
+        "id": "plena",
+        "note": "The scraper that goes with the hand drums. It is often the first to enter, setting the subdivision of the pulse before the panderos follow.",
+        "sources": [
+          {
+            "t": "Smithsonian Folkways: plena teacher guide",
+            "u": "https://folkways-media.si.edu/docs/folkways/lessons/SFLN064_teacher_guide.pdf",
+            "q": "It is often the first to enter, establishing and providing a subdivision of the basic pulse; the panderos follow."
+          },
+          {
+            "t": "Wikipedia: Plena",
+            "u": "https://en.wikipedia.org/wiki/Plena",
+            "q": "The music is accompanied by a scrape gourd, the guiro."
+          }
+        ]
+      },
+      {
+        "id": "salsa",
+        "note": "It has a key role in the typical rhythm section, sounding a steady flow of pulses with the maracas.",
+        "sources": [
+          {
+            "t": "Wikipedia: Güiro",
+            "u": "https://en.wikipedia.org/wiki/G%C3%BCiro",
+            "q": "plays a key role in the typical rhythm section of important genres like son, trova and salsa"
+          },
+          {
+            "t": "Wikipedia: Salsa music",
+            "u": "https://en.wikipedia.org/wiki/Salsa_music",
+            "q": "The maracas and güiro sound a steady flow of regular pulses (subdivisions) and are ordinarily clave-neutral."
+          },
+          {
+            "t": "Salsa Vida: Salsa instruments",
+            "u": "https://www.salsavida.com/articles/salsa-instruments/",
+            "q": "The güiro alternates long and short scrapes"
+          }
+        ]
+      },
+      {
+        "id": "son",
+        "note": "Named as key to the typical son rhythm section, and among the typical percussion with bongos, maracas and claves.",
+        "sources": [
+          {
+            "t": "Wikipedia: Güiro",
+            "u": "https://en.wikipedia.org/wiki/G%C3%BCiro",
+            "q": "plays a key role in the typical rhythm section of important genres like son, trova and salsa"
+          },
+          {
+            "t": "Thomann: Conga music styles",
+            "u": "https://www.thomann.de/be/onlineexpert_page_congas_music_styles.html",
+            "q": "with percussion instruments such as bongos, maracas, claves and guiro"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cabasa",
+    "name": "Cabasa",
+    "aka": "afuche · afuche-cabasa · afoxé · cabaça · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "1960s in its modern form",
+    "def": "Loops of steel ball chain wrapped around a cylinder on a handle, modeled on older beaded gourds. The player rubs, shakes or twists it.",
+    "sources": [
+      {
+        "t": "Wikipedia: Cabasa",
+        "u": "https://en.wikipedia.org/wiki/Cabasa",
+        "q": "is a percussion instrument that is constructed with loops of steel ball chain wrapped around a wooden cylinder"
+      },
+      {
+        "t": "Wikipedia: Cabasa",
+        "u": "https://en.wikipedia.org/wiki/Cabasa",
+        "q": "Modern version 1960s, based on a traditional instrument of the same name"
+      },
+      {
+        "t": "Wikipedia: Cabasa",
+        "u": "https://en.wikipedia.org/wiki/Cabasa",
+        "q": "It provides a metallic, rattling sound when shaken or twisted"
+      }
+    ],
+    "genres": [
+      {
+        "id": "bossanova",
+        "note": "It plays the steady sixteenth notes of the rhythm. MusicRadar compares the part to a hi-hat's.",
+        "sources": [
+          {
+            "t": "Wikipedia: Bossa nova",
+            "u": "https://en.wikipedia.org/wiki/Bossa_nova",
+            "q": "Also important in the percussion section for bossa nova is the cabasa, which plays a steady sixteenth-note pattern."
+          },
+          {
+            "t": "MusicRadar: How to program bossa nova beats",
+            "u": "https://www.musicradar.com/how-to/how-to-program-and-transfer-authentic-bossa-nova-beats",
+            "q": "In bossa nova, the cabasa provides a 16th-note, hi-hat-style engine."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shaker",
+    "name": "Shaker",
+    "aka": "egg shaker · shakers · caxixi · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "traditional",
+    "def": "A closed container of beans or other small objects, moved back and forth to keep a steady rhythm.",
+    "sources": [
+      {
+        "t": "Wikipedia: Shaker (musical instrument)",
+        "u": "https://en.wikipedia.org/wiki/Shaker_(musical_instrument)",
+        "q": "They are called shakers because the method of creating the sound involves shaking them"
+      },
+      {
+        "t": "Wikipedia: Shaker (musical instrument)",
+        "u": "https://en.wikipedia.org/wiki/Shaker_(musical_instrument)",
+        "q": "which create the percussive sounds as they collide with each other, the inside surface, or other fixed objects inside the container"
+      }
+    ],
+    "genres": [
+      {
+        "id": "amapiano",
+        "note": "Constant sixteenth notes on the shaker start Roland's guide to an amapiano beat. The soulful strain called private school piano is marked by its shakers.",
+        "sources": [
+          {
+            "t": "Roland: Creating Amapiano Tracks",
+            "u": "https://articles.roland.com/?p=67237",
+            "q": "Start this pattern with constant sixteenth notes on the shaker"
+          },
+          {
+            "t": "Wikipedia: Amapiano",
+            "u": "https://en.wikipedia.org/wiki/Amapiano",
+            "q": "is distinguished by its use of shakers, mellow log drum sounds and progressive chord sequences"
+          },
+          {
+            "t": "Mixmag: 3-Step",
+            "u": "https://mixmag.net/feature/3-step-afro-houses-evolution-movement-africa-unity",
+            "q": "amapiano's brazen bass, log drums, ad-libs and shakers"
+          }
+        ]
+      },
+      {
+        "id": "threestep",
+        "note": "Shuffling shakers are among the layers of percussion that give it its hypnotic feel. Mixmag traces them to amapiano.",
+        "sources": [
+          {
+            "t": "Beatportal: An Introduction to 3Step",
+            "u": "https://www.beatportal.com/articles/807844-where-did-that-kick-go-an-introduction-to-3step",
+            "q": "using shuffling shakers, spontaneous snare rolls, log drums and many layers of percussion to create a hypnotic, trance-inducing atmosphere"
+          },
+          {
+            "t": "Mixmag: 3-Step",
+            "u": "https://mixmag.net/feature/3-step-afro-houses-evolution-movement-africa-unity",
+            "q": "amapiano's brazen bass, log drums, ad-libs and shakers"
+          }
+        ]
+      },
+      {
+        "id": "afrohouse",
+        "note": "Futureproof Music School counts shakers among the genre's signature elements, layered with congas, djembe and other percussion.",
+        "sources": [
+          {
+            "t": "Futureproof Music School: Afro house production",
+            "u": "https://futureproofmusicschool.com/blog/afro-house-production-a-producer-s-guide-to-crafting-deep-soulful-grooves",
+            "q": "Signature elements Shakers, congas, djembe, marimba, wide pads, vocal chants"
+          },
+          {
+            "t": "Soundtrap: What is Afro House?",
+            "u": "https://blog.soundtrap.com/what-is-afro-house/",
+            "q": "percussion instruments common to West and Southern Africa, such as the djembe, congas, and shakers"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tambourine",
+    "name": "Tambourine",
+    "aka": "timbrel · jingles · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "ancient",
+    "def": "A hand-held frame with pairs of small metal jingles, with or without a drumhead. It is shaken or struck, or mounted on a drum kit.",
+    "sources": [
+      {
+        "t": "Wikipedia: Tambourine",
+        "u": "https://en.wikipedia.org/wiki/Tambourine",
+        "q": "consisting of a frame, often of wood or plastic, with pairs of small metal jingles"
+      },
+      {
+        "t": "Wikipedia: Tambourine",
+        "u": "https://en.wikipedia.org/wiki/Tambourine",
+        "q": "Tambourines were used in ancient Egypt"
+      }
+    ],
+    "genres": [
+      {
+        "id": "gospel",
+        "note": "It served Pentecostal praise in revival meetings, and by the 1920s it was firmly established as gospel's primary percussion instrument.",
+        "sources": [
+          {
+            "t": "Wikipedia: Tambourine",
+            "u": "https://en.wikipedia.org/wiki/Tambourine",
+            "q": "by the 1920s the tambourine was firmly established as the primary percussion instrument of gospel music"
+          },
+          {
+            "t": "Carnegie Hall Timeline of African American Music: Rural Gospel",
+            "u": "https://timeline.carnegiehall.org/genres/rural-gospel",
+            "q": "The use of instrumental accompaniment—tambourines, mandolin, washboards, triangles, guitars, piano, drums, trombones, trumpets, and saxophones—added another level of intensity and spontaneity to the singing"
+          }
+        ]
+      },
+      {
+        "id": "soul",
+        "note": "Tambourines accented the backbeat of the Motown sound. Hudson Music puts Jack Ashford's at the heart of it.",
+        "sources": [
+          {
+            "t": "Wikipedia: Motown",
+            "u": "https://en.wikipedia.org/wiki/Motown_sound",
+            "q": "the Motown sound typically featured tambourines to accent the back beat"
+          },
+          {
+            "t": "Wikipedia: Soul music",
+            "u": "https://en.wikipedia.org/wiki/Soul_music",
+            "q": "The rhythm was emphasized by handclaps or tambourine."
+          },
+          {
+            "t": "Hudson Music: The Power of the Tambourine",
+            "u": "https://hudsonmusic.com/?p=8102",
+            "q": "The Motown backbeat was the Holy Grail of 1960s pop music, and Jack Ashford's tambourine was at the heart of it."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "woodblock",
+    "name": "Woodblock",
+    "aka": "wood block · clog box · tap box · temple blocks · jam block · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "in drum kits from the early 20th century",
+    "def": "A small slit drum made from a single piece of wood and hit with a stick. The jam block is a modern version in hard plastic.",
+    "sources": [
+      {
+        "t": "Wikipedia: Woodblock (instrument)",
+        "u": "https://en.wikipedia.org/wiki/Woodblock_(instrument)",
+        "q": "is a small slit drum made from a single piece of wood"
+      },
+      {
+        "t": "Wikipedia: Jam block",
+        "u": "https://en.wikipedia.org/wiki/Jam_block",
+        "q": "A jam block is a percussion instrument developed as a modern, hard plastic version of the woodblock."
+      }
+    ],
+    "genres": [
+      {
+        "id": "noladixie",
+        "note": "It was one of the basic pieces of the early drum kit, and Baby Dodds used it for tone color and rhythmic accompaniment. On his earliest records the studio's limits left only it and the cymbals audible.",
+        "sources": [
+          {
+            "t": "Zildjian: Evolution of the Ride Pattern, part 1",
+            "u": "https://ae.zildjian.com/education/evolution-of-the-ride-pattern/evolution-of-the-ride-pattern-installment-1/",
+            "q": "The basics of the early drumsets include: snare drum, bass drum, woodblock, oriental tom, small cymbal."
+          },
+          {
+            "t": "64 Parishes: Baby Dodds",
+            "u": "https://64parishes.org/entry/baby-dodds-2",
+            "q": "a woodblock for a wide variety of tonal coloring and rhythmic accompaniment"
+          },
+          {
+            "t": "64 Parishes: Baby Dodds",
+            "u": "https://64parishes.org/entry/baby-dodds-2",
+            "q": "leaving only the wood block and cymbals audible"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hihat",
+    "name": "Hi-hat",
+    "aka": "hi-hats · high-hat · hihat · hats · sock cymbal · open hat · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "1920s",
+    "def": "Two cymbals facing each other on a stand, closed by a pedal and played with sticks or the foot. Drum machines copy its short closed sound and longer open one.",
+    "sources": [
+      {
+        "t": "Wikipedia: Hi-hat",
+        "u": "https://en.wikipedia.org/wiki/Hi-hat",
+        "q": "is a combination of two cymbals and a pedal, all mounted on a metal stand"
+      },
+      {
+        "t": "MusicRadar: The history of big band and swing drumming",
+        "u": "https://musicradar.com/news/drums/the-history-of-big-band-and-swing-drumming-604070",
+        "q": "When it reached a height where it could be played with the hands it became known as the High Boy or the Hi-hat."
+      }
+    ],
+    "genres": [
+      {
+        "id": "disco",
+        "note": "MusicRadar calls two-handed sixteenth notes on it the hallmark of the genre, with open hits on the offbeats. DJs liked Earl Young's prominent playing of it on \"The Love I Lost\".",
+        "sources": [
+          {
+            "t": "MusicRadar: How to program a typical disco drum beat",
+            "u": "https://musicradar.com/how-to/how-to-program-a-typical-disco-drum-beat",
+            "q": "double-handed 16th-note hi-hats are the hallmark of the genre"
+          },
+          {
+            "t": "Wikipedia: Disco",
+            "u": "https://en.wikipedia.org/wiki/Disco",
+            "q": "a quaver or semi-quaver hi-hat pattern with an open hissing hi-hat on the off-beat"
+          },
+          {
+            "t": "MusicRadar: The 5 greatest disco drummers",
+            "u": "https://musicradar.com/news/drums/the-5-greatest-disco-drummers-628922",
+            "q": "His prominent, repetitive use of the hi-hat to drive the tune was something that DJs liked"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "Opening and closing it for short accents is a key part of funk drumming, as are sixteenth notes played with both hands. Drumeo points to \"Cissy Strut\" and \"Funky Drummer\".",
+        "sources": [
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "A key part of the funk drumming style is using the hi-hat, with opening and closing the hi-hats during playing"
+          },
+          {
+            "t": "Wikipedia: Funk",
+            "u": "https://en.wikipedia.org/wiki/Funk",
+            "q": "Two-handed sixteenth notes on the hi-hats, sometimes with a degree of swing feel, is used in funk."
+          },
+          {
+            "t": "Drumeo: A Drummer's Guide to Funk",
+            "u": "https://www.drumeo.com/beat/a-drummers-guide-to-funk/",
+            "q": "The hi-hats are one of the most important sound sources in funk drumming."
+          }
+        ]
+      },
+      {
+        "id": "swing",
+        "note": "Swing drummers moved the timekeeping from the bass drum and snare to the hi-hat. Jo Jones of Count Basie's band led the way, leaving the cymbals slightly apart.",
+        "sources": [
+          {
+            "t": "MusicRadar: The history of big band and swing drumming",
+            "u": "https://musicradar.com/news/drums/the-history-of-big-band-and-swing-drumming-604070",
+            "q": "The next major leap forwards was shifting the timekeeping from the bass drum and snare to the hi-hat."
+          },
+          {
+            "t": "National Endowment for the Arts: Jo Jones",
+            "u": "https://arts.gov/honors/jazz/jonathan-jo-jones",
+            "q": "His technique was to leave the hi-hat cymbals just slightly apart, which produced a sound different from the relative staccato approach of his predecessors."
+          },
+          {
+            "t": "Wikipedia: Swing (jazz performance style)",
+            "u": "https://en.wikipedia.org/wiki/Swing_(jazz_performance_style)",
+            "q": "the high-hat cymbal could add a new dimension to the swing expressed by the drum kit"
+          }
+        ]
+      },
+      {
+        "id": "trap",
+        "note": "Fast programmed rolls, sometimes with a triplet feel, are one of the beat's defining characteristics.",
+        "sources": [
+          {
+            "t": "MusicRadar: The beginner's guide to trap",
+            "u": "https://musicradar.com/news/beginners-guide-to-trap",
+            "q": "One of the defining characteristics of trap beats is the use of fast hi-hat rolls, sometimes with a triplet feel."
+          },
+          {
+            "t": "Berklee Online: Trap Music",
+            "u": "https://online.berklee.edu/takenote/trap-music-where-it-came-from-and-where-its-going/",
+            "q": "Trap is characterized by busy hi-hats, heavy sub-bass, gritty, and super rhythmic snares, and deep 808 kick drums."
+          }
+        ]
+      },
+      {
+        "id": "drill",
+        "note": "Its skippy, syncopated patterns set drill apart from the more rigid beat of trap.",
+        "sources": [
+          {
+            "t": "Wikipedia: Drill music",
+            "u": "https://en.wikipedia.org/wiki/Drill_music",
+            "q": "drill moves to skippy, syncopated hi-hat patterns echoing the rapid fire of a machine gun"
+          },
+          {
+            "t": "Soundtrap: What Is Drill Music?",
+            "u": "https://blog.soundtrap.com/?p=734",
+            "q": "London producers introduced complex, skippy hi-hat patterns"
+          }
+        ]
+      },
+      {
+        "id": "house",
+        "note": "An open hi-hat on the offbeat, between the kicks, is part of the basic house beat.",
+        "sources": [
+          {
+            "t": "Wikipedia: House music",
+            "u": "https://en.wikipedia.org/wiki/House_music",
+            "q": "the genre is characterized by repetitive 4/4 rhythms including bass drums, off-beat hi-hats, snare drums"
+          },
+          {
+            "t": "MusicRadar: How to program four-to-the-floor grooves",
+            "u": "https://www.musicradar.com/how-to/how-to-program-6-different-four-to-the-floor-grooves",
+            "q": "a bass drum on every beat of the bar, a clap on beats 2 and 4, and an open-hi-hat on the off-beat between each kick"
+          }
+        ]
+      },
+      {
+        "id": "ukgarage",
+        "note": "Syncopated hi-hats are part of the shuffled rhythm that defines the genre.",
+        "sources": [
+          {
+            "t": "Wikipedia: UK garage",
+            "u": "https://en.wikipedia.org/wiki/UK_garage",
+            "q": "It is defined by percussive, shuffled rhythms with syncopated hi-hats, cymbals, and snares"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "claves",
+    "name": "Claves",
+    "aka": "clave · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "traditional",
+    "def": "Two short wooden sticks struck together for a clear, cutting click. They often play the repeating pattern, also called clave, that a Cuban or salsa band is organized around.",
+    "sources": [
+      {
+        "t": "Salsa Vida: Salsa instruments",
+        "u": "https://www.salsavida.com/articles/salsa-instruments/",
+        "q": "Claves, the instrument, are two short wooden sticks struck together."
+      },
+      {
+        "t": "Salsa Vida: Salsa instruments",
+        "u": "https://www.salsavida.com/articles/salsa-instruments/",
+        "q": "But clave also names a rhythmic pattern that helps organize what the whole band plays."
+      },
+      {
+        "t": "Wikipedia: Claves",
+        "u": "https://en.wikipedia.org/wiki/Claves",
+        "q": "They are often used to play an ostinato, or repeating rhythmic figure, throughout a piece known as the clave."
+      }
+    ],
+    "genres": [
+      {
+        "id": "son",
+        "note": "They belong to the basic son ensemble of early 20th-century Havana, with guitar, tres, bongos and maracas.",
+        "sources": [
+          {
+            "t": "Wikipedia: Son cubano",
+            "u": "https://en.wikipedia.org/wiki/Son_cubano",
+            "q": "The basic son ensemble of early 20th-century Havana consisted of guitar, tres, claves, bongos, marímbula or botija, and maracas."
+          },
+          {
+            "t": "Wikipedia: Claves",
+            "u": "https://en.wikipedia.org/wiki/Claves",
+            "q": "Claves have been very important in the development of Afro-Cuban music, such as the son and guaguancó."
+          }
+        ]
+      },
+      {
+        "id": "salsa",
+        "note": "The clave pattern gives a salsa song its core groove, and is often played on these two sticks. A song can also follow it with nobody striking them.",
+        "sources": [
+          {
+            "t": "Wikipedia: Salsa music",
+            "u": "https://en.wikipedia.org/wiki/Salsa_music",
+            "q": "The key instrument that provides the core groove of a salsa song is the clave. It is often played with two wooden sticks (called clave) that are hit together."
+          },
+          {
+            "t": "Salsa Vida: Salsa instruments",
+            "u": "https://www.salsavida.com/articles/salsa-instruments/",
+            "q": "A song can follow clave even when nobody is striking wooden sticks."
+          }
+        ]
+      },
+      {
+        "id": "highlife",
+        "note": "Guitar-band highlife was sung to drums and claves. Its ensembles frequently included Latin American percussion.",
+        "sources": [
+          {
+            "t": "Wikipedia: Highlife",
+            "u": "https://en.wikipedia.org/wiki/Highlife",
+            "q": "Guitar band highlife also featured singing, drums and claves."
+          },
+          {
+            "t": "Music of the World (Pressbooks): Highlife",
+            "u": "https://openwa.pressbooks.pub/bbccworldmusic/chapter/highlife/",
+            "q": "Ensembles also frequently included Latin American percussion instruments, such as claves and castanets."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maracas",
+    "name": "Maracas",
+    "aka": "maraca · gourd rattle · percussion",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "pre-Columbian",
+    "def": "Rattles shaken by a handle, usually in pairs.",
+    "sources": [
+      {
+        "t": "Wikipedia: Maraca",
+        "u": "https://en.wikipedia.org/wiki/Maraca",
+        "q": "It is shaken by a handle and usually played as part of a pair."
+      },
+      {
+        "t": "Wikipedia: Maraca",
+        "u": "https://en.wikipedia.org/wiki/Maraca",
+        "q": "The maraca is of pre-Columbian origin"
+      }
+    ],
+    "genres": [
+      {
+        "id": "son",
+        "note": "Part of the basic ensemble from early 20th-century Havana on. In the septeto the two singers play claves and maracas.",
+        "sources": [
+          {
+            "t": "Wikipedia: Son cubano",
+            "u": "https://en.wikipedia.org/wiki/Son_cubano",
+            "q": "The basic son ensemble of early 20th-century Havana consisted of guitar, tres, claves, bongos, marímbula or botija, and maracas."
+          },
+          {
+            "t": "PBS: Musical Atlas of Cuba, septeto",
+            "u": "https://www.pbs.org/buenavista/music/a_septeto.html",
+            "q": "bongos, trumpet and two singers who play claves and maracas"
+          }
+        ]
+      },
+      {
+        "id": "bomba",
+        "note": "With the barrel drums and the cuá sticks, one of the instruments the style owes its sonic identity to. Traditionally a single large maraca is played, not a pair.",
+        "sources": [
+          {
+            "t": "Smithsonian Folkways: bomba teacher guide",
+            "u": "https://folkways-media.si.edu/docs/folkways/lessons/SFLN067_teacher_guide.pdf",
+            "q": "It owes its sonic identity to its instruments (barriles de bomba [drums], cuá, maracas) and its highly rhythmic quality."
+          },
+          {
+            "t": "Smithsonian Folkways: bomba teacher guide",
+            "u": "https://folkways-media.si.edu/docs/folkways/lessons/SFLN067_teacher_guide.pdf",
+            "q": "in the bomba tradition, only one, somewhat large maraca is used (or two are held in one hand)"
+          },
+          {
+            "t": "Wikipedia: Bomba (Puerto Rico)",
+            "u": "https://en.wikipedia.org/wiki/Bomba_(Puerto_Rico)",
+            "q": "The main instruments of bomba are barriles de bombas (drums), maracas"
+          }
+        ]
+      },
+      {
+        "id": "salsa",
+        "note": "With the güiro, they sound a steady flow of pulses, usually independent of the clave.",
+        "sources": [
+          {
+            "t": "Wikipedia: Salsa music",
+            "u": "https://en.wikipedia.org/wiki/Salsa_music",
+            "q": "The maracas and güiro sound a steady flow of regular pulses (subdivisions) and are ordinarily clave-neutral."
+          },
+          {
+            "t": "Salsa Vida: Salsa instruments",
+            "u": "https://www.salsavida.com/articles/salsa-instruments/",
+            "q": "Maracas A light, steady rattle"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brushes",
+    "name": "Brushes",
+    "aka": "drum brushes · wire brushes · brushwork · snare brushes",
+    "kind": "Instrument",
+    "maker": [],
+    "when": "1910s on",
+    "def": "Bundles of metal or nylon bristles on a handle, used in place of drumsticks. They are quieter, and can be swept across the drumhead for a long, soft sound.",
+    "sources": [
+      {
+        "t": "Vic Firth: History of the Drumset, part 4",
+        "u": "https://ae.vicfirth.com/education/history-of-the-drumset/history-of-the-drumset-part-04/",
+        "q": "drummers start to use these devices as a quieter substitute for sticks, renaming them \"brushes\" in the process"
+      },
+      {
+        "t": "Wikipedia: Jazz drumming",
+        "u": "https://en.wikipedia.org/wiki/Jazz_drumming",
+        "q": "Drum brushes are sets of bristles, often made of metal or nylon, connected to a handle, forming a rounded fan shape."
+      }
+    ],
+    "genres": [
+      {
+        "id": "swing",
+        "note": "They gave drummers a softer attack than sticks, and let them play long notes. Jo Jones of Count Basie's band made an art form of them.",
+        "sources": [
+          {
+            "t": "Zildjian: Evolution of the Ride Pattern, part 2",
+            "u": "https://ae.zildjian.com/education/evolution-of-the-ride-pattern/evolution-of-the-ride-pattern-installment-2/",
+            "q": "drummers could play exactly what they wanted using a tool that had a softer attack than the drumstick"
+          },
+          {
+            "t": "National Endowment for the Arts: Jo Jones",
+            "u": "https://arts.gov/honors/jazz/jonathan-jo-jones",
+            "q": "Jones made an art form of the use of brushes on the drum kit"
+          },
+          {
+            "t": "Wikipedia: Jazz drumming",
+            "u": "https://en.wikipedia.org/wiki/Jazz_drumming",
+            "q": "They are used predominantly by jazz drummers"
+          }
+        ]
+      },
+      {
+        "id": "country",
+        "note": "They are used more rhythmically here than in jazz: country drummers often play the train beat with them. Nashville session drummer Buddy Harman began with only a snare and brushes.",
+        "sources": [
+          {
+            "t": "Rockschool / MusicGurus: Introduction to Country Music",
+            "u": "https://www.musicgurus.com/de/courses/rockschool-drums-method-for-beginners/lessons/introduction-to-country-music",
+            "q": "In country music, brushes are used more rhythmically."
+          },
+          {
+            "t": "Drumeo: A Drummer's Guide to Country",
+            "u": "https://www.drumeo.com/beat/?p=18125",
+            "q": "Country drummers will often play train beats with brushes as well."
+          },
+          {
+            "t": "American Songwriter: Buddy Harman",
+            "u": "https://americansongwriter.com/born-98-years-ago-today-in-nashville-the-drummer-who-played-on-more-than-18000-recordings-including-classics-by-johnny-cash-patsy-cline-and-elvis-presley/",
+            "q": "Initially using only a snare drum and brushes, he had begun utilizing a full drum kit by the early 1960s."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jazzbass",
+    "name": "Fender Jazz Bass",
+    "aka": "J-Bass · Jazz Bass",
+    "kind": "Guitar",
+    "maker": [
+      "Fender"
+    ],
+    "when": "1960",
+    "def": "Fender's second electric bass, with two pickups. Its tone is brighter than the Precision's and richer in the midrange and treble.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Jazz Bass",
+        "u": "https://en.wikipedia.org/wiki/Fender_Jazz_Bass",
+        "q": "is the second model of electric bass guitar created by Leo Fender. It is distinct from the Precision Bass in that its tone is brighter and richer in the midrange and treble"
+      },
+      {
+        "t": "Wikipedia: Fender Jazz Bass",
+        "u": "https://en.wikipedia.org/wiki/Fender_Jazz_Bass",
+        "q": "First introduced in 1960 as the Deluxe Model"
+      }
+    ],
+    "genres": [
+      {
+        "id": "reggae",
+        "note": "Guitar World gives it, with the Precision, the main place among the basses at reggae's roots. Aston \"Family Man\" Barrett of the Wailers got his deep, dark tone from one strung with flatwounds.",
+        "sources": [
+          {
+            "t": "Guitar World: Aston \"Family Man\" Barrett interview",
+            "u": "https://www.guitarworld.com/features/aston-family-man-barrett-interview",
+            "q": "that spot being reserved primarily for the Fender Jazz and Precision Basses"
+          },
+          {
+            "t": "Premier Guitar: Remembering Aston \"Family Man\" Barrett",
+            "u": "https://www.premierguitar.com/pro-advice/the-root-of-it-all/remembering-aston-family-man-barrett",
+            "q": "his tone deep, dark, and plush. It was with these bottom-heavy colors, coaxed from a Höfner \"Beatle\" bass in his early years, then from his flatwound-strung Fender Jazz bass"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "It was the bass of choice of Larry Graham, whom MusicRadar calls a funk icon and the originator of slap and pop. A Thomann writer says he caused a run on them in music shops.",
+        "sources": [
+          {
+            "t": "MusicRadar: Classic gear, Fender Jazz Bass",
+            "u": "https://www.musicradar.com/news/classic-gear-fender-jazz-bass",
+            "q": "It became the instrument of choice for some of the era's most revered and influential artists, including slap-pop originator and funk icon Larry Graham"
+          },
+          {
+            "t": "Thomann: The Jazz-Bass, infinite worlds of sound",
+            "u": "https://www.thomann.de/blog/en/the-jazz-bass-infinite-worlds-of-sound/",
+            "q": "Larry Graham not only started the slapping trend, but also caused a run on the Jazz-Bass in music shops"
+          }
+        ]
+      },
+      {
+        "id": "fusion",
+        "note": "Jaco Pastorius made the sound of its two blended pickups his own with Weather Report. His best-known one was a 1962 model, played fretless.",
+        "sources": [
+          {
+            "t": "Guitar World: 60 years of the Fender Jazz Bass",
+            "u": "https://www.guitarworld.com/features/60-years-of-the-fender-jazz-bass",
+            "q": "This was a sound that Jaco Pastorius exploited to the full with jazz-fusion pioneers Weather Report"
+          },
+          {
+            "t": "Wikipedia: Jaco Pastorius",
+            "u": "https://en.wikipedia.org/wiki/Jaco_Pastorius",
+            "q": "the most famous was a 1962 Jazz Bass that he called the Bass of Doom"
+          },
+          {
+            "t": "Wikipedia: Jaco Pastorius",
+            "u": "https://en.wikipedia.org/wiki/Jaco_Pastorius",
+            "q": "His bass style was influenced by funk and employed the use of fretless bass"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bassman",
+    "name": "Fender Bassman",
+    "aka": "tweed Bassman · 5F6-A · '59 Bassman · 4x10",
+    "kind": "Amplifier",
+    "maker": [
+      "Fender"
+    ],
+    "when": "1952; 4x10 version, 1954",
+    "def": "A valve amplifier made for the electric bass and taken up by guitarists. The best known is the late-1950s tweed combo with four ten-inch speakers.",
+    "sources": [
+      {
+        "t": "Wikipedia: Fender Bassman",
+        "u": "https://en.wikipedia.org/wiki/Fender_Bassman",
+        "q": "Released in 1952, the Bassman was the industry's first dedicated bass amplifier"
+      },
+      {
+        "t": "Wikipedia: Fender Bassman",
+        "u": "https://en.wikipedia.org/wiki/Fender_Bassman",
+        "q": "culminating in the 4×10 combo \"5F6A\" model, which later became the Bassman's most well-known iteration"
+      }
+    ],
+    "genres": [
+      {
+        "id": "rocknroll",
+        "note": "It was made for the bass, but its extra power drew many early rock and roll guitarists. Guitar World says the tweed version was first heard in Buddy Holly's rock 'n' roll.",
+        "sources": [
+          {
+            "t": "Wikipedia: Fender Bassman",
+            "u": "https://en.wikipedia.org/wiki/Fender_Bassman",
+            "q": "the Bassman's increased power attracted many early rock and roll guitarists, such as Buddy Holly"
+          },
+          {
+            "t": "Guitar World: Why the 4x10 Bassman is considered the best-sounding Fender amp",
+            "u": "https://www.guitarworld.com/features/fender-bassman-history",
+            "q": "It was initially heard in Buddy Holly's rock 'n' roll, Buddy Guy's blues"
+          }
+        ]
+      },
+      {
+        "id": "blues",
+        "note": "Premier Guitar counts it among the most popular amplifiers ever for blues guitarists and harmonica players. A harmonica school calls the 1959 model the standard for gigging players since bands got loud in the 1960s.",
+        "sources": [
+          {
+            "t": "Premier Guitar: Trash or Treasure, Fender Bassman 20",
+            "u": "https://www.premierguitar.com/articles/20067-trash-or-treasure-fender-bassman-20",
+            "q": "his Bassman would go on to be one of the most popular amplifiers of all time for blues guitarists, harmonica players, and pedal-steel players"
+          },
+          {
+            "t": "BluesHarmonica.com: Bassman Chronicles",
+            "u": "https://www.bluesharmonica.com/bassman_chronicles",
+            "q": "has been the standard for gigging blues harmonica players since we've had to deal with loud bands in the 1960's"
+          }
+        ]
+      },
+      {
+        "id": "rockabilly",
+        "note": "MusicRadar says country, blues and rockabilly guitarists fell in love with its sweet, compressed tone when it was turned up.",
+        "sources": [
+          {
+            "t": "MusicRadar: In praise of the Fender Bassman",
+            "u": "https://www.musicradar.com/news/guitars/in-praise-of-fender-bassman-566565",
+            "q": "Country, blues and rockabilly guitarists fell in love with the amp´s sweet compressed tone when the volume control was cranked up"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "directinjection",
+    "name": "Direct recording",
+    "aka": "DI · DI box · DI unit · direct box · direct injection · Wolfbox · straight into the desk",
+    "kind": "Technique",
+    "maker": [],
+    "when": "1960s on",
+    "def": "An electric guitar or bass is plugged into the mixing desk, often through a small matching box, with no amplifier or microphone in between.",
+    "sources": [
+      {
+        "t": "Wikipedia: DI unit",
+        "u": "https://en.wikipedia.org/wiki/DI_unit",
+        "q": "DIs are frequently used to connect an electric guitar, electric bass or electronic musical keyboard to a mixing console's microphone input jack"
+      },
+      {
+        "t": "Wikipedia: DI unit",
+        "u": "https://en.wikipedia.org/wiki/DI_unit",
+        "q": "Passive direct boxes first appeared in the United States in the middle 1960s, most notably in Detroit"
+      }
+    ],
+    "genres": [
+      {
+        "id": "soul",
+        "note": "At Motown, James Jamerson's bass and the house guitarists went straight into the desk on most of his recordings. The direct box built by engineer Ed Wolfrum was a key component of the Detroit sound of the 1960s and 1970s.",
+        "sources": [
+          {
+            "t": "Wikipedia: James Jamerson",
+            "u": "https://en.wikipedia.org/wiki/James_Jamerson",
+            "q": "On most of his studio recordings, his bass was directly injected into the studio's custom-made mixing console, together with the guitars of Eddie Willis, Robert White, and Joe Messina"
+          },
+          {
+            "t": "Wikipedia: Wolfbox",
+            "u": "https://en.wikipedia.org/wiki/Wolfbox",
+            "q": "the Wolfbox was a key component in the 1960s and 1970s sound of recorded music in the Motown/Detroit scene"
+          },
+          {
+            "t": "Tape Op: ACME Audio Motown D.I. WB-3",
+            "u": "https://tapeop.com/reviews/gear/116/motown-di-wb-3",
+            "q": "the first passive DI unit, designed by Ed Wolfrum, responsible (in part) for the legendary bass tones on countless Motown recordings"
+          }
+        ]
+      },
+      {
+        "id": "funk",
+        "note": "Mixdown says most funk guitar on record is recorded direct, to keep the tone as clean as possible. Guitar.com calls Nile Rodgers's mix of direct and amplified guitar hugely influential in funk, and traces it on through Prince.",
+        "sources": [
+          {
+            "t": "Mixdown: Top tips for funk guitar tone",
+            "u": "https://mixdownmag.com.au/features/columns/mixdowns-top-tips-for-funky-tones/",
+            "q": "Generally, most funk guitar that you hear is recorded DI to maintain the cleanest tone possible"
+          },
+          {
+            "t": "Guitar.com: How to record electric guitar direct to desk",
+            "u": "https://guitar.com/features/opinion-analysis/guitar-recording-faq-how-to-record-electric-guitar-direct-to-desk",
+            "q": "This approach to clean rhythm-guitar recording was hugely influential in pop and funk throughout the 1970s, 80s and beyond. You can trace it through Prince"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "microkorg",
+    "name": "Korg microKORG",
+    "aka": "microKORG XL · microKORG S · microKORG 2",
+    "kind": "Synthesizer",
+    "maker": [
+      "Korg"
+    ],
+    "when": "2002 on",
+    "def": "A small digital synthesizer that models analog circuits, with a built-in vocoder.",
+    "sources": [
+      {
+        "t": "Wikipedia: MicroKORG",
+        "u": "https://en.wikipedia.org/wiki/MicroKORG",
+        "q": "The microKORG is a MIDI-capable digital synthesizer/vocoder from Korg featuring DSP-based analog modelling"
+      },
+      {
+        "t": "Wikipedia: MicroKORG",
+        "u": "https://en.wikipedia.org/wiki/MicroKORG",
+        "q": "The microKORG was released in 2002 and is still in production"
+      }
+    ],
+    "genres": [
+      {
+        "id": "indie",
+        "note": "A touring player wrote in 2014 that it had become an ever more frequent part of the typical indie rock band's setup. Electronic Sound says it \"reinserted the electronic sound into rock\".",
+        "sources": [
+          {
+            "t": "Sonicbids: How the microKORG Became Nearly Every Indie Band's Go-To Synth",
+            "u": "https://blog.sonicbids.com/how-microkorg-became-every-indie-bands-go-to-synth",
+            "q": "the microKORG became an increasingly frequent aspect of the typical indie rock band's setup"
+          },
+          {
+            "t": "Electronic Sound: The microKORG",
+            "u": "https://www.electronicsound.co.uk/features/time-machine/the-microkorg/",
+            "q": "it reinserted the electronic sound into rock"
+          },
+          {
+            "t": "Gearnews: The Best Synths for Indie Bands",
+            "u": "https://www.gearnews.com/7-of-the-best-synths-for-indie-bands-synth/",
+            "q": "can be (or has been) found in the rigs of many, many indie bands"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "steelstring",
+    "name": "Steel-string acoustic guitar",
+    "aka": "acoustic guitar · flat-top · folk guitar · dreadnought",
+    "kind": "Guitar",
+    "maker": [],
+    "when": "late 19th century on",
+    "def": "The common acoustic guitar. Its steel strings are brighter and louder than the nylon strings of a classical guitar.",
+    "sources": [
+      {
+        "t": "Wikipedia: Steel-string acoustic guitar",
+        "u": "https://en.wikipedia.org/wiki/Steel-string_acoustic_guitar",
+        "q": "modern acoustic guitars are strung with steel strings for a brighter, louder sound"
+      },
+      {
+        "t": "Wikipedia: Steel-string acoustic guitar",
+        "u": "https://en.wikipedia.org/wiki/Steel-string_acoustic_guitar",
+        "q": "The steel-string is often referred simply as an acoustic guitar or a folk guitar"
+      },
+      {
+        "t": "Wikipedia: Steel-string acoustic guitar",
+        "u": "https://en.wikipedia.org/wiki/Steel-string_acoustic_guitar",
+        "q": "the end of the nineteenth century in the United States"
+      }
+    ],
+    "genres": [
+      {
+        "id": "delta",
+        "note": "A history of the style says there was no Delta blues before cheap steel-string guitars, and that their sound is the sound of the Delta.",
+        "sources": [
+          {
+            "t": "Reason: Delta Dawn",
+            "u": "https://reason.com/2012/04/19/delta-dawn/",
+            "q": "There was no Delta blues before there were cheap, readily available steel-string guitars"
+          },
+          {
+            "t": "Reason: Delta Dawn",
+            "u": "https://reason.com/2012/04/19/delta-dawn/",
+            "q": "The sound of the Delta is the sound of the steel-string guitar"
+          },
+          {
+            "t": "Wikipedia: Steel-string acoustic guitar",
+            "u": "https://en.wikipedia.org/wiki/Steel-string_acoustic_guitar",
+            "q": "included acoustic blues, country, bluegrass, folk, and several genres of rock"
+          }
+        ]
+      },
+      {
+        "id": "bluegrass",
+        "note": "The large dreadnought became the standard guitar of the style, since it had to compete with the banjo. Players usually prefer a flat top and steel strings.",
+        "sources": [
+          {
+            "t": "Wikipedia: Dreadnought (guitar type)",
+            "u": "https://en.wikipedia.org/wiki/Dreadnought_(guitar_type)",
+            "q": "dreadnoughts became the standard guitar of bluegrass music, and were used by many bluegrass musicians to produce a signature sound"
+          },
+          {
+            "t": "Wikipedia: Dreadnought (guitar type)",
+            "u": "https://en.wikipedia.org/wiki/Dreadnought_(guitar_type)",
+            "q": "Having to compete with intrinsically loud instruments such as the 5-string banjo"
+          },
+          {
+            "t": "Wikipedia: Flatpicking",
+            "u": "https://en.wikipedia.org/wiki/Flatpicking",
+            "q": "Bluegrass flatpickers usually prefer guitars with a flat top rather than an arch top, and steel strings rather than nylon"
+          }
+        ]
+      },
+      {
+        "id": "folk",
+        "note": "The music of the American folk revival tended to use it, along with harmonica, banjo and other acoustic instruments.",
+        "sources": [
+          {
+            "t": "Wikipedia: Contemporary folk music",
+            "u": "https://en.wikipedia.org/wiki/Contemporary_folk_music",
+            "q": "music of the North American folk revival tended to use \"acoustic guitar, harmonica, banjo, mandolin, autoharp, violin, and accordion\""
+          },
+          {
+            "t": "Wikipedia: Steel-string acoustic guitar",
+            "u": "https://en.wikipedia.org/wiki/Steel-string_acoustic_guitar",
+            "q": "included acoustic blues, country, bluegrass, folk, and several genres of rock"
+          }
+        ]
+      },
+      {
+        "id": "country",
+        "note": "Country was one of the main kinds of music played on it until the 1960s. Singers wanted the large dreadnought because its sound carried behind a voice.",
+        "sources": [
+          {
+            "t": "Wikipedia: Steel-string acoustic guitar",
+            "u": "https://en.wikipedia.org/wiki/Steel-string_acoustic_guitar",
+            "q": "Until the 1960s, the predominant forms of music played on the flat-top, steel-string guitar"
+          },
+          {
+            "t": "Wikipedia: Steel-string acoustic guitar",
+            "u": "https://en.wikipedia.org/wiki/Steel-string_acoustic_guitar",
+            "q": "included acoustic blues, country, bluegrass, folk, and several genres of rock"
+          },
+          {
+            "t": "Wikipedia: Dreadnought (guitar type)",
+            "u": "https://en.wikipedia.org/wiki/Dreadnought_(guitar_type)",
+            "q": "soon other country singers in particular wanted the large size instruments, which proved effective in sound carrying power (particularly for vocal accompaniment)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fingerdrumming",
+    "name": "Finger drumming",
+    "aka": "pad drumming · pad controller · Akai MPD · Akai MPK",
+    "kind": "Technique",
+    "maker": [],
+    "when": "1990s on",
+    "def": "Playing drum sounds and samples by hand on the pads of a sampler or controller.",
+    "sources": [
+      {
+        "t": "LANDR: Finger Drumming",
+        "u": "https://blog.landr.com/finger-drumming",
+        "q": "Finger drumming is a drumming technique where an artist triggers samples on a sample pad or groove box"
+      },
+      {
+        "t": "LANDR: Finger Drumming",
+        "u": "https://blog.landr.com/finger-drumming",
+        "q": "Finger drumming rose to prominence when groove boxes like the Akai MPC hit the mass market"
+      }
+    ],
+    "genres": [
+      {
+        "id": "hiphop",
+        "note": "A guide to the technique says it is most closely aligned with hip-hop, going back to 1990s producers making beats on samplers like the MPC. J Dilla played his drums this way for their swing.",
+        "sources": [
+          {
+            "t": "Pioneer DJ: Your guide to finger drumming",
+            "u": "https://blog.pioneerdj.com/?p=3883",
+            "q": "finger drumming is most closely aligned with hip-hop, a lineage that goes back to producers in the 1990s making beats on samplers like the AKAI MPC"
+          },
+          {
+            "t": "Pioneer DJ: Your guide to finger drumming",
+            "u": "https://blog.pioneerdj.com/?p=3883",
+            "q": "would drum his beats on the MPC to create his signature swung sound"
+          },
+          {
+            "t": "LANDR: Finger Drumming",
+            "u": "https://blog.landr.com/finger-drumming",
+            "q": "Hip-hop producers in the 2000s like J Dilla, for example, used finger drumming on the MPC’s pads"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "logdrum",
+    "name": "Amapiano log drum",
+    "aka": "log drum · Fruity DX10 · FL Studio log drum",
+    "kind": "Software",
+    "maker": [
+      "Image-Line"
+    ],
+    "when": "2010s",
+    "def": "A synthesized bass sound with a percussive attack, from a preset of FL Studio's Fruity DX10. It is named after the wooden slit drum but is not a recording of one.",
+    "sources": [
+      {
+        "t": "Mixmag: Amapiano's second wave",
+        "u": "https://mixmag.net/feature/amapiano-second-wave-black-south-africa-culture-innovation-townships",
+        "q": "originates from the \"Log Drum\" preset on FL Studio's native VST, the Fruity DX10, popularised by MDU aka TRP"
+      },
+      {
+        "t": "Roland: Creating Amapiano Tracks",
+        "u": "https://articles.roland.com/?p=67237",
+        "q": "the log drum is a hybrid tone somewhere between a kick drum, 808, synth bass, and actual log drum percussion"
+      }
+    ],
+    "genres": [
+      {
+        "id": "amapiano",
+        "note": "Roland says it may be the genre's defining element: it creates the bass lines and the momentum. \"Without the log drum, it's not amapiano,\" says the producer Kooldrink.",
+        "sources": [
+          {
+            "t": "Roland: Creating Amapiano Tracks",
+            "u": "https://articles.roland.com/?p=67237",
+            "q": "The log drum may be the quintessential defining element of Amapiano music."
+          },
+          {
+            "t": "Roland: Creating Amapiano Tracks",
+            "u": "https://articles.roland.com/?p=67237",
+            "q": "The log drum creates the bass lines and momentum for the songs."
+          },
+          {
+            "t": "Splice: What is amapiano music?",
+            "u": "https://splice.com/blog/what-is-amapiano-music/",
+            "q": "Without the log drum, it's not amapiano."
+          }
+        ]
+      },
+      {
+        "id": "threestep",
+        "note": "Taken over from amapiano, along with its bass, and set against afro house chords and a three-kick rhythm.",
+        "sources": [
+          {
+            "t": "Beatportal: An Introduction to 3Step",
+            "u": "https://www.beatportal.com/articles/807844-where-did-that-kick-go-an-introduction-to-3step",
+            "q": "It pulls the deep basslines and log drums from Amapiano and Deep House, fuses them with the atmospheric chords of Afro House"
+          },
+          {
+            "t": "The Native: A primer on 3-Step",
+            "u": "https://thenativemag.com/a-primer-on-3-steps-rise-to-prominence/",
+            "q": "The subgenre typically combines Amapiano's weightless bass and log drums with the elegance of Afrohouse."
+          },
+          {
+            "t": "The Native: A primer on 3-Step",
+            "u": "https://thenativemag.com/a-primer-on-3-steps-rise-to-prominence/",
+            "q": "it has its own unique groove and signature feature: a three-kick-drum rhythm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "u47",
+    "name": "Neumann U 47",
+    "aka": "U 48 · Telefunken U 47 · large-diaphragm condenser · valve microphone",
+    "kind": "Microphone",
+    "maker": [
+      "Neumann"
+    ],
+    "when": "1949",
+    "def": "A valve condenser microphone with a large diaphragm. It was Neumann's first after the Second World War.",
+    "sources": [
+      {
+        "t": "Wikipedia: Neumann U 47",
+        "u": "https://en.wikipedia.org/wiki/Neumann_U_47",
+        "q": "The Neumann U 47 is a large-diaphragm condenser microphone. It is one of the most famous studio microphones and was Neumann's first microphone after the Second World War"
+      }
+    ],
+    "genres": [
+      {
+        "id": "tradpop",
+        "note": "Its lift in the upper midrange let a singer rise above an orchestra's strings. MusicTech says Nat King Cole and Ella Fitzgerald used it exclusively, and Frank Sinatra made most of his Capitol classics on its near twin, the U 48.",
+        "sources": [
+          {
+            "t": "MusicTech: Vintage, Neumann U 47",
+            "u": "https://musictech.com/reviews/neumann-u-47/",
+            "q": "a lift in the upper-mids which, when used on a vocalist, enabled the microphone to rise above the high frequencies of an orchestra's string section"
+          },
+          {
+            "t": "MusicTech: Vintage, Neumann U 47",
+            "u": "https://musictech.com/reviews/neumann-u-47/",
+            "q": "Nat King Cole and Ella Fitzgerald were also big fans of the new Neumann valve sound, using U 47s exclusively"
+          },
+          {
+            "t": "Neumann: U 47",
+            "u": "https://www.neumann.com/en/products/historical/u-47",
+            "q": "The famous U 47 Frank Sinatra used to record most of his classics at Capitol Studio is actually a U 48"
           }
         ]
       }

@@ -1620,13 +1620,14 @@ export class Atlas extends React.Component<Record<string, never>, State> {
       // goes just under a genre of that name, the start of a word in one from three letters on ("mell") above the
       // artists. A kind ("drum machine", "amps", "fx"), a maker ("fender", "roland synths") or a family of models
       // ("offset guitars") lists all of its gear, above the artists; a maker's gear stands in the order of the kinds.
+      // So does another name that more than ten pieces share ("percussion").
       const kinds = gearKinds(q), family = gearFamily(q);
       const gear = q.length < 2 ? [] : Object.values(this.gearById).map((x) => {
         const names = [x.name, ...(x.aka || '').split('·')].map((n) => fold(n.trim()).replace(/-/g, ' '));
         const whole = names.indexOf(q.replace(/-/g, ' ')) >= 0 || names.some((n) => n.split(' ').some((_, i, w) => (i < w.length - 1 || /\d/.test(w[i])) && w.slice(i).join('') === q));
         return { x, via: '', sc: whole ? -0.7 : q.length > 2 && names.some((n) => (' ' + n).indexOf(' ' + q) >= 0) ? 1.5 : kinds.includes(x.kind) ? 1.9 : 99 };
       }).map((r) => family?.(r.x) && r.sc > 0 ? { ...r, sc: 1.5 + GEAR_KINDS.indexOf(r.x.kind) * 0.001 } : r).filter((r) => r.sc < 99);
-      sres = kinds.length || family ? [...scored.slice(0, 10), ...gear].sort((a, b) => a.sc - b.sc)
+      sres = kinds.length || family || gear.filter((r) => r.sc < 0).length > 10 ? [...scored.slice(0, 10), ...gear].sort((a, b) => a.sc - b.sc)
         : [...scored, ...gear].sort((a, b) => a.sc - b.sc).slice(0, 10);
       noRes = sres.length === 0;
     }

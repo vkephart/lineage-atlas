@@ -71,12 +71,19 @@ const hosts = new Map();
 for (const u of pages.keys()) { const h = new URL(u).host; hosts.set(h, [...(hosts.get(h) || []), u]); }
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+/** A PDF is read with pdftotext (poppler-utils). Where that is not installed, the page counts as unreadable. */
+async function pdf(r) {
+  const input = Buffer.from(await r.arrayBuffer());
+  try { return { text: norm(execFileSync('pdftotext', ['-', '-'], { input, encoding: 'utf8', maxBuffer: 1 << 26, stdio: ['pipe', 'pipe', 'ignore'] })) }; }
+  catch (e) { return { why: e.code === 'ENOENT' ? 'a PDF, and pdftotext is not installed' : 'a PDF that pdftotext cannot read' }; }
+}
 async function fetchPage(u) {
   let why = '';
   for (let i = 0; i < 3; i++) {
     if (i) await wait(3000);
     try {
       const r = await fetch(u, { signal: AbortSignal.timeout(20000), headers: { 'user-agent': 'Mozilla/5.0 (compatible; source-check)' } });
+      if (r.ok && /\bpdf\b/i.test(r.headers.get('content-type') || '')) return await pdf(r);
       if (r.ok) return { text: norm(plain(await r.text())) };
       why = `HTTP ${r.status}`;
       if (r.status !== 429 && r.status < 500) break;
